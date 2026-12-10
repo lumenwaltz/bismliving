@@ -80,9 +80,11 @@ if (post.faqs.length) {
 
     <div class="prose" set:html={post.html} />
 
-    <p class="article__notice">
-      General information for families, not legal advice. Regional Center policies differ; check with your service coordinator.
-    </p>
+    {!post.endsWithNotice && (
+      <p class="article__notice">
+        General information for families, not legal advice. Regional Center policies differ; check with your service coordinator.
+      </p>
+    )}
 
     <aside class="article-cta" aria-labelledby="cta-title">
       <h2 id="cta-title">Talk with Bism</h2>
@@ -105,3 +107,29 @@ if (post.faqs.length) {
     )}
   </article>
 </SiteLayout>
+
+<script>
+  // Wide tables: show the "Scroll sideways for more" line only when the table
+  // is wider than its box, and fade the side(s) that have more to see.
+  // Without this script the line shows on narrow screens (see blog.css).
+  const blocks = document.querySelectorAll<HTMLElement>('.table-block');
+  const update = (block: HTMLElement) => {
+    const box = block.querySelector<HTMLElement>('.table-scroll');
+    if (!box) return;
+    const extra = box.scrollWidth - box.clientWidth;
+    block.classList.add('is-measured');
+    block.classList.toggle('is-wide', extra > 1);
+    block.classList.toggle('more-left', box.scrollLeft > 1);
+    block.classList.toggle('more-right', extra > 1 && box.scrollLeft < extra - 1);
+  };
+  const ro = new ResizeObserver(() => blocks.forEach(update));
+  blocks.forEach((block) => {
+    const box = block.querySelector<HTMLElement>('.table-scroll');
+    if (!box) return;
+    box.addEventListener('scroll', () => update(block), { passive: true });
+    ro.observe(box);
+    const table = box.querySelector('table');
+    if (table) ro.observe(table);
+    update(block);
+  });
+</script>

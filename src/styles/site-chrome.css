@@ -355,12 +355,15 @@ dialog.modal::backdrop {
 }
 
 /* ---------- Blog link in the header (blog pages always have one) ----------
-   The pill hides when its six links (English labels) no longer fit; the
-   width matches NAV_HIDE_WITH_BLOG.en in src/lib/nav.ts. Below that width a
-   small "Blog" pill sits beside the language pill instead. */
+   Same as the English homepage with its Blog link (src/lib/nav.ts): a
+   slightly tighter menu so all six links fit down to the homepage's own
+   width, 1255px (NAV_HIDE_AT.en). At and below that width the pill hides and
+   a small "Blog" pill sits beside the language pill instead. */
+.nav { gap: 14px; }
+.nav__links a { padding-left: 11px; padding-right: 11px; }
 .nav__links a[aria-current="page"] { background: var(--surface); }
 .nav__blog { display: none; }
-@media (max-width: 1331px) {
+@media (max-width: 1255px) {
   .nav__links { display: none; }
   .nav__blog {
     display: inline-block; padding: 8px 14px; border: 1px solid var(--border);
@@ -368,6 +371,10 @@ dialog.modal::backdrop {
     letter-spacing: 0.03em; color: var(--ink); text-decoration: none; white-space: nowrap;
   }
   .nav__blog:hover, .nav__blog[aria-current="page"] { background: var(--surface); }
+}
+@media (max-width: 700px) {
+  .nav__right { gap: 10px; }
+  .nav__blog { padding: 8px 11px; }
 }
 @media (max-width: 620px) {
   .nav { position: relative; }

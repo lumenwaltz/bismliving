@@ -26,6 +26,8 @@ export interface Post {
   html: string;
   minutes: number;
   faqs: Faq[];
+  /** The article already ends with its own "not legal advice" line. */
+  endsWithNotice: boolean;
 }
 
 const NOTE_RE = /\[[^\]\n]*\](?!\()/g;
@@ -79,8 +81,32 @@ function finishHtml(html: string, inBuild: Set<string>): string {
     .replace(/<a href="\/blog\/([a-z0-9-]+)\/?">([\s\S]*?)<\/a>/g, (_all, slug: string, text: string) =>
       inBuild.has(slug) ? `<a href="/blog/${slug}/">${text}</a>` : text,
     )
-    .replace(/<table>/g, '<div class="table-scroll" role="region" aria-label="Table (scrolls sideways)" tabindex="0"><table>')
-    .replace(/<\/table>/g, '</table></div>');
+    .replace(/<table>/g, TABLE_OPEN)
+    .replace(/<\/table>/g, TABLE_CLOSE);
+}
+
+// Each table sits in a box that scrolls sideways when the table is wider than
+// the screen. The box is a labelled, focusable region so keyboard and
+// screen-reader users can reach it and scroll it with the arrow keys. The
+// small "Scroll sideways for more" line above it is only a visual cue (the
+// region's label already says it): without JavaScript it shows on narrow
+// screens; with JavaScript (the article page's small script) it shows only when
+// the table really is wider than its box, and a soft fade marks the side that
+// has more.
+const TABLE_OPEN =
+  '<div class="table-block">' +
+  '<p class="table-hint" aria-hidden="true">Scroll sideways for more →</p>' +
+  '<div class="table-frame">' +
+  '<div class="table-scroll" role="region" aria-label="Table (scrolls sideways)" tabindex="0"><table>';
+const TABLE_CLOSE = '</table></div></div></div>';
+
+const NOTICE_RE = /not legal advice/i;
+
+/** True when the article's last paragraph is already its own "general
+ *  information, not legal advice" line, so the page need not add one. */
+function endsWithNotice(html: string): boolean {
+  const m = html.trim().match(/<p>((?:(?!<p>)[\s\S])*)<\/p>$/);
+  return Boolean(m && NOTICE_RE.test(stripTags(m[1])));
 }
 
 function draftQueue(): string[] {
@@ -137,6 +163,7 @@ async function load(): Promise<Post[]> {
       html: finishHtml(raw, inBuild),
       minutes: readingMinutes(raw),
       faqs: extractFaqs(raw),
+      endsWithNotice: endsWithNotice(raw),
     };
   };
 
