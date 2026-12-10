@@ -1,0 +1,14 @@
+# EXAMPLE ONLY: not installed. See tools/README.md ("Switching it on") before copying it anywhere.
+# Started by bism-blog-release.timer. It runs the copy of tools/blog-release.sh installed as
+# ~/.local/bin/bism-blog-release (one self-contained file).
+[Unit]
+Description=Weekly Bism blog release (ready articles from ~/Documents/bism-blog-drafts/ready go live on bismliving.com)
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/bism-blog-release
+Nice=10
+# Builds, up to 15 minutes waiting for the live site, and up to 15 more if it has to take a release back out.
+TimeoutStartSec=1h

@@ -1,0 +1,13 @@
+# EXAMPLE ONLY: not installed. See tools/README.md ("Switching it on") before copying it anywhere.
+# Copy to ~/.config/systemd/user/ together with bism-blog-release.service.
+[Unit]
+Description=Weekly Bism blog release, Thursdays 09:30 (a missed run happens at the next start-up)
+
+[Timer]
+# 09:30 on Thursdays, in this computer's own time zone.
+OnCalendar=Thu *-*-* 09:30:00
+# If the computer was off or asleep at 09:30, run as soon as it is back.
+Persistent=true
+
+[Install]
+WantedBy=timers.target

@@ -60,3 +60,5 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
 - The blog's header, footer and Request services dialog are copies of the
   homepage's (`src/styles/site-chrome.css`, `src/components/RequestDialog.astro`).
   Change both places together.
+- `tools/blog-release.sh` is the Thursday job that publishes articles marked
+  ready (not switched on); `tools/README.md` explains it.

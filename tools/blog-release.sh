@@ -1,0 +1,569 @@
+#!/usr/bin/env bash
+# The weekly blog release for bismliving.com (meant for a systemd user timer, Thursdays 09:30; see tools/README.md).
+# No AI, no person: it puts the articles that are READY live, or changes nothing.
+#
+#   tools/blog-release.sh [--dry-run]
+#     --dry-run   every step and every check, then stop: no commit, no push. Says what a real run would do.
+#
+# Ready = a file NN-<slug>.md in <drafts>/ready/ whose frontmatter has `checked: true` and `bismConfirmed: true`.
+# People put a file there only after it is fact-checked and Bism has read it. Order: <drafts>/QUEUE.txt (files not
+# listed there go after the listed ones). At most <per-week> per run (default 20). The job never edits article text;
+# it only adds `datePublished: <today>` to the copy it puts in the site.
+#
+# Steps: lock -> paused? -> fetch -> the blog code must already be on the remote main, the work clone clean and equal
+# to it -> pick -> copy into src/content/blog/ with today's date -> npm ci -> build before and after -> checks -> (dry
+# run stops) -> commit, push -> wait up to 15 minutes until the live site shows every new article, /blog/ and the
+# sitemap list them, and a made-up address answers 404 -> success: move the files from ready/ to released/<date>/;
+# failure: git revert, push, wait until the articles are gone, pause the job, say "rolled back".
+# Any failure before the push: nothing is committed or pushed, desktop notice, non-zero exit.
+#
+# Settings (environment, with the real defaults):
+#   BISM_RELEASE_REPO_URL  https://github.com/lumenwaltz/bismliving.git   the site's repository (its main goes live)
+#   BISM_RELEASE_BRANCH    main
+#   BISM_RELEASE_SITE      https://bismliving.com                         where the live check looks
+#   BISM_RELEASE_DRAFTS    ~/Documents/bism-blog-drafts                   holds ready/, released/, QUEUE.txt
+#   BISM_RELEASE_STATE     ~/.local/state/bism-blog-release               logs, history.log, lock, work/ (the clone)
+#   BISM_RELEASE_WORK      <state>/work                                   the job's own clean clone of the repository
+#   BISM_RELEASE_CONF      ~/.config/bism-blog-release                    per-week (a number) and PAUSED (pauses it)
+#   BISM_RELEASE_WAIT      900 (seconds the live check may take)          BISM_RELEASE_POLL  30 (seconds between looks)
+#   BISM_RELEASE_NOTIFY    1 (0 = never show desktop notices; they are still written in the log)
+set -Eeuo pipefail
+umask 022
+
+DRY=0
+while [ $# -gt 0 ]; do
+  case "$1" in
+    --dry-run) DRY=1 ;;
+    -h|--help) sed -n '2,30p' "$0"; exit 0 ;;
+    *) echo "unknown option: $1 (try --help)" >&2; exit 2 ;;
+  esac
+  shift
+done
+
+REPO_URL="${BISM_RELEASE_REPO_URL:-https://github.com/lumenwaltz/bismliving.git}"
+BRANCH="${BISM_RELEASE_BRANCH:-main}"
+SITE="${BISM_RELEASE_SITE:-https://bismliving.com}"; SITE="${SITE%/}"
+DRAFTS="${BISM_RELEASE_DRAFTS:-$HOME/Documents/bism-blog-drafts}"
+STATE="${BISM_RELEASE_STATE:-$HOME/.local/state/bism-blog-release}"
+WORK="${BISM_RELEASE_WORK:-$STATE/work}"
+CONF="${BISM_RELEASE_CONF:-$HOME/.config/bism-blog-release}"
+WAIT="${BISM_RELEASE_WAIT:-900}"
+POLL="${BISM_RELEASE_POLL:-30}"
+NOTIFY="${BISM_RELEASE_NOTIFY:-1}"
+READY="$DRAFTS/ready"
+TODAY="$(date +%F)"
+
+# A timer does not read the terminal's set-up: node and npm come from nvm, so put the newest nvm node first.
+NODE_DIR="$(ls -d "$HOME"/.nvm/versions/node/*/bin 2>/dev/null | sort -V | tail -1 || true)"
+export PATH="${NODE_DIR:+$NODE_DIR:}$PATH:$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
+# Never let a preview switch from the environment reach a release build.
+unset PREVIEW_DRAFTS BLOG_DRAFTS_DIR
+
+mkdir -p "$STATE/runs"
+RUN="$(date +%F-%H%M%S)-$$"
+if [ "$DRY" = 1 ]; then LOG="$STATE/runs/$RUN-dry-run.log"; else LOG="$STATE/runs/$RUN.log"; fi
+exec > >(tee -a "$LOG") 2>&1
+echo "== Bism blog release $RUN (dry run: $DRY)"
+echo "repository $REPO_URL ($BRANCH) · live site $SITE · drafts $DRAFTS · work clone $WORK"
+
+exec 9>"$STATE/lock"
+if ! flock -n 9; then echo "Another release is running (lock $STATE/lock is held). Nothing done."; exit 75; fi
+
+notify() {   # never fails the job, with or without notify-send
+  echo "NOTICE: $1: $2"
+  if [ "$NOTIFY" = 1 ] && command -v notify-send >/dev/null 2>&1; then
+    notify-send -a "Bism blog" "$1" "$2" >/dev/null 2>&1 || echo "(notify-send failed; the notice is only in this log)"
+  fi
+}
+history() {
+  local tag=""
+  if [ "$DRY" = 1 ]; then tag="DRY-RUN "; fi
+  echo "$RUN ${tag}$*" >> "$STATE/history.log"
+}
+
+TMP=""; COPIED=0; COMMITTED=0; PUSHED=0; BASE_SHA=""; RELEASE_SHA=""
+cleanup() {
+  # Put the job's own clone back as it was unless the release reached the remote.
+  if [ -d "$WORK/.git" ] && [ "$PUSHED" = 0 ]; then
+    if [ "$COMMITTED" = 1 ] && [ -n "$BASE_SHA" ]; then git -C "$WORK" reset -q --hard "$BASE_SHA" || true; fi
+    if [ "$COPIED" = 1 ]; then
+      git -C "$WORK" checkout -q -- src/content/blog 2>/dev/null || true
+      git -C "$WORK" clean -fdq -- src/content/blog || true
+    fi
+  fi
+  if [ -n "$TMP" ] && [ -d "$TMP" ]; then rm -rf "$TMP"; fi
+}
+trap cleanup EXIT
+fail() {
+  trap - ERR
+  echo "STOPPED: $*"
+  history "STOPPED $*"
+  notify "Bism blog release stopped" "$* Nothing was published. Log: $LOG"
+  exit 1
+}
+trap 'fail "unexpected error on line $LINENO (command: $BASH_COMMAND)."' ERR
+
+if [ -e "$CONF/PAUSED" ]; then
+  echo "Paused ($CONF/PAUSED exists). Nothing done."
+  history "PAUSED"
+  exit 0
+fi
+
+for c in git node npm npx flock; do
+  if ! command -v "$c" >/dev/null 2>&1; then fail "The command '$c' was not found (PATH=$PATH)."; fi
+done
+echo "node $(node --version) · npm $(npm --version) · $(git --version)"
+
+PER_WEEK=20
+if [ -f "$CONF/per-week" ]; then
+  PER_WEEK="$(tr -d '[:space:]' < "$CONF/per-week")"
+  if ! [[ "$PER_WEEK" =~ ^[1-9][0-9]*$ ]]; then fail "$CONF/per-week must hold one whole number (it holds '$PER_WEEK')."; fi
+fi
+echo "at most $PER_WEEK per run"
+
+TMP="$(mktemp -d "${TMPDIR:-/tmp}/bism-blog-release.XXXXXX")"
+HELPER="$TMP/helper.mjs"
+cat > "$HELPER" <<'JS'
+// Helper for tools/blog-release.sh. Subcommands print plain lines; JSON goes to the file named.
+import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+const [cmd, ...args] = process.argv.slice(2);
+const NAME_RE = /^[0-9][0-9]-[a-z0-9-]+\.md$/;
+const NOTE_RE = /\[[^\]\n]*\](?!\()/g;
+
+function frontmatter(text, file) {
+  const m = /^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/.exec(text);
+  if (!m) throw new Error(`${file}: no frontmatter (--- at the top)`);
+  const lines = m[1].split(/\r?\n/);
+  const data = {};
+  for (let i = 0; i < lines.length; i++) {
+    const kv = /^([A-Za-z][A-Za-z0-9_]*):\s*(.*)$/.exec(lines[i]);
+    if (!kv) continue;
+    const [, key, raw] = kv;
+    if (raw === '') {            // a block list such as allowedBrackets:\n  - "[name]"
+      const list = [];
+      while (i + 1 < lines.length && /^\s+-\s/.test(lines[i + 1])) {
+        const item = lines[++i].replace(/^\s+-\s*/, '');
+        if (/^\s/.test(item) || /:\s/.test(item) && !/^["']/.test(item)) { list.push(null); continue; }
+        list.push(scalar(item));
+      }
+      data[key] = list;
+    } else data[key] = scalar(raw);
+  }
+  return { data, body: m[2], head: m[1] };
+}
+function scalar(raw) {
+  const s = raw.trim();
+  if (s.startsWith('"')) return JSON.parse(s);
+  if (s.startsWith("'")) return s.slice(1, -1).replace(/''/g, "'");
+  if (s.startsWith('[')) return JSON.parse(s.replace(/'/g, '"'));
+  if (s === 'true') return true;
+  if (s === 'false') return false;
+  if (/^-?\d+$/.test(s)) return Number(s);
+  return s;
+}
+const decode = (s) => s.replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const titleOf = (html) => { const m = /<title>([^<]*)<\/title>/.exec(html); return m ? decode(m[1]) : null; };
+const allowedOf = (d) => (Array.isArray(d.allowedBrackets) ? d.allowedBrackets.filter((x) => typeof x === 'string') : []);
+
+if (cmd === 'scan') {
+  // scan <readyDir> <queueFile> <siteContentDir> <max> <out.json>
+  const [ready, queueFile, contentDir, max, out] = args;
+  const queue = existsSync(queueFile) ? readFileSync(queueFile, 'utf8').split('\n').map((s) => s.trim()).filter(Boolean) : [];
+  const live = new Map();
+  for (const f of existsSync(contentDir) ? readdirSync(contentDir) : []) {
+    if (!NAME_RE.test(f)) continue;
+    try { live.set(frontmatter(readFileSync(join(contentDir, f), 'utf8'), f).data.slug, f); } catch { /* the build checks it */ }
+  }
+  const files = existsSync(ready) ? readdirSync(ready).filter((f) => statSync(join(ready, f)).isFile()).sort() : [];
+  const candidates = []; const skipped = []; const bad = [];
+  for (const f of files) {
+    if (!f.endsWith('.md')) { skipped.push({ file: f, why: 'not a .md file' }); continue; }
+    if (!NAME_RE.test(f)) { bad.push({ file: f, why: 'name must look like NN-some-slug.md' }); continue; }
+    let fm;
+    try { fm = frontmatter(readFileSync(join(ready, f), 'utf8'), f); } catch (e) { bad.push({ file: f, why: String(e.message || e) }); continue; }
+    const d = fm.data;
+    if (typeof d.slug !== 'string' || !/^[a-z0-9-]+$/.test(d.slug)) { bad.push({ file: f, why: 'no valid slug in its frontmatter' }); continue; }
+    if (f.slice(3, -3) !== d.slug) { bad.push({ file: f, why: `file name does not match its slug "${d.slug}"` }); continue; }
+    if (typeof d.title !== 'string' || !d.title) { bad.push({ file: f, why: 'no title in its frontmatter' }); continue; }
+    if (d.checked !== true || d.bismConfirmed !== true) {
+      skipped.push({ file: f, why: `not ready (checked: ${d.checked}, bismConfirmed: ${d.bismConfirmed})` }); continue;
+    }
+    if (live.has(d.slug)) { skipped.push({ file: f, why: `already on the site as src/content/blog/${live.get(d.slug)}` }); continue; }
+    if (candidates.some((c) => c.slug === d.slug)) { bad.push({ file: f, why: `a second file with the slug ${d.slug}` }); continue; }
+    const q = queue.indexOf(d.slug);
+    candidates.push({ file: f, slug: d.slug, title: d.title, rank: q < 0 ? 100000 : q, inQueue: q >= 0 });
+  }
+  candidates.sort((a, b) => a.rank - b.rank || a.file.localeCompare(b.file));
+  const pick = candidates.slice(0, Number(max));
+  const later = candidates.slice(Number(max)).map((c) => c.slug);
+  writeFileSync(out, JSON.stringify({ pick, skipped, bad, later, queueMissing: !existsSync(queueFile) }, null, 1));
+  for (const s of skipped) console.log(`skipped ${s.file}: ${s.why}`);
+  for (const b of bad) console.log(`PROBLEM ${b.file}: ${b.why}`);
+  for (const p of pick) if (!p.inQueue) console.log(`note: ${p.file} is ready but not listed in QUEUE.txt; it goes after the listed ones`);
+  if (later.length) console.log(`ready but over this run's limit (next run): ${later.join(' ')}`);
+} else if (cmd === 'field') {
+  // field <pick.json> <jsExpression on j>
+  const j = JSON.parse(readFileSync(args[0], 'utf8'));
+  console.log(new Function('j', `return (${args[1]});`)(j));
+} else if (cmd === 'notes') {
+  // notes <file>...: every "[...]" left in the text (links and the article's allowedBrackets excepted)
+  let found = 0;
+  for (const f of args) {
+    const { data, body } = frontmatter(readFileSync(f, 'utf8'), f);
+    const notes = (body.match(NOTE_RE) || []).filter((n) => !allowedOf(data).includes(n));
+    if (notes.length) { found++; console.log(`FAIL ${f}: bracketed note(s) left: ${notes.join(' ')}`); }
+    else console.log(`ok   ${f}: no bracketed note`);
+  }
+  process.exit(found ? 1 : 0);
+} else if (cmd === 'stamp') {
+  // stamp <src> <dest> <YYYY-MM-DD>: copy, adding (or replacing) datePublished in the frontmatter only
+  const [src, dest, day] = args;
+  const text = readFileSync(src, 'utf8');
+  const m = /^---\r?\n([\s\S]*?)\r?\n---(\r?\n|$)/.exec(text);
+  if (!m) throw new Error(`${src}: no frontmatter`);
+  const head = m[1].split(/\r?\n/).filter((l) => !/^datePublished:/.test(l));
+  head.push(`datePublished: ${day}`);
+  writeFileSync(dest, `---\n${head.join('\n')}\n---${m[2]}${text.slice(m[0].length)}`);
+} else if (cmd === 'check') {
+  // check <beforeDir> <afterDir> <contentDir> <newSlugs comma-separated>
+  const [before, after, contentDir, newCsv] = args;
+  const fresh = newCsv.split(',').filter(Boolean);
+  const released = new Map();
+  for (const f of readdirSync(contentDir).filter((f) => NAME_RE.test(f))) {
+    const fm = frontmatter(readFileSync(join(contentDir, f), 'utf8'), f);
+    released.set(fm.data.slug, { title: fm.data.title, allowed: allowedOf(fm.data) });
+  }
+  let bad = 0;
+  const ok = (m) => console.log(`ok   ${m}`);
+  const no = (m) => { bad++; console.log(`FAIL ${m}`); };
+  const read = (dir, p) => { const f = join(dir, p); return existsSync(f) ? readFileSync(f, 'utf8') : null; };
+  const page = (p) => read(after, p);
+
+  for (const s of fresh) {
+    const html = page(`blog/${s}/index.html`);
+    if (!html) { no(`/blog/${s}/ was not built`); continue; }
+    const want = released.get(s)?.title;
+    const got = titleOf(html);
+    if (got !== want) no(`/blog/${s}/ title is "${got}", expected "${want}"`); else ok(`/blog/${s}/ built, title "${got}"`);
+    if (/class="draft-strip"/.test(html)) no(`/blog/${s}/ carries the draft strip`); else ok(`/blog/${s}/ has no draft strip`);
+    if (/<meta name="robots" content="[^"]*noindex/.test(html)) no(`/blog/${s}/ is noindex`); else ok(`/blog/${s}/ is indexable`);
+    const prose = /<div class="prose">([\s\S]*?)<\/div>\s*(?:<p class="article__notice"|<aside class="article-cta")/.exec(html);
+    const text = prose ? decode(prose[1].replace(/<[^>]+>/g, ' ')) : '';
+    if (!prose) no(`/blog/${s}/: the article text was not found in the page`);
+    const notes = (text.match(/\[[^\]\n]*\]/g) || []).filter((n) => !(released.get(s)?.allowed || []).includes(n));
+    if (notes.length) no(`/blog/${s}/ shows bracketed note text: ${notes.join(' ')}`); else ok(`/blog/${s}/ shows no bracketed note`);
+  }
+
+  const builtSlugs = existsSync(join(after, 'blog')) ? readdirSync(join(after, 'blog')).filter((d) => existsSync(join(after, 'blog', d, 'index.html'))) : [];
+  const extra = builtSlugs.filter((d) => !released.has(d));
+  const missing = [...released.keys()].filter((s) => !builtSlugs.includes(s));
+  if (extra.length) no(`pages built for articles that are not released (a draft?): ${extra.join(' ')}`); else ok(`the build has a page for released articles only (${builtSlugs.length})`);
+  if (missing.length) no(`released articles with no page: ${missing.join(' ')}`);
+
+  const list = page('blog/index.html');
+  if (!list) no('/blog/ was not built');
+  else {
+    const notListed = [...released.keys()].filter((s) => !list.includes(`href="/blog/${s}/"`));
+    if (notListed.length) no(`/blog/ does not list: ${notListed.join(' ')}`); else ok(`/blog/ lists all ${released.size} released articles`);
+    if (/class="draft-strip"/.test(list) || /class="draft-tag"/.test(list)) no('/blog/ shows a draft mark'); else ok('/blog/ shows no draft mark');
+    if (/<meta name="robots" content="[^"]*noindex/.test(list)) no('/blog/ is noindex'); else ok('/blog/ is indexable');
+  }
+
+  const sm = page('sitemap.xml');
+  if (!sm) no('sitemap.xml was not built');
+  else {
+    const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+    if (!locs.includes('/blog/')) no('the sitemap does not list /blog/'); else ok('the sitemap lists /blog/');
+    const absent = [...released.keys()].filter((s) => !locs.includes(`/blog/${s}/`));
+    if (absent.length) no(`the sitemap misses: ${absent.join(' ')}`); else ok(`the sitemap lists all ${released.size} released articles`);
+    const strangers = locs.filter((p) => /^\/blog\/[^/]+\/$/.test(p) && !released.has(p.split('/')[2]));
+    if (strangers.length) no(`the sitemap lists unreleased addresses: ${strangers.join(' ')}`); else ok('the sitemap lists no draft');
+  }
+
+  const scanFor = ['index.html', 'es/index.html', 'vi/index.html', 'blog/index.html', '404.html', ...fresh.map((s) => `blog/${s}/index.html`)];
+  const withBism = scanFor.filter((p) => (page(p) || '').includes('[Bism'));
+  if (withBism.length) no(`"[Bism" appears in: ${withBism.join(' ')}`); else ok('no "[Bism" note anywhere checked');
+
+  // Every internal link on the new pages must lead to a built page (and to the #part named, if any).
+  const resolve = (p) => {
+    const cands = p.endsWith('/') ? [`${p}index.html`] : [p, `${p}/index.html`, `${p}.html`];
+    return cands.map((c) => c.replace(/^\//, '')).find((c) => existsSync(join(after, c)) && statSync(join(after, c)).isFile());
+  };
+  for (const s of fresh) {
+    const html = page(`blog/${s}/index.html`);
+    if (!html) continue;
+    const hrefs = [...new Set([...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]))];
+    let n = 0;
+    for (let h of hrefs) {
+      h = h.replace(/^https:\/\/bismliving\.com/, '');
+      if (!h.startsWith('/') || h.startsWith('//')) continue;
+      n++;
+      const [pathq, frag] = h.split('#');
+      const path = pathq.split('?')[0] || '/';
+      const file = resolve(path);
+      if (!file) { no(`/blog/${s}/ links to ${h}, which is not in the build`); continue; }
+      if (frag && !new RegExp(`id="${frag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`).test(readFileSync(join(after, file), 'utf8'))) {
+        no(`/blog/${s}/ links to ${h}, but ${file} has no id="${frag}"`);
+      }
+    }
+    ok(`/blog/${s}/: checked ${n} internal links`);
+  }
+
+  // The homepages: identical to the build before, except that the FIRST release adds the Blog links and their style.
+  for (const p of ['index.html', 'es/index.html', 'vi/index.html']) {
+    const b = read(before, p); const a = read(after, p);
+    if (!b || !a) { no(`${p} missing in a build`); continue; }
+    if (a === b) { ok(`${p} unchanged`); continue; }
+    if (b.includes('href="/blog/')) { no(`${p} changed, and it already had the Blog link (only the first release may change it)`); continue; }
+    let rest = a; const steps = [
+      ['the Blog style block', /<style>(?:(?!<\/style>)[\s\S])*\.nav__blog(?:(?!<\/style>)[\s\S])*<\/style>/],
+      ['the footer Blog link', /<div data-astro-cid-[a-z0-9]+><a href="\/blog\/" data-astro-cid-[a-z0-9]+>Blog<\/a><\/div>/],
+      ['the small Blog pill', /<a class="nav__blog" href="\/blog\/" data-astro-cid-[a-z0-9]+>Blog<\/a>/],
+      ['the menu Blog link', /<a href="\/blog\/" data-astro-cid-[a-z0-9]+>Blog<\/a>/],
+    ];
+    let shapeOk = true;
+    for (const [what, re] of steps) {
+      const count = (rest.match(new RegExp(re.source, 'g')) || []).length;
+      if (count !== 1) { no(`${p}: expected exactly one ${what}, found ${count}`); shapeOk = false; break; }
+      rest = rest.replace(re, '');
+    }
+    if (!shapeOk) continue;
+    if (rest === b) ok(`${p} differs only by the first release's Blog links and style`);
+    else no(`${p} changed in more ways than the first release's Blog links and style`);
+  }
+
+  const nf = page('404.html');
+  if (!nf) no('404.html missing'); else ok(`404.html present ("${titleOf(nf)}")`);
+  process.exit(bad ? 1 : 0);
+} else if (cmd === 'live' || cmd === 'gone') {
+  // live <site> <slugs csv> <titles json>: one look; exit 0 when the release is fully live.
+  // gone <site> <slugs csv> <titles json>: one look; exit 0 when no new address serves its article any more.
+  const [site, csv, titlesFile] = args;
+  const slugs = csv.split(',').filter(Boolean);
+  const titles = JSON.parse(readFileSync(titlesFile, 'utf8'));
+  const bust = `release-check=${Date.now()}`;
+  const get = async (p) => {
+    try {
+      const r = await fetch(`${site}${p}${p.includes('?') ? '&' : '?'}${bust}`, { headers: { 'cache-control': 'no-cache', pragma: 'no-cache' }, signal: AbortSignal.timeout(30000) });
+      return { status: r.status, body: await r.text() };
+    } catch (e) { return { status: `error (${e.cause?.code || e.name})`, body: '' }; }
+  };
+  let good = true;
+  const say = (okay, m) => { if (!okay) good = false; console.log(`${okay ? 'ok  ' : 'not '} ${m}`); };
+  if (cmd === 'live') {
+    for (const s of slugs) {
+      const r = await get(`/blog/${s}/`);
+      const t = titleOf(r.body);
+      say(r.status === 200 && t === titles[s], `/blog/${s}/ answers ${r.status}${t ? `, title "${t}"` : ''}`);
+    }
+    const list = await get('/blog/');
+    const unlisted = slugs.filter((s) => !list.body.includes(`href="/blog/${s}/"`));
+    say(list.status === 200 && !unlisted.length, `/blog/ answers ${list.status}${unlisted.length ? `, does not list ${unlisted.join(' ')}` : ', lists them'}`);
+    const sm = await get('/sitemap.xml');
+    const missing = slugs.filter((s) => !sm.body.includes(`/blog/${s}/</loc>`));
+    say(sm.status === 200 && !missing.length, `/sitemap.xml answers ${sm.status}${missing.length ? `, misses ${missing.join(' ')}` : ', lists them'}`);
+    const fake = `/no-such-page-${Date.now().toString(36)}/`;
+    const nf = await get(fake);
+    say(nf.status === 404, `made-up address ${fake} answers ${nf.status} (must be 404)`);
+  } else {
+    for (const s of slugs) {
+      const r = await get(`/blog/${s}/`);
+      const t = titleOf(r.body);
+      say(!(r.status === 200 && t === titles[s]), `/blog/${s}/ answers ${r.status}${t ? `, title "${t}"` : ''}`);
+    }
+  }
+  process.exit(good ? 0 : 1);
+} else {
+  console.error(`unknown helper command ${cmd}`);
+  process.exit(2);
+}
+JS
+
+# ---- 1. anything in ready/ at all? (no network needed to say "nothing ready") ----
+if [ ! -d "$READY" ] || [ -z "$(find "$READY" -maxdepth 1 -type f -name '*.md' -print -quit)" ]; then
+  echo "Nothing is ready: no article file in $READY."
+  history "NOTHING-READY"
+  notify "Bism blog: nothing to release" "No article is in $READY, so nothing went out this week."
+  exit 0
+fi
+
+# ---- 2. the job's own clone: fetch, must be clean and equal to the remote ----
+if [ ! -d "$WORK/.git" ]; then
+  echo "-- cloning $REPO_URL into $WORK"
+  mkdir -p "$(dirname "$WORK")"
+  if ! git clone -q --branch "$BRANCH" "$REPO_URL" "$WORK"; then fail "Could not clone $REPO_URL."; fi
+fi
+ORIGIN_URL="$(git -C "$WORK" remote get-url origin)"
+if [ "$ORIGIN_URL" != "$REPO_URL" ]; then fail "The work clone $WORK points at $ORIGIN_URL, not $REPO_URL."; fi
+if ! git -C "$WORK" fetch -q origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then fail "Could not fetch $BRANCH from $REPO_URL."; fi
+if [ "$(git -C "$WORK" symbolic-ref -q --short HEAD || true)" != "$BRANCH" ]; then fail "The work clone is not on the branch $BRANCH."; fi
+if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all)" ]; then
+  fail "The work clone $WORK has changes nobody should have made there: $(git -C "$WORK" status --porcelain | head -5 | tr '\n' ' ')"
+fi
+if git -C "$WORK" merge-base --is-ancestor HEAD "origin/$BRANCH"; then
+  if ! git -C "$WORK" merge -q --ff-only "origin/$BRANCH"; then fail "Could not bring the work clone up to origin/$BRANCH."; fi
+else
+  fail "The work clone has commits that are not on the remote $BRANCH (an earlier run that could not push?). Look at $WORK."
+fi
+BASE_SHA="$(git -C "$WORK" rev-parse HEAD)"
+if [ "$BASE_SHA" != "$(git -C "$WORK" rev-parse "origin/$BRANCH")" ]; then fail "The work clone is not equal to origin/$BRANCH."; fi
+echo "remote $BRANCH is at $BASE_SHA ($(git -C "$WORK" log -1 --format=%s))"
+
+# The blog code itself must already be live: this job only adds articles.
+for f in src/content.config.ts src/lib/blog.ts 'src/pages/blog/[slug].astro' 'src/pages/blog/[...index].astro' src/pages/404.astro src/pages/sitemap.xml.ts; do
+  if ! git -C "$WORK" cat-file -e "HEAD:$f" 2>/dev/null; then
+    fail "The blog code is not on the remote $BRANCH yet ($f is missing). Publishing the blog code is a one-time step done by a person first."
+  fi
+done
+if ! git -C "$WORK" show HEAD:src/content.config.ts | grep -q "base: './src/content/blog'"; then
+  fail "src/content.config.ts on $BRANCH does not read src/content/blog the way this job expects."
+fi
+echo "blog code is on $BRANCH: ok"
+
+# ---- 3. pick ----
+PICK="$TMP/pick.json"
+if ! node "$HELPER" scan "$READY" "$DRAFTS/QUEUE.txt" "$WORK/src/content/blog" "$PER_WEEK" "$PICK"; then fail "Could not read the files in $READY."; fi
+BAD="$(node "$HELPER" field "$PICK" 'j.bad.length')"
+if [ "$BAD" != 0 ]; then fail "$BAD file(s) in $READY are not usable (see PROBLEM lines in the log); fix or remove them."; fi
+if [ "$(node "$HELPER" field "$PICK" 'j.queueMissing')" = true ]; then echo "note: $DRAFTS/QUEUE.txt is missing; going by file name"; fi
+SLUGS="$(node "$HELPER" field "$PICK" 'j.pick.map(p => p.slug).join(" ")')"
+FILES="$(node "$HELPER" field "$PICK" 'j.pick.map(p => p.file).join(" ")')"
+LATER="$(node "$HELPER" field "$PICK" 'j.later.length')"
+if [ -z "$SLUGS" ]; then
+  echo "Nothing is ready: no file in $READY has checked: true and bismConfirmed: true (and is not already live)."
+  history "NOTHING-READY"
+  notify "Bism blog: nothing to release" "No article in $READY is marked checked and confirmed by Bism, so nothing went out this week."
+  exit 0
+fi
+N="$(wc -w <<< "$SLUGS")"
+echo "to release ($N): $SLUGS"
+node "$HELPER" field "$PICK" 'JSON.stringify(Object.fromEntries(j.pick.map(p => [p.slug, p.title])))' > "$TMP/titles.json"
+
+# ---- 4. build the site as it is now (to compare with afterwards) ----
+echo "-- npm ci"
+if ! (cd "$WORK" && npm ci --no-audit --no-fund --loglevel=error > "$TMP/npm-ci.log" 2>&1); then tail -20 "$TMP/npm-ci.log"; fail "npm ci failed."; fi
+echo "-- build without the new articles (what is live now)"
+if ! (cd "$WORK" && npx astro build --outDir "$TMP/before" > "$TMP/build-before.log" 2>&1); then
+  tail -20 "$TMP/build-before.log"; fail "The build of the remote $BRANCH as it is failed."
+fi
+if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all)" ]; then fail "npm ci or the build changed files in the clone: $(git -C "$WORK" status --porcelain | head -5 | tr '\n' ' ')"; fi
+
+# ---- 5. copy into the site, adding today's date (the text is not touched) ----
+COPIED=1
+NEW_PATHS=()
+for f in $FILES; do
+  if [ -e "$WORK/src/content/blog/$f" ]; then fail "src/content/blog/$f already exists on $BRANCH."; fi
+  if ! node "$HELPER" stamp "$READY/$f" "$WORK/src/content/blog/$f" "$TODAY"; then fail "Could not copy $f into the site."; fi
+  NEW_PATHS+=("src/content/blog/$f")
+done
+CHANGED="$(git -C "$WORK" status --porcelain --untracked-files=all | sed 's/^...//' | sort | tr '\n' ' ')"
+EXPECTED="$(printf '%s\n' "${NEW_PATHS[@]}" | sort | tr '\n' ' ')"
+if [ "$CHANGED" != "$EXPECTED" ]; then fail "After copying, the clone changed in unexpected ways: $CHANGED"; fi
+
+# ---- 6. checks; any failure stops everything ----
+echo "-- check: no bracketed note left in the articles"
+CHECK_ARGS=()
+for f in $FILES; do CHECK_ARGS+=("$WORK/src/content/blog/$f"); done
+if ! node "$HELPER" notes "${CHECK_ARGS[@]}" > "$TMP/notes.log" 2>&1; then
+  cat "$TMP/notes.log"
+  fail "An article in ready/ still has a bracketed note: $(grep '^FAIL' "$TMP/notes.log" | sed 's|^FAIL .*/||' | head -3 | tr '\n' ' ')"
+fi
+cat "$TMP/notes.log"
+
+echo "-- build with the new articles"
+if ! (cd "$WORK" && npx astro build --outDir "$TMP/after" > "$TMP/build-after.log" 2>&1); then
+  tail -20 "$TMP/build-after.log"; fail "The build with the new articles failed (log above)."
+fi
+grep -E "page\(s\) built" "$TMP/build-after.log" || true
+echo "-- checks on the built site"
+if ! node "$HELPER" check "$TMP/before" "$TMP/after" "$WORK/src/content/blog" "$(tr ' ' ',' <<< "$SLUGS")" > "$TMP/check.log" 2>&1; then
+  cat "$TMP/check.log"
+  fail "A check on the built site failed: $(grep '^FAIL' "$TMP/check.log" | sed 's/^FAIL //' | head -3 | tr '\n' ' ')"
+fi
+cat "$TMP/check.log"
+if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all | grep -v '^?? src/content/blog/' || true)" ]; then
+  fail "The build changed tracked files: $(git -C "$WORK" status --porcelain | tr '\n' ' ')"
+fi
+
+if [ "$DRY" = 1 ]; then
+  echo "-- check: may this computer push to $BRANCH? (git push --dry-run, sends nothing)"
+  if ! git -C "$WORK" push --dry-run -q origin "$BASE_SHA:refs/heads/$BRANCH" 9>&-; then fail "This computer cannot push to $REPO_URL (sign-in?). A real run would stop at the push."; fi
+  echo "push access: ok"
+  echo "DRY RUN finished: every check passed. A real run would now commit and push $N article(s) to $BRANCH of $REPO_URL ($SLUGS), wait for $SITE to show them, then move them from $READY to $DRAFTS/released/$TODAY/. $LATER more are ready for a later run."
+  history "OK $N would go out ($SLUGS)"
+  exit 0
+fi
+
+# ---- 7. commit and push ----
+MSG_LIST="$(for s in $SLUGS; do echo "- /blog/$s/"; done)"
+if ! git -C "$WORK" add -- "${NEW_PATHS[@]}"; then fail "git add failed."; fi
+if ! git -C "$WORK" commit -q -m "Blog: release $N article(s) ($TODAY)" -m "$MSG_LIST" -m "Released by the weekly job (tools/blog-release.sh): each article was in ready/, marked checked and confirmed by Bism."; then fail "git commit failed."; fi
+COMMITTED=1
+RELEASE_SHA="$(git -C "$WORK" rev-parse HEAD)"
+if ! git -C "$WORK" fetch -q origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then fail "Could not fetch again before pushing."; fi
+if [ "$(git -C "$WORK" rev-parse "origin/$BRANCH")" != "$BASE_SHA" ]; then fail "Someone pushed to $BRANCH while the job ran; trying again next time."; fi
+echo "-- pushing $RELEASE_SHA to $BRANCH"
+if ! git -C "$WORK" push -q origin "HEAD:refs/heads/$BRANCH" 9>&-; then fail "git push was refused."; fi
+PUSHED=1
+history "PUSHED $RELEASE_SHA ($SLUGS)"
+# From here on the release is on the remote: an unexpected error must not claim "nothing was published".
+trap 'trap - ERR; echo "ERROR after the push, line $LINENO ($BASH_COMMAND)"; history "ERROR-AFTER-PUSH line $LINENO"; notify "Bism blog release: CHECK THE SITE" "The release $RELEASE_SHA was pushed, then the job hit an error (line $LINENO). Log: $LOG"; exit 3' ERR
+
+# ---- 8. wait for the live site ----
+wait_for() {   # $1 = live|gone; returns 0 when it came true within WAIT seconds
+  local deadline=$((SECONDS + WAIT)) round=0
+  while :; do
+    round=$((round + 1))
+    echo "-- look $round at $SITE ($1)"
+    if node "$HELPER" "$1" "$SITE" "$(tr ' ' ',' <<< "$SLUGS")" "$TMP/titles.json"; then return 0; fi
+    if [ $((SECONDS + POLL)) -gt "$deadline" ]; then return 1; fi
+    sleep "$POLL"
+  done
+}
+if wait_for live; then
+  DEST="$DRAFTS/released/$TODAY"
+  MOVE_NOTE=""
+  if ! mkdir -p "$DEST"; then MOVE_NOTE="could not create $DEST"; fi
+  if [ -z "$MOVE_NOTE" ]; then
+    for f in $FILES; do
+      if [ -e "$DEST/$f" ]; then MOVE_NOTE="$DEST/$f already exists, $f left in ready/"; continue; fi
+      if ! mv "$READY/$f" "$DEST/$f"; then MOVE_NOTE="could not move $f"; fi
+    done
+  fi
+  if [ -n "$MOVE_NOTE" ]; then
+    history "RELEASED $N ($SLUGS) as $RELEASE_SHA, but $MOVE_NOTE"
+    notify "Bism blog: $N article(s) live, files not tidied" "$SLUGS is live, but $MOVE_NOTE. Log: $LOG"
+    exit 1
+  fi
+  history "RELEASED $N ($SLUGS) as $RELEASE_SHA"
+  notify "Bism blog: $N article(s) live" "Now on $SITE/blog/: $SLUGS. $LATER more ready for the next run."
+  echo "== done: released $N"
+  exit 0
+fi
+
+# ---- 9. it did not come true: undo ----
+trap - ERR
+echo "-- the live site did not show the release within $WAIT seconds: rolling back"
+mkdir -p "$CONF"; touch "$CONF/PAUSED"   # stop next week's run until a person has looked
+if ! git -C "$WORK" revert --no-edit "$RELEASE_SHA" > /dev/null; then
+  history "ROLLBACK-FAILED revert of $RELEASE_SHA"
+  notify "Bism blog: ROLL BACK FAILED" "The release $RELEASE_SHA did not show on $SITE and git revert failed. Undo it by hand. The job is paused. Log: $LOG"
+  exit 2
+fi
+git -C "$WORK" commit -q --amend -m "Revert the blog release of $TODAY: the live site did not show it" -m "Reverts $RELEASE_SHA ($SLUGS). The weekly job (tools/blog-release.sh) did this by itself after waiting $WAIT seconds." || true
+if ! git -C "$WORK" push -q origin "HEAD:refs/heads/$BRANCH" 9>&-; then
+  history "ROLLBACK-FAILED push of the revert"
+  notify "Bism blog: ROLL BACK FAILED" "The release $RELEASE_SHA did not show on $SITE and the revert could not be pushed. The job is paused. Log: $LOG"
+  exit 2
+fi
+echo "revert pushed: $(git -C "$WORK" rev-parse HEAD)"
+if wait_for gone; then
+  history "ROLLED-BACK $RELEASE_SHA ($SLUGS); job paused"
+  notify "Bism blog: release rolled back" "The new articles did not show correctly on $SITE, so the job took them back out. It is now paused ($CONF/PAUSED). Log: $LOG"
+else
+  history "ROLLED-BACK-ON-MAIN $RELEASE_SHA but the site still shows them; job paused"
+  notify "Bism blog: rolled back, site still shows them" "The revert is pushed, but $SITE still shows the new articles after $WAIT seconds. Check the site. The job is paused. Log: $LOG"
+fi
+exit 1
