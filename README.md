@@ -62,3 +62,19 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
   Change both places together.
 - `tools/blog-release.sh` is the Thursday job that publishes articles marked
   ready (not switched on); `tools/README.md` explains it.
+
+## Blog search and privacy page (added 2026-12-10, branch feature/blog-search)
+
+- `/blog/` has a search box (hidden without JavaScript; the full list is always
+  in the HTML). It filters the list using `/blog/search-index.json`, built from
+  the same articles as the list (`src/pages/blog/[file].json.ts`,
+  `src/lib/searchText.ts`, `src/lib/blogSearchClient.ts`). `/blog/?q=words`
+  opens with a search filled in.
+- Searches are counted, never who searched, by `functions/api/search-log.js`
+  into Workers KV. Off until Cloudflare has the `SEARCH_LOG` binding and the
+  `SEARCH_READ_KEY` secret (`tools/SEARCH_SETUP.md`); read them with
+  `tools/blog-searches.sh [days]`.
+- `/privacy/` is a DRAFT: built only with `PREVIEW_DRAFTS=1` (with a Draft strip
+  and noindex) or `PRIVACY_FINAL=1` (the approved page, in the sitemap, linked
+  from every footer). A normal build has no page and no link
+  (`src/lib/privacy.ts`). Open questions: `docs/PRIVACY_OPEN_QUESTIONS.md`.

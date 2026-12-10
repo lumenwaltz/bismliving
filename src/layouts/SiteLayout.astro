@@ -7,6 +7,7 @@ import '../styles/site-chrome.css';
 import '../styles/blog.css';
 import RequestDialog from '../components/RequestDialog.astro';
 import { blogHasPosts, SITE } from '../lib/blog';
+import { SHOW_PRIVACY } from '../lib/privacy';
 
 interface Props {
   title: string;
@@ -97,6 +98,7 @@ const blogCurrent = current === 'blog' ? 'page' : undefined;
         <div>(207) 518-1374 · 24 hours</div>
         <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>
         {showBlog && <div><a href="/blog/">Blog</a></div>}
+        {SHOW_PRIVACY && <div><a href="/privacy/">Privacy</a></div>}
       </div>
     </footer>
   </div>

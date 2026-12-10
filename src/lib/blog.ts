@@ -50,6 +50,12 @@ function stripTags(html: string): string {
     .trim();
 }
 
+/** The article's words as plain text, for the search index (the small
+ *  "Scroll sideways for more" line above wide tables left out). */
+export function plainText(html: string): string {
+  return stripTags(html.replace(/<p class="table-hint"[^>]*>[\s\S]*?<\/p>/g, ' '));
+}
+
 function readingMinutes(html: string): number {
   const words = stripTags(html).split(' ').filter(Boolean).length;
   return Math.max(1, Math.ceil(words / 200));

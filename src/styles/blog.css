@@ -83,6 +83,81 @@
 }
 .empty-note { padding: 0 80px 120px; color: var(--soft-ink); }
 
+/* ---------- Search box on /blog/ (shown only when its script runs) ---------- */
+.blog-search { padding: 0 80px 28px; max-width: 1100px; }
+.blog-search[hidden], .blog-search__none[hidden], .blog-search__clear[hidden], .post-card[hidden] { display: none; }
+.blog-search__label {
+  display: block;
+  margin: 0 0 10px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--soft-ink);
+}
+.blog-search__field { position: relative; max-width: 640px; }
+.blog-search__input {
+  width: 100%;
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.4;
+  padding: 14px 56px 14px 22px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-appearance: none;
+  appearance: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+.blog-search__input::placeholder { color: var(--soft-ink); opacity: 0.75; }
+.blog-search__input::-webkit-search-cancel-button,
+.blog-search__input::-webkit-search-decoration { -webkit-appearance: none; appearance: none; }
+.blog-search__input:focus { outline: none; border-color: var(--accent-deep); box-shadow: 0 0 0 3px rgba(125, 138, 94, 0.28); }
+.blog-search__clear {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--soft-ink);
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.blog-search__clear:hover { background: var(--surface); color: var(--ink); }
+.blog-search__clear:focus-visible { outline: 2px solid var(--accent-deep); outline-offset: 2px; }
+.blog-search__status {
+  min-height: 1.6em;
+  margin: 10px 0 0 22px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--soft-ink);
+}
+.blog-search__none { padding: 0 80px 120px; max-width: 1100px; }
+.blog-search__none p { margin: 0 0 8px; color: var(--soft-ink); }
+.blog-search__none .blog-search__none-title {
+  font-family: var(--display);
+  font-size: 30px;
+  line-height: 1.2;
+  color: var(--ink);
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+.blog-search__none a { color: var(--accent-deep); text-underline-offset: 3px; }
+/* While searching, the last card still shown keeps the list's bottom line. */
+.post-card.post-card--last { border-bottom: 1px solid var(--border); }
+
 /* ---------- Article ---------- */
 .article {
   max-width: 760px;
@@ -253,7 +328,7 @@
 
 /* ---------- Small screens ---------- */
 @media (max-width: 1100px) {
-  .page-head, .post-list, .empty-note { padding-left: 32px; padding-right: 32px; }
+  .page-head, .post-list, .empty-note, .blog-search, .blog-search__none { padding-left: 32px; padding-right: 32px; }
 }
 @media (max-width: 700px) {
   .page-head { padding-top: 32px; }
@@ -264,6 +339,9 @@
   .prose h2 { font-size: 30px; }
   .prose h3 { font-size: 24px; }
   .post-card h2 { font-size: 27px; }
+  .blog-search__input { font-size: 16px; padding: 13px 52px 13px 18px; }
+  .blog-search__status { margin-left: 18px; }
+  .blog-search__none .blog-search__none-title { font-size: 26px; }
   .article-cta { padding: 28px 22px; }
   .article-cta h2 { font-size: 30px; }
   .article-cta__actions .btn { width: 100%; text-align: center; }

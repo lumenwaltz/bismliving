@@ -2,6 +2,7 @@
 // Bism Supported Living — phiên bản tiếng Việt (bản nháp phần đầu trang/menu/chân trang; các phần khác vẫn bằng tiếng Anh, chờ dịch)
 import { blogHasPosts } from '../../lib/blog';
 import { blogNavCss } from '../../lib/nav';
+import { SHOW_PRIVACY } from '../../lib/privacy';
 // The "Blog" links appear only when the build has at least one article.
 const showBlog = await blogHasPosts();
 ---
@@ -1504,7 +1505,7 @@ const showBlog = await blogHasPosts();
       </div>
       <div class="footer__col footer__col--right">
         <div>(207) 518-1374 · 24 giờ</div>
-        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href="/blog/">Blog</a></div>}
+        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href="/blog/">Blog</a></div>}{SHOW_PRIVACY && <div><a href="/privacy/" hreflang="en">Quyền riêng tư</a></div>}
       </div>
     </footer>
 

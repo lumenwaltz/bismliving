@@ -1,8 +1,10 @@
-// /sitemap.xml: the three homepages, /blog/ and each RELEASED article.
+// /sitemap.xml: the three homepages, /blog/ and each RELEASED article, and
+// /privacy/ once it is approved (PRIVACY_FINAL=1, see src/lib/privacy.ts).
 // Drafts are never listed, even in a PREVIEW_DRAFTS=1 build, and /blog/ is
 // listed only when at least one article has been released.
 import type { APIRoute } from 'astro';
 import { getPosts, isoDate, SITE } from '../lib/blog';
+import { PRIVACY_MODE } from '../lib/privacy';
 
 const HOMES = ['/', '/es/', '/vi/'];
 
@@ -40,6 +42,10 @@ export const GET: APIRoute = async () => {
         `  <url>\n    <loc>${esc(`${SITE}/blog/${p.slug}/`)}</loc>${last ? `\n    <lastmod>${isoDate(last)}</lastmod>` : ''}\n  </url>`,
       );
     }
+  }
+
+  if (PRIVACY_MODE === 'final') {
+    urls.push(`  <url>\n    <loc>${SITE}/privacy/</loc>\n  </url>`);
   }
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>

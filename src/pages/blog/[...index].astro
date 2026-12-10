@@ -49,9 +49,34 @@ const jsonLd = [
       Plain-language guides to supported living, independent living and the Regional Center system in California.
     </p>
   </div>
+  {/* The search box. Hidden until the script below runs, so a visitor
+      without JavaScript sees the full list and no control that does nothing. */}
+  <form class="blog-search" role="search" aria-label="Search the guides" hidden>
+    <label class="blog-search__label" for="blog-search-q">Search the guides</label>
+    <div class="blog-search__field">
+      <input
+        id="blog-search-q"
+        class="blog-search__input"
+        type="search"
+        name="q"
+        maxlength="100"
+        autocomplete="off"
+        spellcheck="false"
+        enterkeyhint="search"
+        placeholder="For example: housing or IHSS"
+        aria-describedby="blog-search-status"
+      />
+      <button class="blog-search__clear" type="button" aria-label="Clear the search" hidden>×</button>
+    </div>
+    <p class="blog-search__status" id="blog-search-status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="blog-search__none" hidden>
+    <p class="blog-search__none-title">No articles match <span class="blog-search__none-q"></span>.</p>
+    <p>Try fewer or different words, or <a href="/blog/" class="blog-search__reset">see every article</a>. You can also ask us: (207) 518-1374.</p>
+  </div>
   <ul class="post-list">
     {posts.map((p) => (
-      <li class="post-card">
+      <li class="post-card" data-slug={p.slug}>
         <div class="post-meta">
           {p.isDraft && <span class="draft-tag">Draft</span>}
           {p.datePublished ? <time datetime={p.datePublished.toISOString().slice(0, 10)}>{formatDate(p.datePublished)}</time> : <span>Not published</span>}
@@ -63,3 +88,8 @@ const jsonLd = [
     ))}
   </ul>
 </SiteLayout>
+
+<script>
+  import { initBlogSearch } from '../../lib/blogSearchClient';
+  initBlogSearch();
+</script>
