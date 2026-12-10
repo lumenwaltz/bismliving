@@ -1,5 +1,9 @@
 ---
 // Bism Supported Living — landing page (initial 1:1 port from mockup)
+import { blogHasPosts } from '../lib/blog';
+import { blogNavCss } from '../lib/nav';
+// The "Blog" links appear only when the build has at least one article.
+const showBlog = await blogHasPosts();
 ---
 <!DOCTYPE html>
 <html lang="en">
@@ -1127,6 +1131,7 @@
       .hero__pull { position: static; width: auto; margin-top: 24px; }
     }
   </style>
+  {showBlog && <style is:inline set:html={blogNavCss('en')} />}
 </head>
 <body>
   <div class="wrap">
@@ -1141,9 +1146,9 @@
         <a href="#approach">Our Approach</a>
         <a href="#areas">Areas</a>
         <a href="#careers">Careers</a>
-        <a href="#faq">FAQ</a>
+        <a href="#faq">FAQ</a>{showBlog && <a href="/blog/">Blog</a>}
       </nav>
-      <div class="nav__right">
+      <div class="nav__right">{showBlog && <a class="nav__blog" href="/blog/">Blog</a>}
         <div class="nav__lang" role="group" aria-label="Language">
           <a href="/" hreflang="en" lang="en" aria-current="true">English</a>
           <a href="/es/" hreflang="es" lang="es">Español</a>
@@ -1498,7 +1503,7 @@
       </div>
       <div class="footer__col footer__col--right">
         <div>(207) 518-1374 · 24 hours</div>
-        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>
+        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href="/blog/">Blog</a></div>}
       </div>
     </footer>
 

@@ -1,5 +1,9 @@
 ---
 // Bism Supported Living — versión en español (borrador hero/nav/footer; demás secciones siguen en inglés y pendientes de traducción)
+import { blogHasPosts } from '../../lib/blog';
+import { blogNavCss } from '../../lib/nav';
+// The "Blog" links appear only when the build has at least one article.
+const showBlog = await blogHasPosts();
 ---
 <!DOCTYPE html>
 <html lang="es">
@@ -1127,6 +1131,7 @@
       .hero__pull { position: static; width: auto; margin-top: 24px; }
     }
   </style>
+  {showBlog && <style is:inline set:html={blogNavCss('es')} />}
 </head>
 <body>
   <div class="wrap">
@@ -1141,9 +1146,9 @@
         <a href="#approach">Enfoque</a>
         <a href="#areas">Áreas</a>
         <a href="#careers">Empleo</a>
-        <a href="#faq">Preguntas</a>
+        <a href="#faq">Preguntas</a>{showBlog && <a href="/blog/">Blog</a>}
       </nav>
-      <div class="nav__right">
+      <div class="nav__right">{showBlog && <a class="nav__blog" href="/blog/">Blog</a>}
         <div class="nav__lang" role="group" aria-label="Idioma">
           <a href="/" hreflang="en" lang="en">English</a>
           <a href="/es/" hreflang="es" lang="es" aria-current="true">Español</a>
@@ -1499,7 +1504,7 @@
       </div>
       <div class="footer__col footer__col--right">
         <div>(207) 518-1374 · 24 horas</div>
-        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>
+        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href="/blog/">Blog</a></div>}
       </div>
     </footer>
 

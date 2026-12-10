@@ -1,0 +1,106 @@
+---
+// Page frame for everything that is not one of the three homepages: the blog
+// list, each article and the not-found page. Same fonts, colours, header,
+// language pill, footer and "Request services" dialog as the homepage.
+// English only for now (lang="en", no hreflang alternates).
+import '../styles/site-chrome.css';
+import '../styles/blog.css';
+import RequestDialog from '../components/RequestDialog.astro';
+import { blogHasPosts, SITE } from '../lib/blog';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Path such as "/blog/" or "/blog/some-slug/". Omit for pages without a canonical address (404). */
+  path?: string;
+  noindex?: boolean;
+  ogType?: 'website' | 'article';
+  jsonLd?: object[];
+  /** Marks the Blog link as the current page. */
+  current?: 'blog';
+}
+
+const { title, description, path, noindex = false, ogType = 'website', jsonLd = [], current } = Astro.props;
+const showBlog = await blogHasPosts();
+const url = path ? new URL(path, SITE).href : undefined;
+const blogCurrent = current === 'blog' ? 'page' : undefined;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#7d8a5e">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  {url && <link rel="canonical" href={url}>}
+  <meta name="robots" content={noindex ? 'noindex, nofollow' : 'index, follow'}>
+  {url && <meta property="og:url" content={url}>}
+  <meta property="og:type" content={ogType}>
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:locale" content="en_US">
+  <meta property="og:site_name" content="Bism Supported Living">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={title}>
+  <meta name="twitter:description" content={description}>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  {jsonLd.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
+</head>
+<body>
+  <slot name="banner" />
+  <div class="wrap">
+    <header class="nav">
+      <div class="nav__logo">
+        <a href="/"><img src="/logo/bism-no-subtext.png" alt="Bism" /></a>
+      </div>
+      <nav class="nav__links" aria-label="Main">
+        <a href="/#services">Services</a>
+        <a href="/#approach">Our Approach</a>
+        <a href="/#areas">Areas</a>
+        <a href="/#careers">Careers</a>
+        <a href="/#faq">FAQ</a>
+        {showBlog && <a href="/blog/" aria-current={blogCurrent}>Blog</a>}
+      </nav>
+      <div class="nav__right">
+        {showBlog && <a class="nav__blog" href="/blog/" aria-current={blogCurrent}>Blog</a>}
+        <div class="nav__lang" role="group" aria-label="Language">
+          <a href="/" hreflang="en" lang="en" aria-current="true">English</a>
+          <a href="/es/" hreflang="es" lang="es">Español</a>
+          <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+        </div>
+        <a class="nav__cta" href="/#cta" data-modal="modal-request">Request services →</a>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer>
+      <div class="footer__col">
+        <div>© 2026 Bism Supported Living, LLC</div>
+        <div>Vendored partner of the Frank D. Lanterman Regional Center · #PD4210</div>
+      </div>
+      <div class="footer__col footer__col--mid">
+        <div>201 N Brand Blvd, Suite #200</div>
+        <div>Glendale, CA 91203</div>
+      </div>
+      <div class="footer__col footer__col--right">
+        <div>(207) 518-1374 · 24 hours</div>
+        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>
+        {showBlog && <div><a href="/blog/">Blog</a></div>}
+      </div>
+    </footer>
+  </div>
+
+  <RequestDialog />
+</body>
+</html>

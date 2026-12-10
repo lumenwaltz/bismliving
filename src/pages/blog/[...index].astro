@@ -1,0 +1,65 @@
+---
+// /blog/: every article in this build, newest first.
+// This is a "rest" route on purpose: it lets the build skip the page entirely
+// when there are no articles, so the live site can never show an empty blog.
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { formatDate, getPosts, SITE } from '../../lib/blog';
+import { ORGANIZATION } from '../../lib/org';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.length ? [{ params: { index: undefined } }] : [];
+}
+
+const posts = await getPosts();
+const anyDraft = posts.some((p) => p.isDraft);
+const released = posts.filter((p) => !p.isDraft);
+
+const title = 'Blog · Guides for families · Bism Supported Living';
+const description =
+  'Plain-language guides for families about supported living, independent living and working with California Regional Centers, from Bism Supported Living in Glendale.';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: 'Bism Supported Living Blog',
+    url: `${SITE}/blog/`,
+    inLanguage: 'en-US',
+    publisher: ORGANIZATION,
+    blogPost: released.map((p) => ({
+      '@type': 'BlogPosting',
+      headline: p.title,
+      url: `${SITE}/blog/${p.slug}/`,
+      datePublished: p.datePublished?.toISOString().slice(0, 10),
+    })),
+  },
+];
+---
+<SiteLayout title={title} description={description} path="/blog/" noindex={anyDraft} current="blog" jsonLd={jsonLd}>
+  {anyDraft && (
+    <div class="draft-strip" slot="banner" role="note">
+      Preview build: articles marked Draft are not checked and not published
+    </div>
+  )}
+  <div class="page-head">
+    <div class="eyebrow eyebrow--bar">Blog</div>
+    <h1>Guides for families</h1>
+    <p class="page-head__lead">
+      Plain-language guides to supported living, independent living and the Regional Center system in California.
+    </p>
+  </div>
+  <ul class="post-list">
+    {posts.map((p) => (
+      <li class="post-card">
+        <div class="post-meta">
+          {p.isDraft && <span class="draft-tag">Draft</span>}
+          {p.datePublished ? <time datetime={p.datePublished.toISOString().slice(0, 10)}>{formatDate(p.datePublished)}</time> : <span>Not published</span>}
+          <span> · </span><span class="nowrap">About a {p.minutes}-minute read</span>
+        </div>
+        <h2><a href={`/blog/${p.slug}/`}>{p.title}</a></h2>
+        <p>{p.description}</p>
+      </li>
+    ))}
+  </ul>
+</SiteLayout>

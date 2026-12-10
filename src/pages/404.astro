@@ -1,0 +1,28 @@
+---
+// The not-found page. Cloudflare Pages serves dist/404.html, with status 404,
+// for any address that has no page. Without this file Cloudflare treats the
+// site as a single-page app and answers every unknown address with the
+// homepage and status 200.
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { blogHasPosts } from '../lib/blog';
+
+const showBlog = await blogHasPosts();
+---
+<SiteLayout
+  title="Page not found · Bism Supported Living"
+  description="We could not find that page on bismliving.com."
+  noindex
+>
+  <div class="page-head notfound">
+    <div class="eyebrow eyebrow--bar">Page not found</div>
+    <h1>We couldn't find that page.</h1>
+    <p class="page-head__lead">
+      The address may be mistyped, or the page may have moved. You can start again from the homepage{showBlog ? ' or look through our blog' : ''}, or reach us directly at (207) 518-1374.
+    </p>
+    <div class="notfound__actions">
+      <a class="btn btn--solid" href="/">Go to the homepage</a>
+      {showBlog && <a class="btn btn--ghost" href="/blog/">Read the blog</a>}
+      <a class="btn btn--ghost" href="/#cta" data-modal="modal-request">Request services →</a>
+    </div>
+  </div>
+</SiteLayout>

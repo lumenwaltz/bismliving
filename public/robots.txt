@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bismliving.com/sitemap.xml

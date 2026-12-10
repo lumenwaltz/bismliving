@@ -1,0 +1,107 @@
+---
+// One page per article: /blog/<slug>/
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { formatDate, getPosts, isoDate, relatedPosts, SITE, type Post } from '../../lib/blog';
+import { ORGANIZATION } from '../../lib/org';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+interface Props {
+  post: Post;
+}
+const { post } = Astro.props;
+const all = await getPosts();
+const related = relatedPosts(post, all);
+const path = `/blog/${post.slug}/`;
+const url = `${SITE}${path}`;
+const published = post.datePublished;
+const modified = post.dateModified ?? post.datePublished;
+
+const blogPosting: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: post.description,
+  inLanguage: 'en-US',
+  url,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+  author: { '@type': 'Organization', name: ORGANIZATION.name, url: ORGANIZATION.url },
+  publisher: ORGANIZATION,
+};
+if (published) blogPosting.datePublished = isoDate(published);
+if (modified) blogPosting.dateModified = isoDate(modified);
+
+const jsonLd: object[] = [blogPosting];
+if (post.faqs.length) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: post.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  });
+}
+---
+<SiteLayout
+  title={post.title}
+  description={post.description}
+  path={path}
+  noindex={post.isDraft}
+  ogType="article"
+  jsonLd={jsonLd}
+  current="blog"
+>
+  {post.isDraft && (
+    <div class="draft-strip" slot="banner" role="note">Draft: not checked, not published</div>
+  )}
+  <article class="article">
+    <header class="article__head">
+      <div class="eyebrow eyebrow--bar"><a href="/blog/">Blog</a></div>
+      <h1>{post.title}</h1>
+      <div class="post-meta">
+        <span>Bism Supported Living</span>
+        <span> · </span>
+        {published ? (
+          <span>Published <time datetime={isoDate(published)}>{formatDate(published)}</time></span>
+        ) : (
+          <span>Not published</span>
+        )}
+        {modified && published && isoDate(modified) !== isoDate(published) && (
+          <span> · Updated <time datetime={isoDate(modified)}>{formatDate(modified)}</time></span>
+        )}
+        <span> · </span><span class="nowrap">About a {post.minutes}-minute read</span>
+      </div>
+    </header>
+
+    <div class="prose" set:html={post.html} />
+
+    <p class="article__notice">
+      General information for families, not legal advice. Regional Center policies differ; check with your service coordinator.
+    </p>
+
+    <aside class="article-cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">Talk with Bism</h2>
+      <p>Tell us a little about who you're caring for, or give us a call.</p>
+      <div class="article-cta__actions">
+        <a class="btn btn--solid" href="/#cta" data-modal="modal-request">Request services →</a>
+        <a class="btn btn--ghost" href="tel:+12075181374">Call (207) 518-1374</a>
+      </div>
+    </aside>
+
+    {related.length > 0 && (
+      <nav class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Related articles</h2>
+        <ul>
+          {related.map((r) => (
+            <li><a href={`/blog/${r.slug}/`}>{r.title}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
+  </article>
+</SiteLayout>

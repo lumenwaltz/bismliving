@@ -1,0 +1,130 @@
+---
+// The "Request services" dialog and its behaviour, COPIED from
+// src/pages/index.astro (the homepages keep their own copy so their output is
+// unchanged). Posts to /api/contact like the homepage form. Keep in step.
+---
+<!-- Request services -->
+<dialog class="modal" id="modal-request">
+  <div class="modal__panel">
+    <button class="modal__close" type="button" aria-label="Close">×</button>
+    <div class="modal__eyebrow">Request services</div>
+    <h3 class="modal__title">Tell us a little about who you're caring for.</h3>
+    <p class="modal__sub">We'll reply within one business day. Please don't share any client identifying information — we'll collect those by phone after the first conversation.</p>
+    <form class="modal__form" id="request-form" novalidate>
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>Email<input type="email" name="email" autocomplete="email" required></label>
+      <label>Phone number<input type="tel" name="phone" autocomplete="tel"></label>
+      <textarea name="body" placeholder="What's on your mind?" aria-label="Message"></textarea>
+      <!-- Honeypot — hidden from humans, filled by bots; server treats as spam -->
+      <input type="text" name="website" tabindex="-1" autocomplete="off" class="modal__form-honeypot" aria-hidden="true">
+      <button type="submit" class="modal__form-submit">Send</button>
+    </form>
+  </div>
+</dialog>
+
+<script>
+  (function () {
+    document.addEventListener('click', function (e) {
+      // Trigger
+      var trigger = e.target.closest('[data-modal]');
+      if (trigger) {
+        e.preventDefault();
+        var dlg = document.getElementById(trigger.dataset.modal);
+        if (dlg && typeof dlg.showModal === 'function') dlg.showModal();
+        return;
+      }
+      // Click on backdrop (the dialog element itself, not its content)
+      if (e.target.tagName === 'DIALOG') {
+        e.target.close();
+        return;
+      }
+      // Explicit close button
+      if (e.target.classList && e.target.classList.contains('modal__close')) {
+        var d = e.target.closest('dialog');
+        if (d) d.close();
+      }
+    });
+
+    // Request form: POST to /api/contact (Cloudflare Pages Function → Resend)
+    var form = document.getElementById('request-form');
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        submitRequestForm(form);
+      });
+    }
+
+    function submitRequestForm(form) {
+      var submitBtn = form.querySelector('button[type="submit"]');
+      var originalLabel = submitBtn.textContent;
+      var oldError = form.querySelector('.modal__form-error');
+      if (oldError) oldError.remove();
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Sending…';
+
+      var payload = {
+        name:    form.elements.namedItem('name').value,
+        email:   form.elements.namedItem('email').value,
+        phone:   form.elements.namedItem('phone').value,
+        body:    form.elements.namedItem('body').value,
+        website: form.elements.namedItem('website').value
+      };
+
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      })
+      .then(function (res) {
+        return res.json().then(function (data) {
+          return { ok: res.ok, data: data };
+        }).catch(function () {
+          return { ok: res.ok, data: {} };
+        });
+      })
+      .then(function (result) {
+        if (result.ok) {
+          showThanks(form);
+        } else {
+          showFormError(form, submitBtn, originalLabel, result.data && result.data.error);
+        }
+      })
+      .catch(function () {
+        showFormError(form, submitBtn, originalLabel, null);
+      });
+    }
+
+    function showThanks(form) {
+      var panel = form.closest('.modal__panel');
+      panel.innerHTML =
+        '<button class="modal__close" type="button" aria-label="Close">×</button>' +
+        '<div class="modal__thanks">' +
+          '<h3>Thanks — we received your note.</h3>' +
+          '<p>We will reply within one business day.</p>' +
+        '</div>';
+    }
+
+    function showFormError(form, submitBtn, originalLabel, message) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalLabel;
+
+      var msg = message ||
+        'Something went wrong sending your message. ' +
+        'Please call (207) 518-1374 or email info@bismliving.com directly.';
+
+      var err = document.createElement('div');
+      err.className = 'modal__form-error';
+      err.setAttribute('role', 'alert');
+      err.innerHTML =
+        msg.replace(
+          /\(207\) 518-1374/,
+          '<a href="tel:+12075181374">(207) 518-1374</a>'
+        ).replace(
+          /info@bismliving\.com/,
+          '<a href="mailto:info@bismliving.com">info@bismliving.com</a>'
+        );
+      form.appendChild(err);
+    }
+  })();
+</script>

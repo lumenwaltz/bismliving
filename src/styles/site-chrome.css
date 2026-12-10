@@ -1,0 +1,375 @@
+/* Site chrome for pages outside the three homepages (blog, 404).
+   COPIED from src/pages/index.astro so the homepages stay byte-for-byte as
+   they were: colours and fonts, header, language pill, buttons, footer, and
+   the Request services dialog. If the homepage's header, footer or dialog
+   styles change, change them here too. */
+:root {
+  --bg:        #f7f1e3;
+  --paper:     #fdf9ee;
+  --surface:   #ead9b6;
+  --deep:      #2d2820;   /* dark band — D's ink */
+  --ink:       #2d2820;
+  --soft-ink:  #5a5040;
+  --accent:    #7d8a5e;
+  --accent-deep: #5d6a44;
+  --accent-soft: #a8b48a;  /* lightened from D accent for dark-bg use */
+  --warm:      #c47a4f;
+  --pink:      #d4a190;
+  --border:    #d8c8a8;
+  --border-soft: #e6dcc0;
+
+  --display: 'Cormorant Garamond', Georgia, serif;
+  --body:    'Inter', -apple-system, system-ui, sans-serif;
+  --mono:    'JetBrains Mono', ui-monospace, monospace;
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; cursor: pointer; }
+img { display: block; max-width: 100%; height: auto; }
+
+.wrap { max-width: 1440px; margin: 0 auto; }
+
+/* ---------- Header ---------- */
+.nav {
+  padding: 28px 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.nav__logo img { height: 90px; width: auto; }
+/* Contained pill — never bleeds past its own box, so it cannot collide
+   with the CTA or language toggle when translated labels run longer. */
+.nav__logo, .nav__right { flex-shrink: 0; }
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 15px;
+  color: var(--ink);
+}
+.nav__links a {
+  text-decoration: none;
+  padding: 9px 15px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+.nav__links a:hover { background: var(--surface); color: var(--ink); }
+.nav__right {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 14px;
+}
+/* ---------- Language toggle ---------- */
+.nav__lang {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--paper);
+  font-size: 12px;
+  letter-spacing: 0.03em;
+}
+.nav__lang a {
+  display: block;
+  padding: 5px 13px;
+  border-radius: 999px;
+  text-decoration: none;
+  color: var(--soft-ink);
+  white-space: nowrap;
+  transition: background 0.2s, color 0.2s;
+}
+.nav__lang a:hover { color: var(--ink); background: var(--surface); }
+.nav__lang a[aria-current="true"] { background: var(--ink); color: var(--bg); }
+.nav__cta {
+  background: var(--ink);
+  color: var(--bg);
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 14px;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+/* ---------- Eyebrow ---------- */
+.eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  margin-bottom: 28px;
+}
+.eyebrow--bar {
+  display: inline-flex; align-items: center; gap: 12px;
+}
+.eyebrow--bar::before {
+  content: ""; width: 24px; height: 1px; background: currentColor;
+  display: inline-block;
+}
+
+.btn {
+  padding: 18px 32px;
+  border-radius: 999px;
+  font-size: 15px;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  font-weight: 500;
+  display: inline-block;
+}
+.btn--solid {
+  background: var(--ink);
+  color: var(--bg);
+  border: 1px solid var(--ink);
+}
+.btn--ghost {
+  border: 1px solid var(--ink);
+  color: var(--ink);
+}
+
+footer {
+  padding: 48px 80px;
+  background: var(--deep);
+  color: var(--bg);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 48px;
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  line-height: 1.7;
+}
+footer .footer__col { opacity: 0.78; }
+footer .footer__col--mid { text-align: center; }
+footer .footer__col--right { text-align: right; }
+footer a { color: inherit; text-decoration: underline; text-decoration-color: rgba(247,241,227,0.3); }
+
+/* ---------- Modals ---------- */
+dialog.modal {
+  border: none;
+  padding: 0;
+  background: transparent;
+  max-width: 680px;
+  width: calc(100% - 40px);
+  margin: auto;
+  color: var(--ink);
+}
+dialog.modal::backdrop {
+  background: rgba(45, 40, 32, 0.55);
+  backdrop-filter: blur(2px);
+}
+.modal__panel {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 52px 56px 48px;
+  position: relative;
+  font-family: var(--body);
+  box-shadow: 0 30px 80px -40px rgba(45, 40, 32, 0.45);
+}
+.modal__close {
+  position: absolute;
+  top: 18px; right: 18px;
+  width: 36px; height: 36px;
+  border: 1px solid var(--border);
+  background: transparent;
+  border-radius: 999px;
+  cursor: pointer;
+  font-size: 22px;
+  line-height: 1;
+  color: var(--soft-ink);
+  display: flex; align-items: center; justify-content: center;
+  padding: 0;
+}
+.modal__close:hover { background: var(--bg); }
+.modal__eyebrow {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-deep);
+  margin-bottom: 18px;
+}
+.modal__title {
+  font-family: var(--display);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.modal__sub {
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--soft-ink);
+  margin: 0 0 28px;
+}
+.modal__body p { margin: 0 0 16px; font-size: 16px; line-height: 1.65; }
+.modal__body h4 {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 400;
+  margin: 24px 0 8px;
+  letter-spacing: -0.005em;
+}
+.modal__body ul {
+  padding-left: 18px;
+  margin: 0 0 16px;
+}
+.modal__body li {
+  margin-bottom: 6px;
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+/* Form */
+.modal__form { display: grid; gap: 16px; }
+.modal__form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--soft-ink);
+}
+.modal__form input,
+.modal__form textarea {
+  font-family: var(--body);
+  font-size: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--ink);
+  outline: none;
+  transition: border-color 0.15s;
+}
+.modal__form input:focus,
+.modal__form textarea:focus {
+  border-color: var(--accent);
+}
+.modal__form textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+.modal__form-submit {
+  background: var(--ink);
+  color: var(--bg);
+  border: none;
+  border-radius: 999px;
+  padding: 16px 32px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  width: max-content;
+  margin-top: 6px;
+  font-family: var(--body);
+  transition: opacity 0.15s;
+}
+.modal__form-submit:disabled {
+  opacity: 0.55;
+  cursor: progress;
+}
+/* Honeypot — visually hidden, kept focusable-off so bots auto-fill but humans don't see it */
+.modal__form-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+.modal__form-error {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--warm);
+  background: rgba(196, 122, 79, 0.10);
+  border: 1px solid rgba(196, 122, 79, 0.45);
+  padding: 12px 14px;
+  border-radius: 4px;
+  margin-top: 4px;
+}
+.modal__form-error a {
+  color: var(--warm);
+  text-decoration: underline;
+}
+.modal__thanks {
+  text-align: center;
+  padding: 20px 0;
+}
+.modal__thanks h3 {
+  font-family: var(--display);
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0 0 12px;
+  letter-spacing: -0.01em;
+}
+.modal__thanks p {
+  margin: 0;
+  color: var(--soft-ink);
+}
+
+/* ---------- Responsive rules for the chrome (from the homepage) ---------- */
+@media (max-width: 620px) {
+  .nav { flex-wrap: wrap; row-gap: 14px; }
+  .nav__logo { flex: 1 1 100%; }
+  .nav__right { margin-left: auto; flex-direction: column; align-items: flex-end; }
+}
+@media (max-width: 700px) {
+  .modal__panel { padding: 36px 28px 32px; }
+  h1, h2, h3, h4, p, blockquote, li { overflow-wrap: break-word; }
+  footer { grid-template-columns: 1fr; gap: 22px; }
+  footer .footer__col--mid, footer .footer__col--right { text-align: left; }
+  .nav__logo img { height: 64px; }
+  .nav__lang { font-size: 11px; }
+  .nav__lang a { padding: 5px 9px; }
+  .modal__title { font-size: 28px; }
+}
+@media (max-width: 1100px) {
+  .nav, footer { padding-left: 32px; padding-right: 32px; }
+}
+
+/* ---------- Blog link in the header (blog pages always have one) ----------
+   The pill hides when its six links (English labels) no longer fit; the
+   width matches NAV_HIDE_WITH_BLOG.en in src/lib/nav.ts. Below that width a
+   small "Blog" pill sits beside the language pill instead. */
+.nav__links a[aria-current="page"] { background: var(--surface); }
+.nav__blog { display: none; }
+@media (max-width: 1331px) {
+  .nav__links { display: none; }
+  .nav__blog {
+    display: inline-block; padding: 8px 14px; border: 1px solid var(--border);
+    border-radius: 999px; background: var(--paper); font-size: 12px;
+    letter-spacing: 0.03em; color: var(--ink); text-decoration: none; white-space: nowrap;
+  }
+  .nav__blog:hover, .nav__blog[aria-current="page"] { background: var(--surface); }
+}
+@media (max-width: 620px) {
+  .nav { position: relative; }
+  .nav__blog { position: absolute; top: 42px; right: 32px; }
+}
