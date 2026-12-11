@@ -939,10 +939,12 @@ if wait_for live; then
   history "RELEASED $N ($SLUGS)$TR_NOTE as $RELEASE_SHA"
   if [ "$M" = 0 ]; then
     notify "Bism blog: $N article(s) live" "Now on $SITE/blog/: $SLUGS. $LATER more ready for the next run."
+  elif [ "$N" = 0 ]; then
+    notify "Bism blog: $M translation(s) live" "Now on $SITE: $TR_KEYS."
   else
-    notify "Bism blog: $N article(s)$TR_NOTE live" "Now on $SITE: $SLUGS $TR_KEYS. $LATER more ready for the next run."
+    notify "Bism blog: $N article(s) and $M translation(s) live" "Now on $SITE: $SLUGS $TR_KEYS. $LATER more ready for the next run."
   fi
-  echo "== done: released $N"
+  echo "== done: released $N$TR_NOTE"
   exit 0
 fi
 

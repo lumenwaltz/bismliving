@@ -191,3 +191,23 @@ because the stand-in site answered every address with the homepage (rolled
 back, paused), and a second run while the first held the lock (refused).
 Every check on the built site was also shown to fail on a deliberately
 broken build.
+
+### Translations, tested 2026-12-10
+
+Again against scratch copies only (a scratch repository whose `main` was the
+`feature/blog-i18n` branch, scratch drafts, state and settings folders, and a
+local stand-in for bismliving.com that rebuilt after each push and answered
+unknown addresses with `404.html`), with made-up translations (two English
+articles copied into `ready/es/` and `ready/vi/`, `lang` set, titles prefixed
+"(ES)" / "(VI)"). Exercised: an English-only run (its log is the same, line
+for line, as the previous version of this job on the same input, in a real
+run and in a dry run); an English article with its two translations in one
+run; translations only, for an article already live; a translation whose
+English article is not released (skipped, "waits", while another went out;
+alone, "nothing is ready"); a translation with a `[Bism: …]` note (stopped,
+nothing pushed); a release whose Spanish pages never appeared on the stand-in
+site (rolled back, translations and English article together, job paused);
+the paused job; and, against today's live `main` without the translation
+pages, an English article plus a Spanish translation (the translation waited,
+the English article went). Each translation check was also shown to fail on a
+deliberately broken build.
