@@ -80,7 +80,7 @@ ILS covers the everyday tasks of adult life. Training is based on the person's o
 
 Hours depend on the person's needs and what the planning team agrees to. Under the Department of Developmental Services rate reform FAQ (April 2025), ILS is generally up to 80 hours per month. The Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team.
 
-Regional Centers also have their own written standards. For example, Frank D. Lanterman Regional Center's ILS standard (approved by the state in March 2025) says goals can typically be reached with 16 to 30 hours of training a month, over no more than about two years, but hours are always decided person by person, and some people may need help for longer. Services are reviewed every six months. Disability Rights California says the law gives you the right to get ILS for as long as you need it and can show a benefit.
+Regional Centers also have their own written standards. For example, Frank D. Lanterman Regional Center's ILS standard (approved by the state in March 2025) says goals can typically be reached with 16 to 30 hours of training a month, over no more than about two years, but hours are always decided person by person, and some people may need help for longer. Services are reviewed every six months. Disability Rights California says the law gives a person the right to get ILS for as long as they need it and can show a benefit.
 
 Ask your service coordinator how your Regional Center handles ILS hours, since practices can vary.
 
