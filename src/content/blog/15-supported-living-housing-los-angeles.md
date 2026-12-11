@@ -36,7 +36,7 @@ A few rules to know:
 - **The home can't be a parent's or conservator's home.** SLS is for the person's own place.
 - **Housing and services are separate.** The person pays rent, food and utilities, usually with SSI or other income. The Regional Center usually funds the support.
 - **SLS can help with the search.** SLS can include help choosing a home and moving in. Ask your service coordinator whether the agency can start helping with the search before the move.
-- **Your SLS agency should not be your landlord or have a money stake in your home.** That way you can change agencies without losing your home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+- **An SLS agency should not be the person's landlord or have a money stake in their home.** That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Being honest about budgets: SSI and LA rents
 
@@ -122,7 +122,7 @@ Most of all, ask your adult child how the place feels. It's their home.
 
 **Can someone in supported living get Section 8?** People who receive SLS may qualify for a HUD Housing Choice Voucher. But many local waiting lists in LA County are closed, so sign up for notices and apply as soon as a list opens.
 
-**Can my adult child live in a home owned by their SLS agency?** Usually not. Your SLS agency should not be your landlord or have a money stake in your home. That way you can change agencies without losing your home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+**Can my adult child live in a home owned by their SLS agency?** Usually not. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 **When should we start looking for housing?** As early as you can. Sign up for housing list notices well ahead, and begin the active search a few months before you hope to move. Our guide to [planning the move from the family home](/blog/adult-child-moving-out-family-home) has a full timeline.
 

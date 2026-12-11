@@ -103,7 +103,7 @@ Bring your answers to your service coordinator. Our guide on [how to get support
 
 ## How Bism can help
 
-Bism provides both SLS and ILS for neurodivergent adults, so you do not have to start over with a new agency if needs change. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Our SLS offers personalized support, up to 24 hours a day, delivered in the home you live in. The hours depend on the person's plan. Learn more about [Bism's SLS and ILS services](/#services).
+Bism provides both SLS and ILS for neurodivergent adults, so you do not have to start over with a new agency if needs change. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Learn more about [Bism's SLS and ILS services](/#services).
 
 Use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

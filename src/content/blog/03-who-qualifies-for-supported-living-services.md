@@ -17,7 +17,7 @@ internalLinks:
   - href: "/blog/turning-18-conservatorship-supported-decision-making"
     text: "conservatorship and supported decision-making"
   - href: "/#faq"
-    text: "Bism's FAQ"
+    text: "Our FAQ"
 datePublished: 2026-12-10
 ---
 
@@ -94,12 +94,12 @@ A few other common worries:
 
 ## Not a Regional Center client yet? How to apply
 
-If your loved one has never been a Regional Center client, the first step is to contact the Regional Center that serves your home address. Here is what generally happens next:
+If your loved one has never been a Regional Center client, the first step is to contact the Regional Center that serves the address where your loved one lives. Here is what generally happens next:
 
-1. **Intake.** Within 15 working days of your request, the Regional Center must do an intake and tell you what happens next: that your loved one is eligible, that it will do an assessment, or that it will not. If the answer is no, you must get a written notice, and the time to appeal starts then.
+1. **Intake.** Within 15 working days of your request, the Regional Center must do an intake and tell you what happens next: that your loved one is eligible, that it will do an assessment, or that the answer is no (not eligible, or no assessment). If the answer is no, you must get a written notice, and the time to appeal starts then.
 2. **Assessment.** The Regional Center reviews records and may do its own evaluations. If an assessment is needed, it must be done within 120 days after intake (about four months). It must be done within 60 days if waiting would put the person's health or safety at risk, would further delay their development, or would put them at immediate risk of having to move to a more restrictive place to live. If any of these applies, say so at intake.
 3. **Decision.** If the person is found eligible, the Regional Center must complete an Individual Program Plan (IPP) within 60 days after the assessment is finished.
-4. **If found not eligible.** You will get a letter explaining the decision. You have 60 days from the notice to appeal.
+4. **If found not eligible.** You will get a letter explaining the decision. You have 60 days from the day you got the notice to appeal.
 
 ### Tips for applying
 

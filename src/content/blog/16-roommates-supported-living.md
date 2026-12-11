@@ -17,7 +17,7 @@ internalLinks:
   - href: "/blog/adult-child-moving-out-family-home"
     text: "planning a move from the family home"
   - href: "/#services"
-    text: "Bism's supported living services"
+    text: "our supported living services"
 datePublished: 2026-12-10
 ---
 
@@ -62,7 +62,7 @@ Bism offers roommate matching as part of its SLS services.
 
 This part surprises some families. Even when two people share a home, each person has their own Individual Program Plan (IPP) and their own SLS support plan. Support hours come from each person's own assessed needs. Two SLS users who live together will usually have the same SLS agency, and shared chores like cooking and laundry may be split between their hours. If one roommate needs more help, that does not reduce the other roommate's say in their own life.
 
-The home belongs to the people who live there: a home they own or rent and control as their own. Your SLS agency should not be your landlord or have a money stake in your home. That way you can change agencies without losing your home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+The home belongs to the people who live there: a home they own or rent and control as their own. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Compatibility questions to ask before moving in
 

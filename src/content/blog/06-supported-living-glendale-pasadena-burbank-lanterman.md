@@ -61,7 +61,7 @@ You choose your SLS agency and can change it later; our [questions to ask a supp
 Rents in Glendale, Pasadena and Burbank are high for anyone living on SSI, so many people plan with a roommate or a housing program. The person pays rent, food and utilities, usually from SSI or other income.
 
 - **Section 8 waiting lists are closed.** Glendale, Burbank and Pasadena each run their own Section 8 program. When we checked in December 2026, Pasadena's Section 8 waiting list was closed. Glendale's and Burbank's housing pages also list theirs as closed (Glendale's since 2001). Sign up for notices from each city's housing office so you can apply as soon as a list opens, and ask your service coordinator about other affordable housing.
-- **Your SLS agency should not be your landlord or have a money stake in your home.** That way you can change agencies without losing your home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+- **An SLS agency should not be the person's landlord or have a money stake in their home.** That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 For more, see [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles).
 

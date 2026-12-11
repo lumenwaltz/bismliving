@@ -15,7 +15,7 @@ internalLinks:
   - href: "/blog/adult-child-moving-out-family-home"
     text: "planning a move from the family home"
   - href: "/blog/ready-for-supported-living"
-    text: "is your loved one ready for supported living"
+    text: "whether your loved one is ready for supported living"
   - href: "/#services"
     text: "Bism's supported living and ILS services"
 datePublished: 2026-12-10

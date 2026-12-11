@@ -98,7 +98,7 @@ You know your loved one well, and your input matters. Here are some ways to help
 
 Once the agency finishes the service plan, the IPP team reviews it, which may take another IPP meeting. If the team agrees, the plan is added to the IPP and services can be set up. Planning for housing, staff and move-in can then move forward.
 
-If the Regional Center disagrees with part of the plan or wants fewer hours, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights. Act quickly. You have 60 days from the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Free help is available from the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California.
+If the Regional Center disagrees with part of the plan or wants fewer hours, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights. Act quickly. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Free help is available from the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California.
 
 ## Frequently asked questions
 

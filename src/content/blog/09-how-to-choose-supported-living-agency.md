@@ -85,7 +85,7 @@ Trust your instincts. Be careful if an agency:
 - Pressures you to sign up quickly
 - Gives vague answers about training
 
-Your SLS agency should not be your landlord or have a money stake in your home. That way you can change agencies without losing your home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## What if you choose an agency and it doesn't work out?
 

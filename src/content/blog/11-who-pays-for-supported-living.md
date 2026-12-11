@@ -2,7 +2,7 @@
 number: 11
 slug: "who-pays-for-supported-living"
 title: "Who Pays for Supported Living? Rent, SSI and What the Regional Center Covers"
-description: "Who pays for supported living in California? Learn what the Regional Center covers, what SSI and rent pay for, and how IHSS and Section 8 can help."
+description: "Who pays for supported living in California? Learn what the Regional Center covers, what the adult pays (often with SSI), and how IHSS and Section 8 can help."
 keyword: "who pays for supported living"
 checked: true
 bismConfirmed: true
@@ -36,7 +36,7 @@ It helps to think of two buckets:
 - **Services:** staff support with things like cooking, cleaning, personal care, managing money, getting to medical appointments and taking part in the community. This is usually funded by the Regional Center.
 - **Living costs:** rent or mortgage, food, utilities, phone, clothing and personal spending. These are paid by the adult with their own income.
 
-This split is on purpose. It is part of what makes the home truly the person's own. It is also why your SLS agency should not be your landlord or have a money stake in your home. That way you can change agencies without losing your home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+This split is on purpose. It is part of what makes the home truly the person's own. It is also why an SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## What the Regional Center pays for in supported living
 
@@ -47,7 +47,7 @@ When SLS is written into the person's Individual Program Plan (IPP), the Regiona
 A few rules shape what the Regional Center will fund:
 
 - **Other help comes first.** The Regional Center buys SLS only when "generic resources" and "natural supports" can't meet the need. Generic resources are public programs like IHSS or Medi-Cal. Natural supports are family, friends and neighbors who already help.
-- **There is a cost limit.** State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026, so ask your service coordinator how your Regional Center weighs cost today.
+- **There is a cost limit.** State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 ## What the adult pays for: SSI, income and the monthly budget
 

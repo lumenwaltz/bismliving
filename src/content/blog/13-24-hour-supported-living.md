@@ -86,7 +86,7 @@ Review the plan together after the first month, then whenever needs change.
 
 Hearing "no" is hard, but it isn't always the end. If the Regional Center denies or wants to reduce SLS, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights.
 
-Act quickly. You have 60 days from the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
+Act quickly. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
 
 Appeals can include an informal meeting, mediation and a fair hearing. Free help is available from the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California (disabilityrightsca.org). OCRA serves clients of all 21 Regional Centers (1-800-390-7032). Read more on [what to do if your SLS request is denied](/blog/sls-denied-regional-center).
 
@@ -96,13 +96,13 @@ Appeals can include an informal meeting, mediation and a fair hearing. Free help
 
 **Does 24-hour supported living require a roommate?** No. A roommate is not required for SLS. Some people choose to share a home, but it isn't a condition of getting support.
 
-**Is 24-hour supported living too expensive for the Regional Center to approve?** Cost is considered. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026, so ask your service coordinator how your Regional Center weighs cost today.
+**Is 24-hour supported living too expensive for the Regional Center to approve?** Cost is considered. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 **What's the difference between awake overnight and on-call support?** Awake staff stay up all night in the home. On-call staff can respond if needed but aren't expected to be awake the whole night.
 
 ## How Bism can help
 
-Bism's SLS offers personalized support, up to 24 hours a day, delivered in the home you live in. The hours depend on the person's plan. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale. Learn more about [Bism's SLS services](/#services).
+Bism's SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale. Learn more about [Bism's SLS services](/#services).
 
 Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to the IPP.
 
