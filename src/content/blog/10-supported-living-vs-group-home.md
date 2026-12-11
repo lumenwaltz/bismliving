@@ -61,7 +61,7 @@ In general, families don't pay for Regional Center services in either setting. T
 - **Group home:** the person usually pays a set amount toward room and board, often from SSI. For people on SSI, the state sets that amount each year, and the person keeps a personal allowance.
 - **Supported living:** the person pays rent, food and utilities directly. Move-in costs, like a security deposit and furniture, are the person's own costs (some families choose to help). The Regional Center can pay them only in limited cases, with its executive director's approval. Roommates can help with costs. Housing help such as a Section 8 Housing Choice Voucher can too, but many local waiting lists are closed or very long, so finding affordable housing in Los Angeles takes planning.
 
-On the Regional Center side, services must be cost-effective. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026, so ask your service coordinator how your Regional Center weighs cost today.
+On the Regional Center side, services must be cost-effective. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 ## "Isn't supported living only for people who need less help?"
 
@@ -79,7 +79,7 @@ Talk through these together, and let your loved one lead where they can:
 2. **How do they handle change and choice?** Do they do best with set routines or with control over their day?
 3. **Who do they want to live with?** Alone, with a chosen roommate, or with several people?
 4. **What support do they need, and when?** Think about mornings, nights, health and safety.
-5. **Can the household cover living costs?** Look at SSI or other income, rent and move-in costs.
+5. **Can the person (with a roommate, if any) cover living costs?** Look at SSI or other income, rent and move-in costs.
 6. **What will family's role be?** What support do you want to keep giving, and what do you need to hand off?
 7. **What happens if it doesn't work?** In supported living, the person can usually change agencies and stay home. In a group home, a change often means moving.
 
@@ -95,7 +95,7 @@ If your family is still deciding, try small steps first, such as Independent Liv
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our SLS offers personalized support, up to 24 hours a day, delivered in the home you live in. The hours depend on the person's plan. Our SLS includes daily living support, behavioral and medical coordination, community access and roommate matching. Have questions? See [Bism's FAQ](/#faq).
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our SLS includes daily living support, behavioral and medical coordination, community access and roommate matching. Have questions? See [Bism's FAQ](/#faq).
 
 Use the Request services form on bismliving.com and we'll reply within one business day. You can also talk to your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

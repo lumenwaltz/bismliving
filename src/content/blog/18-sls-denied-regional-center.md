@@ -34,9 +34,9 @@ If the Regional Center denies SLS or wants to reduce or stop services, it must d
 
 The Regional Center must send the Notice of Action within 5 business days after it denies a new service you asked for, and at least 30 days before it cuts, changes or ends a service you already have. The notice also gives the date the change takes effect and includes the appeal request form. (If the change is needed for the person's health and safety, the notice can come up to 10 days after the change instead.)
 
-If someone tells you "no" by phone or in a meeting, politely ask for a Notice of Action. If one does not arrive within a week or so, do not wait: you can still send an appeal request without it, and the form has a place for appeals without a notice. Keep a folder with every letter, email and meeting note.
+If someone tells you "no" by phone or in a meeting, politely ask for a Notice of Action. If one does not arrive within a week or so, do not wait: you can still send an appeal request without it, and the state's appeal request form has a place for appeals without a notice. Keep a folder with every letter, email and meeting note.
 
-Be careful about what you sign. If you sign an IPP or a list of services that includes the cut or the denial, that can count as agreeing, and then the Regional Center does not have to send a Notice of Action. Read every IPP carefully. If you disagree with part of it, you can say so on the plan, and the parts you agree with can still start. If the Regional Center sends you a letter saying you agreed to a change and you did not, tell the Regional Center in writing right away. It must then send you a Notice of Action. That letter comes with an appeal form. You can appeal using it, and DDS counts the same 30-day and 60-day deadlines from the day you got the letter.
+Be careful about what you sign. If you sign an IPP or a list of services that includes the cut or the denial, that can count as agreeing, and then the Regional Center does not have to send a Notice of Action. Read every IPP carefully. If you disagree with part of it, you can say so on the plan, and the parts you agree with can still start. If the Regional Center sends you a letter saying you agreed to a change and you did not, tell the Regional Center in writing right away. It must then send you a Notice of Action. The letter saying you agreed comes with an appeal form. You can appeal using it, and DDS counts the same 30-day and 60-day deadlines from the day you got that letter.
 
 ## Common reasons SLS is denied, and how to respond
 
@@ -50,7 +50,7 @@ A person should not be denied SLS just because of the type or level of their dis
 
 ### "SLS costs too much"
 
-The Regional Center must look at cost-effectiveness. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026, so ask your service coordinator how your Regional Center weighs cost today.
+The Regional Center must look at cost-effectiveness. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 **How to respond:** Ask how the cost was calculated and what other factors were weighed. If needs are high, our article on [24-hour supported living](/blog/24-hour-supported-living) explains how support can be combined.
 
@@ -78,7 +78,7 @@ This one reflects a real rule. SLS is for a home the adult owns or rents and con
 
 Timing is very important. Look at the date on your Notice of Action and the date the change takes effect.
 
-Act quickly. You have 60 days from the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Keeping your services during an appeal is called "aid paid pending." An appeal filed after that 30-day window can still go ahead, but the change will happen while it does.
+Act quickly. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Keeping your services during an appeal is called "aid paid pending." An appeal filed after that 30-day window can still go ahead, but the change will happen while it does.
 
 Send your appeal to the state Department of Developmental Services (DDS), not only to your service coordinator. Use the appeal request form that comes with the Notice of Action. You can file it online on the DDS website, or send it by email, mail or fax. DDS will confirm that it received your appeal.
 
@@ -94,7 +94,7 @@ There are three parts to an appeal. On the appeal request form, you choose which
 
 If your current services are continuing during the appeal and you still disagree after the informal meeting, tell the Regional Center within 3 days of getting its written decision that you want to go on to mediation or a hearing. If you do not, your current services can stop 10 days after you got the decision. You can still go on later, but your services may already have stopped. If you never tell them you want to go on, the appeal is treated as dropped 60 days after you receive the meeting decision (or after the mediator tells you the result). After a mediation that does not settle things, tell the mediator right away that you want a hearing, for the same reasons.
 
-If you disagree with the final hearing decision, you can ask for a correction within 15 days of the date on the decision, or go to court within 180 days. The decision letter explains these steps. Get help from OCRA right away.
+If you disagree with the final hearing decision, you can ask for a correction within 15 days of the date on the decision, or go to court within 180 days of receiving the final decision. The decision letter explains these steps. Get help from OCRA right away.
 
 ### Tips for any stage
 
@@ -121,9 +121,9 @@ If decision-making is part of the issue, our article on [supported decision-maki
 
 **What do I do if my Regional Center denies supported living?** Ask for a written Notice of Action, read the reasons carefully, and note the dates on it. If no notice comes within a week or so, do not wait for it. Send an appeal request to DDS and choose an informal meeting, mediation, a fair hearing, or more than one of these. Free advocates can help.
 
-**How long do I have to appeal a Regional Center decision?** You have 60 days from the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
+**How long do I have to appeal a Regional Center decision?** You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
 
-**Can the Regional Center deny SLS because of cost?** Cost matters. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026, so ask your service coordinator how your Regional Center weighs cost today.
+**Can the Regional Center deny SLS because of cost?** Cost matters. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 **Can I change my service coordinator?** Yes. You can ask for a new service coordinator. You can also choose and change your SLS provider.
 

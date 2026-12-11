@@ -15,7 +15,7 @@ internalLinks:
   - href: "/blog/independent-living-skills-training"
     text: "independent living skills training"
   - href: "/blog/ready-for-supported-living"
-    text: "is your loved one ready for supported living"
+    text: "whether your loved one is ready for supported living"
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
@@ -47,7 +47,7 @@ Start planning 6 to 12 months ahead, or longer. Getting SLS commonly takes sever
 - **12 months or more before:** Talk as a family. Tell your service coordinator you want SLS. Ask your service coordinator which housing lists are open now, and sign up for notices so you can apply as soon as a list opens.
 - **6 to 12 months before:** Attend an SLS orientation if your Regional Center requires one (some ask you to do this before the IPP meeting). Ask for an IPP meeting. Interview SLS agencies and choose one.
 - **3 to 6 months before:** The Regional Center arranges an SLS assessment, usually done by the agency you chose, and the agency writes a support plan. Start the housing search and build a monthly budget.
-- **1 to 3 months before:** Sign the lease for your adult child's new home. Plan furniture and move-in day. Confirm staff schedules.
+- **1 to 3 months before:** Help your adult child review and sign the lease for their new home. If they have a conservator with power over contracts, the conservator may need to sign. Plan furniture and move-in day. Confirm staff schedules.
 
 Every Regional Center moves at its own pace, so ask your service coordinator what to expect.
 

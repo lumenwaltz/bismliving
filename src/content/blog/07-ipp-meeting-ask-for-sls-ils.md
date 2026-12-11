@@ -37,7 +37,7 @@ The IPP is the doorway to services. Services like SLS and ILS are added through 
 
 A few timelines are helpful to know:
 
-- After someone is found eligible, the service coordinator holds the first IPP meeting within 60 days.
+- After someone is found eligible, the first IPP must be finished within 60 days after the assessment ends.
 - The IPP is reviewed at least every 3 years, or every year for people on the Medicaid HCBS Waiver.
 - You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
 
@@ -92,7 +92,7 @@ Take notes during the meeting, including names and what was agreed. Afterward, s
 
 When you receive the written IPP, read it carefully before signing. The person (or their conservator, if they have one) signs the IPP. If you disagree with part of it, you can say so on the plan, and the parts you agree with can still start. If the team cannot reach agreement at the meeting, another meeting must be held within 15 days, or later if you ask for more time. If you do not agree with the plan, in whole or in part, you will be sent a written notice of your appeal rights.
 
-If the Regional Center says no to your request, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights. Act quickly. You have 60 days from the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) explains your options.
+If the Regional Center says no to your request, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights. Act quickly. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) explains your options.
 
 ## Frequently asked questions
 
