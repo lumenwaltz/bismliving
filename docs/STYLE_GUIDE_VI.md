@@ -56,7 +56,7 @@
 1. **Filial duty tension** — families worry SLS "replaces" family care. Reframe explicitly: *"Gia đình vẫn là trung tâm. Chúng tôi chỉ là người hỗ trợ thêm khi quý vị cần."*
 2. **Language barrier fear** — plaster *"Nhân viên nói tiếng Việt"* prominently. Easiest trust win on the site.
 3. **Stigma** — do NOT name shame ("There's no shame in asking for help" reads as accusatory). Normalize SLS as *"sự hỗ trợ thêm để con em quý vị sống tự lập và an toàn"*.
-4. **Trust signals priority order:** (a) VN founder name visible, (b) FDLRC vendoring `Được Trung tâm Khu vực Frank D. Lanterman cấp giấy phép, mã số nhà cung cấp PD4210`, (c) years of experience, (d) Vietnamese DSP staff + local Glendale/LA address.
+4. **Trust signals priority order:** (a) VN founder name visible, (b) FDLRC vendoring `Được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ, mã số nhà cung cấp PD4210` (changed 2026-12-10: the earlier "cấp giấy phép" reads as "issued a licence"; Regional Centers vendor, they do not license), (c) years of experience, (d) Vietnamese DSP staff + local Glendale/LA address.
 
 ## Tonal anchors (phrases to use)
 
