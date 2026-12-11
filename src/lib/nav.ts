@@ -51,3 +51,30 @@ export function blogNavCss(lang: NavLang): string {
     `}`,
   ].join('\n');
 }
+
+/** Extra CSS for a Spanish or Vietnamese BLOG page (SiteLayout). The shared
+ *  blog stylesheet (site-chrome.css) is tuned for English: links 11px either
+ *  side and the menu pill hidden at 1255px and below. A Spanish or Vietnamese
+ *  blog page follows its own homepage instead: the pill hides at that
+ *  homepage's width (es 1265px, vi 1278px), so this covers the few pixels
+ *  between 1256px and there; Vietnamese links get 10px either side, as on the
+ *  Vietnamese homepage. Inline, on those pages only, so the shared stylesheet
+ *  and the English pages are unchanged. */
+export function blogPageNavCss(lang: Exclude<NavLang, 'en'>): string {
+  const bp = NAV_HIDE_AT[lang];
+  const pad = LINK_SIDE_PADDING[lang];
+  const rules: string[] = [];
+  if (pad !== LINK_SIDE_PADDING.en) {
+    rules.push(`.wrap > header.nav .nav__links a { padding-left: ${pad}px; padding-right: ${pad}px; }`);
+  }
+  if (bp > NAV_HIDE_AT.en) {
+    rules.push(
+      `@media (min-width: ${NAV_HIDE_AT.en + 1}px) and (max-width: ${bp}px) {`,
+      `  .wrap > header.nav .nav__links { display: none; }`,
+      `  .wrap > header.nav .nav__blog { display: inline-block; padding: 8px 14px; border: 1px solid var(--border); border-radius: 999px; background: var(--paper); font-size: 12px; letter-spacing: 0.03em; color: var(--ink); text-decoration: none; white-space: nowrap; }`,
+      `  .wrap > header.nav .nav__blog:hover, .wrap > header.nav .nav__blog[aria-current="page"] { background: var(--surface); }`,
+      `}`,
+    );
+  }
+  return rules.join('\n');
+}

@@ -3,15 +3,22 @@
 // Counts what families type into the search box on /blog/, so Bism can see
 // which topics people look for and write what is missing. Nothing about WHO
 // searched is kept: no IP address, no browser details, no cookie, no
-// identifier of any kind. One entry per day and search:
+// identifier of any kind. One entry per day, page language and search:
 //
-//   key   s:<UTC day>:<search>       e.g. s:2026-12-10:housing voucher
-//   value {"count": 3, "n": 2}       searches that day; articles shown the last time
+//   key   s:<UTC day>:<lang>:<search>   e.g. s:2026-12-10:es:vivienda
+//   value {"count": 3, "n": 2}          searches that day; articles shown the last time
+//
+// <lang> is the language of the blog page the search was made on: en, es or
+// vi. The English box (/blog/) sends no language and is filed under "en";
+// the Spanish and Vietnamese boxes send theirs. An older key without a
+// language (s:<day>:<search>) is read as English.
 //
 // Entries delete themselves after 400 days (KV expirationTtl).
 //
-// POST /api/search-log   body {"q": "...", "n": 2}, sent by the search box
-//   (src/lib/blogSearchClient.ts). Same-origin only, body under 1 KB, bots
+// POST /api/search-log   body {"q": "...", "n": 2, "lang": "es"}, sent by the
+//   search boxes (src/lib/blogSearchClient.ts, src/lib/blogSearchI18n.ts);
+//   "lang" optional (default "en"), else one of en, es, vi (anything else: 400).
+//   Same-origin only, body under 1 KB, bots
 //   skipped. Always 204 with no body when accepted (also when it decides not
 //   to store, for example a bot), so the page never waits for it.
 // GET /api/search-log?days=30   with "Authorization: Bearer <SEARCH_READ_KEY>":
@@ -37,6 +44,7 @@ const MAX_QUERY = 60;
 const MIN_QUERY = 2;
 const TTL_SECONDS = 400 * 24 * 60 * 60;
 const MAX_LIST_PAGES = 20; // 1,000 keys per page; stays far inside the subrequest limit
+export const LANGS = ['en', 'es', 'vi'];
 
 const BOT_RE =
   /bot\b|bot\/|crawl|spider|slurp|archiver|facebookexternalhit|embedly|preview|headless|phantom|lighthouse|pagespeed|python|curl\/|wget|httpclient|okhttp|axios|node-fetch|undici|go-http|java\/|libwww|scrapy|monitor|uptime/i;
@@ -80,8 +88,8 @@ function utcDay(d = new Date()) {
   return d.toISOString().slice(0, 10);
 }
 
-async function record(kv, q, n) {
-  const key = `s:${utcDay()}:${q}`;
+async function record(kv, lang, q, n) {
+  const key = `s:${utcDay()}:${lang}:${q}`;
   try {
     const old = await kv.get(key, 'json');
     const value = { count: (old && Number.isFinite(old.count) ? old.count : 0) + 1, n };
@@ -121,12 +129,14 @@ export async function onRequestPost(context) {
   if (!data || typeof data.q !== 'string') return refuse(400);
   const n = Number(data.n);
   if (!Number.isInteger(n) || n < 0 || n > 100000) return refuse(400);
+  const lang = data.lang === undefined ? 'en' : data.lang;
+  if (!LANGS.includes(lang)) return refuse(400);
 
   // The personal-data test looks at the whole text sent, before it is cut.
   const q = looksPersonal(data.q) ? PLACEHOLDER : normalizeQuery(data.q);
   if (q.length < MIN_QUERY) return noContent();
 
-  const work = record(kv, q, n);
+  const work = record(kv, lang, q, n);
   if (typeof context.waitUntil === 'function') context.waitUntil(work);
   else await work;
   return noContent();
@@ -143,6 +153,14 @@ async function keyMatches(given, secret) {
   let diff = 0;
   for (let i = 0; i < a.length; i++) diff |= a[i] ^ b[i];
   return diff === 0;
+}
+
+/** s:<day>:<lang>:<search>, or the older s:<day>:<search> (English). */
+export function parseKey(name) {
+  const m = /^s:(\d{4}-\d{2}-\d{2}):(.*)$/s.exec(name);
+  if (!m) return null;
+  const l = /^(en|es|vi):(.*)$/s.exec(m[2]);
+  return l ? { day: m[1], lang: l[1], q: l[2] } : { day: m[1], lang: 'en', q: m[2] };
 }
 
 export async function onRequestGet(context) {
@@ -180,26 +198,31 @@ export async function onRequestGet(context) {
     }
     const res = await kv.list({ prefix: 's:', cursor });
     for (const k of res.keys) {
-      const mm = /^s:(\d{4}-\d{2}-\d{2}):(.*)$/.exec(k.name);
-      if (!mm || mm[1] < from || mm[1] > to) continue;
-      const day = mm[1];
-      const q = mm[2];
+      const parsed = parseKey(k.name);
+      if (!parsed || parsed.day < from || parsed.day > to) continue;
+      const { day, lang, q } = parsed;
       let v = k.metadata;
       if (!v || !Number.isFinite(v.count)) v = (await kv.get(k.name, 'json')) || { count: 0, n: 0 };
-      const row = byQuery.get(q) || { q, count: 0, lastResults: 0, lastDay: '' };
+      const id = `${lang}\u0000${q}`;
+      const row = byQuery.get(id) || { q, lang, count: 0, lastResults: 0, lastDay: '' };
       row.count += v.count;
       if (day >= row.lastDay) {
         row.lastDay = day;
         row.lastResults = v.n;
       }
-      byQuery.set(q, row);
+      byQuery.set(id, row);
     }
     if (res.list_complete || !res.cursor) break;
     cursor = res.cursor;
   }
 
   const queries = [...byQuery.values()].sort(
-    (a, b) => (a.lastDay < b.lastDay ? 1 : a.lastDay > b.lastDay ? -1 : b.count - a.count || a.q.localeCompare(b.q)),
+    (a, b) =>
+      a.lastDay < b.lastDay
+        ? 1
+        : a.lastDay > b.lastDay
+          ? -1
+          : b.count - a.count || a.lang.localeCompare(b.lang) || a.q.localeCompare(b.q),
   );
   // Searches that found nothing: the topics to write next (the placeholder is not a topic).
   const zeroResultQueries = queries.filter((r) => r.lastResults === 0 && r.q !== PLACEHOLDER);

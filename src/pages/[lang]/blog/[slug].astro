@@ -1,0 +1,156 @@
+---
+// One page per translated article: /es/blog/<slug>/ and /vi/blog/<slug>/.
+// Same page as /blog/<slug>/ (src/pages/blog/[slug].astro), in the article's
+// language (src/lib/i18n.ts), with hreflang links to every other language
+// version in the build.
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import {
+  articleAlternates,
+  getTranslations,
+  isoDate,
+  pillLinks,
+  relatedTranslations,
+  SITE,
+  type TrPost,
+} from '../../../lib/blog';
+import { articlePath, blogListPath, fill, formatDateIn, HOME, TR_LANGS, WORDS } from '../../../lib/i18n';
+import { ORGANIZATION } from '../../../lib/org';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of TR_LANGS) {
+    for (const post of await getTranslations(lang)) paths.push({ params: { lang, slug: post.slug }, props: { post } });
+  }
+  return paths;
+}
+
+interface Props {
+  post: TrPost;
+}
+const { post } = Astro.props;
+const lang = post.lang;
+const w = WORDS[lang];
+const all = await getTranslations(lang);
+const related = relatedTranslations(post, all);
+const path = articlePath(lang, post.slug);
+const url = `${SITE}${path}`;
+const published = post.datePublished;
+const modified = post.dateModified ?? post.datePublished;
+const alternates = await articleAlternates(post.slug);
+const langLinks = await pillLinks(lang, post.slug);
+
+const blogPosting: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: post.description,
+  inLanguage: w.inLanguage,
+  url,
+  mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+  author: { '@type': 'Organization', name: ORGANIZATION.name, url: ORGANIZATION.url },
+  publisher: ORGANIZATION,
+  translationOfWork: { '@type': 'BlogPosting', '@id': `${SITE}${articlePath('en', post.slug)}` },
+};
+if (published) blogPosting.datePublished = isoDate(published);
+if (modified) blogPosting.dateModified = isoDate(modified);
+
+const jsonLd: object[] = [blogPosting];
+if (post.faqs.length) {
+  jsonLd.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    inLanguage: w.inLanguage,
+    mainEntity: post.faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.question,
+      acceptedAnswer: { '@type': 'Answer', text: f.answer },
+    })),
+  });
+}
+---
+<SiteLayout
+  title={post.title}
+  description={post.description}
+  path={path}
+  noindex={post.isDraft}
+  ogType="article"
+  jsonLd={jsonLd}
+  current="blog"
+  lang={lang}
+  alternates={alternates}
+  langLinks={langLinks}
+>
+  {post.isDraft && (
+    <div class="draft-strip" slot="banner" role="note">{w.articleDraftStrip}</div>
+  )}
+  <article class="article">
+    <header class="article__head">
+      <div class="eyebrow eyebrow--bar"><a href={blogListPath(lang)}>{w.listEyebrow}</a></div>
+      <h1>{post.title}</h1>
+      <div class="post-meta">
+        <span>{w.byline}</span>
+        <span> · </span>
+        {published ? (
+          <span>{w.published} <time datetime={isoDate(published)}>{formatDateIn(lang, published)}</time></span>
+        ) : (
+          <span>{w.notPublished}</span>
+        )}
+        {modified && published && isoDate(modified) !== isoDate(published) && (
+          <span> · {w.updated} <time datetime={isoDate(modified)}>{formatDateIn(lang, modified)}</time></span>
+        )}
+        <span> · </span><span class="nowrap">{fill(w.readTime, { n: post.minutes })}</span>
+      </div>
+    </header>
+
+    <div class="prose" set:html={post.html} />
+
+    {!post.endsWithNotice && (
+      <p class="article__notice">{w.notice}</p>
+    )}
+
+    <aside class="article-cta" aria-labelledby="cta-title">
+      <h2 id="cta-title">{w.ctaTitle}</h2>
+      <p>{w.ctaText}</p>
+      <div class="article-cta__actions">
+        <a class="btn btn--solid" href={`${HOME[lang]}#cta`} data-modal="modal-request">{w.requestServices}</a>
+        <a class="btn btn--ghost" href="tel:+12075181374">{w.ctaCall}</a>
+      </div>
+    </aside>
+
+    {related.length > 0 && (
+      <nav class="related" aria-labelledby="related-title">
+        <h2 id="related-title">{w.related}</h2>
+        <ul>
+          {related.map((r) => (
+            <li><a href={articlePath(lang, r.slug)}>{r.title}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
+  </article>
+</SiteLayout>
+
+<script>
+  // Wide tables: the same small script as on the English article pages
+  // (src/pages/blog/[slug].astro), copied so the two pages share no script.
+  const blocks = document.querySelectorAll<HTMLElement>('.table-block');
+  const update = (block: HTMLElement) => {
+    const box = block.querySelector<HTMLElement>('.table-scroll');
+    if (!box) return;
+    const extra = box.scrollWidth - box.clientWidth;
+    block.classList.add('is-measured');
+    block.classList.toggle('is-wide', extra > 1);
+    block.classList.toggle('more-left', box.scrollLeft > 1);
+    block.classList.toggle('more-right', extra > 1 && box.scrollLeft < extra - 1);
+  };
+  const ro = new ResizeObserver(() => blocks.forEach(update));
+  blocks.forEach((block) => {
+    const box = block.querySelector<HTMLElement>('.table-scroll');
+    if (!box) return;
+    box.addEventListener('scroll', () => update(block), { passive: true });
+    ro.observe(box);
+    const table = box.querySelector('table');
+    if (table) ro.observe(table);
+    update(block);
+  });
+</script>

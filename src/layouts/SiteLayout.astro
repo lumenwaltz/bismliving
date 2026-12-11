@@ -1,12 +1,16 @@
 ---
 // Page frame for everything that is not one of the three homepages: the blog
-// list, each article and the not-found page. Same fonts, colours, header,
-// language pill, footer and "Request services" dialog as the homepage.
-// English only for now (lang="en", no hreflang alternates).
+// lists, each article and the not-found page. Same fonts, colours, header,
+// language pill, footer and "Request services" dialog as the homepage of the
+// page's language (all words from src/lib/i18n.ts). With lang "en" and no
+// alternates it renders exactly what it rendered before translations existed.
 import '../styles/site-chrome.css';
 import '../styles/blog.css';
 import RequestDialog from '../components/RequestDialog.astro';
-import { blogHasPosts, SITE } from '../lib/blog';
+import RequestDialogI18n from '../components/RequestDialogI18n.astro';
+import { blogHasPosts, hasArticlesIn, SITE, type Alternate } from '../lib/blog';
+import { blogListPath, HOME, LANG_NAME, WORDS, type Lang } from '../lib/i18n';
+import { blogPageNavCss } from '../lib/nav';
 import { SHOW_PRIVACY } from '../lib/privacy';
 
 interface Props {
@@ -19,15 +23,38 @@ interface Props {
   jsonLd?: object[];
   /** Marks the Blog link as the current page. */
   current?: 'blog';
+  /** The page's language (default English). */
+  lang?: Lang;
+  /** hreflang alternates (none = no tags, as before translations). */
+  alternates?: Alternate[];
+  /** Where each language pill button leads (default: the homepages). */
+  langLinks?: Record<Lang, string>;
 }
 
-const { title, description, path, noindex = false, ogType = 'website', jsonLd = [], current } = Astro.props;
+const {
+  title,
+  description,
+  path,
+  noindex = false,
+  ogType = 'website',
+  jsonLd = [],
+  current,
+  lang = 'en',
+  alternates = [],
+  langLinks = HOME,
+} = Astro.props;
+const w = WORDS[lang];
+// The Blog links appear when the build has an English article (a translation
+// always has one); in Spanish or Vietnamese they lead to that language's list.
 const showBlog = await blogHasPosts();
+const blogHref = lang === 'en' ? '/blog/' : (await hasArticlesIn(lang)) ? blogListPath(lang) : '/blog/';
+const home = HOME[lang];
 const url = path ? new URL(path, SITE).href : undefined;
 const blogCurrent = current === 'blog' ? 'page' : undefined;
+const navCss = lang === 'en' ? '' : blogPageNavCss(lang);
 ---
 <!DOCTYPE html>
-<html lang="en">
+<html lang={w.htmlLang}>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -45,39 +72,41 @@ const blogCurrent = current === 'blog' ? 'page' : undefined;
   <meta property="og:type" content={ogType}>
   <meta property="og:title" content={title}>
   <meta property="og:description" content={description}>
-  <meta property="og:locale" content="en_US">
+  <meta property="og:locale" content={w.ogLocale}>
   <meta property="og:site_name" content="Bism Supported Living">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content={title}>
   <meta name="twitter:description" content={description}>
+  {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href}>)}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   {jsonLd.map((data) => <script type="application/ld+json" set:html={JSON.stringify(data)} />)}
+  {navCss && <style is:inline set:html={navCss} />}
 </head>
 <body>
   <slot name="banner" />
   <div class="wrap">
     <header class="nav">
       <div class="nav__logo">
-        <a href="/"><img src="/logo/bism-no-subtext.png" alt="Bism" /></a>
+        <a href={home}><img src="/logo/bism-no-subtext.png" alt="Bism" /></a>
       </div>
-      <nav class="nav__links" aria-label="Main">
-        <a href="/#services">Services</a>
-        <a href="/#approach">Our Approach</a>
-        <a href="/#areas">Areas</a>
-        <a href="/#careers">Careers</a>
-        <a href="/#faq">FAQ</a>
-        {showBlog && <a href="/blog/" aria-current={blogCurrent}>Blog</a>}
+      <nav class="nav__links" aria-label={w.navAria}>
+        <a href={`${home}#services`}>{w.navServices}</a>
+        <a href={`${home}#approach`}>{w.navApproach}</a>
+        <a href={`${home}#areas`}>{w.navAreas}</a>
+        <a href={`${home}#careers`}>{w.navCareers}</a>
+        <a href={`${home}#faq`}>{w.navFaq}</a>
+        {showBlog && <a href={blogHref} aria-current={blogCurrent}>{w.navBlog}</a>}
       </nav>
       <div class="nav__right">
-        {showBlog && <a class="nav__blog" href="/blog/" aria-current={blogCurrent}>Blog</a>}
-        <div class="nav__lang" role="group" aria-label="Language">
-          <a href="/" hreflang="en" lang="en" aria-current="true">English</a>
-          <a href="/es/" hreflang="es" lang="es">Español</a>
-          <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+        {showBlog && <a class="nav__blog" href={blogHref} aria-current={blogCurrent}>{w.navBlog}</a>}
+        <div class="nav__lang" role="group" aria-label={w.langAria}>
+          <a href={langLinks.en} hreflang="en" lang="en" aria-current={lang === 'en' ? 'true' : undefined}>{LANG_NAME.en}</a>
+          <a href={langLinks.es} hreflang="es" lang="es" aria-current={lang === 'es' ? 'true' : undefined}>{LANG_NAME.es}</a>
+          <a href={langLinks.vi} hreflang="vi" lang="vi" aria-current={lang === 'vi' ? 'true' : undefined}>{LANG_NAME.vi}</a>
         </div>
-        <a class="nav__cta" href="/#cta" data-modal="modal-request">Request services →</a>
+        <a class="nav__cta" href={`${home}#cta`} data-modal="modal-request">{w.requestServices}</a>
       </div>
     </header>
 
@@ -88,21 +117,21 @@ const blogCurrent = current === 'blog' ? 'page' : undefined;
     <footer>
       <div class="footer__col">
         <div>© 2026 Bism Supported Living, LLC</div>
-        <div>Vendored partner of the Frank D. Lanterman Regional Center · #PD4210</div>
+        <div>{w.footerVendor}</div>
       </div>
       <div class="footer__col footer__col--mid">
         <div>201 N Brand Blvd, Suite #200</div>
         <div>Glendale, CA 91203</div>
       </div>
       <div class="footer__col footer__col--right">
-        <div>(207) 518-1374 · 24 hours</div>
+        <div>{w.footerPhone}</div>
         <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>
-        {showBlog && <div><a href="/blog/">Blog</a></div>}
-        {SHOW_PRIVACY && <div><a href="/privacy/">Privacy</a></div>}
+        {showBlog && <div><a href={blogHref}>{w.navBlog}</a></div>}
+        {SHOW_PRIVACY && <div><a href="/privacy/" hreflang={lang === 'en' ? undefined : 'en'}>{w.footerPrivacy}</a></div>}
       </div>
     </footer>
   </div>
 
-  <RequestDialog />
+  {lang === 'en' ? <RequestDialog /> : <RequestDialogI18n lang={lang} />}
 </body>
 </html>

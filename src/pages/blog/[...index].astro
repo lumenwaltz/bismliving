@@ -3,7 +3,7 @@
 // This is a "rest" route on purpose: it lets the build skip the page entirely
 // when there are no articles, so the live site can never show an empty blog.
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { formatDate, getPosts, SITE } from '../../lib/blog';
+import { formatDate, getPosts, listAlternates, pillLinks, SITE } from '../../lib/blog';
 import { ORGANIZATION } from '../../lib/org';
 
 export async function getStaticPaths() {
@@ -14,6 +14,10 @@ export async function getStaticPaths() {
 const posts = await getPosts();
 const anyDraft = posts.some((p) => p.isDraft);
 const released = posts.filter((p) => !p.isDraft);
+// Only once a Spanish or Vietnamese list exists: hreflang links between the
+// lists, and the language pill leads to them (src/lib/blog.ts).
+const alternates = await listAlternates();
+const langLinks = await pillLinks('en');
 
 const title = 'Blog · Guides for families · Bism Supported Living';
 const description =
@@ -36,7 +40,7 @@ const jsonLd = [
   },
 ];
 ---
-<SiteLayout title={title} description={description} path="/blog/" noindex={anyDraft} current="blog" jsonLd={jsonLd}>
+<SiteLayout title={title} description={description} path="/blog/" noindex={anyDraft} current="blog" jsonLd={jsonLd} alternates={alternates} langLinks={langLinks}>
   {anyDraft && (
     <div class="draft-strip" slot="banner" role="note">
       Preview build: articles marked Draft are not checked and not published

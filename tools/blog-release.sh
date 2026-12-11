@@ -10,6 +10,14 @@
 # listed there go after the listed ones). At most <per-week> per run (default 20). The job never edits article text;
 # it only adds `datePublished: <today>` to the copy it puts in the site.
 #
+# Translations (Spanish, Vietnamese): a file NN-<slug>.md in <drafts>/ready/es/ or <drafts>/ready/vi/, same name as
+# its English article, `checked: true`, `bismConfirmed: true` and `lang:` = its folder. It goes out only when its
+# English article is already live on the branch or goes out in the same run (otherwise it waits, said in the log);
+# translations do not count toward <per-week>. Copied into src/content/blog-es|vi/ with today's date the same way,
+# built and checked after the English articles (their own checks), moved to released/<date>/es|vi/ once live.
+# An English-only run (nothing in ready/es/ or ready/vi/) runs exactly as before. If the translation pages are not
+# on the remote branch yet, translations simply wait and the English articles still go out.
+#
 # Steps: lock -> paused? -> fetch -> the blog code must already be on the remote main, the work clone clean and equal
 # to it -> pick -> copy into src/content/blog/ with today's date -> npm ci -> build before and after -> checks -> (dry
 # run stops) -> commit, push -> wait up to 15 minutes until the live site shows every new article, /blog/ and the
@@ -51,6 +59,7 @@ WAIT="${BISM_RELEASE_WAIT:-900}"
 POLL="${BISM_RELEASE_POLL:-30}"
 NOTIFY="${BISM_RELEASE_NOTIFY:-1}"
 READY="$DRAFTS/ready"
+TR_LANGS="es vi"
 TODAY="$(date +%F)"
 
 # A timer does not read the terminal's set-up: node and npm come from nvm, so put the newest nvm node first.
@@ -89,6 +98,10 @@ cleanup() {
     if [ "$COPIED" = 1 ]; then
       git -C "$WORK" checkout -q -- src/content/blog 2>/dev/null || true
       git -C "$WORK" clean -fdq -- src/content/blog || true
+      for l in $TR_LANGS; do
+        git -C "$WORK" checkout -q -- "src/content/blog-$l" 2>/dev/null || true
+        git -C "$WORK" clean -fdq -- "src/content/blog-$l" || true
+      done
     fi
   fi
   if [ -n "$TMP" ] && [ -d "$TMP" ]; then rm -rf "$TMP"; fi
@@ -338,11 +351,13 @@ if (cmd === 'scan') {
   if (!nf) no('404.html missing'); else ok(`404.html present ("${titleOf(nf)}")`);
   process.exit(bad ? 1 : 0);
 } else if (cmd === 'live' || cmd === 'gone') {
-  // live <site> <slugs csv> <titles json>: one look; exit 0 when the release is fully live.
-  // gone <site> <slugs csv> <titles json>: one look; exit 0 when no new address serves its article any more.
-  const [site, csv, titlesFile] = args;
+  // live <site> <slugs csv> <titles json> [translations json]: one look; exit 0 when the release is fully live.
+  // gone <site> <slugs csv> <titles json> [translations json]: one look; exit 0 when no new address serves its article any more.
+  // translations json: [{lang, slug, title}] (translations in this release; absent in an English-only release).
+  const [site, csv, titlesFile, trFile] = args;
   const slugs = csv.split(',').filter(Boolean);
   const titles = JSON.parse(readFileSync(titlesFile, 'utf8'));
+  const trs = trFile ? JSON.parse(readFileSync(trFile, 'utf8')) : [];
   const bust = `release-check=${Date.now()}`;
   const get = async (p) => {
     try {
@@ -358,11 +373,26 @@ if (cmd === 'scan') {
       const t = titleOf(r.body);
       say(r.status === 200 && t === titles[s], `/blog/${s}/ answers ${r.status}${t ? `, title "${t}"` : ''}`);
     }
-    const list = await get('/blog/');
-    const unlisted = slugs.filter((s) => !list.body.includes(`href="/blog/${s}/"`));
-    say(list.status === 200 && !unlisted.length, `/blog/ answers ${list.status}${unlisted.length ? `, does not list ${unlisted.join(' ')}` : ', lists them'}`);
+    if (slugs.length || !trs.length) {
+      const list = await get('/blog/');
+      const unlisted = slugs.filter((s) => !list.body.includes(`href="/blog/${s}/"`));
+      say(list.status === 200 && !unlisted.length, `/blog/ answers ${list.status}${unlisted.length ? `, does not list ${unlisted.join(' ')}` : ', lists them'}`);
+    }
+    for (const t of trs) {
+      const r = await get(`/${t.lang}/blog/${t.slug}/`);
+      const got = titleOf(r.body);
+      say(r.status === 200 && got === t.title, `/${t.lang}/blog/${t.slug}/ answers ${r.status}${got ? `, title "${got}"` : ''}`);
+    }
+    for (const l of [...new Set(trs.map((t) => t.lang))]) {
+      const list = await get(`/${l}/blog/`);
+      const unlisted = trs.filter((t) => t.lang === l && !list.body.includes(`href="/${l}/blog/${t.slug}/"`)).map((t) => t.slug);
+      say(list.status === 200 && !unlisted.length, `/${l}/blog/ answers ${list.status}${unlisted.length ? `, does not list ${unlisted.join(' ')}` : ', lists them'}`);
+    }
     const sm = await get('/sitemap.xml');
-    const missing = slugs.filter((s) => !sm.body.includes(`/blog/${s}/</loc>`));
+    const missing = [
+      ...slugs.filter((s) => !sm.body.includes(`/blog/${s}/</loc>`)),
+      ...trs.filter((t) => !sm.body.includes(`/${t.lang}/blog/${t.slug}/</loc>`)).map((t) => `${t.lang}/${t.slug}`),
+    ];
     say(sm.status === 200 && !missing.length, `/sitemap.xml answers ${sm.status}${missing.length ? `, misses ${missing.join(' ')}` : ', lists them'}`);
     const fake = `/no-such-page-${Date.now().toString(36)}/`;
     const nf = await get(fake);
@@ -373,8 +403,278 @@ if (cmd === 'scan') {
       const t = titleOf(r.body);
       say(!(r.status === 200 && t === titles[s]), `/blog/${s}/ answers ${r.status}${t ? `, title "${t}"` : ''}`);
     }
+    for (const t of trs) {
+      const r = await get(`/${t.lang}/blog/${t.slug}/`);
+      const got = titleOf(r.body);
+      say(!(r.status === 200 && got === t.title), `/${t.lang}/blog/${t.slug}/ answers ${r.status}${got ? `, title "${got}"` : ''}`);
+    }
   }
   process.exit(good ? 0 : 1);
+} else if (cmd === 'scan-tr') {
+  // scan-tr <readyDir>/<lang> <lang> <siteContentDir en> <siteContentDir lang> <pick.json> <out.json>
+  // Translations ready to go: NN-<slug>.md with checked + bismConfirmed true and `lang` = the folder,
+  // whose English article is live on the branch or goes out in this run. Bad files are PROBLEMs (stop
+  // the run, as for English); others are skipped with the reason (they wait).
+  const [dir, lang, enDir, trDir, pickFile, out] = args;
+  const pickEn = JSON.parse(readFileSync(pickFile, 'utf8')).pick;
+  const english = new Map(); // slug -> { file, number, where }
+  for (const f of existsSync(enDir) ? readdirSync(enDir) : []) {
+    if (!NAME_RE.test(f)) continue;
+    try { const d = frontmatter(readFileSync(join(enDir, f), 'utf8'), f).data; english.set(d.slug, { file: f, number: d.number, where: 'live' }); } catch { /* the build checks it */ }
+  }
+  for (const p of pickEn) {
+    let number = null;
+    try { number = frontmatter(readFileSync(join(dir, '..', p.file), 'utf8'), p.file).data.number; } catch { /* checked for English already */ }
+    if (!english.has(p.slug)) english.set(p.slug, { file: p.file, number, where: 'this run' });
+  }
+  const live = new Map();
+  for (const f of existsSync(trDir) ? readdirSync(trDir) : []) {
+    if (!NAME_RE.test(f)) continue;
+    try { live.set(frontmatter(readFileSync(join(trDir, f), 'utf8'), f).data.slug, f); } catch { /* the build checks it */ }
+  }
+  const files = existsSync(dir) ? readdirSync(dir).filter((f) => statSync(join(dir, f)).isFile()).sort() : [];
+  const pick = []; const skipped = []; const bad = []; const waiting = [];
+  for (const f of files) {
+    const where = `${lang}/${f}`;
+    if (!f.endsWith('.md')) { skipped.push({ file: where, why: 'not a .md file' }); continue; }
+    if (!NAME_RE.test(f)) { bad.push({ file: where, why: 'name must look like NN-some-slug.md' }); continue; }
+    let fm;
+    try { fm = frontmatter(readFileSync(join(dir, f), 'utf8'), f); } catch (e) { bad.push({ file: where, why: String(e.message || e) }); continue; }
+    const d = fm.data;
+    if (typeof d.slug !== 'string' || !/^[a-z0-9-]+$/.test(d.slug)) { bad.push({ file: where, why: 'no valid slug in its frontmatter' }); continue; }
+    if (f.slice(3, -3) !== d.slug) { bad.push({ file: where, why: `file name does not match its slug "${d.slug}"` }); continue; }
+    if (typeof d.title !== 'string' || !d.title) { bad.push({ file: where, why: 'no title in its frontmatter' }); continue; }
+    if (d.lang !== lang) { bad.push({ file: where, why: `its frontmatter says lang: ${d.lang}, but it is in ready/${lang}/` }); continue; }
+    if (d.checked !== true || d.bismConfirmed !== true) {
+      skipped.push({ file: where, why: `not ready (checked: ${d.checked}, bismConfirmed: ${d.bismConfirmed})` }); continue;
+    }
+    if (live.has(d.slug)) { skipped.push({ file: where, why: `already on the site as src/content/blog-${lang}/${live.get(d.slug)}` }); continue; }
+    if (pick.some((c) => c.slug === d.slug)) { bad.push({ file: where, why: `a second file with the slug ${d.slug}` }); continue; }
+    const en = english.get(d.slug);
+    if (!en) { waiting.push({ file: where, why: `waits: its English article "${d.slug}" is not released and does not go out in this run` }); continue; }
+    if (en.file !== f) { bad.push({ file: where, why: `its English article is ${en.file}; a translation must have the same file name` }); continue; }
+    if (en.number !== undefined && en.number !== null && d.number !== en.number) { bad.push({ file: where, why: `number ${d.number}, but its English article has number ${en.number}` }); continue; }
+    pick.push({ lang, file: f, slug: d.slug, title: d.title, english: en.where });
+  }
+  writeFileSync(out, JSON.stringify({ pick, skipped, bad, waiting }, null, 1));
+  for (const s of skipped) console.log(`skipped ${s.file}: ${s.why}`);
+  for (const w of waiting) console.log(`skipped ${w.file}: ${w.why}`);
+  for (const b of bad) console.log(`PROBLEM ${b.file}: ${b.why}`);
+  for (const p of pick) console.log(`translation ready: ${p.lang}/${p.file} (English article ${p.english === 'live' ? 'already live' : 'goes out in this run'})`);
+} else if (cmd === 'check-tr') {
+  // check-tr <beforeDir> <afterDir> <workDir> <new translations "lang/slug" comma-separated>
+  // beforeDir = the build WITHOUT the new translations (with this run's English articles, if any).
+  const [before, after, work, newCsv] = args;
+  const fresh = newCsv.split(',').filter(Boolean).map((x) => { const [lang, slug] = x.split('/'); return { lang, slug }; });
+  const LANGS = ['en', 'es', 'vi'];
+  const SITE = 'https://bismliving.com';
+  const home = { en: '/', es: '/es/', vi: '/vi/' };
+  const listOf = (l) => (l === 'en' ? '/blog/' : `/${l}/blog/`);
+  const artOf = (l, s) => `${listOf(l)}${s}/`;
+  const released = { en: new Map(), es: new Map(), vi: new Map() };
+  for (const l of LANGS) {
+    const dir = join(work, l === 'en' ? 'src/content/blog' : `src/content/blog-${l}`);
+    for (const f of existsSync(dir) ? readdirSync(dir).filter((f) => NAME_RE.test(f)) : []) {
+      const fm = frontmatter(readFileSync(join(dir, f), 'utf8'), f);
+      released[l].set(fm.data.slug, { title: fm.data.title, allowed: allowedOf(fm.data) });
+    }
+  }
+  let bad = 0;
+  const ok = (m) => console.log(`ok   ${m}`);
+  const no = (m) => { bad++; console.log(`FAIL ${m}`); };
+  const read = (dir, p) => { const f = join(dir, p); return existsSync(f) ? readFileSync(f, 'utf8') : null; };
+  const page = (p) => read(after, p);
+  const fileOf = (path) => `${path.replace(/^\//, '')}index.html`;
+  const builtIn = (dir, l) => {
+    const base = join(dir, l === 'en' ? 'blog' : `${l}/blog`);
+    return existsSync(base) ? readdirSync(base).filter((d) => existsSync(join(base, d, 'index.html'))) : [];
+  };
+  const alternatesOf = (html) => {
+    const m = {};
+    for (const x of html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">/g)) m[x[1]] = x[2];
+    return m;
+  };
+  const pillOf = (html) => {
+    const m = {};
+    for (const x of html.matchAll(/<a href="([^"]*)" hreflang="(en|es|vi)" lang="\2"( aria-current="true")?>/g)) m[x[2]] = { href: x[1], current: Boolean(x[3]) };
+    return m;
+  };
+  const built = Object.fromEntries(LANGS.map((l) => [l, builtIn(after, l)]));
+  const hasList = Object.fromEntries(LANGS.map((l) => [l, Boolean(page(fileOf(listOf(l))))]));
+
+  // 1. each new translated page
+  for (const { lang, slug } of fresh) {
+    const p = artOf(lang, slug);
+    const html = page(fileOf(p));
+    if (!html) { no(`${p} was not built`); continue; }
+    const want = released[lang].get(slug)?.title;
+    const got = titleOf(html);
+    if (got !== want) no(`${p} title is "${got}", expected "${want}"`); else ok(`${p} built, title "${got}"`);
+    if (!html.includes(`<html lang="${lang}">`)) no(`${p} does not say <html lang="${lang}">`); else ok(`${p} is marked lang="${lang}"`);
+    if (/class="draft-strip"/.test(html)) no(`${p} carries the draft strip`); else ok(`${p} has no draft strip`);
+    if (/<meta name="robots" content="[^"]*noindex/.test(html)) no(`${p} is noindex`); else ok(`${p} is indexable`);
+    if (!html.includes(`<link rel="canonical" href="${SITE}${p}">`)) no(`${p} has no canonical link to itself`); else ok(`${p} canonical is itself`);
+    const prose = /<div class="prose">([\s\S]*?)<\/div>\s*(?:<p class="article__notice"|<aside class="article-cta")/.exec(html);
+    const text = prose ? decode(prose[1].replace(/<[^>]+>/g, ' ')) : '';
+    if (!prose) no(`${p}: the article text was not found in the page`);
+    const notes = (text.match(/\[[^\]\n]*\]/g) || []).filter((n) => !(released[lang].get(slug)?.allowed || []).includes(n));
+    if (notes.length) no(`${p} shows bracketed note text: ${notes.join(' ')}`); else ok(`${p} shows no bracketed note`);
+    if ((html || '').includes('[Bism')) no(`"[Bism" appears in ${p}`);
+  }
+
+  // 2. pages only for released translations, every released translation has one
+  for (const l of ['es', 'vi']) {
+    const extra = built[l].filter((s) => !released[l].has(s));
+    const missing = [...released[l].keys()].filter((s) => !built[l].includes(s));
+    if (extra.length) no(`/${l}/blog/: pages built for translations that are not released: ${extra.join(' ')}`);
+    else ok(`/${l}/blog/: a page for released translations only (${built[l].length})`);
+    if (missing.length) no(`/${l}/blog/: released translations with no page: ${missing.join(' ')}`);
+    const orphan = [...released[l].keys()].filter((s) => !released.en.has(s));
+    if (orphan.length) no(`${l} translations whose English article is not released: ${orphan.join(' ')}`);
+  }
+
+  // 3. the list pages and search indexes
+  for (const l of ['es', 'vi']) {
+    if (!released[l].size) { if (hasList[l]) no(`/${l}/blog/ is built but has no released translation`); continue; }
+    const list = page(fileOf(listOf(l)));
+    if (!list) { no(`/${l}/blog/ was not built`); continue; }
+    const notListed = [...released[l].keys()].filter((s) => !list.includes(`href="${artOf(l, s)}"`));
+    if (notListed.length) no(`/${l}/blog/ does not list: ${notListed.join(' ')}`); else ok(`/${l}/blog/ lists all ${released[l].size} released translations`);
+    if (/class="draft-strip"/.test(list) || /class="draft-tag"/.test(list)) no(`/${l}/blog/ shows a draft mark`); else ok(`/${l}/blog/ shows no draft mark`);
+    if (/<meta name="robots" content="[^"]*noindex/.test(list)) no(`/${l}/blog/ is noindex`); else ok(`/${l}/blog/ is indexable`);
+    if (!list.includes(`<html lang="${l}">`)) no(`/${l}/blog/ does not say <html lang="${l}">`);
+    if (list.includes('[Bism')) no(`"[Bism" appears in /${l}/blog/`);
+    const idx = page(`${l}/blog/search-index.json`);
+    let idxSlugs = [];
+    try { idxSlugs = JSON.parse(idx).items.map((x) => x.s); } catch { /* reported below */ }
+    const notIndexed = [...released[l].keys()].filter((s) => !idxSlugs.includes(s));
+    if (!idx || notIndexed.length) no(`/${l}/blog/search-index.json ${idx ? `misses ${notIndexed.join(' ')}` : 'was not built'}`);
+    else ok(`/${l}/blog/search-index.json has all ${released[l].size}`);
+  }
+
+  // 4. hreflang: every article and list page names exactly the language versions in the build (each
+  //    one itself included) plus x-default = English; a page with no other version names none. So the
+  //    links are reciprocal between every built pair.
+  const slugs = new Set(LANGS.flatMap((l) => built[l]));
+  let pairs = 0;
+  for (const s of slugs) {
+    const versions = LANGS.filter((l) => built[l].includes(s));
+    const want = versions.length < 2 ? {} : Object.fromEntries([...versions.map((l) => [l, `${SITE}${artOf(l, s)}`]), ['x-default', `${SITE}${artOf('en', s)}`]]);
+    for (const l of versions) {
+      const got = alternatesOf(page(fileOf(artOf(l, s))));
+      if (JSON.stringify(got) !== JSON.stringify(want)) no(`${artOf(l, s)} hreflang ${JSON.stringify(got)}, expected ${JSON.stringify(want)}`);
+      else pairs += Math.max(0, versions.length - 1);
+    }
+  }
+  {
+    const versions = LANGS.filter((l) => hasList[l]);
+    const want = versions.length < 2 ? {} : Object.fromEntries([...versions.map((l) => [l, `${SITE}${listOf(l)}`]), ['x-default', `${SITE}${listOf('en')}`]]);
+    for (const l of versions) {
+      const got = alternatesOf(page(fileOf(listOf(l))));
+      if (JSON.stringify(got) !== JSON.stringify(want)) no(`${listOf(l)} hreflang ${JSON.stringify(got)}, expected ${JSON.stringify(want)}`);
+    }
+  }
+  ok(`hreflang checked on every article and list page (${pairs} links between language versions, all reciprocal unless listed above)`);
+
+  // 5. the language pill on every blog page: the article in that language, else that language's list,
+  //    else its homepage; the page's own language marked and leading to its homepage.
+  let pills = 0;
+  for (const l of LANGS) {
+    for (const s of [...built[l], null]) {
+      const path = s ? artOf(l, s) : listOf(l);
+      const html = page(fileOf(path));
+      if (!html) continue;
+      const got = pillOf(html);
+      for (const x of LANGS) {
+        const want = x === l ? home[x] : s && built[x].includes(s) ? artOf(x, s) : hasList[x] ? listOf(x) : home[x];
+        if (!got[x] || got[x].href !== want || got[x].current !== (x === l)) no(`${path}: the ${x} button leads to ${got[x]?.href} (current: ${got[x]?.current}), expected ${want}${x === l ? ' (current)' : ''}`);
+        else pills++;
+      }
+    }
+  }
+  ok(`language pill checked on every blog page (${pills} buttons)`);
+
+  // 6. sitemap
+  const sm = page('sitemap.xml');
+  if (!sm) no('sitemap.xml was not built');
+  else {
+    const locs = [...sm.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => new URL(m[1]).pathname);
+    for (const l of ['es', 'vi']) {
+      if (!released[l].size) continue;
+      if (!locs.includes(listOf(l))) no(`the sitemap does not list ${listOf(l)}`);
+      const absent = [...released[l].keys()].filter((s) => !locs.includes(artOf(l, s)));
+      if (absent.length) no(`the sitemap misses ${l}: ${absent.join(' ')}`); else ok(`the sitemap lists ${listOf(l)} and all ${released[l].size} released ${l} translations`);
+      const strangers = locs.filter((p) => p.startsWith(`/${l}/blog/`) && p !== listOf(l) && !released[l].has(p.split('/')[3]));
+      if (strangers.length) no(`the sitemap lists unreleased ${l} addresses: ${strangers.join(' ')}`);
+    }
+    for (const { lang, slug } of fresh) {
+      const entry = sm.split('<url>').find((u) => u.includes(`<loc>${SITE}${artOf('en', slug)}</loc>`)) || '';
+      if (!entry.includes(`hreflang="${lang}" href="${SITE}${artOf(lang, slug)}"`)) no(`the sitemap entry of ${artOf('en', slug)} does not name its ${lang} version`);
+    }
+  }
+
+  // 7. internal links on the new translated pages lead to built pages (and to the #part named)
+  const resolve = (p) => {
+    const cands = p.endsWith('/') ? [`${p}index.html`] : [p, `${p}/index.html`, `${p}.html`];
+    return cands.map((c) => c.replace(/^\//, '')).find((c) => existsSync(join(after, c)) && statSync(join(after, c)).isFile());
+  };
+  for (const { lang, slug } of fresh) {
+    const p = artOf(lang, slug);
+    const html = page(fileOf(p));
+    if (!html) continue;
+    const hrefs = [...new Set([...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]))];
+    let n = 0;
+    for (let h of hrefs) {
+      h = h.replace(/^https:\/\/bismliving\.com/, '');
+      if (!h.startsWith('/') || h.startsWith('//')) continue;
+      n++;
+      const [pathq, frag] = h.split('#');
+      const path = pathq.split('?')[0] || '/';
+      const file = resolve(path);
+      if (!file) { no(`${p} links to ${h}, which is not in the build`); continue; }
+      if (frag && !new RegExp(`id="${frag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`).test(readFileSync(join(after, file), 'utf8'))) {
+        no(`${p} links to ${h}, but ${file} has no id="${frag}"`);
+      }
+    }
+    ok(`${p}: checked ${n} internal links`);
+  }
+
+  // 8. the homepages: as before, except that a language's FIRST translation moves that homepage's
+  //    Blog links (menu, small pill, footer) from /blog/ to /es/blog/ or /vi/blog/.
+  for (const [p, l] of [['index.html', 'en'], ['es/index.html', 'es'], ['vi/index.html', 'vi']]) {
+    const b = read(before, p); const a = read(after, p);
+    if (!b || !a) { no(`${p} missing in a build`); continue; }
+    if (a === b) { ok(`${p} unchanged`); continue; }
+    if (l === 'en') { no(`${p} changed (only the Spanish and Vietnamese homepages may, by their Blog link address)`); continue; }
+    const mine = `href="/${l}/blog/"`;
+    if (b.includes(mine)) { no(`${p} changed, and its Blog links already led to /${l}/blog/`); continue; }
+    const n = a.split(mine).length - 1;
+    const back = a.split(mine).join('href="/blog/"');
+    if (n === 3 && back === b) ok(`${p} differs only by its 3 Blog links now leading to /${l}/blog/ (first ${l} translation)`);
+    else no(`${p} changed in more ways than its Blog links moving to /${l}/blog/ (${n} moved)`);
+  }
+
+  // 9. the English blog pages: as before, except for hreflang links and the language pill's addresses
+  //    (both checked above).
+  const strip = (html) => html
+    .replace(/<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g, '')
+    .replace(/<a href="[^"]*" hreflang="(es|vi)" lang="\1">/g, '<a hreflang="$1">');
+  let same = 0;
+  for (const s of [...builtIn(before, 'en'), null]) {
+    const p = s ? fileOf(artOf('en', s)) : fileOf('/blog/');
+    const b = read(before, p); const a = read(after, p);
+    if (!b) continue;
+    if (!a) { no(`${p} disappeared`); continue; }
+    if (strip(a) !== strip(b)) no(`${p} changed in more ways than hreflang links and the language pill`); else same++;
+  }
+  const newEn = built.en.filter((s) => !builtIn(before, 'en').includes(s));
+  if (newEn.length) no(`English pages appeared in the translation step: ${newEn.join(' ')}`);
+  ok(`${same} English blog pages differ from before at most by hreflang links and language-pill addresses`);
+  for (const p of ['404.html', 'blog/search-index.json']) {
+    const b = read(before, p); const a = read(after, p);
+    if (b !== a) no(`${p} changed`); else ok(`${p} unchanged`);
+  }
+  process.exit(bad ? 1 : 0);
 } else {
   console.error(`unknown helper command ${cmd}`);
   process.exit(2);
@@ -382,7 +682,14 @@ if (cmd === 'scan') {
 JS
 
 # ---- 1. anything in ready/ at all? (no network needed to say "nothing ready") ----
-if [ ! -d "$READY" ] || [ -z "$(find "$READY" -maxdepth 1 -type f -name '*.md' -print -quit)" ]; then
+any_ready() {   # an .md file in ready/ or in ready/es/, ready/vi/
+  local d
+  for d in "$READY" $(for l in $TR_LANGS; do echo "$READY/$l"; done); do
+    if [ -d "$d" ] && [ -n "$(find "$d" -maxdepth 1 -type f -name '*.md' -print -quit)" ]; then return 0; fi
+  done
+  return 1
+}
+if ! any_ready; then
   echo "Nothing is ready: no article file in $READY."
   history "NOTHING-READY"
   notify "Bism blog: nothing to release" "No article is in $READY, so nothing went out this week."
@@ -422,6 +729,23 @@ if ! git -C "$WORK" show HEAD:src/content.config.ts | grep -q "base: './src/cont
 fi
 echo "blog code is on $BRANCH: ok"
 
+# Translations need their pages on the branch too; without them, translations wait (English still goes out).
+TR_ON=0
+TR_FILES_READY=0
+for l in $TR_LANGS; do
+  if [ -d "$READY/$l" ] && [ -n "$(find "$READY/$l" -maxdepth 1 -type f -name '*.md' -print -quit)" ]; then TR_FILES_READY=1; fi
+done
+if [ "$TR_FILES_READY" = 1 ]; then
+  if git -C "$WORK" cat-file -e 'HEAD:src/pages/[lang]/blog/[slug].astro' 2>/dev/null \
+     && git -C "$WORK" cat-file -e 'HEAD:src/lib/i18n.ts' 2>/dev/null \
+     && git -C "$WORK" show HEAD:src/content.config.ts | grep -q 'src/content/blog-'; then
+    TR_ON=1
+    echo "translation pages are on $BRANCH: ok"
+  else
+    echo "note: translations are in $READY/es or $READY/vi, but the translation pages are not on $BRANCH yet; they wait (English articles are not affected)."
+  fi
+fi
+
 # ---- 3. pick ----
 PICK="$TMP/pick.json"
 if ! node "$HELPER" scan "$READY" "$DRAFTS/QUEUE.txt" "$WORK/src/content/blog" "$PER_WEEK" "$PICK"; then fail "Could not read the files in $READY."; fi
@@ -431,14 +755,39 @@ if [ "$(node "$HELPER" field "$PICK" 'j.queueMissing')" = true ]; then echo "not
 SLUGS="$(node "$HELPER" field "$PICK" 'j.pick.map(p => p.slug).join(" ")')"
 FILES="$(node "$HELPER" field "$PICK" 'j.pick.map(p => p.file).join(" ")')"
 LATER="$(node "$HELPER" field "$PICK" 'j.later.length')"
-if [ -z "$SLUGS" ]; then
+
+# Translations: each language's ready folder; a PROBLEM file stops the run as for English.
+TR_LIST=""      # "es/01-x.md vi/01-x.md" (paths inside ready/ and inside released/<date>/)
+TR_KEYS=""      # "es/x vi/x" (language/slug)
+M=0
+if [ "$TR_ON" = 1 ]; then
+  echo '[]' > "$TMP/tr.json"
+  for l in $TR_LANGS; do
+    if ! node "$HELPER" scan-tr "$READY/$l" "$l" "$WORK/src/content/blog" "$WORK/src/content/blog-$l" "$PICK" "$TMP/pick-$l.json"; then fail "Could not read the files in $READY/$l."; fi
+    TBAD="$(node "$HELPER" field "$TMP/pick-$l.json" 'j.bad.length')"
+    if [ "$TBAD" != 0 ]; then fail "$TBAD translation file(s) in $READY/$l are not usable (see PROBLEM lines in the log); fix or remove them."; fi
+    TR_LIST="$TR_LIST $(node "$HELPER" field "$TMP/pick-$l.json" 'j.pick.map(p => p.lang + "/" + p.file).join(" ")')"
+    TR_KEYS="$TR_KEYS $(node "$HELPER" field "$TMP/pick-$l.json" 'j.pick.map(p => p.lang + "/" + p.slug).join(" ")')"
+  done
+  node -e 'const fs=require("fs");const out=[];for(const f of process.argv.slice(2)){if(fs.existsSync(f))for(const p of JSON.parse(fs.readFileSync(f,"utf8")).pick)out.push({lang:p.lang,slug:p.slug,title:p.title});}fs.writeFileSync(process.argv[1],JSON.stringify(out));' "$TMP/tr.json" $(for l in $TR_LANGS; do echo "$TMP/pick-$l.json"; done)
+  TR_LIST="$(xargs <<< "$TR_LIST")"; TR_KEYS="$(xargs <<< "$TR_KEYS")"
+  M="$(wc -w <<< "$TR_KEYS")"
+fi
+# What this run releases, in words (an English-only run says it as before).
+TR_NOTE=""
+if [ "$M" != 0 ]; then TR_NOTE=" + $M translation(s) ($TR_KEYS)"; fi
+
+if [ -z "$SLUGS" ] && [ "$M" != 0 ]; then
+  echo "no English article to release; translations only"
+elif [ -z "$SLUGS" ]; then
   echo "Nothing is ready: no file in $READY has checked: true and bismConfirmed: true (and is not already live)."
   history "NOTHING-READY"
   notify "Bism blog: nothing to release" "No article in $READY is marked checked and confirmed by Bism, so nothing went out this week."
   exit 0
 fi
 N="$(wc -w <<< "$SLUGS")"
-echo "to release ($N): $SLUGS"
+if [ "$N" != 0 ]; then echo "to release ($N): $SLUGS"; fi
+if [ "$M" != 0 ]; then echo "translations to release ($M): $TR_KEYS"; fi
 node "$HELPER" field "$PICK" 'JSON.stringify(Object.fromEntries(j.pick.map(p => [p.slug, p.title])))' > "$TMP/titles.json"
 
 # ---- 4. build the site as it is now (to compare with afterwards) ----
@@ -458,11 +807,14 @@ for f in $FILES; do
   if ! node "$HELPER" stamp "$READY/$f" "$WORK/src/content/blog/$f" "$TODAY"; then fail "Could not copy $f into the site."; fi
   NEW_PATHS+=("src/content/blog/$f")
 done
+if [ "$N" != 0 ]; then
 CHANGED="$(git -C "$WORK" status --porcelain --untracked-files=all | sed 's/^...//' | sort | tr '\n' ' ')"
 EXPECTED="$(printf '%s\n' "${NEW_PATHS[@]}" | sort | tr '\n' ' ')"
 if [ "$CHANGED" != "$EXPECTED" ]; then fail "After copying, the clone changed in unexpected ways: $CHANGED"; fi
+fi
 
 # ---- 6. checks; any failure stops everything ----
+if [ "$N" != 0 ]; then
 echo "-- check: no bracketed note left in the articles"
 CHECK_ARGS=()
 for f in $FILES; do CHECK_ARGS+=("$WORK/src/content/blog/$f"); done
@@ -483,7 +835,44 @@ if ! node "$HELPER" check "$TMP/before" "$TMP/after" "$WORK/src/content/blog" "$
   fail "A check on the built site failed: $(grep '^FAIL' "$TMP/check.log" | sed 's/^FAIL //' | head -3 | tr '\n' ' ')"
 fi
 cat "$TMP/check.log"
-if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all | grep -v '^?? src/content/blog/' || true)" ]; then
+else
+  ln -s "$TMP/before" "$TMP/after"   # no English article: the site before the translations is the site as it is
+fi
+
+# ---- 6b. translations: copied after the English articles are built and checked, then built and checked again ----
+if [ "$M" != 0 ]; then
+  echo "-- copy the translations (with today's date)"
+  for t in $TR_LIST; do
+    l="${t%%/*}"; f="${t#*/}"
+    mkdir -p "$WORK/src/content/blog-$l"
+    if [ -e "$WORK/src/content/blog-$l/$f" ]; then fail "src/content/blog-$l/$f already exists on $BRANCH."; fi
+    if ! node "$HELPER" stamp "$READY/$l/$f" "$WORK/src/content/blog-$l/$f" "$TODAY"; then fail "Could not copy $l/$f into the site."; fi
+    NEW_PATHS+=("src/content/blog-$l/$f")
+  done
+  CHANGED="$(git -C "$WORK" status --porcelain --untracked-files=all | sed 's/^...//' | sort | tr '\n' ' ')"
+  EXPECTED="$(printf '%s\n' "${NEW_PATHS[@]}" | sort | tr '\n' ' ')"
+  if [ "$CHANGED" != "$EXPECTED" ]; then fail "After copying the translations, the clone changed in unexpected ways: $CHANGED"; fi
+  echo "-- check: no bracketed note left in the translations"
+  CHECK_ARGS=()
+  for t in $TR_LIST; do CHECK_ARGS+=("$WORK/src/content/blog-${t%%/*}/${t#*/}"); done
+  if ! node "$HELPER" notes "${CHECK_ARGS[@]}" > "$TMP/notes-tr.log" 2>&1; then
+    cat "$TMP/notes-tr.log"
+    fail "A translation in ready/es or ready/vi still has a bracketed note: $(grep '^FAIL' "$TMP/notes-tr.log" | sed 's|^FAIL .*/src/content/||' | head -3 | tr '\n' ' ')"
+  fi
+  cat "$TMP/notes-tr.log"
+  echo "-- build with the new translations"
+  if ! (cd "$WORK" && npx astro build --outDir "$TMP/after-tr" > "$TMP/build-after-tr.log" 2>&1); then
+    tail -20 "$TMP/build-after-tr.log"; fail "The build with the new translations failed (log above)."
+  fi
+  grep -E "page\(s\) built" "$TMP/build-after-tr.log" || true
+  echo "-- checks on the built site with the translations"
+  if ! node "$HELPER" check-tr "$TMP/after" "$TMP/after-tr" "$WORK" "$(tr ' ' ',' <<< "$TR_KEYS")" > "$TMP/check-tr.log" 2>&1; then
+    cat "$TMP/check-tr.log"
+    fail "A check on the built site with the translations failed: $(grep '^FAIL' "$TMP/check-tr.log" | sed 's/^FAIL //' | head -3 | tr '\n' ' ')"
+  fi
+  cat "$TMP/check-tr.log"
+fi
+if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all | grep -v -E '^\?\? src/content/blog(-es|-vi)?/' || true)" ]; then
   fail "The build changed tracked files: $(git -C "$WORK" status --porcelain | tr '\n' ' ')"
 fi
 
@@ -491,15 +880,18 @@ if [ "$DRY" = 1 ]; then
   echo "-- check: may this computer push to $BRANCH? (git push --dry-run, sends nothing)"
   if ! git -C "$WORK" push --dry-run -q origin "$BASE_SHA:refs/heads/$BRANCH" 9>&-; then fail "This computer cannot push to $REPO_URL (sign-in?). A real run would stop at the push."; fi
   echo "push access: ok"
-  echo "DRY RUN finished: every check passed. A real run would now commit and push $N article(s) to $BRANCH of $REPO_URL ($SLUGS), wait for $SITE to show them, then move them from $READY to $DRAFTS/released/$TODAY/. $LATER more are ready for a later run."
-  history "OK $N would go out ($SLUGS)"
+  echo "DRY RUN finished: every check passed. A real run would now commit and push $N article(s)$TR_NOTE to $BRANCH of $REPO_URL ($SLUGS), wait for $SITE to show them, then move them from $READY to $DRAFTS/released/$TODAY/. $LATER more are ready for a later run."
+  history "OK $N would go out ($SLUGS)$TR_NOTE"
   exit 0
 fi
 
 # ---- 7. commit and push ----
-MSG_LIST="$(for s in $SLUGS; do echo "- /blog/$s/"; done)"
+MSG_LIST="$(for s in $SLUGS; do echo "- /blog/$s/"; done; for t in $TR_KEYS; do echo "- /${t%%/*}/blog/${t#*/}/"; done)"
+SUBJECT="Blog: release $N article(s) ($TODAY)"
+if [ "$M" != 0 ] && [ "$N" != 0 ]; then SUBJECT="Blog: release $N article(s) and $M translation(s) ($TODAY)"; fi
+if [ "$M" != 0 ] && [ "$N" = 0 ]; then SUBJECT="Blog: release $M translation(s) ($TODAY)"; fi
 if ! git -C "$WORK" add -- "${NEW_PATHS[@]}"; then fail "git add failed."; fi
-if ! git -C "$WORK" commit -q -m "Blog: release $N article(s) ($TODAY)" -m "$MSG_LIST" -m "Released by the weekly job (tools/blog-release.sh): each article was in ready/, marked checked and confirmed by Bism."; then fail "git commit failed."; fi
+if ! git -C "$WORK" commit -q -m "$SUBJECT" -m "$MSG_LIST" -m "Released by the weekly job (tools/blog-release.sh): each article was in ready/, marked checked and confirmed by Bism."; then fail "git commit failed."; fi
 COMMITTED=1
 RELEASE_SHA="$(git -C "$WORK" rev-parse HEAD)"
 if ! git -C "$WORK" fetch -q origin "+refs/heads/$BRANCH:refs/remotes/origin/$BRANCH"; then fail "Could not fetch again before pushing."; fi
@@ -507,7 +899,7 @@ if [ "$(git -C "$WORK" rev-parse "origin/$BRANCH")" != "$BASE_SHA" ]; then fail 
 echo "-- pushing $RELEASE_SHA to $BRANCH"
 if ! git -C "$WORK" push -q origin "HEAD:refs/heads/$BRANCH" 9>&-; then fail "git push was refused."; fi
 PUSHED=1
-history "PUSHED $RELEASE_SHA ($SLUGS)"
+history "PUSHED $RELEASE_SHA ($SLUGS)$TR_NOTE"
 # From here on the release is on the remote: an unexpected error must not claim "nothing was published".
 trap 'trap - ERR; echo "ERROR after the push, line $LINENO ($BASH_COMMAND)"; history "ERROR-AFTER-PUSH line $LINENO"; notify "Bism blog release: CHECK THE SITE" "The release $RELEASE_SHA was pushed, then the job hit an error (line $LINENO). Log: $LOG"; exit 3' ERR
 
@@ -517,7 +909,9 @@ wait_for() {   # $1 = live|gone; returns 0 when it came true within WAIT seconds
   while :; do
     round=$((round + 1))
     echo "-- look $round at $SITE ($1)"
-    if node "$HELPER" "$1" "$SITE" "$(tr ' ' ',' <<< "$SLUGS")" "$TMP/titles.json"; then return 0; fi
+    if [ "$M" != 0 ]; then
+      if node "$HELPER" "$1" "$SITE" "$(tr ' ' ',' <<< "$SLUGS")" "$TMP/titles.json" "$TMP/tr.json"; then return 0; fi
+    elif node "$HELPER" "$1" "$SITE" "$(tr ' ' ',' <<< "$SLUGS")" "$TMP/titles.json"; then return 0; fi
     if [ $((SECONDS + POLL)) -gt "$deadline" ]; then return 1; fi
     sleep "$POLL"
   done
@@ -531,14 +925,23 @@ if wait_for live; then
       if [ -e "$DEST/$f" ]; then MOVE_NOTE="$DEST/$f already exists, $f left in ready/"; continue; fi
       if ! mv "$READY/$f" "$DEST/$f"; then MOVE_NOTE="could not move $f"; fi
     done
+    for t in $TR_LIST; do
+      if ! mkdir -p "$DEST/${t%%/*}"; then MOVE_NOTE="could not create $DEST/${t%%/*}"; continue; fi
+      if [ -e "$DEST/$t" ]; then MOVE_NOTE="$DEST/$t already exists, $t left in ready/"; continue; fi
+      if ! mv "$READY/$t" "$DEST/$t"; then MOVE_NOTE="could not move $t"; fi
+    done
   fi
   if [ -n "$MOVE_NOTE" ]; then
-    history "RELEASED $N ($SLUGS) as $RELEASE_SHA, but $MOVE_NOTE"
-    notify "Bism blog: $N article(s) live, files not tidied" "$SLUGS is live, but $MOVE_NOTE. Log: $LOG"
+    history "RELEASED $N ($SLUGS)$TR_NOTE as $RELEASE_SHA, but $MOVE_NOTE"
+    notify "Bism blog: $N article(s)$TR_NOTE live, files not tidied" "$SLUGS $TR_KEYS is live, but $MOVE_NOTE. Log: $LOG"
     exit 1
   fi
-  history "RELEASED $N ($SLUGS) as $RELEASE_SHA"
-  notify "Bism blog: $N article(s) live" "Now on $SITE/blog/: $SLUGS. $LATER more ready for the next run."
+  history "RELEASED $N ($SLUGS)$TR_NOTE as $RELEASE_SHA"
+  if [ "$M" = 0 ]; then
+    notify "Bism blog: $N article(s) live" "Now on $SITE/blog/: $SLUGS. $LATER more ready for the next run."
+  else
+    notify "Bism blog: $N article(s)$TR_NOTE live" "Now on $SITE: $SLUGS $TR_KEYS. $LATER more ready for the next run."
+  fi
   echo "== done: released $N"
   exit 0
 fi
@@ -552,7 +955,7 @@ if ! git -C "$WORK" revert --no-edit "$RELEASE_SHA" > /dev/null; then
   notify "Bism blog: ROLL BACK FAILED" "The release $RELEASE_SHA did not show on $SITE and git revert failed. Undo it by hand. The job is paused. Log: $LOG"
   exit 2
 fi
-git -C "$WORK" commit -q --amend -m "Revert the blog release of $TODAY: the live site did not show it" -m "Reverts $RELEASE_SHA ($SLUGS). The weekly job (tools/blog-release.sh) did this by itself after waiting $WAIT seconds." || true
+git -C "$WORK" commit -q --amend -m "Revert the blog release of $TODAY: the live site did not show it" -m "Reverts $RELEASE_SHA ($SLUGS$( [ "$M" = 0 ] || echo " $TR_KEYS" )). The weekly job (tools/blog-release.sh) did this by itself after waiting $WAIT seconds." || true
 if ! git -C "$WORK" push -q origin "HEAD:refs/heads/$BRANCH" 9>&-; then
   history "ROLLBACK-FAILED push of the revert"
   notify "Bism blog: ROLL BACK FAILED" "The release $RELEASE_SHA did not show on $SITE and the revert could not be pushed. The job is paused. Log: $LOG"
@@ -560,7 +963,7 @@ if ! git -C "$WORK" push -q origin "HEAD:refs/heads/$BRANCH" 9>&-; then
 fi
 echo "revert pushed: $(git -C "$WORK" rev-parse HEAD)"
 if wait_for gone; then
-  history "ROLLED-BACK $RELEASE_SHA ($SLUGS); job paused"
+  history "ROLLED-BACK $RELEASE_SHA ($SLUGS)$TR_NOTE; job paused"
   notify "Bism blog: release rolled back" "The new articles did not show correctly on $SITE, so the job took them back out. It is now paused ($CONF/PAUSED). Log: $LOG"
 else
   history "ROLLED-BACK-ON-MAIN $RELEASE_SHA but the site still shows them; job paused"

@@ -9,7 +9,8 @@
 // Every sentence describes what the code does today (checked 2026-12-10):
 //   - the Request services form: functions/api/contact.js -> Resend -> info@
 //     (Cloudflare Email Routing; MX records point to Cloudflare) -> Gmail;
-//   - the blog search: src/lib/blogSearchClient.ts + functions/api/search-log.js;
+//   - the blog search: src/lib/blogSearchClient.ts (English), src/lib/blogSearchI18n.ts
+//     (Spanish, Vietnamese) + functions/api/search-log.js (keeps the page language);
 //   - fonts from Google Fonts (SiteLayout and the homepages); no other outside
 //     host, cookie, analytics script, pixel, map or video player in the built pages.
 // If any of that changes, change this page. Facts only Bism or an attorney can
@@ -59,7 +60,7 @@ const updated = 'December 10, 2026';
 
       <h2>The search box on our blog</h2>
       <p>The search box looks through our articles inside your browser. So that we can see which topics families look for and write about what is missing, when you press Enter or pause typing, the website sends us the words you searched for and how many articles matched.</p>
-      <p>We keep only those words, that number, the date, and how many times that search was made that day. We do not keep your internet (IP) address, details of your browser or device, or anything else that could tell us who searched. A search that looks like an email address or a phone or ID number is not kept: we keep the note "removed: looked personal" instead. Each entry deletes itself after 400 days. Because searches are not linked to anyone, we cannot find or remove one person's searches.</p>
+      <p>We keep only those words, that number, the date, how many times that search was made that day, and the language of the page. We do not keep your internet (IP) address, details of your browser or device, or anything else that could tell us who searched. A search that looks like an email address or a phone or ID number is not kept: we keep the note "removed: looked personal" instead. Each entry deletes itself after 400 days. Because searches are not linked to anyone, we cannot find or remove one person's searches.</p>
       <p>If your browser sends a "Do Not Track" or "Global Privacy Control" signal, the search box sends nothing. Your search also appears in the page address in your own browser, so that you can share it. Please do not type names or other personal details into the search box.</p>
 
       <h2>Our web host and our fonts</h2>

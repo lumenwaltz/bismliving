@@ -1,0 +1,119 @@
+---
+// /es/blog/ and /vi/blog/: every translated article of that language in this
+// build, newest first. Built only for a language that has at least one
+// translation in the build (so no empty list can go live). Same page as
+// /blog/ (src/pages/blog/[...index].astro), in the page's language
+// (src/lib/i18n.ts).
+import SiteLayout from '../../../layouts/SiteLayout.astro';
+import { getTranslations, isoDate, listAlternates, pillLinks, SITE } from '../../../lib/blog';
+import { blogListPath, articlePath, fill, formatDateIn, TR_LANGS, WORDS, type TrLang } from '../../../lib/i18n';
+import { ORGANIZATION } from '../../../lib/org';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of TR_LANGS) {
+    if ((await getTranslations(lang)).length) paths.push({ params: { lang, index: undefined } });
+  }
+  return paths;
+}
+
+const lang = Astro.params.lang as TrLang;
+const w = WORDS[lang];
+const posts = await getTranslations(lang);
+const anyDraft = posts.some((p) => p.isDraft);
+const released = posts.filter((p) => !p.isDraft);
+const listPath = blogListPath(lang);
+const alternates = await listAlternates();
+const langLinks = await pillLinks(lang);
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Blog',
+    name: w.blogName,
+    url: `${SITE}${listPath}`,
+    inLanguage: w.inLanguage,
+    publisher: ORGANIZATION,
+    blogPost: released.map((p) => ({
+      '@type': 'BlogPosting',
+      headline: p.title,
+      url: `${SITE}${articlePath(lang, p.slug)}`,
+      datePublished: p.datePublished ? isoDate(p.datePublished) : undefined,
+      inLanguage: w.inLanguage,
+    })),
+  },
+];
+---
+<SiteLayout
+  title={w.listTitle}
+  description={w.listDescription}
+  path={listPath}
+  noindex={anyDraft}
+  current="blog"
+  jsonLd={jsonLd}
+  lang={lang}
+  alternates={alternates}
+  langLinks={langLinks}
+>
+  {anyDraft && (
+    <div class="draft-strip" slot="banner" role="note">{w.listDraftStrip}</div>
+  )}
+  <div class="page-head">
+    <div class="eyebrow eyebrow--bar">{w.listEyebrow}</div>
+    <h1>{w.listH1}</h1>
+    <p class="page-head__lead">{w.listLead}</p>
+  </div>
+  {/* The search box: hidden until its script runs (same as /blog/). */}
+  <form
+    class="blog-search"
+    role="search"
+    aria-label={w.searchLabel}
+    hidden
+    data-lang={lang}
+    data-index={`${listPath}search-index.json`}
+    data-count={w.searchCount}
+    data-none={w.searchNone}
+    data-quote-open={w.searchQuoteOpen}
+    data-quote-close={w.searchQuoteClose}
+  >
+    <label class="blog-search__label" for="blog-search-q">{w.searchLabel}</label>
+    <div class="blog-search__field">
+      <input
+        id="blog-search-q"
+        class="blog-search__input"
+        type="search"
+        name="q"
+        maxlength="100"
+        autocomplete="off"
+        spellcheck="false"
+        enterkeyhint="search"
+        placeholder={w.searchPlaceholder}
+        aria-describedby="blog-search-status"
+      />
+      <button class="blog-search__clear" type="button" aria-label={w.searchClear} hidden>×</button>
+    </div>
+    <p class="blog-search__status" id="blog-search-status" role="status" aria-live="polite"></p>
+  </form>
+  <div class="blog-search__none" hidden>
+    <p class="blog-search__none-title">{w.searchNoneBefore}<span class="blog-search__none-q"></span>{w.searchNoneAfter}</p>
+    <p>{w.searchNoneTry}<a href={listPath} class="blog-search__reset">{w.searchNoneLink}</a>{w.searchNoneAsk}</p>
+  </div>
+  <ul class="post-list">
+    {posts.map((p) => (
+      <li class="post-card" data-slug={p.slug}>
+        <div class="post-meta">
+          {p.isDraft && <span class="draft-tag">{w.draftTag}</span>}
+          {p.datePublished ? <time datetime={isoDate(p.datePublished)}>{formatDateIn(lang, p.datePublished)}</time> : <span>{w.notPublished}</span>}
+          <span> · </span><span class="nowrap">{fill(w.readTime, { n: p.minutes })}</span>
+        </div>
+        <h2><a href={articlePath(lang, p.slug)}>{p.title}</a></h2>
+        <p>{p.description}</p>
+      </li>
+    ))}
+  </ul>
+</SiteLayout>
+
+<script>
+  import { initBlogSearchI18n } from '../../../lib/blogSearchI18n';
+  initBlogSearchI18n();
+</script>

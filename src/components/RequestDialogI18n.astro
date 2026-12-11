@@ -1,0 +1,158 @@
+---
+// The "Request services" dialog on Spanish and Vietnamese blog pages: the
+// same dialog as RequestDialog.astro (English, left untouched so the English
+// pages build exactly as before), with the wording and field labels of that
+// language's homepage (src/lib/i18n.ts). Posts to /api/contact like every
+// other copy of the form. The script's messages ("Sending…", thanks, errors)
+// come from data-* attributes on the dialog, in the page's language; the
+// contact function answers in English, so its known messages are shown
+// translated (any other message: the general translated one).
+import { WORDS, type TrLang } from '../lib/i18n';
+
+interface Props {
+  lang: TrLang;
+}
+const { lang } = Astro.props;
+const w = WORDS[lang];
+---
+<!-- Request services -->
+<dialog
+  class="modal"
+  id="modal-request"
+  data-sending={w.dialogSending}
+  data-thanks-title={w.dialogThanksTitle}
+  data-thanks-text={w.dialogThanksText}
+  data-error={w.dialogError}
+  data-server-errors={JSON.stringify(w.dialogServerErrors)}
+  data-close={w.dialogClose}
+>
+  <div class="modal__panel">
+    <button class="modal__close" type="button" aria-label={w.dialogClose}>×</button>
+    <div class="modal__eyebrow">{w.dialogEyebrow}</div>
+    <h3 class="modal__title">{w.dialogTitle}</h3>
+    <p class="modal__sub">{w.dialogSub}</p>
+    <form class="modal__form" id="request-form" novalidate>
+      <label>{w.dialogName}<input type="text" name="name" autocomplete="name" required></label>
+      <label>{w.dialogEmail}<input type="email" name="email" autocomplete="email" required></label>
+      <label>{w.dialogPhone}<input type="tel" name="phone" autocomplete="tel"></label>
+      <textarea name="body" placeholder={w.dialogPlaceholder} aria-label={w.dialogMessageAria}></textarea>
+      <!-- Honeypot — hidden from humans, filled by bots; server treats as spam -->
+      <input type="text" name="website" tabindex="-1" autocomplete="off" class="modal__form-honeypot" aria-hidden="true">
+      <button type="submit" class="modal__form-submit">{w.dialogSend}</button>
+    </form>
+  </div>
+</dialog>
+
+<script>
+  (function () {
+    const dlg = document.getElementById('modal-request') as HTMLDialogElement | null;
+    const text = (k: string) => (dlg && dlg.dataset[k]) || '';
+    let serverErrors: Record<string, string> = {};
+    try {
+      serverErrors = JSON.parse(text('serverErrors') || '{}');
+    } catch {
+      serverErrors = {};
+    }
+
+    document.addEventListener('click', function (e) {
+      const t = e.target as HTMLElement;
+      const trigger = t.closest<HTMLElement>('[data-modal]');
+      if (trigger) {
+        e.preventDefault();
+        const d = document.getElementById(trigger.dataset.modal || '') as HTMLDialogElement | null;
+        if (d && typeof d.showModal === 'function') d.showModal();
+        return;
+      }
+      if (t.tagName === 'DIALOG') {
+        (t as HTMLDialogElement).close();
+        return;
+      }
+      if (t.classList && t.classList.contains('modal__close')) {
+        const d = t.closest('dialog');
+        if (d) d.close();
+      }
+    });
+
+    const form = document.getElementById('request-form') as HTMLFormElement | null;
+    if (form) {
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        submit(form);
+      });
+    }
+
+    function field(f: HTMLFormElement, name: string): string {
+      const el = f.elements.namedItem(name) as HTMLInputElement | HTMLTextAreaElement | null;
+      return el ? el.value : '';
+    }
+
+    function submit(f: HTMLFormElement) {
+      const btn = f.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+      const label = btn.textContent || '';
+      f.querySelector('.modal__form-error')?.remove();
+      btn.disabled = true;
+      btn.textContent = text('sending');
+      const payload = {
+        name: field(f, 'name'),
+        email: field(f, 'email'),
+        phone: field(f, 'phone'),
+        body: field(f, 'body'),
+        website: field(f, 'website'),
+      };
+      fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      })
+        .then((res) =>
+          res
+            .json()
+            .then((data) => ({ ok: res.ok, data }))
+            .catch(() => ({ ok: res.ok, data: {} as { error?: string } })),
+        )
+        .then((r) => {
+          if (r.ok) thanks(f);
+          else showError(f, btn, label, r.data && r.data.error);
+        })
+        .catch(() => showError(f, btn, label, undefined));
+    }
+
+    function thanks(f: HTMLFormElement) {
+      const panel = f.closest<HTMLElement>('.modal__panel')!;
+      panel.replaceChildren();
+      const close = document.createElement('button');
+      close.className = 'modal__close';
+      close.type = 'button';
+      close.setAttribute('aria-label', text('close'));
+      close.textContent = '×';
+      const box = document.createElement('div');
+      box.className = 'modal__thanks';
+      const h = document.createElement('h3');
+      h.textContent = text('thanksTitle');
+      const p = document.createElement('p');
+      p.textContent = text('thanksText');
+      box.append(h, p);
+      panel.append(close, box);
+    }
+
+    function showError(f: HTMLFormElement, btn: HTMLButtonElement, label: string, message?: string) {
+      btn.disabled = false;
+      btn.textContent = label;
+      const msg = (message && serverErrors[message]) || text('error');
+      const err = document.createElement('div');
+      err.className = 'modal__form-error';
+      err.setAttribute('role', 'alert');
+      // The phone number and email address become links, as on the homepage.
+      const parts = msg.split(/(\(207\) 518-1374|info@bismliving\.com)/);
+      for (const part of parts) {
+        if (part === '(207) 518-1374' || part === 'info@bismliving.com') {
+          const a = document.createElement('a');
+          a.href = part.includes('@') ? 'mailto:info@bismliving.com' : 'tel:+12075181374';
+          a.textContent = part;
+          err.append(a);
+        } else if (part) err.append(part);
+      }
+      f.appendChild(err);
+    }
+  })();
+</script>

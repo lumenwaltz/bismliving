@@ -40,6 +40,64 @@ involved when it runs. It is **not switched on**: the timer files in
 
 When nothing is ready it says so on the desktop and does nothing else.
 
+### Translations (Spanish and Vietnamese)
+
+Each English article can also go out in Spanish (`/es/blog/<slug>/`) and
+Vietnamese (`/vi/blog/<slug>/`). A translation is a file with the **same
+name** as its English article, put in `ready/es/` or `ready/vi/`, with
+`checked: true`, `bismConfirmed: true` and `lang: es` (or `vi`) in its top
+section; `slug` and `number` are the English ones, `title`, `description` and
+`keyword` are translated.
+
+- A translation goes out only when its English article is already live, or
+  goes out in the same run. Otherwise it waits in `ready/es/` or `ready/vi/`,
+  and the log says so ("waits: its English article … is not released").
+- Translations do not count toward the weekly number (`per-week`). A week
+  with only translations ready (their English articles already live) is a
+  normal run.
+- They are copied into `src/content/blog-es/` and `src/content/blog-vi/` with
+  `datePublished: <today>` added, like English articles.
+- They are built and checked **after** the English articles of the same run
+  have been built and checked (so every English check runs exactly as
+  before), then the site is built again with them and checked again (list
+  below).
+- The live check also waits for every new translated address, its language's
+  blog list and the sitemap. A roll-back takes the translations out with the
+  English articles (it is one commit). Once live, the files move to
+  `released/<date>/es/` and `released/<date>/vi/`.
+- A translation file that is unusable (wrong name, a `lang` that does not
+  match its folder, a different `number` from its English article, a second
+  file with the same address) or that still has a bracketed note stops the
+  whole run, as an English one does.
+- If the translation pages themselves are not on `main` yet, translations
+  wait and the English articles still go out.
+- A run with nothing in `ready/es/` or `ready/vi/` behaves exactly as before.
+
+The checks on the build with the translations:
+
+- each new translated page exists with its own title, `lang="es"` or
+  `lang="vi"`, no "Draft" strip, not hidden from search engines, a canonical
+  link to itself, and no bracketed note text;
+- a page exists for every released translation and for nothing else, and no
+  released translation lacks its released English article;
+- `/es/blog/` and `/vi/blog/` list every released translation of their
+  language, show no draft mark, and their search index has them all;
+- hreflang: every article and list page names exactly the language versions
+  in the build (itself included) plus `x-default` (English), so the links are
+  reciprocal between every pair;
+- the language pill on every blog page leads to the article in that language
+  if it exists, else that language's blog list, else its homepage;
+- the sitemap lists every released translation and its language's list, and
+  nothing unreleased; the English article's entry names its new version;
+- every link on the new translated pages to another page of the site leads to
+  a page that exists (and to the right part of it, like `/es/#services`);
+- the English homepage is unchanged; the Spanish or Vietnamese homepage is
+  unchanged except, on that language's first translation, its three Blog
+  links moving from `/blog/` to `/es/blog/` (or `/vi/blog/`);
+- the English blog pages differ from the build without the translations only
+  by hreflang links and language-pill addresses; `404.html` and
+  `/blog/search-index.json` are unchanged.
+
 ### The checks before anything is pushed
 
 - the job's own copy of the website is clean and exactly what is on GitHub;
@@ -115,6 +173,9 @@ copies instead of the real thing.
 | `BISM_RELEASE_CONF` | `~/.config/bism-blog-release` (`per-week`, `PAUSED`) |
 | `BISM_RELEASE_WAIT` / `BISM_RELEASE_POLL` | `900` / `30` seconds |
 | `BISM_RELEASE_NOTIFY` | `1` (`0` = no desktop notices; they are still in the log) |
+
+The drafts folder's `ready/es/` and `ready/vi/` hold the translations; they
+need no setting of their own.
 
 ## How it was tested (2026-12-10)
 

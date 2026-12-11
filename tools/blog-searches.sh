@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# What families typed into the search box on bismliving.com/blog/.
+# What families typed into the search boxes on bismliving.com/blog/, /es/blog/
+# and /vi/blog/ (the "lang" column: en, es or vi = the page's language).
 #
 #   tools/blog-searches.sh [days]      (default: the last 30 days, at most 400)
 #
@@ -70,8 +71,8 @@ esac
 node - "$OUT" <<'JS'
 const j = JSON.parse(require('fs').readFileSync(process.argv[2], 'utf8'));
 const line = (r) =>
-  `  ${String(r.count).padStart(5)}   ${String(r.lastResults).padStart(7)}   ${r.lastDay}   ${r.q}`;
-const head = '  times   found     last day     search';
+  `  ${String(r.count).padStart(5)}   ${String(r.lastResults).padStart(7)}   ${r.lastDay}   ${(r.lang || 'en').padEnd(4)}   ${r.q}`;
+const head = '  times   found     last day     lang   search';
 console.log(`Blog searches, ${j.from} to ${j.to} (${j.days} days): ${j.totalSearches} searches, ${j.queries.length} different.`);
 if (j.storage === 'off') {
   console.log('\nThe counting storage is not switched on in Cloudflare yet (tools/SEARCH_SETUP.md, steps 1 and 2), so nothing has been kept.');

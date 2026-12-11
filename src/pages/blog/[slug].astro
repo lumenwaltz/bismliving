@@ -1,7 +1,7 @@
 ---
 // One page per article: /blog/<slug>/
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { formatDate, getPosts, isoDate, relatedPosts, SITE, type Post } from '../../lib/blog';
+import { articleAlternates, formatDate, getPosts, isoDate, pillLinks, relatedPosts, SITE, type Post } from '../../lib/blog';
 import { ORGANIZATION } from '../../lib/org';
 
 export async function getStaticPaths() {
@@ -19,6 +19,10 @@ const path = `/blog/${post.slug}/`;
 const url = `${SITE}${path}`;
 const published = post.datePublished;
 const modified = post.dateModified ?? post.datePublished;
+// Only when a translation of this article is in the build: hreflang links, and
+// the language pill leads to the translation (src/lib/blog.ts).
+const alternates = await articleAlternates(post.slug);
+const langLinks = await pillLinks('en', post.slug);
 
 const blogPosting: Record<string, unknown> = {
   '@context': 'https://schema.org',
@@ -55,6 +59,8 @@ if (post.faqs.length) {
   ogType="article"
   jsonLd={jsonLd}
   current="blog"
+  alternates={alternates}
+  langLinks={langLinks}
 >
   {post.isDraft && (
     <div class="draft-strip" slot="banner" role="note">Draft: not checked, not published</div>

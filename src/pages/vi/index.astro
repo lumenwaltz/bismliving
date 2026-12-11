@@ -1,10 +1,12 @@
 ---
 // Bism Supported Living — phiên bản tiếng Việt (bản nháp phần đầu trang/menu/chân trang; các phần khác vẫn bằng tiếng Anh, chờ dịch)
-import { blogHasPosts } from '../../lib/blog';
+import { blogHasPosts, hasArticlesIn } from '../../lib/blog';
 import { blogNavCss } from '../../lib/nav';
 import { SHOW_PRIVACY } from '../../lib/privacy';
 // The "Blog" links appear only when the build has at least one article.
 const showBlog = await blogHasPosts();
+// They lead to the Vietnamese blog list once it has an article, else to /blog/.
+const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
 ---
 <!DOCTYPE html>
 <html lang="vi">
@@ -1147,9 +1149,9 @@ const showBlog = await blogHasPosts();
         <a href="#approach">Cách làm việc</a>
         <a href="#areas">Khu vực</a>
         <a href="#careers">Việc làm</a>
-        <a href="#faq">Hỏi đáp</a>{showBlog && <a href="/blog/">Blog</a>}
+        <a href="#faq">Hỏi đáp</a>{showBlog && <a href={blogHref}>Blog</a>}
       </nav>
-      <div class="nav__right">{showBlog && <a class="nav__blog" href="/blog/">Blog</a>}
+      <div class="nav__right">{showBlog && <a class="nav__blog" href={blogHref}>Blog</a>}
         <div class="nav__lang" role="group" aria-label="Ngôn ngữ">
           <a href="/" hreflang="en" lang="en">English</a>
           <a href="/es/" hreflang="es" lang="es">Español</a>
@@ -1505,7 +1507,7 @@ const showBlog = await blogHasPosts();
       </div>
       <div class="footer__col footer__col--right">
         <div>(207) 518-1374 · 24 giờ</div>
-        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href="/blog/">Blog</a></div>}{SHOW_PRIVACY && <div><a href="/privacy/" hreflang="en">Quyền riêng tư</a></div>}
+        <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href={blogHref}>Blog</a></div>}{SHOW_PRIVACY && <div><a href="/privacy/" hreflang="en">Quyền riêng tư</a></div>}
       </div>
     </footer>
 
