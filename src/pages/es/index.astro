@@ -200,7 +200,7 @@ const blogHref = (await hasArticlesIn('es')) ? '/es/blog/' : '/blog/';
       opacity: 0.78;
     }
     .hero__ctas {
-      display: flex; gap: 16px; margin-top: 44px;
+      display: flex; flex-wrap: wrap; gap: 16px; margin-top: 44px;
     }
     .btn {
       padding: 18px 32px;
@@ -1251,7 +1251,7 @@ const blogHref = (await hasArticlesIn('es')) ? '/es/blog/' : '/blog/';
     <section class="hero">
       <div class="hero__grid">
         <div>
-          <div class="eyebrow">Vida con apoyo e independiente · Condado de Los Ángeles</div>
+          <div class="eyebrow">Vida con apoyo e independiente · Autodeterminación</div>
           <h1>
             Bienvenidos<br>
             al próximo capítulo.<br>
@@ -1263,6 +1263,7 @@ const blogHref = (await hasArticlesIn('es')) ? '/es/blog/' : '/blog/';
           <div class="hero__ctas">
             <a class="btn btn--solid" href="#testimonials">Testimonios</a>
             <a class="btn btn--ghost" href="#services">¿Qué es SLS / ILS?</a>
+            <a class="btn btn--ghost" href="#self-determination">¿Qué es SDP?</a>
           </div>
           <div class="hero__partners">
             <span>Proveedor vendorizado de los Centros Regionales de California · Servicios para adultos en el Condado de Los Ángeles</span>
@@ -1339,7 +1340,7 @@ const blogHref = (await hasArticlesIn('es')) ? '/es/blog/' : '/blog/';
             <li>Servicios de Vida Independiente (ILS)</li>
             <li>Asistencia personal</li>
             <li>Servicios de relevo</li>
-            <li>Integración en la comunidad</li>
+            <li>Apoyos de integración comunitaria</li>
             <li>Ayuda con el transporte</li>
             <li>Apoyo para el empleo y la educación</li>
             <li>Actividades sociales y recreativas</li>
@@ -1635,7 +1636,7 @@ const blogHref = (await hasArticlesIn('es')) ? '/es/blog/' : '/blog/';
         <div>Glendale, CA 91203</div>
       </div>
       <div class="footer__col footer__col--right">
-        <div>(207) 518-1374 · 24 horas</div>
+        <div>(207) 518-1374</div>
         <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href={blogHref}>Blog</a></div>}{SHOW_PRIVACY && <div><a href="/privacy/" hreflang="en">Privacidad</a></div>}
       </div>
     </footer>
@@ -1860,7 +1861,7 @@ const blogHref = (await hasArticlesIn('es')) ? '/es/blog/' : '/blog/';
       "Community access support",
       "Daily living support",
       "Self-advocacy coaching",
-      "24-hour residential support"
+      "24-hour support in the person's own home"
     ],
     "knowsAbout": [
       "California Regional Center system",

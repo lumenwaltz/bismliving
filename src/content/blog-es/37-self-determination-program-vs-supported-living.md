@@ -90,6 +90,8 @@ Si una persona sale del SDP, el Centro Regional tiene que escribir un nuevo IPP 
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
 
+Para las personas del Programa de Autodeterminación: Bism ahora también acompaña a participantes del programa en todo el Condado de Los Ángeles. Lo que ofrecemos: Servicios de Vida con Apoyo (SLS); Servicios de Vida Independiente (ILS); asistencia personal; servicios de relevo; apoyos de integración comunitaria; ayuda con el transporte; apoyo para el empleo y la educación; actividades sociales y recreativas; capacitación en habilidades para la vida diaria; manejo del dinero y presupuesto; y orientación y asistencia en temas de vivienda. Podemos empezar a planificar con usted antes de que el Centro Regional certifique el presupuesto y el plan de gastos (es decir, antes de que les dé su visto bueno). Si usted participa en el programa, díganos qué proveedor de Servicios de Gestión Financiera (FMS) usa.
+
 Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

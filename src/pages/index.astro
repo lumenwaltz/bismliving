@@ -198,7 +198,7 @@ const showBlog = await blogHasPosts();
       opacity: 0.78;
     }
     .hero__ctas {
-      display: flex; gap: 16px; margin-top: 44px;
+      display: flex; flex-wrap: wrap; gap: 16px; margin-top: 44px;
     }
     .btn {
       padding: 18px 32px;
@@ -1249,7 +1249,7 @@ const showBlog = await blogHasPosts();
     <section class="hero">
       <div class="hero__grid">
         <div>
-          <div class="eyebrow">Supported &amp; Independent Living · Los Angeles County</div>
+          <div class="eyebrow">Supported &amp; Independent Living · Self-Determination</div>
           <h1>
             Welcome to<br>
             your next chapter.<br>
@@ -1261,6 +1261,7 @@ const showBlog = await blogHasPosts();
           <div class="hero__ctas">
             <a class="btn btn--solid" href="#testimonials">Testimonials</a>
             <a class="btn btn--ghost" href="#services">What is SLS / ILS?</a>
+            <a class="btn btn--ghost" href="#self-determination">What is SDP?</a>
           </div>
           <div class="hero__partners">
             <span>California Regional Center vendor · Serving adults across LA County</span>
@@ -1336,8 +1337,8 @@ const showBlog = await blogHasPosts();
             <li>Supported Living Services (SLS)</li>
             <li>Independent Living Services (ILS)</li>
             <li>Personal assistance</li>
-            <li>Respite care</li>
-            <li>Community integration</li>
+            <li>Respite services</li>
+            <li>Community integration supports</li>
             <li>Transportation assistance</li>
             <li>Employment and education support</li>
             <li>Social and recreational activities</li>
@@ -1632,7 +1633,7 @@ const showBlog = await blogHasPosts();
         <div>Glendale, CA 91203</div>
       </div>
       <div class="footer__col footer__col--right">
-        <div>(207) 518-1374 · 24 hours</div>
+        <div>(207) 518-1374</div>
         <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href="/blog/">Blog</a></div>}{SHOW_PRIVACY && <div><a href="/privacy/">Privacy</a></div>}
       </div>
     </footer>
@@ -1856,7 +1857,7 @@ const showBlog = await blogHasPosts();
       "Community access support",
       "Daily living support",
       "Self-advocacy coaching",
-      "24-hour residential support"
+      "24-hour support in the person's own home"
     ],
     "knowsAbout": [
       "California Regional Center system",

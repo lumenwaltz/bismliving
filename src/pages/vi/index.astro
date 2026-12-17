@@ -200,7 +200,7 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
       opacity: 0.78;
     }
     .hero__ctas {
-      display: flex; gap: 16px; margin-top: 44px;
+      display: flex; flex-wrap: wrap; gap: 16px; margin-top: 44px;
     }
     .btn {
       padding: 18px 32px;
@@ -1251,7 +1251,7 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
     <section class="hero">
       <div class="hero__grid">
         <div>
-          <div class="eyebrow">Sống Có Hỗ Trợ và Sống Độc Lập · Quận Los Angeles</div>
+          <div class="eyebrow">Sống Có Hỗ Trợ và Sống Độc Lập · Tự Quyết</div>
           <h1>
             Chào mừng<br>
             đến chương tiếp theo.<br>
@@ -1263,6 +1263,7 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
           <div class="hero__ctas">
             <a class="btn btn--solid" href="#testimonials">Lời chia sẻ</a>
             <a class="btn btn--ghost" href="#services">SLS / ILS là gì?</a>
+            <a class="btn btn--ghost" href="#self-determination">SDP là gì?</a>
           </div>
           <div class="hero__partners">
             <span>Nhà cung cấp dịch vụ được Trung tâm khu vực California chấp thuận · Phục vụ người lớn khắp Quận Los Angeles · Có nhân viên nói tiếng Việt</span>
@@ -1337,9 +1338,9 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
           <ul class="sdp__list">
             <li>Dịch Vụ Sống Có Hỗ Trợ (SLS)</li>
             <li>Dịch Vụ Sinh Hoạt Độc Lập (ILS)</li>
-            <li>Trợ giúp cá nhân</li>
+            <li>Hỗ trợ cá nhân</li>
             <li>Chăm sóc thay thế tạm</li>
-            <li>Hòa nhập cộng đồng</li>
+            <li>Hỗ trợ hòa nhập cộng đồng</li>
             <li>Hỗ trợ đi lại</li>
             <li>Hỗ trợ việc làm và học tập</li>
             <li>Sinh hoạt xã hội và giải trí</li>
@@ -1635,7 +1636,7 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
         <div>Glendale, CA 91203</div>
       </div>
       <div class="footer__col footer__col--right">
-        <div>(207) 518-1374 · 24 giờ</div>
+        <div>(207) 518-1374</div>
         <div><a href="mailto:info@bismliving.com">info@bismliving.com</a></div>{showBlog && <div><a href={blogHref}>Blog</a></div>}{SHOW_PRIVACY && <div><a href="/privacy/" hreflang="en">Quyền riêng tư</a></div>}
       </div>
     </footer>
@@ -1860,7 +1861,7 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
       "Community access support",
       "Daily living support",
       "Self-advocacy coaching",
-      "24-hour residential support"
+      "24-hour support in the person's own home"
     ],
     "knowsAbout": [
       "California Regional Center system",
