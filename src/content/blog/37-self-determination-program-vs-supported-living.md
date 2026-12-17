@@ -88,6 +88,8 @@ If a person leaves SDP, the Regional Center must write a new IPP with no gap in 
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
 
+Bism now also works with people in the Self-Determination Program, across Los Angeles County. What we provide: Supported Living Services (SLS); Independent Living Services (ILS); personal assistance; respite care; community integration; transportation assistance; employment and education support; social and recreational activities; daily living skills training; money management and budgeting; and housing navigation and assistance. We can start planning with you before the budget and spending plan are approved. If you are in the program, please tell us which financial management service (FMS) you use.
+
 To get started, use the Request services form on bismliving.com and we will reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

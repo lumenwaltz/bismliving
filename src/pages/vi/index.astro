@@ -374,6 +374,92 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
       opacity: 0.65;
     }
 
+    /* ---------- Self-Determination Program ---------- */
+    .sdp {
+      background: var(--surface);
+      padding: 120px 80px;
+    }
+    .sdp__grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .sdp h2 {
+      font-family: var(--display);
+      font-size: 56px;
+      font-weight: 300;
+      line-height: 1.02;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    .sdp__text p {
+      font-size: 17px;
+      line-height: 1.65;
+      margin: 28px 0 0;
+      max-width: 480px;
+      opacity: 0.8;
+    }
+    .sdp__more {
+      display: inline-block;
+      margin-top: 28px;
+      font-size: 15px;
+      color: var(--accent-deep);
+      text-underline-offset: 3px;
+    }
+    .sdp__panel {
+      background: var(--paper);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 44px 48px;
+    }
+    .sdp__label {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent-deep);
+      margin-bottom: 16px;
+    }
+    .sdp__list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      column-count: 2;
+      column-gap: 36px;
+    }
+    .sdp__list li {
+      break-inside: avoid;
+      position: relative;
+      padding: 10px 0 10px 22px;
+      border-top: 1px solid var(--border-soft);
+      font-size: 16px;
+      line-height: 1.45;
+    }
+    .sdp__list li::before {
+      content: "";
+      position: absolute;
+      left: 0; top: 21px;
+      width: 10px; height: 1px;
+      background: var(--accent-deep);
+    }
+    .sdp__note {
+      margin: 28px 0 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .sdp__cta { margin-top: 28px; }
+    @media (max-width: 1100px) {
+      .sdp__grid { grid-template-columns: 1fr; gap: 48px; }
+      .sdp__grid > * { min-width: 0; }
+    }
+    @media (max-width: 700px) {
+      .sdp h2 { font-size: 36px; }
+      .sdp__panel { padding: 28px 22px; }
+      .sdp__list { column-count: 1; }
+      .sdp p, .sdp li { overflow-wrap: break-word; }
+    }
+
     /* ---------- Approach manifesto (B) ---------- */
     .approach {
       padding: 160px 80px;
@@ -1232,6 +1318,45 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
       </div>
     </section>
 
+    <!-- ===================== SELF-DETERMINATION PROGRAM ===================== -->
+    <section class="sdp" id="self-determination">
+      <div class="sdp__grid">
+        <div class="sdp__text">
+          <div class="eyebrow">Chương Trình Tự Quyết · SDP</div>
+          <h2>Kế hoạch của quý vị, sự hỗ trợ do quý vị chọn.</h2>
+          <p>
+            Trong Chương Trình Tự Quyết (Self-Determination Program, SDP), người tham gia và gia đình có thêm tự do, quyền chủ động và trách nhiệm khi chọn các dịch vụ và sự hỗ trợ trong Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) của người đó. Ngân sách cá nhân là số tiền người đó có thể dùng để mua các dịch vụ và sự hỗ trợ ghi trong kế hoạch chi tiêu.
+          </p>
+          <p>
+            Bism Supported Living, LLC nay cũng đồng hành cùng những người tham gia chương trình này, khắp Quận Los Angeles.
+          </p>
+          <a class="sdp__more" href="/blog/self-determination-program-vs-supported-living/" hreflang="en">Chương trình này khác dịch vụ sống có hỗ trợ thông thường thế nào (bài viết bằng tiếng Anh) →</a>
+        </div>
+        <div class="sdp__panel">
+          <div class="sdp__label">Những dịch vụ Bism cung cấp</div>
+          <ul class="sdp__list">
+            <li>Dịch Vụ Sống Có Hỗ Trợ (SLS)</li>
+            <li>Dịch Vụ Sinh Hoạt Độc Lập (ILS)</li>
+            <li>Trợ giúp cá nhân</li>
+            <li>Chăm sóc thay thế tạm</li>
+            <li>Hòa nhập cộng đồng</li>
+            <li>Hỗ trợ đi lại</li>
+            <li>Hỗ trợ việc làm và học tập</li>
+            <li>Sinh hoạt xã hội và giải trí</li>
+            <li>Huấn luyện kỹ năng sinh hoạt hằng ngày</li>
+            <li>Quản lý tiền bạc và chi tiêu</li>
+            <li>Hướng dẫn và hỗ trợ về nhà ở</li>
+          </ul>
+          <p class="sdp__note">
+            Chúng tôi có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu được chấp thuận. Khi liên lạc với chúng tôi, xin cho chúng tôi biết quý vị đang dùng nhà cung cấp Dịch Vụ Quản Lý Tài Chính (financial management service, FMS) nào.
+          </p>
+          <div class="sdp__cta">
+            <a class="btn btn--solid" href="#cta" data-modal="modal-request">Yêu cầu dịch vụ →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== APPROACH + REMAINING SECTIONS (bottom heart zone) ===================== -->
     <div class="heart-zone heart-zone--bottom">
       <div class="heart-zone__anchor heart-zone__anchor--left">
@@ -1446,6 +1571,10 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
           <details class="faq__item">
             <summary class="faq__q">SLS và ILS khác nhau thế nào?<span class="faq__plus">+</span></summary>
             <div class="faq__a">Dịch Vụ Sống Có Hỗ Trợ (SLS) giúp người lớn sống trong chính ngôi nhà của mình, với hỗ trợ riêng có thể lên đến 24 giờ mỗi ngày. Dịch Vụ Sinh Hoạt Độc Lập (ILS) dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Cả hai đều do Trung tâm khu vực California tài trợ.</div>
+          </details>
+          <details class="faq__item">
+            <summary class="faq__q">Bism có làm việc với người tham gia Chương Trình Tự Quyết không?<span class="faq__plus">+</span></summary>
+            <div class="faq__a">Có, Bism Supported Living, LLC nay cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP) khắp Quận Los Angeles. Chúng tôi có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu được chấp thuận. Khi liên lạc với chúng tôi, xin cho chúng tôi biết quý vị đang dùng nhà cung cấp Dịch Vụ Quản Lý Tài Chính (financial management service, FMS) nào.</div>
           </details>
           <details class="faq__item">
             <summary class="faq__q">Ai hội đủ điều kiện nhận dịch vụ?<span class="faq__plus">+</span></summary>
@@ -1726,6 +1855,7 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
     "serviceType": [
       "Supported Living Services (SLS)",
       "Independent Living Services (ILS)",
+      "Services for Self-Determination Program (SDP) participants",
       "Person-centered planning",
       "Community access support",
       "Daily living support",
@@ -1763,6 +1893,11 @@ const blogHref = (await hasArticlesIn('vi')) ? '/vi/blog/' : '/blog/';
         "@type": "Question",
         "name": "SLS và ILS khác nhau thế nào?",
         "acceptedAnswer": { "@type": "Answer", "text": "Dịch Vụ Sống Có Hỗ Trợ (SLS) giúp người lớn sống trong chính ngôi nhà của mình, với hỗ trợ riêng có thể lên đến 24 giờ mỗi ngày. Dịch Vụ Sinh Hoạt Độc Lập (ILS) dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Cả hai đều do Trung tâm khu vực California tài trợ." }
+      },
+      {
+        "@type": "Question",
+        "name": "Bism có làm việc với người tham gia Chương Trình Tự Quyết không?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Có, Bism Supported Living, LLC nay cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP) khắp Quận Los Angeles. Chúng tôi có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu được chấp thuận. Khi liên lạc với chúng tôi, xin cho chúng tôi biết quý vị đang dùng nhà cung cấp Dịch Vụ Quản Lý Tài Chính (financial management service, FMS) nào." }
       },
       {
         "@type": "Question",
