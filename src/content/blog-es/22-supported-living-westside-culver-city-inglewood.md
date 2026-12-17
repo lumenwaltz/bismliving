@@ -1,0 +1,93 @@
+---
+number: 22
+slug: "supported-living-westside-culver-city-inglewood"
+lang: es
+title: "Vida con apoyo en Culver City, Inglewood y Santa Monica: guía para las familias del área de Westside Regional Center"
+description: "Vida con apoyo en Culver City, Inglewood, Santa Monica y el Westside: Westside Regional Center, sus estándares, vivienda y transporte."
+keyword: "vida con apoyo Culver City Inglewood"
+checked: true
+bismConfirmed: true
+version: 1
+translatedFrom: "22-supported-living-westside-culver-city-inglewood.md"
+internalLinks:
+  - href: "/es/blog/supported-living-services-los-angeles-county"
+    text: "los 7 Centros Regionales del Condado de LA"
+  - href: "/es/blog/how-to-get-supported-living-services"
+    text: "guía paso a paso para obtener SLS"
+  - href: "/es/blog/independent-living-skills-training"
+    text: "qué enseñan los ILS"
+  - href: "/es/blog/roommates-supported-living"
+    text: "compañeros de vivienda en la vida con apoyo"
+  - href: "/es/blog/supported-living-housing-los-angeles"
+    text: "cómo encontrar vivienda para la vida con apoyo en Los Ángeles"
+datePublished: 2026-12-17
+---
+
+Si su familia vive en Culver City, Inglewood, Santa Monica o lugares cercanos como Hawthorne y El Segundo, lo más probable es que su Centro Regional sea Westside Regional Center (Centro Regional Westside, WRC). Esta guía reúne detalles locales que verificamos en diciembre de 2026. Para ver el panorama general, lea nuestro resumen sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
+
+*Bism es una agencia independiente. Esta guía no fue escrita ni respaldada por Westside Regional Center (Centro Regional Westside).*
+
+## ¿Qué lugares atiende Westside Regional Center?
+
+La página del área de servicio de Westside enumera 21 lugares, entre ellos Culver City, Inglewood, Santa Monica, Beverly Hills, Malibu, Venice, Westchester, Hawthorne, El Segundo, Gardena y Lawndale. Su lista de códigos postales incluye del 90230 al 90232 de Culver City y del 90301 al 90305 de Inglewood.
+
+El estado describe el área de Westside como los distritos de salud de Inglewood y Santa Monica-West. Como en el Condado de Los Ángeles las áreas siguen los distritos de salud, no los límites de las ciudades, algunos códigos postales están divididos. Dos mapas antiguos del área de servicio que todavía aparecen enlazados en la página de Westside (de 2009 y de 2012) marcan como divididos algunos códigos postales de Los Ángeles, West Los Angeles y Gardena, y uno dice que una pequeña parte de Gardena la atiende South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles).
+
+Según lo que verificamos en diciembre de 2026, todas las calles de Culver City, Inglewood y Santa Monica que probamos en el buscador de Centros Regionales del condado dieron como resultado Westside. Para su propia dirección, use el buscador del estado en dds.ca.gov/rc/lookup-rcs-by-county.
+
+## Cómo comunicarse con Westside
+
+Para presentar una solicitud, envíe en línea el formulario de referido (referral) que está en la página de admisión de Westside. Para un adulto, la página de Westside para personas de 3 años o más indica que su oficina de admisión atiende en el (310) 258-4121; el número 310-258-4096 que aparece en su página de admisión es, según el estado, la línea de Early Start (Programa de Comienzo Temprano) de Westside, para niños menores de 3 años. Westside dice que la admisión es gratuita, está abierta a todas las personas sin importar su situación migratoria, y es posible a cualquier edad si la condición comenzó antes de los 18 años. Para cualquier persona mayor de 3 años, la admisión tiene que terminarse dentro de los 120 días. Si se determina que la persona no es elegible, usted recibirá un aviso por escrito que explica cómo apelar.
+
+La oficina de Westside está en 777 S. Aviation Blvd, Suite 105, El Segundo, CA 90245, abierta de 8:00 a.m. a 5:00 p.m., teléfono (310) 258-4000. Westside dice que su oficina de Culver City cerró y que ahora todos los servicios se dan en El Segundo, aunque algunos listados antiguos todavía muestran la dirección de Culver City.
+
+Westside traduce documentos escritos y ofrece intérpretes en las reuniones de planificación cuando el idioma preferido de la familia no es el inglés. Su Westside Family Resource and Empowerment Center (centro de recursos para familias dirigido por padres, WFREC) atiende en el (310) 258-4063 o en wfrec.org. Su curso en línea para familias, el Family Welcome Experience (curso de bienvenida para familias), incluye entre sus temas los programas de vivienda y de ayuda con el alquiler; pregúntele a su coordinador de servicios o al WFREC cómo inscribirse.
+
+## Los estándares propios de Westside para los Servicios de Vida con Apoyo (SLS) y de Vida Independiente (ILS)
+
+Nuestra [guía paso a paso para obtener SLS](/es/blog/how-to-get-supported-living-services) explica los pasos. Los estándares por escrito de Westside (aprobados por el estado en septiembre de 2024) agregan detalles locales.
+
+**Servicios de Vida con Apoyo (SLS).** El estándar de Westside dice que la vida con apoyo funciona para las personas sin importar la gravedad de sus necesidades de apoyo, y que en algunos casos se pueden ofrecer cuidado y supervisión las 24 horas. Para decidir si los SLS son adecuados, las pautas de Westside toman en cuenta puntos como:
+
+- si la persona tiene, o puede obtener, los ingresos para pagar la renta, los servicios públicos, la comida y otros gastos de vida, a menos que se otorgue una excepción
+- si se han aprovechado al máximo los beneficios públicos como los Servicios de Apoyo en el Hogar (IHSS) y la Seguridad de Ingreso Suplementario (SSI)
+- si se pueden encontrar, y están disponibles, los apoyos necesarios para mantener a salvo a la persona y a los demás, por ejemplo para alguien que necesita atención de enfermería continua o ayuda personal las 24 horas
+
+**Servicios de Vida Independiente (ILS).** Los ILS se pueden recibir mientras el adulto todavía vive con su familia, y por lo general son para adultos de 18 años o más que no son elegibles para programas pagados por la escuela. Westside organiza primero una evaluación y revisa el progreso después de un año. En un hogar familiar, la persona necesita oportunidades reales de usar las habilidades (por ejemplo, que se le permita usar la cocina), o es posible que Westside no pague la capacitación. Lea más sobre [qué enseñan los ILS](/es/blog/independent-living-skills-training).
+
+## Dinero y vivienda
+
+La persona paga la renta, la comida y los servicios públicos, por lo general con SSI u otros ingresos. Los gastos de mudanza, como el depósito de seguridad y los muebles, los paga la propia persona (algunas familias deciden ayudar). El Centro Regional puede pagarlos solo en casos limitados, con la aprobación de su director ejecutivo.
+
+Una agencia de SLS no debe ser el arrendador de la persona (quien le alquila la vivienda) ni tener un interés económico en su vivienda. Así, la persona puede cambiar de agencia sin perder su vivienda. Las reglas del estado permiten una excepción solo si la agencia la explica por escrito al Centro Regional y demuestra que es mejor para la persona, y la persona lo entiende y está de acuerdo. Algunos Centros Regionales, como North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles), no la permiten en absoluto.
+
+Cuando revisamos las listas de los Vales de Elección de Vivienda (conocidos como Sección 8) en diciembre de 2026:
+
+- **Santa Monica:** las listas de espera de la Sección 8 de Santa Monica Housing Authority (Autoridad de Vivienda de Santa Monica) estaban cerradas desde el 21 de abril de 2025. Su página para presentar solicitudes decía que la lista sigue abierta solo para las personas que cumplen sus prioridades «Tier 1», que se explican en su plan; pregúntele a la Autoridad de Vivienda si usted reúne los requisitos.
+- **Inglewood:** la lista de espera de Inglewood Housing Authority (Autoridad de Vivienda de Inglewood) estaba cerrada. Su página dice que cualquier persona puede presentar una solicitud, en línea, cuando se abra.
+- **Culver City:** Culver City administra su propio programa de Sección 8. No pudimos leer la página de vivienda de la ciudad. El sitio de solicitudes en línea que Culver City Housing Authority (Autoridad de Vivienda de Culver City) ha usado para listas de espera anteriores (waitlistcheck.com) no mostraba listas abiertas, pero pregúntele a la División de Vivienda (Housing Division) de la ciudad antes de suponer que su lista está cerrada.
+- **Ciudad de Los Ángeles y condado:** la lista de Housing Authority of the City of Los Angeles (Autoridad de Vivienda de la Ciudad de Los Ángeles, HACLA) estaba cerrada y, según HACLA, no era probable que volviera a abrirse pronto; la de LACDA estaba cerrada, excepto para los referidos de familias sin hogar.
+
+¿Busca un compañero de vivienda? La página para adultos de Westside dice que un mentor entre pares de su grupo gratuito Networking and Life Skills Group (grupo de contactos y habilidades para la vida) puede ayudar. Vea [compañeros de vivienda en la vida con apoyo](/es/blog/roommates-supported-living) y [cómo encontrar vivienda para la vida con apoyo en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
+
+## Cómo moverse
+
+El estándar de transporte de Westside dice que pagará pases de autobús para los adultos que puedan usar el transporte público, y que a cualquier persona que pida ayuda para trasladarse primero se le evalúa para una capacitación en movilidad. Entre las opciones locales están los autobuses y trenes de Metro (Metro dice que los pasajeros con discapacidad pueden reunir los requisitos para viajar gratis o con descuento), el Big Blue Bus de Santa Monica, y Access Services, el servicio de paratránsito del condado, que decide la elegibilidad en una evaluación en persona.
+
+## Preguntas frecuentes
+
+**¿A Culver City la atiende Westside Regional Center?** Por lo general, sí. Culver City y sus códigos postales del 90230 al 90232 están en la lista del propio Westside, aunque la hoja de códigos postales de otro centro muestra el 90232 como compartido, así que verifique su dirección exacta en el buscador del estado.
+
+**¿Es posible la vida con apoyo con grandes necesidades de apoyo?** El estándar de Westside dice que funciona sin importar la gravedad de las necesidades de apoyo, y que en algunos casos se pueden ofrecer cuidado y supervisión las 24 horas. Sus pautas también preguntan si se pueden encontrar los apoyos necesarios para mantener a salvo a la persona. Lo que se paga depende del plan de la persona.
+
+**¿Puede mi hijo o hija adulto recibir ILS mientras vive con nosotros?** Sí. El estándar de ILS de Westside lo permite en un hogar familiar, si la persona tiene oportunidades reales de usar ahí las habilidades.
+
+## Cómo puede ayudar Bism
+
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+
+Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestro personal habla inglés, español y vietnamita, y ofrecemos búsqueda de compañeros de vivienda. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
+
+Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
