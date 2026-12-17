@@ -13,8 +13,9 @@
 // switch, so it never adds the page by itself.
 export type PrivacyMode = 'final' | 'draft' | 'off';
 
-export const PRIVACY_MODE: PrivacyMode =
-  process.env.PRIVACY_FINAL === '1' ? 'final' : process.env.PREVIEW_DRAFTS === '1' ? 'draft' : 'off';
+// Approved for Bism by Johnny on 2026-12-17: the page is now always built as the
+// final page. To take it down again, set PRIVACY_OFF=1 in the build.
+export const PRIVACY_MODE: PrivacyMode = process.env.PRIVACY_OFF === '1' ? 'off' : 'final';
 
 /** True when the page is built and the footers link to it. */
 export const SHOW_PRIVACY = PRIVACY_MODE !== 'off';
