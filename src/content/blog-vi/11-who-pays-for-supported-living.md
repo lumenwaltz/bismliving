@@ -31,7 +31,7 @@ Bài hướng dẫn này đi qua cả hai phần. Quý vị cũng sẽ biết th
 
 ## Hai phần riêng biệt: dịch vụ và chi phí sinh hoạt
 
-Ở California, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) được sắp xếp sao cho sự hỗ trợ và chỗ ở được tách riêng. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Nếu quý vị mới tìm hiểu, bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california) giải thích những điều cơ bản.
+Ở California, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) được sắp xếp sao cho sự hỗ trợ và chỗ ở được tách riêng. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Nếu quý vị mới tìm hiểu, bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california) giải thích những điều cơ bản.
 
 Quý vị có thể hình dung như có hai phần:
 

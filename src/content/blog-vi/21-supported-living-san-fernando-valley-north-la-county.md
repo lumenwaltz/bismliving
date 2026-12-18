@@ -51,7 +51,7 @@ NLACRC cho biết điều phối viên dịch vụ phải trả lời tin nhắn
 
 ## Buổi định hướng và bộ hồ sơ về Dịch Vụ Sống Có Hỗ Trợ (SLS) của NLACRC
 
-Mẫu đơn của NLACRC ghi rằng để xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), trước hết quý vị phải tham dự buổi định hướng về dịch vụ SLS của trung tâm. Mỗi tháng NLACRC tổ chức một buổi (xin xem trang web của NLACRC để biết buổi tới là trực tuyến hay gặp trực tiếp). Khi chúng tôi kiểm tra, trang web của họ ghi rằng các buổi diễn ra từ 3:00 đến 4:00 chiều, qua máy vi tính hoặc điện thoại; hãy báo cho điều phối viên dịch vụ rằng quý vị muốn tham dự, và thông tin đăng nhập sẽ được gửi khi gần đến ngày. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Mẫu đơn của NLACRC ghi rằng để xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), trước hết quý vị phải tham dự buổi định hướng về dịch vụ SLS của trung tâm. Mỗi tháng NLACRC tổ chức một buổi (xin xem trang web của NLACRC để biết buổi tới là trực tuyến hay gặp trực tiếp). Khi chúng tôi kiểm tra, trang web của họ ghi rằng các buổi diễn ra từ 3:00 đến 4:00 chiều, qua máy vi tính hoặc điện thoại; hãy báo cho điều phối viên dịch vụ rằng quý vị muốn tham dự, và thông tin đăng nhập sẽ được gửi khi gần đến ngày. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Sau buổi định hướng, mẫu thỏa thuận của NLACRC nêu các bước tiếp theo:
 
@@ -63,7 +63,7 @@ NLACRC cho các gia đình biết có thể mất từ ba tháng đến một n�
 
 Những điểm riêng của địa phương, lấy từ tài liệu trình chiếu và các tiêu chuẩn bằng văn bản của NLACRC:
 
-- **Đi lại.** Tài liệu trình chiếu của NLACRC ghi rằng dịch vụ SLS có thể lo việc đưa đón, còn Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) thì không.
+- **Đi lại.** Tài liệu trình chiếu của NLACRC ghi rằng dịch vụ SLS có thể lo việc đưa đón, còn Dịch Vụ Sinh Hoạt Độc Lập (ILS) thì không.
 - **Dịch vụ ILS trước khi dọn nhà.** Dịch Vụ Sinh Hoạt Độc Lập (ILS) có thể diễn ra trong nhà gia đình. Đối với việc dọn nhà đã có dự tính, tiêu chuẩn của NLACRC ghi rằng dịch vụ ILS thường được cung cấp trong sáu tháng cuối cùng trước khi dọn, kèm theo một dấu hiệu nào đó cho thấy người đó sẽ có tiền để dọn đi.
 - **IHSS.** NLACRC sẽ không dùng dịch vụ SLS để thay thế Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS). Trung tâm cũng sẽ không trả tiền cho loại trợ giúp đó đối với người hội đủ điều kiện nhận IHSS nhưng từ chối nộp đơn, trừ khi giám đốc điều hành của trung tâm miễn điều này trong những hoàn cảnh hết sức đặc biệt.
 

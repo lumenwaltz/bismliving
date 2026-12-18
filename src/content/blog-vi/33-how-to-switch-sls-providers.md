@@ -27,7 +27,7 @@ Có lúc một cơ quan cung cấp dịch vụ sống có hỗ trợ không còn
 
 ## Quý vị có quyền đổi cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS)
 
-Quy định về sống có hỗ trợ của California cho những người nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) quyền chọn và đổi cơ quan SLS cũng như nhân viên hỗ trợ trực tiếp của mình. Mẫu đơn SLS của chính Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center) cũng nhắc lại quyền này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Quy định về sống có hỗ trợ của California cho những người nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) quyền chọn và đổi cơ quan SLS cũng như nhân viên hỗ trợ trực tiếp của mình. Mẫu đơn SLS của chính Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center) cũng nhắc lại quyền này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Trung tâm khu vực cũng phải đồng ý tài trợ cho cơ quan mới. Khi một nhà cung cấp được chọn qua Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP), luật tiểu bang yêu cầu Trung tâm khu vực và người đó xem xét chất lượng và thành tích của nhà cung cấp, cùng với sự lựa chọn của người đó. Chi phí cũng được tính đến: trong số các cơ quan có chất lượng tương đương và đáp ứng được kế hoạch, nói chung luật hướng đến cơ quan ít tốn kém nhất.
 

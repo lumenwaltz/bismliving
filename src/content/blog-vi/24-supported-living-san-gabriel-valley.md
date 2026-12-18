@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu quý vị sống ở San Gabriel Valley hoặc Pomona Valley, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết sống có hỗ trợ diễn ra thế nào trên toàn quận, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Nếu quý vị sống ở San Gabriel Valley hoặc Pomona Valley, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết sống có hỗ trợ diễn ra thế nào trên toàn quận, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county).
 
 *Bism là một cơ quan độc lập. Bài hướng dẫn này không do Trung tâm Khu vực San Gabriel/Pomona (San Gabriel/Pomona Regional Center) viết hay bảo trợ.*
 
@@ -64,7 +64,7 @@ Chính sách Mua Dịch Vụ (Purchase of Service) bằng văn bản của SG/PR
 
 ## Quy định của SG/PRC về Dịch Vụ Sinh Hoạt Độc Lập (ILS)
 
-Chính sách về dịch vụ ILS của SG/PRC (được tiểu bang chấp thuận vào tháng 5 năm 2016) mô tả Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) là việc huấn luyện kỹ năng cho người lớn từ 18 tuổi trở lên, tại nhà cùng gia đình hoặc ngoài cộng đồng. Dịch vụ có thể phục vụ những người không tự làm chủ nhà ở của mình. Các lĩnh vực huấn luyện gồm nấu ăn, mua sắm, quản lý tiền bạc, đi phương tiện công cộng, sức khỏe và vệ sinh, tự bênh vực cho mình và an toàn.
+Chính sách về dịch vụ ILS của SG/PRC (được tiểu bang chấp thuận vào tháng 5 năm 2016) mô tả Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) là việc huấn luyện kỹ năng cho người lớn từ 18 tuổi trở lên, tại nhà cùng gia đình hoặc ngoài cộng đồng. Dịch vụ có thể phục vụ những người không tự làm chủ nhà ở của mình. Các lĩnh vực huấn luyện gồm nấu ăn, mua sắm, quản lý tiền bạc, đi phương tiện công cộng, sức khỏe và vệ sinh, tự bênh vực cho mình và an toàn. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 SG/PRC có thể trả tiền cho dịch vụ ILS khi người lớn đó hiểu các mục tiêu, muốn tham gia, và nhóm lập Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) đồng ý rằng dịch vụ sẽ giúp ích. Số giờ được định theo nhu cầu của người đó và được xem xét lại sáu tháng một lần.
 

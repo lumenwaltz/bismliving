@@ -29,7 +29,7 @@ Câu trả lời tùy vào nơi quý vị sống. Quận LA được 7 Trung tâ
 
 ## Dịch vụ sống có hỗ trợ là gì
 
-Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) giúp người lớn từ 18 tuổi trở lên có khuyết tật phát triển sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Sự hỗ trợ mang tính cá nhân và linh hoạt. Dịch vụ có thể gồm giúp đỡ về sinh hoạt hằng ngày, nấu ăn, tiền bạc, chăm sóc y tế, sinh hoạt cộng đồng, chọn người ở chung, và nhiều việc khác.
+Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) giúp người lớn từ 18 tuổi trở lên có khuyết tật phát triển sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Sự hỗ trợ mang tính cá nhân và linh hoạt. Dịch vụ có thể gồm giúp đỡ về sinh hoạt hằng ngày, nấu ăn, tiền bạc, chăm sóc y tế, sinh hoạt cộng đồng, chọn người ở chung, và nhiều việc khác.
 
 Dịch vụ SLS được điều phối và tài trợ qua các Trung tâm khu vực, là những cơ quan phi lợi nhuận có hợp đồng với Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS) của California. Toàn tiểu bang có 21 Trung tâm khu vực, và 7 trung tâm trong số đó phục vụ Quận Los Angeles.
 

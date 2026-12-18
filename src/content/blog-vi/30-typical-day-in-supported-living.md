@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Các gia đình thường hỏi một ngày sẽ ra sao khi người thân của họ dọn về nơi ở riêng với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Câu trả lời thật lòng là không có một ngày tiêu chuẩn nào cả. Các quy định của California được xây dựng để chính người đó sắp đặt nếp sinh hoạt, và sự hỗ trợ được sắp xếp xoay quanh nếp sinh hoạt đó. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Các gia đình thường hỏi một ngày sẽ ra sao khi người thân của họ dọn về nơi ở riêng với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Câu trả lời thật lòng là không có một ngày tiêu chuẩn nào cả. Các quy định của California được xây dựng để chính người đó sắp đặt nếp sinh hoạt, và sự hỗ trợ được sắp xếp xoay quanh nếp sinh hoạt đó.
 
 Bài hướng dẫn này giải thích những gì định hình một ngày trong sống có hỗ trợ, rồi đi qua ba ví dụ ở các mức hỗ trợ khác nhau. Các ví dụ chỉ để minh họa, được ghép lại từ những loại giúp đỡ mà quy định của tiểu bang liệt kê. Đó không phải là người thật, và cũng không phải lịch làm việc của bất kỳ cơ quan nào. Số giờ trong các ví dụ không phải là căn cứ để biết Trung tâm khu vực sẽ chấp thuận bao nhiêu.
 
@@ -53,7 +53,7 @@ Những gì chính sự hỗ trợ có thể bao gồm thì lấy từ danh sác
 - **Thứ Bảy, khi người đó muốn.** Tập đi xe buýt đến một lớp học mới.
 - **Những ngày còn lại trong tuần.** Người đó tự lo, và có một số điện thoại để gọi nhờ giúp bất cứ giờ nào.
 
-Ở mức này, một số người dùng Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), tập trung vào việc dạy kỹ năng, thay vì dịch vụ SLS. Đọc thêm về [sự khác nhau giữa dịch vụ SLS và ILS](/vi/blog/sls-vs-ils-difference).
+Ở mức này, một số người dùng Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), tập trung vào việc dạy kỹ năng, thay vì dịch vụ SLS. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Đọc thêm về [sự khác nhau giữa dịch vụ SLS và ILS](/vi/blog/sls-vs-ils-difference).
 
 ## Ví dụ 2: hỗ trợ mỗi ngày
 

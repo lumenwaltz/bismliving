@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Nhiều gia đình bắt đầu nghĩ đến chuyện có người ở chung khi sống có hỗ trợ vì một lý do đơn giản: tiền thuê nhà ở Los Angeles cao. Có gia đình mong người ở chung sẽ mang lại tình bạn. Có người lớn lại muốn một chỗ ở hoàn toàn cho riêng mình, và điều đó cũng không sao.
 
-Nếu quý vị hoặc con em quý vị sắp bắt đầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), bài hướng dẫn này cho biết có bắt buộc phải có người ở chung không, cái lợi và cái hại, việc ghép người diễn ra ra sao, nên hỏi gì một người có thể sẽ ở chung, và nên làm gì nếu mọi việc không còn ổn. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Nếu quý vị hoặc con em quý vị sắp bắt đầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), bài hướng dẫn này cho biết có bắt buộc phải có người ở chung không, cái lợi và cái hại, việc ghép người diễn ra ra sao, nên hỏi gì một người có thể sẽ ở chung, và nên làm gì nếu mọi việc không còn ổn. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 ## Sống có hỗ trợ có bắt buộc phải có người ở chung không?
 

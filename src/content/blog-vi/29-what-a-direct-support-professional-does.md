@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Khi dịch vụ sống có hỗ trợ bắt đầu, người mà gia đình quý vị có lẽ sẽ gặp nhiều nhất là nhân viên hỗ trợ (DSP, Direct Support Professional): người nhân viên đến nhà và giúp những việc ghi trong kế hoạch. Các quy định về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) của California gọi những người này là «nhân viên phục vụ trực tiếp». Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Khi dịch vụ sống có hỗ trợ bắt đầu, người mà gia đình quý vị có lẽ sẽ gặp nhiều nhất là nhân viên hỗ trợ (DSP, Direct Support Professional): người nhân viên đến nhà và giúp những việc ghi trong kế hoạch. Các quy định về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) của California gọi những người này là «nhân viên phục vụ trực tiếp». Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Bài hướng dẫn này giải thích công việc gồm những gì, không gồm những gì, quy định đào tạo nào áp dụng ở đâu, và gia đình có thể làm việc với nhân viên ra sao. Về những điều căn bản, xin bắt đầu với bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ ở California](/vi/blog/what-are-supported-living-services-california).
 

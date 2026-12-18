@@ -31,7 +31,7 @@ Bài hướng dẫn này nói về cách nhà ở vận hành trong sống có h
 
 ## Bắt đầu từ điều cơ bản: ngôi nhà thuộc về người đó
 
-Với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), người lớn đó sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Đó là một phần lớn khiến dịch vụ SLS khác với nhà tập thể: ngôi nhà là của họ, và họ chọn sống ở đâu và sống với ai. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), người lớn đó sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Đó là một phần lớn khiến dịch vụ SLS khác với nhà tập thể: ngôi nhà là của họ, và họ chọn sống ở đâu và sống với ai. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Vài quy định cần biết:
 

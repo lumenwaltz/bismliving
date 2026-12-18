@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu quý vị đang chuẩn bị cho việc sống có hỗ trợ, có lẽ quý vị sẽ nghe mấy chữ «IHSS» từ sớm và rất thường xuyên. Điều phối viên dịch vụ có thể hỏi con em quý vị đã nộp đơn chưa. Một cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể hỏi con em quý vị có bao nhiêu giờ IHSS. Quý vị có thể thấy như lại thêm một chương trình nữa phải tìm hiểu. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Nếu quý vị đang chuẩn bị cho việc sống có hỗ trợ, có lẽ quý vị sẽ nghe mấy chữ «IHSS» từ sớm và rất thường xuyên. Điều phối viên dịch vụ có thể hỏi con em quý vị đã nộp đơn chưa. Một cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể hỏi con em quý vị có bao nhiêu giờ IHSS. Quý vị có thể thấy như lại thêm một chương trình nữa phải tìm hiểu. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Tin vui là IHSS và sống có hỗ trợ được thiết kế để đi song song với nhau. Trong nhiều kế hoạch sống có hỗ trợ ở California, IHSS lo một phần sự giúp đỡ mà người đó cần, và Dịch Vụ Sống Có Hỗ Trợ (SLS) lo phần còn lại.
 

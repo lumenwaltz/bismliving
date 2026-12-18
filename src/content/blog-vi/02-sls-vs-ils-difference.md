@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Trong một buổi họp ở Trung tâm khu vực, quý vị có thể nghe hai tên gọi nghe gần như giống nhau: Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Cả hai đều giúp người lớn khuyết tật phát triển sống tự lập hơn. Cả hai đều do Trung tâm khu vực tài trợ. Vậy thật sự khác nhau ở chỗ nào?
+Trong một buổi họp ở Trung tâm khu vực, quý vị có thể nghe hai tên gọi nghe gần như giống nhau: Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Cả hai đều giúp người lớn khuyết tật phát triển sống tự lập hơn. Cả hai đều do Trung tâm khu vực tài trợ. Vậy thật sự khác nhau ở chỗ nào?
 
 Bài hướng dẫn này so sánh dịch vụ SLS và ILS song song với nhau. Quý vị sẽ biết với mỗi dịch vụ, người đó có thể sống ở đâu, mỗi dịch vụ thường giúp đỡ nhiều đến mức nào, và cách một số gia đình dùng dịch vụ ILS làm bước đầu tiên trước khi chuyển sang sống có hỗ trợ.
 

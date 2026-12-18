@@ -27,7 +27,7 @@ Bài hướng dẫn này nói về những gì quy định của California đò
 
 ## Quy định đòi hỏi gì ở một cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS)
 
-Các quy định về sống có hỗ trợ của California liệt kê những gì Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) bao gồm. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Có hai mục nói về trường hợp khẩn cấp:
+Các quy định về sống có hỗ trợ của California liệt kê những gì Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) bao gồm. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Có hai mục nói về trường hợp khẩn cấp:
 
 - «Hỗ trợ khẩn cấp 24 giờ, kể cả dịch vụ trực tiếp khi có cuộc gọi xin trợ giúp.» Mục này cũng bao gồm việc giúp có được và sử dụng các thiết bị để gọi trợ giúp khi sức khỏe hoặc sự an toàn bị đe dọa.
 - Giúp người đó «biết đến và sử dụng hiệu quả các phương tiện đi lại, cảnh sát, cứu hỏa và các dịch vụ cấp cứu có sẵn trong cộng đồng».

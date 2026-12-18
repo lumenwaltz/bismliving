@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Kế hoạch hỗ trợ phù hợp hồi năm ngoái có thể không còn hợp với hôm nay. Một công việc mới, một thay đổi về sức khỏe, gia đình giúp được ít hơn hay vài tháng khó khăn đều có thể thay đổi mức độ giúp đỡ mà một người cần tại nhà. Đôi khi sự thay đổi theo chiều ngược lại: có thêm kỹ năng mới nghĩa là cần ít hỗ trợ hơn.
 
-Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) được thiết kế cho chuyện này: quy định của California nói rằng sự hỗ trợ nên thay đổi khi nhu cầu của người đó thay đổi, mà người đó không phải dọn đi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Sau đây là cách kế hoạch được xem xét lại và thay đổi.
+Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) được thiết kế cho chuyện này: quy định của California nói rằng sự hỗ trợ nên thay đổi khi nhu cầu của người đó thay đổi, mà người đó không phải dọn đi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Sau đây là cách kế hoạch được xem xét lại và thay đổi.
 
 ## Khi nào kế hoạch SLS được xem xét lại?
 

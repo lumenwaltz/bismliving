@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 «Con trai tôi đã sẵn sàng chưa?» «Con gái tôi có thật sự sống riêng được không?» Nếu quý vị đang tự hỏi những câu này, quý vị không đơn độc. Nhiều cha mẹ của người lớn khuyết tật phát triển băn khoăn không biết người thân của mình đã sẵn sàng sống có hỗ trợ hay chưa, và nhiều người lớn cũng tự hỏi điều đó về chính mình.
 
-Đây là phần đáng mừng: sẵn sàng nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) không có nghĩa là phải hoàn hảo hay phải tự làm mọi việc một mình. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Bài hướng dẫn này làm rõ những hiểu lầm thường gặp, chia sẻ những dấu hiệu thật sự cho thấy một người có thể đã sẵn sàng, gợi ý những câu nên hỏi người thân của quý vị, và liệt kê những bước nhỏ đầu tiên quý vị có thể làm ngay bây giờ.
+Đây là phần đáng mừng: sẵn sàng nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) không có nghĩa là phải hoàn hảo hay phải tự làm mọi việc một mình. Bài hướng dẫn này làm rõ những hiểu lầm thường gặp, chia sẻ những dấu hiệu thật sự cho thấy một người có thể đã sẵn sàng, gợi ý những câu nên hỏi người thân của quý vị, và liệt kê những bước nhỏ đầu tiên quý vị có thể làm ngay bây giờ.
 
 ## «Sẵn sàng» thật sự có nghĩa là gì trong sống có hỗ trợ
 
@@ -103,7 +103,7 @@ Quý vị không cần quyết định mọi thứ cùng một lúc. Hãy thử 
 
 **Người có nhu cầu hỗ trợ cao có thể sống có hỗ trợ không?** Có, điều đó là có thể. Không nên từ chối dịch vụ SLS chỉ vì mức độ khuyết tật. Luật ghi rằng sự hỗ trợ nên có sẵn thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu, và số giờ được chấp thuận tùy theo nhu cầu đã được đánh giá của người đó và việc Trung tâm khu vực xem xét kế hoạch.
 
-**Chúng tôi có nên thử dịch vụ ILS trước dịch vụ SLS không?** Một số gia đình dùng dịch vụ ILS như một bước đệm, nhưng việc này không bắt buộc. Nhóm lập kế hoạch có thể giúp quyết định điều gì phù hợp nhất.
+**Chúng tôi có nên thử dịch vụ ILS trước dịch vụ SLS không?** Một số gia đình dùng dịch vụ ILS như một bước đệm, nhưng việc này không bắt buộc. Nhóm lập kế hoạch có thể giúp quyết định điều gì phù hợp nhất. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 **Mất bao lâu để bắt đầu sống có hỗ trợ?** Thường mất vài tháng. Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết quá trình này có thể mất đến sáu tháng. NLACRC cho các gia đình biết có thể mất từ ba tháng đến một năm, tính từ lúc bắt đầu quá trình cho đến khi hoàn tất kế hoạch hỗ trợ của người đó.
 

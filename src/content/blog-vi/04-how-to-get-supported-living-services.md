@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Người thân của quý vị muốn có chỗ ở riêng, và quý vị đã nghe rằng Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể giúp được. Nhưng thật sự phải bắt đầu từ đâu? Gọi cho ai, xin những gì, và sẽ mất bao lâu? Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Người thân của quý vị muốn có chỗ ở riêng, và quý vị đã nghe rằng Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể giúp được. Nhưng thật sự phải bắt đầu từ đâu? Gọi cho ai, xin những gì, và sẽ mất bao lâu? Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Bài hướng dẫn này giải thích cách nhận dịch vụ sống có hỗ trợ qua Trung tâm khu vực ở California, từng bước một. Quý vị sẽ biết điều gì diễn ra ở mỗi giai đoạn, quy trình thường mất bao lâu, và những thói quen đơn giản giúp mọi việc tiếp tục tiến triển. Các bước khá giống nhau giữa các Trung tâm khu vực, nhưng chi tiết ở mỗi nơi có thể khác, nên xin luôn hỏi lại điều phối viên dịch vụ của quý vị.
 

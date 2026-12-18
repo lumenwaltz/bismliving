@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Gia đình quý vị đã xin Trung tâm khu vực Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), và giờ quý vị nghe nói bước tiếp theo là một «buổi đánh giá SLS». Như vậy nghĩa là gì? Có phải đó là một bài kiểm tra mà người thân của quý vị phải vượt qua không? Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Gia đình quý vị đã xin Trung tâm khu vực Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), và giờ quý vị nghe nói bước tiếp theo là một «buổi đánh giá SLS». Như vậy nghĩa là gì? Có phải đó là một bài kiểm tra mà người thân của quý vị phải vượt qua không? Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Câu trả lời ngắn gọn là không. Buổi đánh giá SLS là một quá trình tìm hiểu về người đó và xác định họ cần sự hỗ trợ gì để sống trong nhà riêng của mình. Bài hướng dẫn này giúp quý vị hiểu ai thực hiện buổi đánh giá, điều gì diễn ra trong buổi đánh giá, số giờ hỗ trợ được tính ra sao, và gia đình có thể giúp như thế nào để mọi việc suôn sẻ.
 

@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Với nhiều cha mẹ, ý nghĩ con em khuyết tật của mình dọn ra ở riêng mang đến hai cảm xúc cùng lúc. Có niềm hy vọng, vì con trai hay con gái quý vị muốn có cuộc sống của riêng mình. Và có nỗi lo, vì từ lâu quý vị đã là chỗ dựa an toàn cho con.
 
-Cả hai cảm xúc đều bình thường. Một lần dọn nhà như vậy cần thời gian, sự chuẩn bị và sự chung tay. Tin vui là ở California, người lớn khuyết tật phát triển có thể được hỗ trợ để sống trong nhà riêng của mình qua các dịch vụ của Trung tâm khu vực (Regional Center) như Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Cả hai cảm xúc đều bình thường. Một lần dọn nhà như vậy cần thời gian, sự chuẩn bị và sự chung tay. Tin vui là ở California, người lớn khuyết tật phát triển có thể được hỗ trợ để sống trong nhà riêng của mình qua các dịch vụ của Trung tâm khu vực (Regional Center) như Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Bài hướng dẫn này nói về mặt cảm xúc, một lịch trình thực tế, một danh sách việc cần làm, một cách để thử trước, và những tháng đầu có thể diễn ra thế nào.
 

@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Một cuộc họp Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) có thể khiến quý vị cảm thấy mình lép vế. Điều phối viên dịch vụ hiểu rõ hệ thống; quý vị hiểu rõ người thân của mình. Một người bạn, một người bà con hoặc một người bênh vực ngồi bên cạnh có thể giúp quý vị lên tiếng và nhớ những gì đã được thỏa thuận.
 
-Bài hướng dẫn này nói về những ai có thể đến, thông dịch viên, việc ghi âm, các văn phòng bênh vực và phải làm gì nếu cuộc họp không suôn sẻ. Để biết nên mang theo gì và cách xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Bài hướng dẫn này nói về những ai có thể đến, thông dịch viên, việc ghi âm, các văn phòng bênh vực và phải làm gì nếu cuộc họp không suôn sẻ. Để biết nên mang theo gì và cách xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## Tôi có thể mang theo người bênh vực đến cuộc họp IPP không?
 

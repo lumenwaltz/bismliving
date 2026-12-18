@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Ở hầu hết California, một Trung tâm khu vực phục vụ cả một quận hoặc một nhóm quận. Quận Los Angeles thì khác. Bảy Trung tâm khu vực cùng chia nhau quận này, và ranh giới giữa các trung tâm không đi theo ranh giới thành phố. Hai căn nhà cùng một mã zip có thể thuộc về hai trung tâm khác nhau. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Ở hầu hết California, một Trung tâm khu vực phục vụ cả một quận hoặc một nhóm quận. Quận Los Angeles thì khác. Bảy Trung tâm khu vực cùng chia nhau quận này, và ranh giới giữa các trung tâm không đi theo ranh giới thành phố. Hai căn nhà cùng một mã zip có thể thuộc về hai trung tâm khác nhau.
 
 Bài hướng dẫn này nói về cách chia các khu vực, công cụ tra cứu của tiểu bang, mã zip dùng chung, việc dọn nhà, và phải làm gì khi hai trung tâm không thống nhất với nhau. Quý vị mới tìm hiểu về hệ thống này? Hãy bắt đầu với bài [Trung tâm khu vực làm gì](/vi/blog/what-regional-centers-do).
 
@@ -101,7 +101,7 @@ Trên thực tế:
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 

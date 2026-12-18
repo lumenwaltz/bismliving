@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu con em quý vị trong phổ tự kỷ muốn có nhà riêng của mình, California có một dịch vụ được lập ra chính cho việc đó. Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) giúp một người lớn sống trong ngôi nhà mình thuê hoặc sở hữu, với sự hỗ trợ được sắp xếp xoay quanh chính người đó. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Nếu con em quý vị trong phổ tự kỷ muốn có nhà riêng của mình, California có một dịch vụ được lập ra chính cho việc đó. Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) giúp một người lớn sống trong ngôi nhà mình thuê hoặc sở hữu, với sự hỗ trợ được sắp xếp xoay quanh chính người đó. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Bài hướng dẫn về sống có hỗ trợ cho người lớn tự kỷ này nói về ai hội đủ điều kiện, cách điều chỉnh sự hỗ trợ cho từng người, các dịch vụ hành vi, người ở chung và những điều nên hỏi một cơ quan. Đây là thông tin tổng quát, không phải lời khuyên lâm sàng.
 

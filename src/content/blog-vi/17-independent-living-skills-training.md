@@ -23,9 +23,9 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Có thể con em quý vị muốn tự đi xe buýt một mình, tự trả tiền mua đồ ăn, hoặc tự gọi bác sĩ mà không cần quý vị cùng nghe máy. Có thể quý vị đang lo không biết chuyện gì sẽ xảy ra khi quý vị không còn ở bên để giúp. Huấn luyện kỹ năng sống độc lập cho người lớn, tức Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), là một dịch vụ của Trung tâm khu vực được lập ra đúng cho những mục tiêu này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Có thể con em quý vị muốn tự đi xe buýt một mình, tự trả tiền mua đồ ăn, hoặc tự gọi bác sĩ mà không cần quý vị cùng nghe máy. Có thể quý vị đang lo không biết chuyện gì sẽ xảy ra khi quý vị không còn ở bên để giúp. Huấn luyện kỹ năng sống độc lập cho người lớn, tức Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), là một dịch vụ của Trung tâm khu vực được lập ra đúng cho những mục tiêu này.
 
-Bài hướng dẫn này giải thích dịch vụ ILS dạy những gì, kèm theo ví dụ trong đời sống thật. Quý vị cũng sẽ biết thường có bao nhiêu giờ, dịch vụ ILS có thể diễn ra ở đâu, mục tiêu được đưa vào Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) như thế nào, và dịch vụ ILS có thể là một bước tiến tới Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) ra sao.
+Bài hướng dẫn này giải thích dịch vụ ILS dạy những gì, kèm theo ví dụ trong đời sống thật. Quý vị cũng sẽ biết thường có bao nhiêu giờ, dịch vụ ILS có thể diễn ra ở đâu, mục tiêu được đưa vào Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) như thế nào, và dịch vụ ILS có thể là một bước tiến tới Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) ra sao. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## Dịch vụ ILS là gì?
 
