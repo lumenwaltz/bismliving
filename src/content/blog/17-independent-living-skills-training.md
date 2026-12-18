@@ -27,7 +27,7 @@ This guide explains what ILS teaches, with real-life examples. You will also lea
 
 ## What is ILS?
 
-Independent Living Services (ILS) is mostly training. A staff member works with the adult to learn new skills, or keep skills they already have, so they can live as independently as possible. ILS is a service for adults.
+Independent Living Services (ILS) is mostly training. A staff member works with the adult to learn new skills, or keep skills they already have, so they can live as independently as possible. ILS is a service for adults. For a young adult aged 18 to 22 who is still eligible for special education and has no diploma or certificate of completion, the Regional Center generally cannot pay for ILS unless the planning team decides the school cannot meet the need or grants an exemption.
 
 ILS is different from SLS. SLS usually gives more direct, hands-on help, for as long as it is needed, in a home the person rents or owns. ILS focuses on teaching. For a side-by-side look, read [the difference between SLS and ILS](/blog/sls-vs-ils-difference).
 
@@ -78,7 +78,7 @@ ILS covers the everyday tasks of adult life. Training is based on the person's o
 
 ## How many ILS hours can you get?
 
-Hours depend on the person's needs and what the planning team agrees to. Under the Department of Developmental Services rate reform FAQ (April 2025), ILS is generally up to 80 hours per month. The Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team.
+Hours depend on the person's needs and what the planning team agrees to. Under the Department of Developmental Services rate reform FAQ (April 2025) and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month. The Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team.
 
 Regional Centers also have their own written standards. For example, Frank D. Lanterman Regional Center's ILS standard (approved by the state in March 2025) says goals can typically be reached with 16 to 30 hours of training a month, over no more than about two years, but hours are always decided person by person, and some people may need help for longer. Services are reviewed every six months. Disability Rights California says the law gives a person the right to get ILS for as long as they need it and can show a benefit.
 
@@ -121,7 +121,7 @@ ILS is not a required "test" before SLS, though. SLS should not be denied just b
 
 **Can you get ILS while living with your parents?** Yes. ILS can be received in a parent's home or in your own place. SLS is different, since it requires a home the adult rents or owns.
 
-**How many hours of ILS does the Regional Center give?** Under the April 2025 DDS rate reform FAQ, ILS is generally up to 80 hours per month, based on assessed need, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. Your Regional Center's own standard may describe a typical number of hours, so ask your service coordinator.
+**How many hours of ILS does the Regional Center give?** Under the April 2025 DDS rate reform FAQ and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month, based on assessed need, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. Your Regional Center's own standard may describe a typical number of hours, so ask your service coordinator.
 
 **Do you pay for ILS services?** Generally, Regional Center services do not cost the family. The Regional Center may ask about insurance or other resources first.
 

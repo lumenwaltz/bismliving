@@ -29,7 +29,7 @@ Esta guía explica qué enseñan los ILS, con ejemplos de la vida real. También
 
 ## ¿Qué son los ILS?
 
-Los Servicios de Vida Independiente (ILS) son, sobre todo, capacitación. Un miembro del personal trabaja con el adulto para que aprenda habilidades nuevas, o mantenga las que ya tiene, y así pueda vivir de la forma más independiente posible. Los ILS son un servicio para adultos.
+Los Servicios de Vida Independiente (ILS) son, sobre todo, capacitación. Un miembro del personal trabaja con el adulto para que aprenda habilidades nuevas, o mantenga las que ya tiene, y así pueda vivir de la forma más independiente posible. Los ILS son un servicio para adultos. Para un adulto joven de 18 a 22 años que sigue siendo elegible para educación especial y no tiene diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención.
 
 Los ILS son distintos de los SLS. Los SLS por lo general dan una ayuda más directa y práctica, por el tiempo que se necesite, en una vivienda que la persona alquila o que es de su propiedad. Los ILS se enfocan en enseñar. Para compararlos lado a lado, lea [la diferencia entre SLS e ILS](/es/blog/sls-vs-ils-difference).
 
@@ -80,7 +80,7 @@ Los ILS cubren las tareas diarias de la vida adulta. La capacitación se basa en
 
 ## ¿Cuántas horas de ILS se pueden recibir?
 
-Las horas dependen de las necesidades de la persona y de lo que acuerde el equipo de planificación. Según las preguntas frecuentes del Departamento de Servicios de Desarrollo (DDS) sobre la reforma de tarifas (abril de 2025), los ILS son, por lo general, de hasta 80 horas al mes. El director ejecutivo del Centro Regional puede aprobar excepciones en circunstancias especiales identificadas por el equipo de planificación.
+Las horas dependen de las necesidades de la persona y de lo que acuerde el equipo de planificación. Según las preguntas frecuentes del Departamento de Servicios de Desarrollo (DDS) sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS son, por lo general, de hasta 80 horas al mes. El director ejecutivo del Centro Regional puede aprobar excepciones en circunstancias especiales identificadas por el equipo de planificación.
 
 Los Centros Regionales también tienen sus propios estándares por escrito. Por ejemplo, el estándar de ILS de Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman), aprobado por el estado en marzo de 2025, dice que las metas por lo general se pueden alcanzar con 16 a 30 horas de capacitación al mes, en un período de no más de unos dos años, pero las horas siempre se deciden persona por persona, y algunas personas pueden necesitar ayuda por más tiempo. Los servicios se revisan cada seis meses. Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad) dice que la ley le da a la persona el derecho de recibir ILS durante el tiempo que los necesite y pueda demostrar que le benefician.
 
@@ -123,7 +123,7 @@ Sin embargo, los ILS no son una «prueba» obligatoria antes de los SLS. A una p
 
 **¿Se pueden recibir ILS mientras se vive con los padres?** Sí. Los ILS se pueden recibir en la casa de los padres o en su propia vivienda. Los SLS son distintos, ya que requieren una vivienda que el adulto alquila o que es de su propiedad.
 
-**¿Cuántas horas de ILS da el Centro Regional?** Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025), los ILS son, por lo general, de hasta 80 horas al mes, según las necesidades que muestre la evaluación, y el director ejecutivo del Centro Regional puede aprobar excepciones en circunstancias especiales identificadas por el equipo de planificación. Es posible que el estándar propio de su Centro Regional indique una cantidad típica de horas, así que pregúntele a su coordinador de servicios.
+**¿Cuántas horas de ILS da el Centro Regional?** Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS son, por lo general, de hasta 80 horas al mes, según las necesidades que muestre la evaluación, y el director ejecutivo del Centro Regional puede aprobar excepciones en circunstancias especiales identificadas por el equipo de planificación. Es posible que el estándar propio de su Centro Regional indique una cantidad típica de horas, así que pregúntele a su coordinador de servicios.
 
 **¿Hay que pagar por los servicios de ILS?** Por lo general, los servicios del Centro Regional no tienen costo para la familia. Es posible que el Centro Regional pregunte primero por el seguro médico u otros recursos.
 

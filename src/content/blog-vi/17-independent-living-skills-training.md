@@ -29,7 +29,7 @@ Bài hướng dẫn này giải thích dịch vụ ILS dạy những gì, kèm t
 
 ## Dịch vụ ILS là gì?
 
-Dịch Vụ Sinh Hoạt Độc Lập (ILS) chủ yếu là huấn luyện. Một nhân viên làm việc với người lớn đó để học kỹ năng mới, hoặc giữ những kỹ năng họ đã có, để họ có thể sống độc lập nhiều nhất có thể. Dịch vụ ILS là dịch vụ dành cho người lớn.
+Dịch Vụ Sinh Hoạt Độc Lập (ILS) chủ yếu là huấn luyện. Một nhân viên làm việc với người lớn đó để học kỹ năng mới, hoặc giữ những kỹ năng họ đã có, để họ có thể sống độc lập nhiều nhất có thể. Dịch vụ ILS là dịch vụ dành cho người lớn. Đối với một người trẻ từ 18 đến 22 tuổi vẫn còn hội đủ điều kiện nhận giáo dục đặc biệt và chưa có bằng tốt nghiệp hay giấy chứng nhận hoàn tất chương trình học (certificate of completion), thì nói chung Trung tâm khu vực không thể trả tiền cho dịch vụ ILS, trừ khi nhóm lập kế hoạch quyết định rằng nhà trường không thể đáp ứng nhu cầu đó, hoặc cho miễn áp dụng quy định này.
 
 Dịch vụ ILS khác với dịch vụ SLS. Dịch vụ SLS thường giúp trực tiếp, tận tay nhiều hơn, lâu bao nhiêu tùy theo nhu cầu, trong một ngôi nhà mà người đó thuê hoặc sở hữu. Dịch vụ ILS tập trung vào việc dạy. Để so sánh hai dịch vụ cạnh nhau, xin đọc bài về [sự khác nhau giữa dịch vụ SLS và dịch vụ ILS](/vi/blog/sls-vs-ils-difference).
 
@@ -80,7 +80,7 @@ Dịch vụ ILS bao gồm những việc hằng ngày của cuộc sống ngư�
 
 ## Có thể được bao nhiêu giờ dịch vụ ILS?
 
-Số giờ tùy theo nhu cầu của người đó và điều mà nhóm lập kế hoạch đồng ý. Theo bản Hỏi Đáp về cải cách mức chi trả (rate reform FAQ) của Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS) (tháng 4 năm 2025), dịch vụ ILS nhìn chung tối đa là 80 giờ mỗi tháng. Giám đốc điều hành của Trung tâm khu vực có thể chấp thuận ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định.
+Số giờ tùy theo nhu cầu của người đó và điều mà nhóm lập kế hoạch đồng ý. Theo bản Hỏi Đáp về cải cách mức chi trả (rate reform FAQ) của Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS) (tháng 4 năm 2025) và bản mô tả các mã dịch vụ của tiểu bang (tháng 1 năm 2026), dịch vụ ILS nhìn chung tối đa là 80 giờ mỗi tháng. Giám đốc điều hành của Trung tâm khu vực có thể chấp thuận ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định.
 
 Các Trung tâm khu vực cũng có những tiêu chuẩn bằng văn bản của riêng mình. Chẳng hạn, tiêu chuẩn về dịch vụ ILS của Trung tâm Khu vực Frank D. Lanterman (Frank D. Lanterman Regional Center), được tiểu bang chấp thuận vào tháng 3 năm 2025, ghi rằng mục tiêu thường có thể đạt được với 16 đến 30 giờ huấn luyện mỗi tháng, trong khoảng thời gian không quá chừng hai năm, nhưng số giờ luôn được quyết định riêng cho từng người, và một số người có thể cần được giúp lâu hơn. Dịch vụ được xem xét lại sáu tháng một lần. Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết luật cho người đó quyền nhận dịch vụ ILS chừng nào người đó còn cần và có thể cho thấy dịch vụ mang lại lợi ích.
 
@@ -123,7 +123,7 @@ Tuy vậy, dịch vụ ILS không phải là một «bài kiểm tra» bắt bu�
 
 **Có thể nhận dịch vụ ILS trong lúc đang sống với cha mẹ không?** Có. Dịch vụ ILS có thể được thực hiện trong nhà của cha mẹ hoặc ở chỗ ở riêng của người đó. Dịch vụ SLS thì khác, vì đòi hỏi một ngôi nhà mà người lớn đó thuê hoặc sở hữu.
 
-**Trung tâm khu vực cho bao nhiêu giờ dịch vụ ILS?** Theo bản Hỏi Đáp về cải cách mức chi trả của DDS (tháng 4 năm 2025), dịch vụ ILS nhìn chung tối đa là 80 giờ mỗi tháng, dựa trên nhu cầu đã được đánh giá, và giám đốc điều hành của Trung tâm khu vực có thể cho ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định. Tiêu chuẩn riêng của Trung tâm khu vực của quý vị có thể nêu số giờ thường gặp, vì vậy xin hỏi điều phối viên dịch vụ.
+**Trung tâm khu vực cho bao nhiêu giờ dịch vụ ILS?** Theo bản Hỏi Đáp về cải cách mức chi trả của DDS (tháng 4 năm 2025) và bản mô tả các mã dịch vụ của tiểu bang (tháng 1 năm 2026), dịch vụ ILS nhìn chung tối đa là 80 giờ mỗi tháng, dựa trên nhu cầu đã được đánh giá, và giám đốc điều hành của Trung tâm khu vực có thể cho ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định. Tiêu chuẩn riêng của Trung tâm khu vực của quý vị có thể nêu số giờ thường gặp, vì vậy xin hỏi điều phối viên dịch vụ.
 
 **Gia đình có phải trả tiền cho dịch vụ ILS không?** Nhìn chung, các dịch vụ của Trung tâm khu vực không tốn tiền của gia đình. Trung tâm khu vực có thể hỏi trước về bảo hiểm hoặc các nguồn trợ giúp khác.
 

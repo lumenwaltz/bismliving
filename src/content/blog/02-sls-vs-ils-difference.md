@@ -50,7 +50,7 @@ ILS is mostly training. A support worker teaches the person skills they need to 
 - Managing health and medical appointments
 - Speaking up for yourself (self-advocacy)
 
-Under the Department of Developmental Services rate reform FAQ (April 2025), ILS is generally up to 80 hours per month. The Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team. To see real examples of these skills in action, read our guide to [what ILS teaches](/blog/independent-living-skills-training).
+Under the Department of Developmental Services rate reform FAQ (April 2025) and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month. The Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team. To see real examples of these skills in action, read our guide to [what ILS teaches](/blog/independent-living-skills-training).
 
 ## What SLS is: support to live in your own home
 
@@ -63,7 +63,7 @@ SLS can include help with personal care, cooking, cleaning, paying bills, medica
 - **ILS** can be received while the person lives in a parent's home *or* in their own place.
 - **SLS** is only for a home the person owns or rents. It cannot be provided in the home of a parent or conservator.
 
-So if your adult child still lives with you and is not ready to move, ILS is usually the service to ask about. If your loved one is moving into, or already lives in, their own apartment or house, SLS may be the better fit.
+So if your adult child still lives with you and is not ready to move, ILS is usually the service to ask about. If your adult child is 18 to 22 and still eligible for special education, with no diploma or certificate of completion, the Regional Center generally cannot pay for ILS until school ends, unless the planning team decides the school cannot meet the need or grants an exemption. If your loved one is moving into, or already lives in, their own apartment or house, SLS may be the better fit.
 
 ## Using ILS as a stepping stone to supported living
 
@@ -93,9 +93,9 @@ Bring your answers to your service coordinator. Our guide on [how to get support
 
 ## Frequently asked questions
 
-**Can I get ILS if I live with my parents?** Yes. ILS can be provided in a parent's home or in your own place. SLS cannot be provided in a parent's or conservator's home.
+**Can I get ILS if I live with my parents?** Yes. ILS can be provided in a parent's home or in your own place. (While a young adult aged 18 to 22 is still eligible for special education and has no diploma or certificate of completion, the Regional Center generally pays for ILS only if the planning team decides the school cannot meet the need or grants an exemption.) SLS cannot be provided in a parent's or conservator's home.
 
-**How many hours of ILS can I get?** Under the April 2025 DDS rate reform FAQ, ILS is generally up to 80 hours per month, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team.
+**How many hours of ILS can I get?** Under the April 2025 DDS rate reform FAQ and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team.
 
 **Do you have to do ILS before SLS?** No. Some people use ILS first, but it is not required. A person should not be denied SLS just because of the type or level of their disability.
 

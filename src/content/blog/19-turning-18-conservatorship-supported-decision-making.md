@@ -112,7 +112,7 @@ Many families start thinking about these questions in the teen years. A rough gu
 1. **Around 16 to 17:** Talk with your child about decisions they make now and where they want help. Bring up adult services with your service coordinator. The school must tell your child about the rights that move to them at 18 at least a year before.
 2. **Before 18:** Learn about conservatorship and less restrictive options. Talk with an attorney or a free advocacy office if you are considering any legal step.
 3. **At 18:** Update forms with doctors and agencies. Make sure the adult is part of their own IPP meeting.
-4. **After 18:** Explore ILS to build skills, and think about long-term living goals. Our guides on [planning a move from the family home](/blog/adult-child-moving-out-family-home) and [whether your loved one is ready for supported living](/blog/ready-for-supported-living) can help.
+4. **After 18:** Explore ILS to build skills, and think about long-term living goals. While your young adult is still eligible for special education and has no diploma or certificate of completion, the Regional Center generally pays for ILS only if the planning team decides the school cannot meet the need or grants an exemption. Our guides on [planning a move from the family home](/blog/adult-child-moving-out-family-home) and [whether your loved one is ready for supported living](/blog/ready-for-supported-living) can help.
 
 ## Where to get help
 

@@ -52,7 +52,7 @@ Dịch vụ ILS chủ yếu là huấn luyện. Một nhân viên hỗ trợ d�
 - Lo liệu sức khỏe và các cuộc hẹn khám bệnh
 - Lên tiếng cho chính mình (tự bênh vực cho mình)
 
-Theo bản Hỏi Đáp về cải cách mức chi trả (rate reform FAQ) của Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS) (tháng 4 năm 2025), dịch vụ ILS nói chung tối đa 80 giờ mỗi tháng. Giám đốc điều hành của Trung tâm khu vực có thể chấp thuận ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định. Để xem ví dụ thực tế về những kỹ năng này, xin đọc bài hướng dẫn của chúng tôi về [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training).
+Theo bản Hỏi Đáp về cải cách mức chi trả (rate reform FAQ) của Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS) (tháng 4 năm 2025) và bản mô tả các mã dịch vụ của tiểu bang (tháng 1 năm 2026), dịch vụ ILS nói chung tối đa 80 giờ mỗi tháng. Giám đốc điều hành của Trung tâm khu vực có thể chấp thuận ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định. Để xem ví dụ thực tế về những kỹ năng này, xin đọc bài hướng dẫn của chúng tôi về [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training).
 
 ## Dịch vụ SLS là gì: hỗ trợ để sống trong nhà riêng của mình
 
@@ -65,7 +65,7 @@ Dịch vụ SLS có thể gồm giúp đỡ về chăm sóc cá nhân, nấu ăn
 - **Dịch vụ ILS** có thể được nhận trong khi người đó sống trong nhà của cha mẹ *hoặc* ở chỗ ở riêng của mình.
 - **Dịch vụ SLS** chỉ dành cho ngôi nhà người đó sở hữu hoặc thuê. Dịch vụ này không thể được cung cấp trong nhà của cha mẹ hay của người bảo hộ.
 
-Vì vậy, nếu con em quý vị đã trưởng thành nhưng vẫn sống với quý vị và chưa sẵn sàng dọn ra, thì dịch vụ ILS thường là dịch vụ nên hỏi đến. Nếu người thân của quý vị sắp dọn vào, hoặc đã sống trong căn hộ hay ngôi nhà riêng của mình, thì dịch vụ SLS có thể hợp hơn.
+Vì vậy, nếu con em quý vị đã trưởng thành nhưng vẫn sống với quý vị và chưa sẵn sàng dọn ra, thì dịch vụ ILS thường là dịch vụ nên hỏi đến. Nếu con em quý vị từ 18 đến 22 tuổi và vẫn còn hội đủ điều kiện nhận giáo dục đặc biệt, chưa có bằng tốt nghiệp hay giấy chứng nhận hoàn tất chương trình học (certificate of completion), thì nói chung Trung tâm khu vực không thể trả tiền cho dịch vụ ILS cho đến khi việc học ở trường kết thúc, trừ khi nhóm lập kế hoạch quyết định rằng nhà trường không thể đáp ứng nhu cầu đó, hoặc cho miễn áp dụng quy định này. Nếu người thân của quý vị sắp dọn vào, hoặc đã sống trong căn hộ hay ngôi nhà riêng của mình, thì dịch vụ SLS có thể hợp hơn.
 
 ## Dùng dịch vụ ILS làm bước đệm để tiến tới sống có hỗ trợ
 
@@ -95,9 +95,9 @@ Xin mang những câu trả lời này đến gặp điều phối viên dịch 
 
 ## Câu hỏi thường gặp
 
-**Tôi có thể nhận dịch vụ ILS nếu đang sống với cha mẹ không?** Có. Dịch vụ ILS có thể được cung cấp trong nhà của cha mẹ hoặc ở chỗ ở riêng của quý vị. Dịch vụ SLS không thể được cung cấp trong nhà của cha mẹ hay của người bảo hộ.
+**Tôi có thể nhận dịch vụ ILS nếu đang sống với cha mẹ không?** Có. Dịch vụ ILS có thể được cung cấp trong nhà của cha mẹ hoặc ở chỗ ở riêng của quý vị. (Trong thời gian một người trẻ từ 18 đến 22 tuổi vẫn còn hội đủ điều kiện nhận giáo dục đặc biệt và chưa có bằng tốt nghiệp hay giấy chứng nhận hoàn tất chương trình học, thì nói chung Trung tâm khu vực chỉ trả tiền cho dịch vụ ILS nếu nhóm lập kế hoạch quyết định rằng nhà trường không thể đáp ứng nhu cầu đó, hoặc cho miễn áp dụng quy định này.) Dịch vụ SLS không thể được cung cấp trong nhà của cha mẹ hay của người bảo hộ.
 
-**Tôi có thể nhận bao nhiêu giờ dịch vụ ILS?** Theo bản Hỏi Đáp về cải cách mức chi trả của DDS (tháng 4 năm 2025), dịch vụ ILS nói chung tối đa 80 giờ mỗi tháng, và giám đốc điều hành của Trung tâm khu vực có thể cho ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định.
+**Tôi có thể nhận bao nhiêu giờ dịch vụ ILS?** Theo bản Hỏi Đáp về cải cách mức chi trả của DDS (tháng 4 năm 2025) và bản mô tả các mã dịch vụ của tiểu bang (tháng 1 năm 2026), dịch vụ ILS nói chung tối đa 80 giờ mỗi tháng, và giám đốc điều hành của Trung tâm khu vực có thể cho ngoại lệ trong những hoàn cảnh đặc biệt do nhóm lập kế hoạch xác định.
 
 **Có phải dùng dịch vụ ILS trước rồi mới được dịch vụ SLS không?** Không. Một số người dùng dịch vụ ILS trước, nhưng điều đó không bắt buộc. Một người không nên bị từ chối dịch vụ SLS chỉ vì loại hoặc mức độ khuyết tật của họ.
 

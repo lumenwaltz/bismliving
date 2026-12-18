@@ -46,7 +46,7 @@ One reason is that state law sets deadlines for some stages and none for others.
 
 If your loved one is not a Regional Center client yet, the clock starts with your first request. Within 15 working days of your request, the Regional Center must do an intake and tell you what happens next: that your loved one is eligible, that it will do an assessment, or that the answer is no (not eligible, or no assessment). If the answer is no, you must get a written notice, and the time to appeal starts then.
 
-If an assessment is needed, it must be done within 120 days after intake (about four months). It must be done within 60 days if waiting would put the person's health or safety at risk, would further delay their development, or would put them at immediate risk of having to move to a more restrictive place to live. If any of these applies, say so at intake. Once the person is found eligible, the first Individual Program Plan (IPP) must be finished within 60 days after the assessment ends.
+If an assessment is needed, it must be done within 120 days after intake (about four months). It must be done within 60 days if waiting would put the person's health or safety at risk, would further delay their development, or would put them at imminent risk of having to move to a more restrictive place to live. If any of these applies, say so at intake. Once the person is found eligible, the first Individual Program Plan (IPP) must be finished within 60 days after the assessment ends.
 
 Some centers set their own targets. Lanterman's website, for example, says an intake specialist calls back within 24 hours and eligibility is decided within 120 days of first contact.
 

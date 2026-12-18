@@ -101,7 +101,7 @@ This process commonly takes several months, so starting early helps. Our [step-b
 
 **Do families pay for supported living services in California?** Generally, no. Regional Center services usually come at no cost to the family, though the Regional Center may ask about insurance or other resources. The person does pay their own living costs, such as rent and food.
 
-**Can my adult child get SLS while living with me?** Generally, no. SLS is for a home the person owns or rents, not the home of a parent or conservator. If your adult child lives with you, Independent Living Services (ILS) may be a good place to start.
+**Can my adult child get SLS while living with me?** Generally, no. SLS is for a home the person owns or rents, not the home of a parent or conservator. If your adult child lives with you, Independent Living Services (ILS) may be a good place to start. If your adult child is 18 to 22 and still eligible for special education, with no diploma or certificate of completion, the Regional Center generally cannot pay for ILS until school ends, unless the planning team decides the school cannot meet the need or grants an exemption.
 
 **Does a person have to be "high functioning" to get SLS?** No. A person should not be denied SLS just because of the type or level of their disability. Support is based on what the person needs.
 
