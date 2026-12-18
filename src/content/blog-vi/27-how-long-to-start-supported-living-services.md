@@ -23,9 +23,9 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-«Việc này sẽ mất bao lâu?» thường là câu hỏi đầu tiên các gia đình hỏi về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết có thể mất đến sáu tháng, tính từ lúc mới xin dịch vụ SLS đến lúc dọn vào nhà. Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) cho các gia đình biết có thể mất từ ba tháng đến một năm để hoàn tất kế hoạch hỗ trợ của người đó.
+«Việc này sẽ mất bao lâu?» thường là câu hỏi đầu tiên các gia đình hỏi về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết có thể mất đến sáu tháng, tính từ lúc mới xin dịch vụ SLS đến lúc dọn vào nhà. Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) cho các gia đình biết có thể mất từ ba tháng đến một năm để hoàn tất kế hoạch hỗ trợ của người đó.
 
-Một lý do là luật tiểu bang đặt thời hạn cho một số giai đoạn, còn những giai đoạn khác thì không có. Bài hướng dẫn này cho thấy giai đoạn nào có, giai đoạn nào không. Về chính các bước, xin xem [hướng dẫn từng bước để có dịch vụ SLS](/vi/blog/how-to-get-supported-living-services) của chúng tôi.
+Một lý do là luật tiểu bang đặt thời hạn cho một số giai đoạn, còn những giai đoạn khác thì không có. Bài hướng dẫn này cho thấy giai đoạn nào có, giai đoạn nào không. Về chính các bước, xin xem [hướng dẫn từng bước để có dịch vụ SLS](/vi/blog/how-to-get-supported-living-services) của chúng tôi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 ## Các giai đoạn tóm tắt
 

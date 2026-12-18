@@ -27,12 +27,12 @@ Bài hướng dẫn này nói về những gì quy định của California đò
 
 ## Quy định đòi hỏi gì ở một cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS)
 
-Các quy định về sống có hỗ trợ của California liệt kê những gì Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) bao gồm. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Có hai mục nói về trường hợp khẩn cấp:
+Các quy định về sống có hỗ trợ của California liệt kê những gì Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) bao gồm. Có hai mục nói về trường hợp khẩn cấp:
 
 - «Hỗ trợ khẩn cấp 24 giờ, kể cả dịch vụ trực tiếp khi có cuộc gọi xin trợ giúp.» Mục này cũng bao gồm việc giúp có được và sử dụng các thiết bị để gọi trợ giúp khi sức khỏe hoặc sự an toàn bị đe dọa.
 - Giúp người đó «biết đến và sử dụng hiệu quả các phương tiện đi lại, cảnh sát, cứu hỏa và các dịch vụ cấp cứu có sẵn trong cộng đồng».
 
-Luật tiểu bang cũng liệt kê «việc xây dựng và cung cấp hệ thống ứng phó khẩn cấp 24 giờ» và «người thay thế khẩn cấp cho người chăm sóc cá nhân» trong số các dịch vụ mà SLS có thể bao gồm.
+Luật tiểu bang cũng liệt kê «việc xây dựng và cung cấp hệ thống ứng phó khẩn cấp 24 giờ» và «người thay thế khẩn cấp cho người chăm sóc cá nhân» trong số các dịch vụ mà SLS có thể bao gồm. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Nhân viên hỗ trợ trực tiếp phải có kỹ năng hoặc được huấn luyện để giảm các nguy cơ cho sức khỏe và sự an toàn, sơ cứu và làm CPR, và sử dụng hệ thống khẩn cấp 24 giờ, tùy theo nhu cầu của từng người. Bản thiết kế dịch vụ (service design) đã được chấp thuận của mỗi cơ quan, tức là văn bản Trung tâm khu vực chấp thuận mô tả cách cơ quan cung cấp dịch vụ, phải cho thấy việc theo dõi của cơ quan giữ cho những nguy cơ đó ở mức thấp như thế nào.
 

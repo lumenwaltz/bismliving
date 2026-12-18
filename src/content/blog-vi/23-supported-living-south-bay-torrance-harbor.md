@@ -44,7 +44,7 @@ Các văn phòng của Harbor mở cửa từ 8:30 sáng đến 5 giờ chiều,
 
 Khi cần giúp gấp về việc không phải y tế ngoài giờ làm việc, Harbor cho biết các gia đình được trung tâm phục vụ có thể gọi số chính và xin gặp quản lý trực (on-call manager).
 
-Trong năm, Harbor tổ chức các buổi huấn luyện cộng đồng về Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) và Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) (năm 2026 vào tháng 6 và tháng 11, tại Torrance và trực tuyến), nói về mỗi dịch vụ là gì, ai hội đủ điều kiện và cách trao đổi với điều phối viên dịch vụ về các dịch vụ này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Xin xem lịch sự kiện trên harborrc.org để biết ngày của buổi kế tiếp.
+Trong năm, Harbor tổ chức các buổi huấn luyện cộng đồng về Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) và Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) (năm 2026 vào tháng 6 và tháng 11, tại Torrance và trực tuyến), nói về mỗi dịch vụ là gì, ai hội đủ điều kiện và cách trao đổi với điều phối viên dịch vụ về các dịch vụ này. Xin xem lịch sự kiện trên harborrc.org để biết ngày của buổi kế tiếp. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## Quy định riêng của Harbor về dịch vụ SLS
 
