@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Gia đình quý vị đã xin Trung tâm khu vực Dịch Vụ Sống Có Hỗ Trợ (SLS), và giờ quý vị nghe nói bước tiếp theo là một «buổi đánh giá SLS». Như vậy nghĩa là gì? Có phải đó là một bài kiểm tra mà người thân của quý vị phải vượt qua không?
+Gia đình quý vị đã xin Trung tâm khu vực Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), và giờ quý vị nghe nói bước tiếp theo là một «buổi đánh giá SLS». Như vậy nghĩa là gì? Có phải đó là một bài kiểm tra mà người thân của quý vị phải vượt qua không? Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Câu trả lời ngắn gọn là không. Buổi đánh giá SLS là một quá trình tìm hiểu về người đó và xác định họ cần sự hỗ trợ gì để sống trong nhà riêng của mình. Bài hướng dẫn này giúp quý vị hiểu ai thực hiện buổi đánh giá, điều gì diễn ra trong buổi đánh giá, số giờ hỗ trợ được tính ra sao, và gia đình có thể giúp như thế nào để mọi việc suôn sẻ.
 
@@ -114,7 +114,7 @@ Nếu Trung tâm khu vực không đồng ý với một phần của kế hoạ
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi trao đổi cởi mở với gia đình và người thân, không bao giờ làm sau lưng họ. Chúng tôi hỗ trợ — không áp đặt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu về [dịch vụ sống có hỗ trợ của chúng tôi](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi trao đổi cởi mở với gia đình và người thân, không bao giờ làm sau lưng họ. Chúng tôi hỗ trợ — không áp đặt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu về [dịch vụ sống có hỗ trợ của chúng tôi](/vi/#services).
 
 Nếu quý vị đã sẵn sàng cho buổi đánh giá SLS, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS vào IPP của quý vị.
 

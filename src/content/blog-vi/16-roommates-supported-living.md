@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Nhiều gia đình bắt đầu nghĩ đến chuyện có người ở chung khi sống có hỗ trợ vì một lý do đơn giản: tiền thuê nhà ở Los Angeles cao. Có gia đình mong người ở chung sẽ mang lại tình bạn. Có người lớn lại muốn một chỗ ở hoàn toàn cho riêng mình, và điều đó cũng không sao.
 
-Nếu quý vị hoặc con em quý vị sắp bắt đầu nhận Dịch Vụ Sống Có Hỗ Trợ (SLS), bài hướng dẫn này cho biết có bắt buộc phải có người ở chung không, cái lợi và cái hại, việc ghép người diễn ra ra sao, nên hỏi gì một người có thể sẽ ở chung, và nên làm gì nếu mọi việc không còn ổn.
+Nếu quý vị hoặc con em quý vị sắp bắt đầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), bài hướng dẫn này cho biết có bắt buộc phải có người ở chung không, cái lợi và cái hại, việc ghép người diễn ra ra sao, nên hỏi gì một người có thể sẽ ở chung, và nên làm gì nếu mọi việc không còn ổn. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## Sống có hỗ trợ có bắt buộc phải có người ở chung không?
 
@@ -117,7 +117,7 @@ Nếu quý vị có điều lo ngại về vai trò của cơ quan, xin nhớ r�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale. Việc tìm người ở chung phù hợp là một phần trong [dịch vụ sống có hỗ trợ của chúng tôi](/vi/#services). Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale. Việc tìm người ở chung phù hợp là một phần trong [dịch vụ sống có hỗ trợ của chúng tôi](/vi/#services). Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
 Để trò chuyện về sống có hỗ trợ hoặc việc tìm người ở chung phù hợp, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS vào IPP của quý vị.
 

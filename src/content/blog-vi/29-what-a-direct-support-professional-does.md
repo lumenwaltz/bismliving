@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Khi dịch vụ sống có hỗ trợ bắt đầu, người mà gia đình quý vị có lẽ sẽ gặp nhiều nhất là nhân viên hỗ trợ (DSP, Direct Support Professional): người nhân viên đến nhà và giúp những việc ghi trong kế hoạch. Các quy định về Dịch Vụ Sống Có Hỗ Trợ (SLS) của California gọi những người này là «nhân viên phục vụ trực tiếp».
+Khi dịch vụ sống có hỗ trợ bắt đầu, người mà gia đình quý vị có lẽ sẽ gặp nhiều nhất là nhân viên hỗ trợ (DSP, Direct Support Professional): người nhân viên đến nhà và giúp những việc ghi trong kế hoạch. Các quy định về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) của California gọi những người này là «nhân viên phục vụ trực tiếp». Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Bài hướng dẫn này giải thích công việc gồm những gì, không gồm những gì, quy định đào tạo nào áp dụng ở đâu, và gia đình có thể làm việc với nhân viên ra sao. Về những điều căn bản, xin bắt đầu với bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ ở California](/vi/blog/what-are-supported-living-services-california).
 
@@ -97,7 +97,7 @@ Nếu quý vị nghi ngờ một người cao niên hoặc một người lớn 
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
 
 Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 

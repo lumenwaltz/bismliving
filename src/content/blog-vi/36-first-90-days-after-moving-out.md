@@ -38,7 +38,7 @@ Mỗi lần gọi, hãy ghi lại ngày và tên người đã nói chuyện v�
 
 ## Đơn xin IHSS
 
-Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) là một chương trình của quận có thể trả tiền cho việc giúp đỡ chăm sóc cá nhân và việc nhà. Nếu người đó có Medi-Cal, luật tiểu bang nói rằng cơ quan Dịch Vụ Sống Có Hỗ Trợ (SLS) phải giúp người đó nộp đơn xin IHSS trong vòng năm ngày kể từ khi dọn vào. Các Trung tâm khu vực trông đợi những người hội đủ điều kiện nhận IHSS sẽ sử dụng chương trình này. Ví dụ, tiêu chuẩn của Trung tâm Khu vực Lanterman (Lanterman Regional Center) ghi rằng trung tâm không trả tiền cho các dịch vụ hỗ trợ dành cho người hội đủ điều kiện nhận IHSS nhưng từ chối nộp đơn, trừ khi giám đốc điều hành của trung tâm cho ngoại lệ vì hoàn cảnh hết sức đặc biệt.
+Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) là một chương trình của quận có thể trả tiền cho việc giúp đỡ chăm sóc cá nhân và việc nhà. Nếu người đó có Medi-Cal, luật tiểu bang nói rằng cơ quan Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) phải giúp người đó nộp đơn xin IHSS trong vòng năm ngày kể từ khi dọn vào. Các Trung tâm khu vực trông đợi những người hội đủ điều kiện nhận IHSS sẽ sử dụng chương trình này. Ví dụ, tiêu chuẩn của Trung tâm Khu vực Lanterman (Lanterman Regional Center) ghi rằng trung tâm không trả tiền cho các dịch vụ hỗ trợ dành cho người hội đủ điều kiện nhận IHSS nhưng từ chối nộp đơn, trừ khi giám đốc điều hành của trung tâm cho ngoại lệ vì hoàn cảnh hết sức đặc biệt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Tại Quận Los Angeles, các bước chính là:
 
@@ -97,7 +97,7 @@ Nếu con em quý vị muốn được giúp khi ra quyết định, xin xem bà
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
 
 Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, và giúp tìm người ở chung phù hợp.
 

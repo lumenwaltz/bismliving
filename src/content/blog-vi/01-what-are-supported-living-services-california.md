@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Nếu con trai, con gái, anh chị em đã trưởng thành của quý vị có khuyết tật phát triển, có lẽ quý vị đã nghe đến chữ «sống có hỗ trợ» (supported living) trong một buổi họp ở Trung tâm khu vực và tự hỏi điều đó thật sự có nghĩa là gì. Cũng có thể chính người thân của quý vị đang hỏi: «Khi nào tôi mới được có chỗ ở của riêng mình?»
 
-Dịch Vụ Sống Có Hỗ Trợ ở California (thường gọi tắt là SLS) được xây dựng xoay quanh đúng câu hỏi đó. Dịch vụ SLS giúp người lớn khuyết tật phát triển sống trong nhà riêng của mình, với sự hỗ trợ hợp với cuộc sống của họ. Bài hướng dẫn này giải thích dịch vụ SLS là gì, có thể gồm những gì, dành cho ai, được chi trả ra sao và cách bắt đầu.
+Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) ở California được xây dựng xoay quanh đúng câu hỏi đó. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Dịch vụ SLS giúp người lớn khuyết tật phát triển sống trong nhà riêng của mình, với sự hỗ trợ hợp với cuộc sống của họ. Bài hướng dẫn này giải thích dịch vụ SLS là gì, có thể gồm những gì, dành cho ai, được chi trả ra sao và cách bắt đầu.
 
 ## Dịch Vụ Sống Có Hỗ Trợ ở California là gì?
 
@@ -33,7 +33,7 @@ Dịch vụ SLS dành cho người lớn (từ 18 tuổi trở lên) là khách 
 
 Toàn tiểu bang California có 21 Trung tâm khu vực. Đây là những cơ quan phi lợi nhuận có hợp đồng với Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS), và các trung tâm này điều phối dịch vụ theo một đạo luật của tiểu bang gọi là Đạo Luật Lanterman. Khi dịch vụ SLS là một phần trong kế hoạch của một người, Trung tâm khu vực trả tiền cho một cơ quan cung cấp dịch vụ SLS để cung cấp sự hỗ trợ đó. Trong giấy tờ của Trung tâm khu vực, dịch vụ SLS được ghi là mã dịch vụ 896.
 
-Dịch vụ SLS thường hỗ trợ tận tay nhiều hơn Dịch Vụ Sinh Hoạt Độc Lập (ILS), vốn chủ yếu tập trung vào việc dạy kỹ năng. Nếu quý vị đang phân vân giữa hai dịch vụ này, xin đọc bài hướng dẫn của chúng tôi về [sự khác nhau giữa dịch vụ SLS và ILS](/vi/blog/sls-vs-ils-difference).
+Dịch vụ SLS thường hỗ trợ tận tay nhiều hơn Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), vốn chủ yếu tập trung vào việc dạy kỹ năng. Nếu quý vị đang phân vân giữa hai dịch vụ này, xin đọc bài hướng dẫn của chúng tôi về [sự khác nhau giữa dịch vụ SLS và ILS](/vi/blog/sls-vs-ils-difference).
 
 ## Những nguyên tắc cốt lõi của dịch vụ sống có hỗ trợ
 

@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu gia đình quý vị sống ở Culver City, Inglewood, Santa Monica hoặc những nơi gần đó như Hawthorne và El Segundo, Trung tâm khu vực của quý vị rất có thể là Trung tâm Khu vực Westside (Westside Regional Center, WRC). Bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để xem bức tranh chung, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county).
+Nếu gia đình quý vị sống ở Culver City, Inglewood, Santa Monica hoặc những nơi gần đó như Hawthorne và El Segundo, Trung tâm khu vực của quý vị rất có thể là Trung tâm Khu vực Westside (Westside Regional Center, WRC). Bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để xem bức tranh chung, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 *Bism là một cơ quan độc lập. Bài hướng dẫn này không do Trung tâm Khu vực Westside (Westside Regional Center) viết hay bảo trợ.*
 
@@ -47,13 +47,13 @@ Westside dịch các tài liệu viết và cung cấp thông dịch viên trong
 
 [Bài hướng dẫn từng bước để nhận dịch vụ SLS](/vi/blog/how-to-get-supported-living-services) của chúng tôi nói về các bước. Các tiêu chuẩn bằng văn bản của Westside (được tiểu bang chấp thuận vào tháng 9 năm 2024) bổ sung thêm chi tiết của địa phương.
 
-**Dịch Vụ Sống Có Hỗ Trợ (SLS).** Tiêu chuẩn của Westside ghi rằng sống có hỗ trợ phù hợp với mọi người «bất kể nhu cầu hỗ trợ của họ nặng đến mức nào», và rằng «trong một số trường hợp, có thể cung cấp việc chăm sóc và giám sát 24 giờ». Khi quyết định dịch vụ SLS có phù hợp hay không, hướng dẫn của Westside xem xét những điểm như:
+**Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS).** Tiêu chuẩn của Westside ghi rằng sống có hỗ trợ phù hợp với mọi người «bất kể nhu cầu hỗ trợ của họ nặng đến mức nào», và rằng «trong một số trường hợp, có thể cung cấp việc chăm sóc và giám sát 24 giờ». Khi quyết định dịch vụ SLS có phù hợp hay không, hướng dẫn của Westside xem xét những điểm như:
 
 - người đó có, hoặc có thể có, thu nhập để trả tiền thuê nhà, tiền điện, nước, ga, tiền ăn và các chi phí sinh hoạt khác hay không, trừ khi được cho ngoại lệ
 - các phúc lợi công như Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) và Thu nhập An sinh Bổ sung (Supplemental Security Income, SSI) đã được sử dụng đầy đủ nhất có thể hay chưa
 - những hình thức hỗ trợ cần thiết để giữ an toàn cho người đó và những người khác có thể tìm được và có sẵn hay không, ví dụ cho người cần chăm sóc điều dưỡng liên tục hoặc cần người giúp chăm sóc cá nhân 24 giờ
 
-**Dịch Vụ Sinh Hoạt Độc Lập (ILS).** Dịch vụ ILS có thể diễn ra trong lúc người lớn đó vẫn sống với gia đình, và nhìn chung dành cho người lớn từ 18 tuổi trở lên không hội đủ điều kiện tham gia các chương trình do trường học tài trợ. Westside sắp xếp đánh giá trước và xem xét tiến bộ sau một năm. Trong nhà gia đình, người đó cần có cơ hội thật sự để dùng các kỹ năng (ví dụ được phép dùng nhà bếp), nếu không Westside có thể không tài trợ việc huấn luyện. Đọc thêm về việc [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training).
+**Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS).** Dịch vụ ILS có thể diễn ra trong lúc người lớn đó vẫn sống với gia đình, và nhìn chung dành cho người lớn từ 18 tuổi trở lên không hội đủ điều kiện tham gia các chương trình do trường học tài trợ. Westside sắp xếp đánh giá trước và xem xét tiến bộ sau một năm. Trong nhà gia đình, người đó cần có cơ hội thật sự để dùng các kỹ năng (ví dụ được phép dùng nhà bếp), nếu không Westside có thể không tài trợ việc huấn luyện. Đọc thêm về việc [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training).
 
 ## Tiền bạc và nhà ở
 

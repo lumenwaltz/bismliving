@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu con em quý vị đã trưởng thành và muốn tự lập hơn, thì cuộc họp Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) với Trung tâm khu vực là nơi cuộc trò chuyện đó trở thành một kế hoạch. Đây là cuộc họp mà các mục tiêu được ghi xuống và những dịch vụ như Dịch Vụ Sống Có Hỗ Trợ (SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (ILS) có thể được thêm vào.
+Nếu con em quý vị đã trưởng thành và muốn tự lập hơn, thì cuộc họp Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) với Trung tâm khu vực là nơi cuộc trò chuyện đó trở thành một kế hoạch. Đây là cuộc họp mà các mục tiêu được ghi xuống và những dịch vụ như Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) có thể được thêm vào. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Nhiều gia đình bước vào cuộc họp này mà không chắc nên nói gì. Bài hướng dẫn này giải thích cuộc họp IPP ở Trung tâm khu vực là gì, cách chuẩn bị, nên mang theo gì, và cách xin một cách rõ ràng sự hỗ trợ mà người thân của quý vị cần.
 

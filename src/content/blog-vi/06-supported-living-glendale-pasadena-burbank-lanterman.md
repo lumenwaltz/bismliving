@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu gia đình quý vị sống ở Glendale, Pasadena, Burbank hoặc một cộng đồng gần đó dưới chân núi, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết Dịch Vụ Sống Có Hỗ Trợ (SLS) vận hành ra sao nói chung, xin xem bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county).
+Nếu gia đình quý vị sống ở Glendale, Pasadena, Burbank hoặc một cộng đồng gần đó dưới chân núi, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) vận hành ra sao nói chung, xin xem bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 *Bism là một cơ quan độc lập. Bài hướng dẫn này không do Trung tâm Khu vực Frank D. Lanterman (Frank D. Lanterman Regional Center) viết hay bảo trợ.*
 
@@ -54,7 +54,7 @@ Văn phòng của Lanterman ở 3303 Wilshire Boulevard, Suite 700, Los Angeles 
 - **Trước khi dọn nhà.** Lanterman có thể trả tiền cho một cơ quan hoặc một người trong tối đa ba tháng trước khi dọn nhà, để giúp tìm nhà và sắp xếp sự hỗ trợ.
 - **Tiền bạc.** Người đó được trông đợi sẽ tự trả chi phí dọn vào nhà, tiền thuê nhà, tiền điện, nước, ga và tiền ăn. Có thể có ngoại lệ, và quy định của tiểu bang chỉ cho phép giúp tiền đặt cọc, chi phí dọn nhà hoặc đồ đạc trong một số trường hợp hạn chế.
 - **Người ở chung.** Mỗi người vẫn giữ kế hoạch riêng của mình, nhưng những người ở chung một nhà dùng cùng một cơ quan SLS, và những việc nhà chung có thể được chia giữa họ.
-- **ILS.** Dịch Vụ Sinh Hoạt Độc Lập (ILS) có thể được thực hiện trong khi người đó sống với gia đình. Tiêu chuẩn ILS của Lanterman (được tiểu bang chấp thuận vào tháng 3 năm 2025) cho biết các mục tiêu thường có thể đạt được với 16 đến 30 giờ huấn luyện mỗi tháng, trong thời gian không quá khoảng hai năm, nhưng số giờ luôn được quyết định riêng cho từng người, và một số người có thể cần được giúp lâu hơn.
+- **ILS.** Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) có thể được thực hiện trong khi người đó sống với gia đình. Tiêu chuẩn ILS của Lanterman (được tiểu bang chấp thuận vào tháng 3 năm 2025) cho biết các mục tiêu thường có thể đạt được với 16 đến 30 giờ huấn luyện mỗi tháng, trong thời gian không quá khoảng hai năm, nhưng số giờ luôn được quyết định riêng cho từng người, và một số người có thể cần được giúp lâu hơn.
 
 Quý vị là người chọn cơ quan SLS và sau này có thể đổi; danh sách [những câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency) của chúng tôi có thể giúp quý vị so sánh.
 

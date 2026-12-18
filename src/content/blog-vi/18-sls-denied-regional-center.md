@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nghe một tiếng «không» sau nhiều tháng chuẩn bị là điều khó khăn. Nếu yêu cầu nhận Dịch Vụ Sống Có Hỗ Trợ (SLS) của quý vị bị từ chối, hoặc số giờ hiện có đang bị cắt giảm, quý vị có thể cảm thấy bế tắc. Nhưng quý vị không hề bế tắc. Khi Trung tâm khu vực từ chối dịch vụ SLS, luật California cho quý vị những bước rõ ràng để đặt câu hỏi, bổ sung thông tin và kháng cáo.
+Nghe một tiếng «không» sau nhiều tháng chuẩn bị là điều khó khăn. Nếu yêu cầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) của quý vị bị từ chối, hoặc số giờ hiện có đang bị cắt giảm, quý vị có thể cảm thấy bế tắc. Nhưng quý vị không hề bế tắc. Khi Trung tâm khu vực từ chối dịch vụ SLS, luật California cho quý vị những bước rõ ràng để đặt câu hỏi, bổ sung thông tin và kháng cáo. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Bài hướng dẫn này giải thích những lý do thường gặp khiến yêu cầu dịch vụ SLS bị từ chối, những điều Trung tâm khu vực phải cho quý vị biết bằng văn bản, các thời hạn quan trọng, và nơi tìm trợ giúp miễn phí. Mục đích không phải là gây tranh cãi. Mục đích là bảo đảm nhóm lập kế hoạch nhìn thấy đầy đủ mọi việc.
 
@@ -74,7 +74,7 @@ Không bắt buộc phải có người ở chung mới được nhận dịch v
 
 ### «Họ đang sống với cha mẹ»
 
-Lý do này dựa trên một quy định có thật. Dịch vụ SLS dành cho một ngôi nhà mà người lớn đó sở hữu hoặc thuê và tự làm chủ, không phải nhà của cha mẹ hay của người bảo hộ. Cách giải quyết thường là lập kế hoạch dọn ra ở riêng, chứ không phải là đường cùng. Hãy hỏi xem Dịch Vụ Sinh Hoạt Độc Lập (ILS) có thể giúp trong thời gian chờ đợi hay không, và xem bài về [ai hội đủ điều kiện nhận Dịch Vụ Sống Có Hỗ Trợ](/vi/blog/who-qualifies-for-supported-living-services).
+Lý do này dựa trên một quy định có thật. Dịch vụ SLS dành cho một ngôi nhà mà người lớn đó sở hữu hoặc thuê và tự làm chủ, không phải nhà của cha mẹ hay của người bảo hộ. Cách giải quyết thường là lập kế hoạch dọn ra ở riêng, chứ không phải là đường cùng. Hãy hỏi xem Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) có thể giúp trong thời gian chờ đợi hay không, và xem bài về [ai hội đủ điều kiện nhận Dịch Vụ Sống Có Hỗ Trợ](/vi/blog/who-qualifies-for-supported-living-services).
 
 ## Những thời hạn quan trọng
 

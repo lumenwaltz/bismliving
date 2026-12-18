@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu người thân của quý vị bị khuyết tật phát triển, chẳng bao lâu sẽ có người bảo quý vị «gọi cho Trung tâm khu vực». Rồi đến những từ mới: điều phối viên dịch vụ, IPP, nhà cung cấp dịch vụ, dịch vụ chung. Bài hướng dẫn này giải thích những từ đó bằng lời dễ hiểu.
+Nếu người thân của quý vị bị khuyết tật phát triển, chẳng bao lâu sẽ có người bảo quý vị «gọi cho Trung tâm khu vực». Rồi đến những từ mới: điều phối viên dịch vụ, IPP, nhà cung cấp dịch vụ, dịch vụ chung. Bài hướng dẫn này giải thích những từ đó bằng lời dễ hiểu. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## Trung tâm khu vực là gì
 
@@ -108,7 +108,7 @@ Khi đánh giá, Trung tâm khu vực sẽ xin bản sao các thẻ bảo hiểm
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
 
 Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 

@@ -27,7 +27,7 @@ Bài hướng dẫn này nói về những gì quy định của California đò
 
 ## Quy định đòi hỏi gì ở một cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS)
 
-Các quy định về sống có hỗ trợ của California liệt kê những gì Dịch Vụ Sống Có Hỗ Trợ (SLS) bao gồm. Có hai mục nói về trường hợp khẩn cấp:
+Các quy định về sống có hỗ trợ của California liệt kê những gì Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) bao gồm. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Có hai mục nói về trường hợp khẩn cấp:
 
 - «Hỗ trợ khẩn cấp 24 giờ, kể cả dịch vụ trực tiếp khi có cuộc gọi xin trợ giúp.» Mục này cũng bao gồm việc giúp có được và sử dụng các thiết bị để gọi trợ giúp khi sức khỏe hoặc sự an toàn bị đe dọa.
 - Giúp người đó «biết đến và sử dụng hiệu quả các phương tiện đi lại, cảnh sát, cứu hỏa và các dịch vụ cấp cứu có sẵn trong cộng đồng».
@@ -103,7 +103,7 @@ Bản báo cáo phải ghi tên những người trong gia đình mà cơ quan �
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
 
 Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 

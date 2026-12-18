@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu quý vị sống ở San Gabriel Valley hoặc Pomona Valley, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết sống có hỗ trợ diễn ra thế nào trên toàn quận, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county).
+Nếu quý vị sống ở San Gabriel Valley hoặc Pomona Valley, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết sống có hỗ trợ diễn ra thế nào trên toàn quận, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 *Bism là một cơ quan độc lập. Bài hướng dẫn này không do Trung tâm Khu vực San Gabriel/Pomona (San Gabriel/Pomona Regional Center) viết hay bảo trợ.*
 
@@ -57,14 +57,14 @@ Văn phòng chính của SG/PRC ở 75 Rancho Camino Drive, Pomona, CA 91766, m�
 
 Chính sách Mua Dịch Vụ (Purchase of Service) bằng văn bản của SG/PRC (được tiểu bang chấp thuận vào tháng 7 năm 2010, và vẫn là bản đăng trên trang web của trung tâm vào tháng 12 năm 2026) nói như sau về sống có hỗ trợ:
 
-- **Cho mọi người, lâu bao nhiêu tùy nhu cầu.** Chính sách mô tả Dịch Vụ Sống Có Hỗ Trợ (SLS) là sự hỗ trợ cho người lớn «bất kể mức độ khuyết tật», có sẵn «thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu».
+- **Cho mọi người, lâu bao nhiêu tùy nhu cầu.** Chính sách mô tả Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) là sự hỗ trợ cho người lớn «bất kể mức độ khuyết tật», có sẵn «thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu».
 - **Trước khi dọn vào.** SG/PRC có thể trả tiền cho việc đánh giá và công việc chuẩn bị trong tối đa 60 ngày trước ngày dọn vào. (Tiêu chuẩn của Lanterman cho phép tối đa ba tháng.)
 - **Sự hỗ trợ có thể giảm dần theo thời gian.** SG/PRC cho biết nhìn chung, phần hỗ trợ do trung tâm trả tiền dự kiến sẽ giảm dần khi hỗ trợ tự nhiên (natural supports) tăng lên và các nguồn trợ giúp khác được sử dụng.
 - **IHSS trước.** Chính sách của SG/PRC ghi rằng trung tâm sẽ không trả tiền cho dịch vụ SLS để thay thế Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS), hoặc cho người hội đủ điều kiện nhận IHSS nhưng từ chối nộp đơn. Luật tiểu bang cũng nói như vậy về việc thay thế IHSS. Đối với người hội đủ điều kiện nhưng chọn không nộp đơn, luật tiểu bang ghi rằng Trung tâm khu vực sẽ không trả tiền cho loại trợ giúp mà IHSS cung cấp (như chăm sóc cá nhân và việc nhà), trừ khi giám đốc điều hành của trung tâm miễn điều này trong những hoàn cảnh hết sức đặc biệt. Xem bài [IHSS và dịch vụ SLS phối hợp với nhau thế nào](/vi/blog/ihss-and-supported-living-services).
 
 ## Quy định của SG/PRC về Dịch Vụ Sinh Hoạt Độc Lập (ILS)
 
-Chính sách về dịch vụ ILS của SG/PRC (được tiểu bang chấp thuận vào tháng 5 năm 2016) mô tả Dịch Vụ Sinh Hoạt Độc Lập (ILS) là việc huấn luyện kỹ năng cho người lớn từ 18 tuổi trở lên, tại nhà cùng gia đình hoặc ngoài cộng đồng. Dịch vụ có thể phục vụ những người không tự làm chủ nhà ở của mình. Các lĩnh vực huấn luyện gồm nấu ăn, mua sắm, quản lý tiền bạc, đi phương tiện công cộng, sức khỏe và vệ sinh, tự bênh vực cho mình và an toàn.
+Chính sách về dịch vụ ILS của SG/PRC (được tiểu bang chấp thuận vào tháng 5 năm 2016) mô tả Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) là việc huấn luyện kỹ năng cho người lớn từ 18 tuổi trở lên, tại nhà cùng gia đình hoặc ngoài cộng đồng. Dịch vụ có thể phục vụ những người không tự làm chủ nhà ở của mình. Các lĩnh vực huấn luyện gồm nấu ăn, mua sắm, quản lý tiền bạc, đi phương tiện công cộng, sức khỏe và vệ sinh, tự bênh vực cho mình và an toàn.
 
 SG/PRC có thể trả tiền cho dịch vụ ILS khi người lớn đó hiểu các mục tiêu, muốn tham gia, và nhóm lập Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) đồng ý rằng dịch vụ sẽ giúp ích. Số giờ được định theo nhu cầu của người đó và được xem xét lại sáu tháng một lần.
 

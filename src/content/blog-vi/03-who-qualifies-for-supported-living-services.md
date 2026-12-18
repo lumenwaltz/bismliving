@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Nhiều gia đình hỏi cùng một câu khi lần đầu nghe về dịch vụ sống có hỗ trợ: «Liệu con tôi có hội đủ điều kiện không?» Đó là một câu hỏi chính đáng. Các quy định có thể khó hiểu, và không ai muốn hy vọng rồi thất vọng.
 
-Bài hướng dẫn này giải thích bằng lời lẽ dễ hiểu ai hội đủ điều kiện nhận dịch vụ sống có hỗ trợ ở California. Điều kiện hội đủ gồm hai lớp. Thứ nhất, người đó cần hội đủ điều kiện nhận dịch vụ của Trung tâm khu vực. Thứ hai, người đó cần đáp ứng vài quy định riêng của Dịch Vụ Sống Có Hỗ Trợ (SLS). Chúng tôi cũng sẽ nói về cách nộp đơn nếu người thân của quý vị chưa là khách hàng của Trung tâm khu vực.
+Bài hướng dẫn này giải thích bằng lời lẽ dễ hiểu ai hội đủ điều kiện nhận dịch vụ sống có hỗ trợ ở California. Điều kiện hội đủ gồm hai lớp. Thứ nhất, người đó cần hội đủ điều kiện nhận dịch vụ của Trung tâm khu vực. Thứ hai, người đó cần đáp ứng vài quy định riêng của Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Chúng tôi cũng sẽ nói về cách nộp đơn nếu người thân của quý vị chưa là khách hàng của Trung tâm khu vực.
 
 ## Hai lớp điều kiện hội đủ
 
@@ -124,7 +124,7 @@ Một chữ «không» không phải lúc nào cũng là câu trả lời cuối
 
 **Con tôi đã 30 tuổi và chưa từng nhận dịch vụ của Trung tâm khu vực. Chúng tôi vẫn có thể nộp đơn không?** Nói chung là có. Điều quan trọng là khuyết tật phát triển đã bắt đầu trước 18 tuổi, chứ không phải lúc quý vị nộp đơn lần đầu.
 
-**Một người có thể nhận dịch vụ SLS trong khi sống với cha mẹ không?** Nói chung là không. Dịch vụ SLS dành cho ngôi nhà người đó sở hữu hoặc thuê, không phải nhà của cha mẹ hay của người bảo hộ. Dịch Vụ Sinh Hoạt Độc Lập (ILS) thì có thể được cung cấp trong nhà của cha mẹ.
+**Một người có thể nhận dịch vụ SLS trong khi sống với cha mẹ không?** Nói chung là không. Dịch vụ SLS dành cho ngôi nhà người đó sở hữu hoặc thuê, không phải nhà của cha mẹ hay của người bảo hộ. Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) thì có thể được cung cấp trong nhà của cha mẹ.
 
 ## Bism có thể giúp gì
 

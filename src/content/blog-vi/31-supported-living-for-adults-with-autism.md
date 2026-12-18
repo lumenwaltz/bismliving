@@ -23,7 +23,7 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nếu con em quý vị trong phổ tự kỷ muốn có nhà riêng của mình, California có một dịch vụ được lập ra chính cho việc đó. Dịch Vụ Sống Có Hỗ Trợ (SLS) giúp một người lớn sống trong ngôi nhà mình thuê hoặc sở hữu, với sự hỗ trợ được sắp xếp xoay quanh chính người đó.
+Nếu con em quý vị trong phổ tự kỷ muốn có nhà riêng của mình, California có một dịch vụ được lập ra chính cho việc đó. Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) giúp một người lớn sống trong ngôi nhà mình thuê hoặc sở hữu, với sự hỗ trợ được sắp xếp xoay quanh chính người đó. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Bài hướng dẫn về sống có hỗ trợ cho người lớn tự kỷ này nói về ai hội đủ điều kiện, cách điều chỉnh sự hỗ trợ cho từng người, các dịch vụ hành vi, người ở chung và những điều nên hỏi một cơ quan. Đây là thông tin tổng quát, không phải lời khuyên lâm sàng.
 
@@ -95,7 +95,7 @@ Bên cạnh danh sách chung của chúng tôi về [những câu nên hỏi m�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Chúng tôi phục vụ người lớn (từ 18 tuổi) đang nhận dịch vụ của một Trung tâm khu vực California — những người khuyết tật phát triển, kể cả người trong phổ tự kỷ và người khuyết tật trí tuệ.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Chúng tôi phục vụ người lớn (từ 18 tuổi) đang nhận dịch vụ của một Trung tâm khu vực California — những người khuyết tật phát triển, kể cả người trong phổ tự kỷ và người khuyết tật trí tuệ.
 
 Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi giúp tìm người ở chung phù hợp. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 

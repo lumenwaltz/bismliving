@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 «Con trai tôi đã sẵn sàng chưa?» «Con gái tôi có thật sự sống riêng được không?» Nếu quý vị đang tự hỏi những câu này, quý vị không đơn độc. Nhiều cha mẹ của người lớn khuyết tật phát triển băn khoăn không biết người thân của mình đã sẵn sàng sống có hỗ trợ hay chưa, và nhiều người lớn cũng tự hỏi điều đó về chính mình.
 
-Đây là phần đáng mừng: sẵn sàng nhận Dịch Vụ Sống Có Hỗ Trợ (SLS) không có nghĩa là phải hoàn hảo hay phải tự làm mọi việc một mình. Bài hướng dẫn này làm rõ những hiểu lầm thường gặp, chia sẻ những dấu hiệu thật sự cho thấy một người có thể đã sẵn sàng, gợi ý những câu nên hỏi người thân của quý vị, và liệt kê những bước nhỏ đầu tiên quý vị có thể làm ngay bây giờ.
+Đây là phần đáng mừng: sẵn sàng nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) không có nghĩa là phải hoàn hảo hay phải tự làm mọi việc một mình. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Bài hướng dẫn này làm rõ những hiểu lầm thường gặp, chia sẻ những dấu hiệu thật sự cho thấy một người có thể đã sẵn sàng, gợi ý những câu nên hỏi người thân của quý vị, và liệt kê những bước nhỏ đầu tiên quý vị có thể làm ngay bây giờ.
 
 ## «Sẵn sàng» thật sự có nghĩa là gì trong sống có hỗ trợ
 
@@ -91,7 +91,7 @@ Hãy lắng nghe mà đừng vội tìm cách giải quyết. Câu trả lời c
 Quý vị không cần quyết định mọi thứ cùng một lúc. Hãy thử một hoặc hai việc sau:
 
 1. **Nói chuyện với điều phối viên dịch vụ.** Cho biết quý vị muốn tìm hiểu về dịch vụ SLS. Một số Trung tâm khu vực yêu cầu gia đình tham dự buổi định hướng về dịch vụ SLS trước cuộc họp IPP. Ví dụ, Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) yêu cầu mọi người tham dự buổi định hướng về dịch vụ SLS của trung tâm trước. Mỗi tháng trung tâm tổ chức một buổi (xin xem trang web của NLACRC để biết buổi tới là trực tuyến hay gặp trực tiếp).
-2. **Thử dịch vụ ILS trước, nếu phù hợp.** Dịch Vụ Sinh Hoạt Độc Lập (ILS) dạy những kỹ năng như chi tiêu, đi lại và chăm lo sức khỏe, và có thể diễn ra trong nhà của cha mẹ. Xem bài về [huấn luyện kỹ năng sống độc lập](/vi/blog/independent-living-skills-training) và bài so sánh [dịch vụ SLS và dịch vụ ILS](/vi/blog/sls-vs-ils-difference) của chúng tôi.
+2. **Thử dịch vụ ILS trước, nếu phù hợp.** Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) dạy những kỹ năng như chi tiêu, đi lại và chăm lo sức khỏe, và có thể diễn ra trong nhà của cha mẹ. Xem bài về [huấn luyện kỹ năng sống độc lập](/vi/blog/independent-living-skills-training) và bài so sánh [dịch vụ SLS và dịch vụ ILS](/vi/blog/sls-vs-ils-difference) của chúng tôi.
 3. **Tập từng phần nhỏ của sự tự lập.** Một chuyến đi xe buýt một mình, lên thực đơn cho cả tuần, hoặc tự lo một cuộc gọi với bác sĩ có thể giúp tăng sự tự tin.
 4. **Xem xét chuyện tiền bạc.** Xem lại thu nhập của người đó và tiền thuê nhà ở khu vực quý vị có thể tốn bao nhiêu.
 5. **Đến thăm hoặc phỏng vấn các cơ quan SLS.** Hỏi họ tìm hiểu từng người như thế nào và lập kế hoạch hỗ trợ ra sao.

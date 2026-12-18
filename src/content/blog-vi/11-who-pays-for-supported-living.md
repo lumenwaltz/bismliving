@@ -31,7 +31,7 @@ Bài hướng dẫn này đi qua cả hai phần. Quý vị cũng sẽ biết th
 
 ## Hai phần riêng biệt: dịch vụ và chi phí sinh hoạt
 
-Ở California, Dịch Vụ Sống Có Hỗ Trợ (SLS) được sắp xếp sao cho sự hỗ trợ và chỗ ở được tách riêng. Nếu quý vị mới tìm hiểu, bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california) giải thích những điều cơ bản.
+Ở California, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) được sắp xếp sao cho sự hỗ trợ và chỗ ở được tách riêng. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Nếu quý vị mới tìm hiểu, bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california) giải thích những điều cơ bản.
 
 Quý vị có thể hình dung như có hai phần:
 
@@ -104,7 +104,7 @@ Hãy bắt đầu để dành sớm nếu có thể. Xin nhớ rằng SSI có gi
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale. Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale. Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Quý vị sẵn sàng trò chuyện? Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP.
 

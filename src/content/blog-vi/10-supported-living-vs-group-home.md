@@ -31,7 +31,7 @@ Bài hướng dẫn này so sánh sống có hỗ trợ với sống trong nhà 
 
 **Nhà tập thể** là ngôi nhà do một người điều hành có giấy phép của tiểu bang quản lý. Nhiều người lớn sống ở đó, và người điều hành lo việc nhà và thuê nhân viên. Đối với người lớn, những nhà như vậy được Sở Dịch Vụ Xã Hội California (CDSS) cấp phép với tên gọi «Cơ Sở Lưu Trú Cho Người Lớn» (adult residential facility) (trong việc cấp phép của tiểu bang, «nhà tập thể» (group home) là tên dùng cho nhà dành cho trẻ em). Nhà dành cho người có nhiều nhu cầu y tế hơn có thể được cấp phép theo loại cơ sở y tế, gọi là cơ sở chăm sóc trung cấp (intermediate care facilities). Trung tâm khu vực (Regional Center) có thể trả tiền cho các dịch vụ, và người ở nhìn chung tự góp tiền ăn ở bằng tiền Thu nhập An sinh Bổ sung (SSI) hoặc thu nhập khác.
 
-**Sống có hỗ trợ** (Dịch Vụ Sống Có Hỗ Trợ, SLS) nghĩa là người lớn đó sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Một cơ quan SLS mang sự hỗ trợ đến ngôi nhà đó. Người đó chọn nơi mình ở và người mình ở chung, và dịch vụ được xây dựng xoay quanh người đó. Tìm hiểu thêm: [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california).
+**Sống có hỗ trợ**, tức Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), nghĩa là người lớn đó sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Một cơ quan SLS mang sự hỗ trợ đến ngôi nhà đó. Người đó chọn nơi mình ở và người mình ở chung, và dịch vụ được xây dựng xoay quanh người đó. Tìm hiểu thêm: [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california).
 
 Nói đơn giản: ở nhà tập thể, người đó dọn vào nhà của nhà cung cấp. Với sống có hỗ trợ, nhà cung cấp đến nhà của người đó.
 
@@ -85,7 +85,7 @@ Hãy cùng nhau bàn những câu này, và để người thân của quý vị
 6. **Gia đình sẽ giữ vai trò gì?** Quý vị muốn tiếp tục hỗ trợ những gì, và cần giao lại những gì?
 7. **Nếu không ổn thì sao?** Với sống có hỗ trợ, người đó thường có thể đổi cơ quan mà vẫn ở nhà mình. Ở nhà tập thể, thay đổi thường có nghĩa là phải dọn đi.
 
-Nếu gia đình quý vị vẫn đang cân nhắc, hãy thử những bước nhỏ trước, chẳng hạn Dịch Vụ Sinh Hoạt Độc Lập (ILS) trong lúc người đó vẫn sống ở nhà. Xin xem các bài hướng dẫn của chúng tôi về [dấu hiệu người thân của quý vị đã sẵn sàng](/vi/blog/ready-for-supported-living) và [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home).
+Nếu gia đình quý vị vẫn đang cân nhắc, hãy thử những bước nhỏ trước, chẳng hạn Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) trong lúc người đó vẫn sống ở nhà. Xin xem các bài hướng dẫn của chúng tôi về [dấu hiệu người thân của quý vị đã sẵn sàng](/vi/blog/ready-for-supported-living) và [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home).
 
 ## Câu hỏi thường gặp
 

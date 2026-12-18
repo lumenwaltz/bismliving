@@ -25,7 +25,7 @@ datePublished: 2026-12-17
 
 Có những người lớn cần có người ở gần bên mọi lúc. Có thể con trai quý vị hay lên cơn động kinh ban đêm. Có thể con gái quý vị có những nhu cầu về an toàn không dừng lại khi trời tối. Nếu vậy, có lẽ quý vị đã từng nghe nói rằng sống trong nhà riêng của mình là điều không thể.
 
-Đó chưa phải là toàn bộ sự thật. Ở California, sống có hỗ trợ 24 giờ là điều có thể. Dịch Vụ Sống Có Hỗ Trợ (SLS) có thể được lên kế hoạch để lo trọn cả ngày lẫn đêm khi nhu cầu đã được đánh giá của một người đòi hỏi như vậy.
+Đó chưa phải là toàn bộ sự thật. Ở California, sống có hỗ trợ 24 giờ là điều có thể. Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể được lên kế hoạch để lo trọn cả ngày lẫn đêm khi nhu cầu đã được đánh giá của một người đòi hỏi như vậy. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Bài hướng dẫn này giải thích cách hỗ trợ suốt ngày đêm tại nhà vận hành ra sao, thường được sắp xếp thế nào, hỗ trợ ban đêm có thể trông như thế nào, và quý vị có thể làm gì nếu Trung tâm khu vực (Regional Center) từ chối.
 

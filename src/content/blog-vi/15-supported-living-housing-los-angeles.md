@@ -31,7 +31,7 @@ Bài hướng dẫn này nói về cách nhà ở vận hành trong sống có h
 
 ## Bắt đầu từ điều cơ bản: ngôi nhà thuộc về người đó
 
-Với Dịch Vụ Sống Có Hỗ Trợ (SLS), người lớn đó sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Đó là một phần lớn khiến dịch vụ SLS khác với nhà tập thể: ngôi nhà là của họ, và họ chọn sống ở đâu và sống với ai.
+Với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), người lớn đó sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ. Đó là một phần lớn khiến dịch vụ SLS khác với nhà tập thể: ngôi nhà là của họ, và họ chọn sống ở đâu và sống với ai. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống», còn ILS là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Vài quy định cần biết:
 
@@ -130,7 +130,7 @@ Quan trọng nhất, hãy hỏi con em quý vị cảm thấy thế nào về ch
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Dịch vụ SLS của chúng tôi có giúp tìm người ở chung phù hợp. Xem thêm các câu trả lời trong [phần Câu hỏi thường gặp của Bism](/vi/#faq).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Dịch vụ SLS của chúng tôi có giúp tìm người ở chung phù hợp. Xem thêm các câu trả lời trong [phần Câu hỏi thường gặp của Bism](/vi/#faq).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP.
 
