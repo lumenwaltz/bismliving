@@ -29,7 +29,7 @@ Bài hướng dẫn này giải thích dịch vụ ILS dạy những gì, kèm t
 
 ## Dịch vụ ILS là gì?
 
-Dịch Vụ Sinh Hoạt Độc Lập (ILS) chủ yếu là huấn luyện. Một nhân viên làm việc với người lớn đó để học kỹ năng mới, hoặc giữ những kỹ năng họ đã có, để họ có thể sống độc lập nhiều nhất có thể. Dịch vụ ILS là dịch vụ dành cho người lớn. Đối với một người trẻ từ 18 đến 22 tuổi vẫn còn hội đủ điều kiện nhận giáo dục đặc biệt và chưa có bằng tốt nghiệp hay giấy chứng nhận hoàn tất chương trình học (certificate of completion), thì nói chung Trung tâm khu vực không thể trả tiền cho dịch vụ ILS, trừ khi nhóm lập kế hoạch quyết định rằng nhà trường không thể đáp ứng nhu cầu đó, hoặc cho miễn áp dụng quy định này.
+Dịch Vụ Sinh Hoạt Độc Lập (ILS) chủ yếu là huấn luyện. Một nhân viên làm việc với người lớn đó để học kỹ năng mới, hoặc giữ những kỹ năng họ đã có, để họ có thể sống độc lập nhiều nhất có thể. Dịch vụ ILS là dịch vụ dành cho người lớn. Đối với một người trẻ từ 18 đến 22 tuổi vẫn còn hội đủ điều kiện nhận dịch vụ giáo dục đặc biệt và chưa có bằng tốt nghiệp hay giấy chứng nhận hoàn tất chương trình học (certificate of completion), thì nói chung Trung tâm khu vực không thể trả tiền cho dịch vụ ILS, trừ khi nhóm lập kế hoạch quyết định rằng nhà trường không thể đáp ứng nhu cầu đó, hoặc quyết định miễn áp dụng quy định này.
 
 Dịch vụ ILS khác với dịch vụ SLS. Dịch vụ SLS thường giúp trực tiếp, tận tay nhiều hơn, lâu bao nhiêu tùy theo nhu cầu, trong một ngôi nhà mà người đó thuê hoặc sở hữu. Dịch vụ ILS tập trung vào việc dạy. Để so sánh hai dịch vụ cạnh nhau, xin đọc bài về [sự khác nhau giữa dịch vụ SLS và dịch vụ ILS](/vi/blog/sls-vs-ils-difference).
 

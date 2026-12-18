@@ -65,7 +65,7 @@ Los SLS pueden incluir ayuda con el cuidado personal, cocinar, limpiar, pagar la
 - **ILS** se puede recibir mientras la persona vive en el hogar de uno de los padres *o* en su propio lugar.
 - **SLS** es solo para una vivienda de la que la persona es dueña o que alquila. No se puede brindar en el hogar de uno de los padres ni de un tutor (conservator).
 
-Por eso, si su hijo o hija adulto todavía vive con usted y no está listo o lista para mudarse, los ILS suelen ser el servicio por el que conviene preguntar. Si su hijo o hija adulto tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS hasta que termine la escuela, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención. Si su ser querido se está mudando a su propio apartamento o casa, o ya vive en uno, los SLS pueden ser la mejor opción.
+Por eso, si su hijo o hija adulto todavía vive con usted y no está listo o lista para mudarse, los ILS suelen ser el servicio por el que conviene preguntar. Si su hijo o hija adulto tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención. Si su ser querido se está mudando a su propio apartamento o casa, o ya vive en uno, los SLS pueden ser la mejor opción.
 
 ## Usar los ILS como un paso hacia la vida con apoyo
 
@@ -95,7 +95,7 @@ Lleve sus respuestas a su coordinador de servicios. Nuestra guía sobre [cómo o
 
 ## Preguntas frecuentes
 
-**¿Puedo recibir ILS si vivo con mis padres?** Sí. Los ILS se pueden brindar en el hogar de uno de los padres o en su propio lugar. (Mientras un adulto joven de 18 a 22 años siga siendo elegible para educación especial y no tenga diploma ni certificado de terminación de estudios, por lo general el Centro Regional paga los ILS solo si el equipo de planificación decide que la escuela no puede satisfacer esa necesidad o concede una exención.) Los SLS no se pueden brindar en el hogar de uno de los padres ni de un tutor.
+**¿Puedo recibir ILS si vivo con mis padres?** Sí. Los ILS se pueden brindar en el hogar de uno de los padres o en su propio lugar. (Mientras un adulto joven de 18 a 22 años siga siendo elegible para educación especial y no tenga diploma ni certificado de terminación de estudios, por lo general el Centro Regional paga los ILS solo si el equipo de planificación decide que la escuela no puede satisfacer esa necesidad o si el equipo concede una exención.) Los SLS no se pueden brindar en el hogar de uno de los padres ni de un tutor.
 
 **¿Cuántas horas de ILS puedo recibir?** Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS son, por lo general, de hasta 80 horas al mes, con posibles excepciones del director ejecutivo del Centro Regional en circunstancias especiales identificadas por el equipo de planificación.
 

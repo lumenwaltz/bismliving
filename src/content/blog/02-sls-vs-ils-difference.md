@@ -63,7 +63,7 @@ SLS can include help with personal care, cooking, cleaning, paying bills, medica
 - **ILS** can be received while the person lives in a parent's home *or* in their own place.
 - **SLS** is only for a home the person owns or rents. It cannot be provided in the home of a parent or conservator.
 
-So if your adult child still lives with you and is not ready to move, ILS is usually the service to ask about. If your adult child is 18 to 22 and still eligible for special education, with no diploma or certificate of completion, the Regional Center generally cannot pay for ILS until school ends, unless the planning team decides the school cannot meet the need or grants an exemption. If your loved one is moving into, or already lives in, their own apartment or house, SLS may be the better fit.
+So if your adult child still lives with you and is not ready to move, ILS is usually the service to ask about. If your adult child is 18 to 22 and still eligible for special education, with no diploma or certificate of completion, the Regional Center generally cannot pay for ILS, unless the planning team decides the school cannot meet the need or grants an exemption. If your loved one is moving into, or already lives in, their own apartment or house, SLS may be the better fit.
 
 ## Using ILS as a stepping stone to supported living
 
