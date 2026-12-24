@@ -9,7 +9,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "check:blog": "node tools/check-blog.mjs files src/content/blog*/*.md && astro build && node tools/check-blog.mjs site dist"
   },
   "dependencies": {
     "astro": "^6.3.1"

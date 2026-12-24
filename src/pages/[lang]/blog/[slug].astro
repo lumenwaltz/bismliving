@@ -4,17 +4,18 @@
 // language (src/lib/i18n.ts), with hreflang links to every other language
 // version in the build.
 import SiteLayout from '../../../layouts/SiteLayout.astro';
+import ArticleBody from '../../../components/ArticleBody.astro';
+import { articleJsonLd } from '../../../lib/articleData';
 import {
   articleAlternates,
   getTranslations,
   isoDate,
+  lastChanged,
   pillLinks,
-  relatedTranslations,
-  SITE,
+  relatedPosts,
   type TrPost,
 } from '../../../lib/blog';
 import { articlePath, blogListPath, fill, formatDateIn, HOME, TR_LANGS, WORDS } from '../../../lib/i18n';
-import { ORGANIZATION } from '../../../lib/org';
 
 export async function getStaticPaths() {
   const paths = [];
@@ -31,42 +32,14 @@ const { post } = Astro.props;
 const lang = post.lang;
 const w = WORDS[lang];
 const all = await getTranslations(lang);
-const related = relatedTranslations(post, all);
+const related = await relatedPosts(post, all, lang);
 const path = articlePath(lang, post.slug);
-const url = `${SITE}${path}`;
 const published = post.datePublished;
-const modified = post.dateModified ?? post.datePublished;
+const modified = lastChanged(post);
 const alternates = await articleAlternates(post.slug);
 const langLinks = await pillLinks(lang, post.slug);
 
-const blogPosting: Record<string, unknown> = {
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: post.title,
-  description: post.description,
-  inLanguage: w.inLanguage,
-  url,
-  mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-  author: { '@type': 'Organization', name: ORGANIZATION.name, url: ORGANIZATION.url },
-  publisher: ORGANIZATION,
-  translationOfWork: { '@type': 'BlogPosting', '@id': `${SITE}${articlePath('en', post.slug)}` },
-};
-if (published) blogPosting.datePublished = isoDate(published);
-if (modified) blogPosting.dateModified = isoDate(modified);
-
-const jsonLd: object[] = [blogPosting];
-if (post.faqs.length) {
-  jsonLd.push({
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    inLanguage: w.inLanguage,
-    mainEntity: post.faqs.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: { '@type': 'Answer', text: f.answer },
-    })),
-  });
-}
+const jsonLd = articleJsonLd(post, lang);
 ---
 <SiteLayout
   title={post.title}
@@ -74,6 +47,7 @@ if (post.faqs.length) {
   path={path}
   noindex={post.isDraft}
   ogType="article"
+  image={post.image}
   jsonLd={jsonLd}
   current="blog"
   lang={lang}
@@ -85,8 +59,8 @@ if (post.faqs.length) {
   )}
   <article class="article">
     <header class="article__head">
-      <div class="eyebrow eyebrow--bar"><a href={blogListPath(lang)}>{w.listEyebrow}</a></div>
-      <h1>{post.title}</h1>
+      <nav class="eyebrow eyebrow--bar" aria-label={w.crumbAria}><a href={HOME[lang]}>{w.crumbHome}</a><span aria-hidden="true">/</span><a href={blogListPath(lang)}>{w.listEyebrow}</a></nav>
+      <h1>{post.headline}</h1>
       <div class="post-meta">
         <span>{w.byline}</span>
         <span> · </span>
@@ -99,10 +73,11 @@ if (post.faqs.length) {
           <span> · {w.updated} <time datetime={isoDate(modified)}>{formatDateIn(lang, modified)}</time></span>
         )}
         <span> · </span><span class="nowrap">{fill(w.readTime, { n: post.minutes })}</span>
+        {post.reviewedBy && <span> · {w.reviewedBy} {post.reviewedBy.name}, {post.reviewedBy.role}</span>}
       </div>
     </header>
 
-    <div class="prose" set:html={post.html} />
+    <ArticleBody post={post} lang={lang} />
 
     {!post.endsWithNotice && (
       <p class="article__notice">{w.notice}</p>

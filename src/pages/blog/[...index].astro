@@ -3,7 +3,7 @@
 // This is a "rest" route on purpose: it lets the build skip the page entirely
 // when there are no articles, so the live site can never show an empty blog.
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { formatDate, getPosts, listAlternates, pillLinks, SITE } from '../../lib/blog';
+import { formatDate, getPosts, listAlternates, pillLinks, readTimeEn, SITE } from '../../lib/blog';
 import { ORGANIZATION } from '../../lib/org';
 
 export async function getStaticPaths() {
@@ -84,7 +84,7 @@ const jsonLd = [
         <div class="post-meta">
           {p.isDraft && <span class="draft-tag">Draft</span>}
           {p.datePublished ? <time datetime={p.datePublished.toISOString().slice(0, 10)}>{formatDate(p.datePublished)}</time> : <span>Not published</span>}
-          <span> · </span><span class="nowrap">About a {p.minutes}-minute read</span>
+          <span> · </span><span class="nowrap">{readTimeEn(p.minutes)}</span>
         </div>
         <h2><a href={`/blog/${p.slug}/`}>{p.title}</a></h2>
         <p>{p.description}</p>

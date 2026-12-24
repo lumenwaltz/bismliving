@@ -1,0 +1,8 @@
+# The copies of the site on Cloudflare's own addresses must not be listed by
+# search engines next to bismliving.com. Rules with a full address match that
+# host only, so nothing here applies to bismliving.com.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

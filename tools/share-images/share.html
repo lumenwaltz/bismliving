@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- The share picture (1200 x 630). make.sh opens it once per language with ?en, ?es, ?vi. -->
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&display=block" rel="stylesheet">
+<style>
+  /* Colours from src/styles/site-chrome.css */
+  html, body { margin: 0; }
+  body { width: 1200px; height: 630px; box-sizing: border-box; background: #f7f1e3; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+  img { width: 560px; display: block; }
+  p { margin: 0; font: 400 46px/1.2 'Cormorant Garamond', Georgia, serif; letter-spacing: -0.01em; color: #5d6a44; }
+</style>
+<img src="../../public/logo/bism-full.png" alt="">
+<p></p>
+<script>
+  // The heading of each language's blog list (src/lib/i18n.ts, listH1).
+  document.querySelector('p').textContent = {
+    en: 'Guides for families',
+    es: 'Guías para las familias',
+    vi: 'Hướng dẫn dành cho gia đình',
+  }[location.search.slice(1)];
+</script>

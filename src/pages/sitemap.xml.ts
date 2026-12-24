@@ -9,7 +9,7 @@
 // as alternates, plus x-default (English). With no released translation the
 // sitemap is exactly what it was before translations existed.
 import type { APIRoute } from 'astro';
-import { getPosts, getTranslations, isoDate, SITE, type Post } from '../lib/blog';
+import { getPosts, getTranslations, isoDate, lastChanged, SITE, type Post } from '../lib/blog';
 import { articlePath, blogListPath, TR_LANGS, type Lang } from '../lib/i18n';
 import { PRIVACY_MODE } from '../lib/privacy';
 
@@ -50,7 +50,7 @@ export const GET: APIRoute = async () => {
           .join('');
   const lastmodOf = (posts: Post[]) =>
     posts
-      .map((p) => p.dateModified ?? p.datePublished)
+      .map(lastChanged)
       .filter((d): d is Date => Boolean(d))
       .sort((a, b) => b.getTime() - a.getTime())[0];
 
@@ -62,7 +62,7 @@ export const GET: APIRoute = async () => {
       `  <url>\n    <loc>${SITE}/blog/</loc>${newest ? `\n    <lastmod>${isoDate(newest)}</lastmod>` : ''}${listAlts}\n  </url>`,
     );
     for (const p of released) {
-      const last = p.dateModified ?? p.datePublished;
+      const last = lastChanged(p);
       const alts = alternatesXml(langsOf(p.slug).map((l) => [l, articlePath(l, p.slug)]));
       urls.push(
         `  <url>\n    <loc>${esc(`${SITE}/blog/${p.slug}/`)}</loc>${last ? `\n    <lastmod>${isoDate(last)}</lastmod>` : ''}${alts}\n  </url>`,
@@ -76,7 +76,7 @@ export const GET: APIRoute = async () => {
         `  <url>\n    <loc>${SITE}${blogListPath(l)}</loc>${newestTr ? `\n    <lastmod>${isoDate(newestTr)}</lastmod>` : ''}${listAlts}\n  </url>`,
       );
       for (const p of tr) {
-        const last = p.dateModified ?? p.datePublished;
+        const last = lastChanged(p);
         const alts = alternatesXml(langsOf(p.slug).map((x) => [x, articlePath(x, p.slug)]));
         urls.push(
           `  <url>\n    <loc>${esc(`${SITE}${articlePath(l, p.slug)}`)}</loc>${last ? `\n    <lastmod>${isoDate(last)}</lastmod>` : ''}${alts}\n  </url>`,

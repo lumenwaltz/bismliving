@@ -1,10 +1,11 @@
 // Everything the blog pages, the homepages' "Blog" link and the sitemap need
 // to know about the articles in this build.
 import { getCollection } from 'astro:content';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { DRAFTS_DIR, PREVIEW_DRAFTS } from '../content.config';
 import { articlePath, blogListPath, HOME, LANGS, TR_LANGS, WORDS, type Lang, type TrLang } from './i18n';
+import { relatedMap } from './related';
 
 export const SITE = 'https://bismliving.com';
 
@@ -13,10 +14,29 @@ export interface Faq {
   answer: string;
 }
 
+export interface Source {
+  title: string;
+  publisher: string;
+  url: string;
+  read: Date;
+  lang: Lang;
+}
+
+export interface ArticleImage {
+  file: string;
+  alt: string;
+  caption?: string;
+  width: number;
+  height: number;
+}
+
 export interface Post {
   slug: string;
   number: number;
+  /** The search title: <title>, lists and links. */
   title: string;
+  /** The headline on the page: the article's h1 when it has one, else the title. */
+  headline: string;
   description: string;
   keyword: string;
   isDraft: boolean;
@@ -29,6 +49,10 @@ export interface Post {
   faqs: Faq[];
   /** The article already ends with its own "not legal advice" line. */
   endsWithNotice: boolean;
+  /** In a translation: the English article's. */
+  sources: Source[];
+  reviewedBy?: { name: string; role: string };
+  image?: ArticleImage;
 }
 
 const NOTE_RE = /\[[^\]\n]*\](?!\()/g;
@@ -107,12 +131,46 @@ const TABLE_OPEN =
   '<div class="table-scroll" role="region" aria-label="Table (scrolls sideways)" tabindex="0"><table>';
 const TABLE_CLOSE = '</table></div></div></div>';
 
+const LAST_P_RE = /<p>((?:(?!<p>)[\s\S])*)<\/p>$/;
+
+/** The article's HTML with its own closing notice (when it has one) apart, so
+ *  the sources can stand before it. */
+export function splitClosing(post: Post): { main: string; closing: string } {
+  const html = post.html.trim();
+  const m = post.endsWithNotice ? html.match(LAST_P_RE) : null;
+  return m ? { main: html.slice(0, m.index), closing: m[0] } : { main: html, closing: '' };
+}
+
+const attr = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+/** Puts the article's picture after its opening, before the first section
+ *  heading. Released pictures are files in public/blog-images/. In a
+ *  PREVIEW_DRAFTS=1 build a draft's picture may still be in <drafts>/images/;
+ *  it is then written into the page itself. */
+function withImage(html: string, image: ArticleImage | undefined, slug: string, isDraft: boolean): string {
+  if (!image) return html;
+  let src = `/blog-images/${image.file}`;
+  if (!existsSync(join(process.cwd(), 'public/blog-images', image.file))) {
+    const inDrafts = join(DRAFTS_DIR, 'images', image.file);
+    if (!isDraft || !existsSync(inDrafts)) {
+      throw new Error(`Article "${slug}": its image public/blog-images/${image.file} is missing`);
+    }
+    const kind = image.file.endsWith('.svg') ? 'svg+xml' : image.file.endsWith('.jpg') ? 'jpeg' : image.file.split('.').pop();
+    src = `data:image/${kind};base64,${readFileSync(inDrafts).toString('base64')}`;
+  }
+  const figure =
+    `<figure><img src="${src}" alt="${attr(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">` +
+    `${image.caption ? `<figcaption>${attr(image.caption)}</figcaption>` : ''}</figure>`;
+  const at = html.search(/<h2[\s>]/);
+  return at < 0 ? html + figure : html.slice(0, at) + figure + html.slice(at);
+}
+
 const NOTICE_RE = /not legal advice/i;
 
 /** True when the article's last paragraph is already its own "general
  *  information, not legal advice" line, so the page need not add one. */
 function endsWithNotice(html: string): boolean {
-  const m = html.trim().match(/<p>((?:(?!<p>)[\s\S])*)<\/p>$/);
+  const m = html.trim().match(LAST_P_RE);
   return Boolean(m && NOTICE_RE.test(stripTags(m[1])));
 }
 
@@ -161,16 +219,20 @@ async function load(): Promise<Post[]> {
       slug: e.data.slug,
       number: e.data.number,
       title: e.data.title,
+      headline: e.data.h1 ?? e.data.title,
       description: e.data.description,
       keyword: e.data.keyword,
       isDraft,
       datePublished: e.data.datePublished,
       dateModified: e.data.dateModified,
       internalLinks: e.data.internalLinks,
-      html: finishHtml(raw, inBuild),
+      html: withImage(finishHtml(raw, inBuild), e.data.image, e.data.slug, isDraft),
       minutes: readingMinutes(raw),
       faqs: extractFaqs(raw),
       endsWithNotice: endsWithNotice(raw),
+      sources: e.data.sources ?? [],
+      reviewedBy: e.data.reviewedBy,
+      image: e.data.image,
     };
   };
 
@@ -198,21 +260,40 @@ export async function blogHasPosts(): Promise<boolean> {
   return (await getPosts()).length > 0;
 }
 
-/** Up to `max` other articles in this build: first the ones the article links
- *  to, then the rest in list order. */
-export function relatedPosts(post: Post, all: Post[], max = 3): Post[] {
+const relatedCache = new Map<Lang, Promise<Map<string, string[]>>>();
+
+/** The related articles of one article, in its language (src/lib/related.ts). */
+export async function relatedPosts<P extends Post>(post: P, all: P[], lang: Lang = 'en'): Promise<P[]> {
+  let map = relatedCache.get(lang);
+  if (!map) {
+    map = getPosts().then((english) => {
+      const link = new RegExp(`<a href="${blogListPath(lang)}([a-z0-9-]+)/"`, 'g');
+      return relatedMap(
+        all.map((p) => ({ slug: p.slug, linksTo: [...p.html.matchAll(link)].map((m) => m[1]) })),
+        english.map((p) => ({
+          slug: p.slug,
+          number: p.number,
+          head: `${p.title} ${p.headline} ${p.keyword} ${p.description}`,
+          text: plainText(p.html),
+        })),
+      );
+    });
+    relatedCache.set(lang, map);
+  }
   const bySlug = new Map(all.map((p) => [p.slug, p]));
-  const picked: Post[] = [];
-  for (const l of post.internalLinks) {
-    const m = l.href.match(/^\/blog\/([a-z0-9-]+)\/?$/);
-    const p = m ? bySlug.get(m[1]) : undefined;
-    if (p && p.slug !== post.slug && !picked.includes(p)) picked.push(p);
-  }
-  for (const p of all) {
-    if (picked.length >= max) break;
-    if (p.slug !== post.slug && !picked.includes(p)) picked.push(p);
-  }
-  return picked.slice(0, max);
+  return ((await map).get(post.slug) ?? []).map((s) => bySlug.get(s)!);
+}
+
+/** When the page last changed: its "updated" date, or its publication date
+ *  when that is later (an article changed before it was released). */
+export function lastChanged(post: Post): Date | undefined {
+  const { datePublished: p, dateModified: m } = post;
+  return m && (!p || m > p) ? m : p;
+}
+
+/** "a 7-minute read", "an 8-minute read". */
+export function readTimeEn(minutes: number): string {
+  return `About ${/^(8\d*|11|18)$/.test(String(minutes)) ? 'an' : 'a'} ${minutes}-minute read`;
 }
 
 export function formatDate(d: Date): string {
@@ -303,6 +384,7 @@ async function loadTranslations(lang: TrLang): Promise<TrPost[]> {
   const english = await getPosts();
   const releasedEn = new Set(english.filter((p) => !p.isDraft).map((p) => p.slug));
   const enInBuild = new Set(english.map((p) => p.slug));
+  const enSources = new Map(english.map((p) => [p.slug, p.sources]));
 
   const released = await getCollection(TR_COLLECTIONS[lang].released);
   const drafts = PREVIEW_DRAFTS ? await getCollection(TR_COLLECTIONS[lang].drafts) : [];
@@ -337,16 +419,20 @@ async function loadTranslations(lang: TrLang): Promise<TrPost[]> {
       slug: e.data.slug,
       number: e.data.number,
       title: e.data.title,
+      headline: e.data.h1 ?? e.data.title,
       description: e.data.description,
       keyword: e.data.keyword,
       isDraft,
       datePublished: e.data.datePublished,
       dateModified: e.data.dateModified,
       internalLinks: e.data.internalLinks,
-      html: finishHtmlTr(raw, lang, trInBuild, enInBuild),
+      html: withImage(finishHtmlTr(raw, lang, trInBuild, enInBuild), e.data.image, `${lang}/${e.data.slug}`, isDraft),
       minutes: Math.max(1, Math.ceil(words / w.wordsPerMinute)),
       faqs: extractFaqsIn(raw, w.faqHeading),
       endsWithNotice: Boolean(lastP && w.noticeRe.test(stripTags(lastP[1]))),
+      sources: enSources.get(e.data.slug) ?? [],
+      reviewedBy: e.data.reviewedBy,
+      image: e.data.image,
     };
   };
 
@@ -376,23 +462,6 @@ export async function languagesOf(slug: string): Promise<Lang[]> {
   if ((await getPosts()).some((p) => p.slug === slug)) out.push('en');
   for (const l of TR_LANGS) if ((await getTranslations(l)).some((p) => p.slug === slug)) out.push(l);
   return out;
-}
-
-/** Up to `max` other translated articles of the same language: first the ones
- *  the article links to, then the rest in list order. */
-export function relatedTranslations(post: TrPost, all: TrPost[], max = 3): TrPost[] {
-  const bySlug = new Map(all.map((p) => [p.slug, p]));
-  const picked: TrPost[] = [];
-  for (const l of post.internalLinks) {
-    const m = l.href.match(/^(?:\/(?:es|vi))?\/blog\/([a-z0-9-]+)\/?$/);
-    const p = m ? bySlug.get(m[1]) : undefined;
-    if (p && p.slug !== post.slug && !picked.includes(p)) picked.push(p);
-  }
-  for (const p of all) {
-    if (picked.length >= max) break;
-    if (p.slug !== post.slug && !picked.includes(p)) picked.push(p);
-  }
-  return picked.slice(0, max);
 }
 
 export interface Alternate {

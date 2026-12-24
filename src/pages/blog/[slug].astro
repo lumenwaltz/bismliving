@@ -1,8 +1,19 @@
 ---
 // One page per article: /blog/<slug>/
 import SiteLayout from '../../layouts/SiteLayout.astro';
-import { articleAlternates, formatDate, getPosts, isoDate, pillLinks, relatedPosts, SITE, type Post } from '../../lib/blog';
-import { ORGANIZATION } from '../../lib/org';
+import ArticleBody from '../../components/ArticleBody.astro';
+import { articleJsonLd } from '../../lib/articleData';
+import {
+  articleAlternates,
+  formatDate,
+  getPosts,
+  isoDate,
+  lastChanged,
+  pillLinks,
+  readTimeEn,
+  relatedPosts,
+  type Post,
+} from '../../lib/blog';
 
 export async function getStaticPaths() {
   const posts = await getPosts();
@@ -14,42 +25,16 @@ interface Props {
 }
 const { post } = Astro.props;
 const all = await getPosts();
-const related = relatedPosts(post, all);
+const related = await relatedPosts(post, all);
 const path = `/blog/${post.slug}/`;
-const url = `${SITE}${path}`;
 const published = post.datePublished;
-const modified = post.dateModified ?? post.datePublished;
+const modified = lastChanged(post);
 // Only when a translation of this article is in the build: hreflang links, and
 // the language pill leads to the translation (src/lib/blog.ts).
 const alternates = await articleAlternates(post.slug);
 const langLinks = await pillLinks('en', post.slug);
 
-const blogPosting: Record<string, unknown> = {
-  '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: post.title,
-  description: post.description,
-  inLanguage: 'en-US',
-  url,
-  mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-  author: { '@type': 'Organization', name: ORGANIZATION.name, url: ORGANIZATION.url },
-  publisher: ORGANIZATION,
-};
-if (published) blogPosting.datePublished = isoDate(published);
-if (modified) blogPosting.dateModified = isoDate(modified);
-
-const jsonLd: object[] = [blogPosting];
-if (post.faqs.length) {
-  jsonLd.push({
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: post.faqs.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: { '@type': 'Answer', text: f.answer },
-    })),
-  });
-}
+const jsonLd = articleJsonLd(post, 'en');
 ---
 <SiteLayout
   title={post.title}
@@ -57,6 +42,7 @@ if (post.faqs.length) {
   path={path}
   noindex={post.isDraft}
   ogType="article"
+  image={post.image}
   jsonLd={jsonLd}
   current="blog"
   alternates={alternates}
@@ -67,8 +53,8 @@ if (post.faqs.length) {
   )}
   <article class="article">
     <header class="article__head">
-      <div class="eyebrow eyebrow--bar"><a href="/blog/">Blog</a></div>
-      <h1>{post.title}</h1>
+      <nav class="eyebrow eyebrow--bar" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Blog</a></nav>
+      <h1>{post.headline}</h1>
       <div class="post-meta">
         <span>Bism Supported Living</span>
         <span> · </span>
@@ -80,11 +66,12 @@ if (post.faqs.length) {
         {modified && published && isoDate(modified) !== isoDate(published) && (
           <span> · Updated <time datetime={isoDate(modified)}>{formatDate(modified)}</time></span>
         )}
-        <span> · </span><span class="nowrap">About a {post.minutes}-minute read</span>
+        <span> · </span><span class="nowrap">{readTimeEn(post.minutes)}</span>
+        {post.reviewedBy && <span> · Reviewed by {post.reviewedBy.name}, {post.reviewedBy.role}</span>}
       </div>
     </header>
 
-    <div class="prose" set:html={post.html} />
+    <ArticleBody post={post} />
 
     {!post.endsWithNotice && (
       <p class="article__notice">

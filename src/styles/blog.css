@@ -199,6 +199,17 @@
 .prose a:hover { color: var(--ink); }
 .prose strong { font-weight: 600; }
 
+/* A picture that explains something (frontmatter `image`). */
+.prose figure { margin: 32px 0; }
+.prose figure img { border: 1px solid var(--border); border-radius: 6px; background: var(--paper); }
+.prose figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--soft-ink); }
+
+/* Sources: after the text, before the closing notice. */
+.prose .sources { margin: 0 0 32px; overflow-wrap: anywhere; }
+.prose .sources p, .prose .sources__by { color: var(--soft-ink); }
+.prose .sources p, .prose .sources ul { font-size: 16px; line-height: 1.6; }
+.sources__by { display: block; font-size: 15px; }
+
 /* Wide tables scroll sideways inside their own box (markup from finishHtml
    in src/lib/blog.ts). The small line above says so: on narrow screens when
    JavaScript is off, otherwise only when the table really is wider than its

@@ -21,7 +21,7 @@ export const GET: APIRoute = async () => {
   const posts = await getPosts();
   const items = posts.map((p) => ({
     s: p.slug,
-    x: `${normalizeText(p.title)} | ${normalizeText(p.description)} | ${normalizeText(p.keyword)} | ${bodyWords(plainText(p.html))}`,
+    x: `${normalizeText(p.headline === p.title ? p.title : `${p.title} ${p.headline}`)} | ${normalizeText(p.description)} | ${normalizeText(p.keyword)} | ${bodyWords(plainText(p.html))}`,
   }));
   return new Response(JSON.stringify({ v: 1, items }), {
     headers: { 'Content-Type': 'application/json; charset=utf-8' },

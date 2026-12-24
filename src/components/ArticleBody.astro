@@ -1,0 +1,35 @@
+---
+// The text of an article and, when it has any, its sources: after the text and
+// before the article's own closing "not legal advice" line. The sources stay
+// inside .prose so they take the article's type and link style.
+import { isoDate, splitClosing, type Post } from '../lib/blog';
+import { formatDateIn, WORDS, type Lang } from '../lib/i18n';
+
+interface Props {
+  post: Post;
+  lang?: Lang;
+}
+const { post, lang = 'en' } = Astro.props;
+const w = WORDS[lang];
+const { main, closing } = splitClosing(post);
+const [readBefore, readAfter] = w.sourceRead.split('{date}');
+// In a translation: say once that the sources are in English, when any is.
+const note = post.sources.some((s) => s.lang === 'en') ? w.sourcesNote : '';
+---
+{post.sources.length === 0 ? <div class="prose" set:html={post.html} /> : (
+  <div class="prose">
+    <Fragment set:html={main} />
+    <section class="sources" aria-labelledby="sources-title">
+      <h2 id="sources-title">{w.sourcesTitle}</h2>
+      {note && <p>{note}</p>}
+      <ul>
+        {post.sources.map((s) => (
+          <li>
+            <a href={s.url} hreflang={s.lang} lang={s.lang === lang ? undefined : s.lang}>{s.title}</a>{s.lang !== 'en' && ` (${w.sourceLang[s.lang]})`}<span class="sources__by"><span lang={s.lang === lang ? undefined : s.lang}>{s.publisher}</span>, {readBefore}<time datetime={isoDate(s.read)}>{formatDateIn(lang, s.read)}</time>{readAfter}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <Fragment set:html={closing} />
+  </div>
+)}

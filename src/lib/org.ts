@@ -23,3 +23,13 @@ export const ORGANIZATION = {
     value: 'PD4210',
   },
 } as const;
+
+// The author named in full on each article (the organisation itself; a person
+// is named only as an article's reviewedBy).
+export const AUTHOR = {
+  '@type': 'Organization',
+  name: ORGANIZATION.name,
+  alternateName: ORGANIZATION.alternateName,
+  url: ORGANIZATION.url,
+  logo: ORGANIZATION.logo,
+} as const;

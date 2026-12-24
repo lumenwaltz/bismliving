@@ -130,6 +130,19 @@ export interface Words {
   ctaText: string;
   ctaCall: string;
   related: string;
+  // breadcrumb, sources, reviewer (2026-12-24)
+  crumbAria: string;
+  crumbHome: string;
+  reviewedBy: string;
+  sourcesTitle: string;
+  /** Said under the heading in a translation, whose sources are the English article's. */
+  sourcesNote: string;
+  /** "read on {date}" */
+  sourceRead: string;
+  /** Mark on a source in another language than English. */
+  sourceLang: Record<TrLang, string>;
+  /** The picture shown when a page is shared, public/share/ (tools/share-images/). */
+  shareAlt: string;
   tableHint: string;
   tableAria: string;
   /** The heading of an article's FAQ section (for the FAQPage structured data). */
@@ -209,6 +222,14 @@ export const WORDS: Record<Lang, Words> = {
     ctaText: "Tell us a little about who you're caring for, or give us a call.",
     ctaCall: 'Call (207) 518-1374',
     related: 'Related articles',
+    crumbAria: 'Breadcrumb',
+    crumbHome: 'Home',
+    reviewedBy: 'Reviewed by',
+    sourcesTitle: 'Sources',
+    sourcesNote: '',
+    sourceRead: 'read on {date}',
+    sourceLang: { es: 'in Spanish', vi: 'in Vietnamese' },
+    shareAlt: 'Bism Supported Living: guides for families',
     tableHint: 'Scroll sideways for more →',
     tableAria: 'Table (scrolls sideways)',
     faqHeading: /<h2[^>]*>\s*Frequently asked questions\s*<\/h2>/i,
@@ -289,6 +310,14 @@ export const WORDS: Record<Lang, Words> = {
     ctaText: 'Cuéntenos un poco sobre la persona que cuida, o llámenos.',
     ctaCall: 'Llamar al (207) 518-1374',
     related: 'Artículos relacionados',
+    crumbAria: 'Ruta de navegación',
+    crumbHome: 'Inicio',
+    reviewedBy: 'Revisado por',
+    sourcesTitle: 'Fuentes',
+    sourcesNote: 'Las fuentes están en inglés, salvo las que indican otro idioma.',
+    sourceRead: 'consultada el {date}',
+    sourceLang: { es: 'en español', vi: 'en vietnamita' },
+    shareAlt: 'Bism Supported Living: guías para las familias',
     tableHint: 'Deslice hacia el lado para ver más →',
     tableAria: 'Tabla (se desplaza hacia el lado)',
     faqHeading: /<h2[^>]*>\s*Preguntas frecuentes\s*<\/h2>/i,
@@ -370,6 +399,14 @@ export const WORDS: Record<Lang, Words> = {
     ctaText: 'Hãy kể cho chúng tôi đôi chút về người quý vị đang chăm sóc, hoặc gọi cho chúng tôi.',
     ctaCall: 'Gọi (207) 518-1374',
     related: 'Bài viết liên quan',
+    crumbAria: 'Đường dẫn trang',
+    crumbHome: 'Trang chủ',
+    reviewedBy: 'Người xem lại bài:',
+    sourcesTitle: 'Nguồn tham khảo',
+    sourcesNote: 'Các nguồn này bằng tiếng Anh, trừ những nguồn có ghi ngôn ngữ khác.',
+    sourceRead: 'đọc ngày {date}',
+    sourceLang: { es: 'tiếng Tây Ban Nha', vi: 'tiếng Việt' },
+    shareAlt: 'Bism Supported Living: hướng dẫn dành cho gia đình',
     tableHint: 'Kéo sang ngang để xem thêm →',
     tableAria: 'Bảng (kéo sang ngang)',
     faqHeading: /<h2[^>]*>\s*(?:Câu hỏi thường gặp|Những câu hỏi thường gặp|Hỏi đáp)\s*<\/h2>/i,

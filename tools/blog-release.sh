@@ -5,7 +5,7 @@
 #   tools/blog-release.sh [--dry-run]
 #     --dry-run   every step and every check, then stop: no commit, no push. Says what a real run would do.
 #
-# Ready = a file NN-<slug>.md in <drafts>/ready/ whose frontmatter has `checked: true` and `bismConfirmed: true`.
+# Ready = a file NN-<slug>.md (NNN- from article 100 on) in <drafts>/ready/ whose frontmatter has `checked: true` and `bismConfirmed: true`.
 # People put a file there only after it is fact-checked and Bism has read it. Order: <drafts>/QUEUE.txt (files not
 # listed there go after the listed ones). At most <per-week> per run (default 20). The job never edits article text;
 # it only adds `datePublished: <today>` to the copy it puts in the site.
@@ -17,6 +17,12 @@
 # built and checked after the English articles (their own checks), moved to released/<date>/es|vi/ once live.
 # An English-only run (nothing in ready/es/ or ready/vi/) runs exactly as before. If the translation pages are not
 # on the remote branch yet, translations simply wait and the English articles still go out.
+#
+# Pictures: an article (or translation) that names an `image` needs that file in <drafts>/ready/images/, or on the site
+# already. The job copies it to public/blog-images/ in the same release and tidies it away with the article.
+#
+# Sources, pictures, structured data and "no article without a link from another one" are checked by
+# tools/check-blog.mjs of the site's own repository, so it must be on the remote branch too.
 #
 # Steps: lock -> paused? -> fetch -> the blog code must already be on the remote main, the work clone clean and equal
 # to it -> pick -> copy into src/content/blog/ with today's date -> npm ci -> build before and after -> checks -> (dry
@@ -42,7 +48,7 @@ DRY=0
 while [ $# -gt 0 ]; do
   case "$1" in
     --dry-run) DRY=1 ;;
-    -h|--help) sed -n '2,30p' "$0"; exit 0 ;;
+    -h|--help) sed -n '2,/^set /{/^#/p}' "$0"; exit 0 ;;
     *) echo "unknown option: $1 (try --help)" >&2; exit 2 ;;
   esac
   shift
@@ -98,6 +104,7 @@ cleanup() {
     if [ "$COPIED" = 1 ]; then
       git -C "$WORK" checkout -q -- src/content/blog 2>/dev/null || true
       git -C "$WORK" clean -fdq -- src/content/blog || true
+      git -C "$WORK" clean -fdq -- public/blog-images || true
       for l in $TR_LANGS; do
         git -C "$WORK" checkout -q -- "src/content/blog-$l" 2>/dev/null || true
         git -C "$WORK" clean -fdq -- "src/content/blog-$l" || true
@@ -142,7 +149,9 @@ import { readFileSync, writeFileSync, readdirSync, existsSync, statSync } from '
 import { join } from 'node:path';
 
 const [cmd, ...args] = process.argv.slice(2);
-const NAME_RE = /^[0-9][0-9]-[a-z0-9-]+\.md$/;
+const NAME_RE = /^(?:\d{2}|[1-9]\d{2})-[a-z0-9-]+\.md$/;   // 01- to 99-, then 100- to 999-
+const slugOf = (f) => f.replace(/^\d+-/, '').replace(/\.md$/, '');
+const byNumber = (a, b) => parseInt(a, 10) - parseInt(b, 10) || a.localeCompare(b);
 const NOTE_RE = /\[[^\]\n]*\](?!\()/g;
 
 function frontmatter(text, file) {
@@ -170,7 +179,10 @@ function scalar(raw) {
   const s = raw.trim();
   if (s.startsWith('"')) return JSON.parse(s);
   if (s.startsWith("'")) return s.slice(1, -1).replace(/''/g, "'");
-  if (s.startsWith('[')) return JSON.parse(s.replace(/'/g, '"'));
+  if (s.startsWith('[')) {   // a one-line list; a note this small reader cannot read stays plain text
+    for (const t of [s, s.replace(/'/g, '"')]) { try { return JSON.parse(t); } catch { /* next */ } }
+    return s;
+  }
   if (s === 'true') return true;
   if (s === 'false') return false;
   if (/^-?\d+$/.test(s)) return Number(s);
@@ -189,16 +201,16 @@ if (cmd === 'scan') {
     if (!NAME_RE.test(f)) continue;
     try { live.set(frontmatter(readFileSync(join(contentDir, f), 'utf8'), f).data.slug, f); } catch { /* the build checks it */ }
   }
-  const files = existsSync(ready) ? readdirSync(ready).filter((f) => statSync(join(ready, f)).isFile()).sort() : [];
+  const files = existsSync(ready) ? readdirSync(ready).filter((f) => statSync(join(ready, f)).isFile()).sort(byNumber) : [];
   const candidates = []; const skipped = []; const bad = [];
   for (const f of files) {
     if (!f.endsWith('.md')) { skipped.push({ file: f, why: 'not a .md file' }); continue; }
-    if (!NAME_RE.test(f)) { bad.push({ file: f, why: 'name must look like NN-some-slug.md' }); continue; }
+    if (!NAME_RE.test(f)) { bad.push({ file: f, why: 'name must look like NN-some-slug.md or NNN-some-slug.md' }); continue; }
     let fm;
     try { fm = frontmatter(readFileSync(join(ready, f), 'utf8'), f); } catch (e) { bad.push({ file: f, why: String(e.message || e) }); continue; }
     const d = fm.data;
     if (typeof d.slug !== 'string' || !/^[a-z0-9-]+$/.test(d.slug)) { bad.push({ file: f, why: 'no valid slug in its frontmatter' }); continue; }
-    if (f.slice(3, -3) !== d.slug) { bad.push({ file: f, why: `file name does not match its slug "${d.slug}"` }); continue; }
+    if (slugOf(f) !== d.slug) { bad.push({ file: f, why: `file name does not match its slug "${d.slug}"` }); continue; }
     if (typeof d.title !== 'string' || !d.title) { bad.push({ file: f, why: 'no title in its frontmatter' }); continue; }
     if (d.checked !== true || d.bismConfirmed !== true) {
       skipped.push({ file: f, why: `not ready (checked: ${d.checked}, bismConfirmed: ${d.bismConfirmed})` }); continue;
@@ -208,7 +220,7 @@ if (cmd === 'scan') {
     const q = queue.indexOf(d.slug);
     candidates.push({ file: f, slug: d.slug, title: d.title, rank: q < 0 ? 100000 : q, inQueue: q >= 0 });
   }
-  candidates.sort((a, b) => a.rank - b.rank || a.file.localeCompare(b.file));
+  candidates.sort((a, b) => a.rank - b.rank || byNumber(a.file, b.file));
   const pick = candidates.slice(0, Number(max));
   const later = candidates.slice(Number(max)).map((c) => c.slug);
   writeFileSync(out, JSON.stringify({ pick, skipped, bad, later, queueMissing: !existsSync(queueFile) }, null, 1));
@@ -432,17 +444,17 @@ if (cmd === 'scan') {
     if (!NAME_RE.test(f)) continue;
     try { live.set(frontmatter(readFileSync(join(trDir, f), 'utf8'), f).data.slug, f); } catch { /* the build checks it */ }
   }
-  const files = existsSync(dir) ? readdirSync(dir).filter((f) => statSync(join(dir, f)).isFile()).sort() : [];
+  const files = existsSync(dir) ? readdirSync(dir).filter((f) => statSync(join(dir, f)).isFile()).sort(byNumber) : [];
   const pick = []; const skipped = []; const bad = []; const waiting = [];
   for (const f of files) {
     const where = `${lang}/${f}`;
     if (!f.endsWith('.md')) { skipped.push({ file: where, why: 'not a .md file' }); continue; }
-    if (!NAME_RE.test(f)) { bad.push({ file: where, why: 'name must look like NN-some-slug.md' }); continue; }
+    if (!NAME_RE.test(f)) { bad.push({ file: where, why: 'name must look like NN-some-slug.md or NNN-some-slug.md' }); continue; }
     let fm;
     try { fm = frontmatter(readFileSync(join(dir, f), 'utf8'), f); } catch (e) { bad.push({ file: where, why: String(e.message || e) }); continue; }
     const d = fm.data;
     if (typeof d.slug !== 'string' || !/^[a-z0-9-]+$/.test(d.slug)) { bad.push({ file: where, why: 'no valid slug in its frontmatter' }); continue; }
-    if (f.slice(3, -3) !== d.slug) { bad.push({ file: where, why: `file name does not match its slug "${d.slug}"` }); continue; }
+    if (slugOf(f) !== d.slug) { bad.push({ file: where, why: `file name does not match its slug "${d.slug}"` }); continue; }
     if (typeof d.title !== 'string' || !d.title) { bad.push({ file: where, why: 'no title in its frontmatter' }); continue; }
     if (d.lang !== lang) { bad.push({ file: where, why: `its frontmatter says lang: ${d.lang}, but it is in ready/${lang}/` }); continue; }
     if (d.checked !== true || d.bismConfirmed !== true) {
@@ -719,7 +731,7 @@ if [ "$BASE_SHA" != "$(git -C "$WORK" rev-parse "origin/$BRANCH")" ]; then fail 
 echo "remote $BRANCH is at $BASE_SHA ($(git -C "$WORK" log -1 --format=%s))"
 
 # The blog code itself must already be live: this job only adds articles.
-for f in src/content.config.ts src/lib/blog.ts 'src/pages/blog/[slug].astro' 'src/pages/blog/[...index].astro' src/pages/404.astro src/pages/sitemap.xml.ts; do
+for f in src/content.config.ts src/lib/blog.ts 'src/pages/blog/[slug].astro' 'src/pages/blog/[...index].astro' src/pages/404.astro src/pages/sitemap.xml.ts tools/check-blog.mjs; do
   if ! git -C "$WORK" cat-file -e "HEAD:$f" 2>/dev/null; then
     fail "The blog code is not on the remote $BRANCH yet ($f is missing). Publishing the blog code is a one-time step done by a person first."
   fi
@@ -799,6 +811,36 @@ if ! (cd "$WORK" && npx astro build --outDir "$TMP/before" > "$TMP/build-before.
 fi
 if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all)" ]; then fail "npm ci or the build changed files in the clone: $(git -C "$WORK" status --porcelain | head -5 | tr '\n' ' ')"; fi
 
+# The site's own article checks (sources, picture, links between articles), from the clone.
+site_check() {   # site_check <what, for the message> <log name> <check-blog.mjs arguments>...
+  local what="$1" log="$TMP/$2.log"; shift 2
+  if ! node "$WORK/tools/check-blog.mjs" "$@" > "$log" 2>&1; then
+    cat "$log"
+    fail "$what: $(grep '^FAIL' "$log" | sed 's/^FAIL //' | head -3 | tr '\n' ' ')"
+  fi
+  cat "$log"
+}
+# Copies the pictures the given articles name from ready/images/ into the site (unless they are there already).
+IMAGES_DONE=""   # picture files to tidy away from ready/images/ afterwards
+bring_images() {
+  local list i src dest
+  if ! list="$(node "$WORK/tools/check-blog.mjs" images "$@" | sort -u)"; then fail "Could not read which pictures the articles need."; fi
+  for i in $list; do
+    if ! [[ "$i" =~ ^[a-z0-9-]+\.(png|jpg|webp|svg)$ ]]; then fail "An article names a picture with an unusable file name: $i"; fi
+    src="$READY/images/$i"; dest="$WORK/public/blog-images/$i"
+    if [ -e "$dest" ]; then
+      if [ -e "$src" ] && ! cmp -s "$src" "$dest"; then fail "$src is not the picture of that name already on the site; give it a new name."; fi
+    else
+      if [ ! -f "$src" ]; then fail "An article needs the picture $i, which is not in $READY/images and not on the site."; fi
+      mkdir -p "$WORK/public/blog-images"
+      if ! cp "$src" "$dest"; then fail "Could not copy the picture $i into the site."; fi
+      NEW_PATHS+=("public/blog-images/$i")
+      echo "picture: $i"
+    fi
+    if [ -e "$src" ] && [[ " $IMAGES_DONE " != *" $i "* ]]; then IMAGES_DONE="$IMAGES_DONE $i"; fi
+  done
+}
+
 # ---- 5. copy into the site, adding today's date (the text is not touched) ----
 COPIED=1
 NEW_PATHS=()
@@ -808,6 +850,9 @@ for f in $FILES; do
   NEW_PATHS+=("src/content/blog/$f")
 done
 if [ "$N" != 0 ]; then
+CHECK_ARGS=()
+for f in $FILES; do CHECK_ARGS+=("$WORK/src/content/blog/$f"); done
+bring_images "${CHECK_ARGS[@]}"
 CHANGED="$(git -C "$WORK" status --porcelain --untracked-files=all | sed 's/^...//' | sort | tr '\n' ' ')"
 EXPECTED="$(printf '%s\n' "${NEW_PATHS[@]}" | sort | tr '\n' ' ')"
 if [ "$CHANGED" != "$EXPECTED" ]; then fail "After copying, the clone changed in unexpected ways: $CHANGED"; fi
@@ -815,9 +860,9 @@ fi
 
 # ---- 6. checks; any failure stops everything ----
 if [ "$N" != 0 ]; then
+echo "-- check: numbers, sources and pictures of the articles"
+site_check "An article in ready/ is not usable" files files "${CHECK_ARGS[@]}"
 echo "-- check: no bracketed note left in the articles"
-CHECK_ARGS=()
-for f in $FILES; do CHECK_ARGS+=("$WORK/src/content/blog/$f"); done
 if ! node "$HELPER" notes "${CHECK_ARGS[@]}" > "$TMP/notes.log" 2>&1; then
   cat "$TMP/notes.log"
   fail "An article in ready/ still has a bracketed note: $(grep '^FAIL' "$TMP/notes.log" | sed 's|^FAIL .*/||' | head -3 | tr '\n' ' ')"
@@ -835,6 +880,7 @@ if ! node "$HELPER" check "$TMP/before" "$TMP/after" "$WORK/src/content/blog" "$
   fail "A check on the built site failed: $(grep '^FAIL' "$TMP/check.log" | sed 's/^FAIL //' | head -3 | tr '\n' ' ')"
 fi
 cat "$TMP/check.log"
+site_check "A check on the articles of the built site failed" site site "$TMP/after"
 else
   ln -s "$TMP/before" "$TMP/after"   # no English article: the site before the translations is the site as it is
 fi
@@ -849,12 +895,15 @@ if [ "$M" != 0 ]; then
     if ! node "$HELPER" stamp "$READY/$l/$f" "$WORK/src/content/blog-$l/$f" "$TODAY"; then fail "Could not copy $l/$f into the site."; fi
     NEW_PATHS+=("src/content/blog-$l/$f")
   done
+  CHECK_ARGS=()
+  for t in $TR_LIST; do CHECK_ARGS+=("$WORK/src/content/blog-${t%%/*}/${t#*/}"); done
+  bring_images "${CHECK_ARGS[@]}"
   CHANGED="$(git -C "$WORK" status --porcelain --untracked-files=all | sed 's/^...//' | sort | tr '\n' ' ')"
   EXPECTED="$(printf '%s\n' "${NEW_PATHS[@]}" | sort | tr '\n' ' ')"
   if [ "$CHANGED" != "$EXPECTED" ]; then fail "After copying the translations, the clone changed in unexpected ways: $CHANGED"; fi
+  echo "-- check: numbers, sources and pictures of the translations"
+  site_check "A translation in ready/es or ready/vi is not usable" files-tr files "${CHECK_ARGS[@]}"
   echo "-- check: no bracketed note left in the translations"
-  CHECK_ARGS=()
-  for t in $TR_LIST; do CHECK_ARGS+=("$WORK/src/content/blog-${t%%/*}/${t#*/}"); done
   if ! node "$HELPER" notes "${CHECK_ARGS[@]}" > "$TMP/notes-tr.log" 2>&1; then
     cat "$TMP/notes-tr.log"
     fail "A translation in ready/es or ready/vi still has a bracketed note: $(grep '^FAIL' "$TMP/notes-tr.log" | sed 's|^FAIL .*/src/content/||' | head -3 | tr '\n' ' ')"
@@ -871,8 +920,9 @@ if [ "$M" != 0 ]; then
     fail "A check on the built site with the translations failed: $(grep '^FAIL' "$TMP/check-tr.log" | sed 's/^FAIL //' | head -3 | tr '\n' ' ')"
   fi
   cat "$TMP/check-tr.log"
+  site_check "A check on the articles of the built site failed" site-tr site "$TMP/after-tr"
 fi
-if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all | grep -v -E '^\?\? src/content/blog(-es|-vi)?/' || true)" ]; then
+if [ -n "$(git -C "$WORK" status --porcelain --untracked-files=all | grep -v -E '^\?\? (src/content/blog(-es|-vi)?|public/blog-images)/' || true)" ]; then
   fail "The build changed tracked files: $(git -C "$WORK" status --porcelain | tr '\n' ' ')"
 fi
 
@@ -929,6 +979,11 @@ if wait_for live; then
       if ! mkdir -p "$DEST/${t%%/*}"; then MOVE_NOTE="could not create $DEST/${t%%/*}"; continue; fi
       if [ -e "$DEST/$t" ]; then MOVE_NOTE="$DEST/$t already exists, $t left in ready/"; continue; fi
       if ! mv "$READY/$t" "$DEST/$t"; then MOVE_NOTE="could not move $t"; fi
+    done
+    for i in $IMAGES_DONE; do
+      if ! mkdir -p "$DEST/images"; then MOVE_NOTE="could not create $DEST/images"; continue; fi
+      if [ -e "$DEST/images/$i" ]; then MOVE_NOTE="$DEST/images/$i already exists, $i left in ready/images/"; continue; fi
+      if ! mv "$READY/images/$i" "$DEST/images/$i"; then MOVE_NOTE="could not move $i"; fi
     done
   fi
   if [ -n "$MOVE_NOTE" ]; then
