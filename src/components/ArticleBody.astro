@@ -1,7 +1,8 @@
 ---
 // The text of an article and, when it has any, its sources: after the text and
 // before the article's own closing "not legal advice" line. The sources stay
-// inside .prose so they take the article's type and link style.
+// inside .prose so they take the article's type and link style. No hreflang on
+// the links: the release job reads that mark as the language pill.
 import { isoDate, splitClosing, type Post } from '../lib/blog';
 import { formatDateIn, WORDS, type Lang } from '../lib/i18n';
 
@@ -25,7 +26,7 @@ const note = post.sources.some((s) => s.lang === 'en') ? w.sourcesNote : '';
       <ul>
         {post.sources.map((s) => (
           <li>
-            <a href={s.url} hreflang={s.lang} lang={s.lang === lang ? undefined : s.lang}>{s.title}</a>{s.lang !== 'en' && ` (${w.sourceLang[s.lang]})`}<span class="sources__by"><span lang={s.lang === lang ? undefined : s.lang}>{s.publisher}</span>, {readBefore}<time datetime={isoDate(s.read)}>{formatDateIn(lang, s.read)}</time>{readAfter}</span>
+            <a href={s.url} lang={s.lang === lang ? undefined : s.lang}>{s.title}</a>{s.lang !== 'en' && ` (${w.sourceLang[s.lang]})`}<span class="sources__by"><span lang={s.lang === lang ? undefined : s.lang}>{s.publisher}</span>, {readBefore}<time datetime={isoDate(s.read)}>{formatDateIn(lang, s.read)}</time>{readAfter}</span>
           </li>
         ))}
       </ul>

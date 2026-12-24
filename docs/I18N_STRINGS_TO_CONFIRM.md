@@ -31,6 +31,14 @@ here).
 | Blog list, description for search engines | Plain-language guides for families about supported living, independent living and working with California Regional Centers, from Bism Supported Living in Glendale. | Guías en lenguaje sencillo para familias sobre los Servicios de Vida con Apoyo (SLS), los Servicios de Vida Independiente (ILS) y los Centros Regionales de California, de Bism Supported Living en Glendale. |
 | Blog name in structured data | Bism Supported Living Blog | Blog de Bism Supported Living |
 | Wide table, screen-reader name | Table (scrolls sideways) | Tabla (se desplaza hacia el lado) |
+| Breadcrumb, screen-reader name | Breadcrumb | Ruta de navegación |
+| Breadcrumb, first link | Home | Inicio |
+| Article, reviewer (shown only when an article names one) | Reviewed by | Revisado por |
+| Article, sources heading | Sources | Fuentes |
+| Article, line under it | (translations only) The sources are in English, except those marked with another language. | Las fuentes están en inglés, salvo las que indican otro idioma. |
+| Article, date a source was read | read on December 24, 2026 | consultada el 24 de diciembre de 2026 |
+| Article, mark on a source | in Spanish / in Vietnamese | en español / en vietnamita |
+| Share picture, description | Bism Supported Living: guides for families | Bism Supported Living: guías para las familias |
 
 ## Vietnamese (vi)
 
@@ -51,6 +59,14 @@ here).
 | Search status when nothing matches | No articles match | Không có bài viết nào phù hợp (the glossary's no-results sentence without "với «…»") |
 | Article footer note (shown when an article does not end with its own disclaimer) | General information for families, not legal advice. Regional Center policies differ; check with your service coordinator. | Thông tin tổng quát dành cho gia đình, không phải lời khuyên pháp lý. Mỗi Trung tâm khu vực có quy định khác nhau; xin hỏi lại điều phối viên dịch vụ của quý vị. (words from the glossary's closing disclaimer, 3.1) |
 | Wide table, screen-reader name | Table (scrolls sideways) | Bảng (kéo sang ngang) |
+| Breadcrumb, screen-reader name | Breadcrumb | Đường dẫn trang |
+| Breadcrumb, first link | Home | Trang chủ |
+| Article, reviewer (shown only when an article names one) | Reviewed by | Người xem lại bài: |
+| Article, sources heading | Sources | Nguồn tham khảo |
+| Article, line under it | (translations only) The sources are in English, except those marked with another language. | Các nguồn này bằng tiếng Anh, trừ những nguồn có ghi ngôn ngữ khác. |
+| Article, date a source was read | read on December 24, 2026 | đọc ngày 24 tháng 12 năm 2026 |
+| Article, mark on a source | in Spanish / in Vietnamese | tiếng Tây Ban Nha / tiếng Việt |
+| Share picture, description | Bism Supported Living: guides for families | Bism Supported Living: hướng dẫn dành cho gia đình |
 
 ## Notes for whoever reconciles this
 

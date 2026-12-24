@@ -44,7 +44,7 @@ Feel free to check [our documentation](https://docs.astro.build) or jump into ou
 
 ## Blog (added 2026-12-10, draft branch)
 
-- Released articles live in `src/content/blog/NN-<slug>.md`. A released
+- Released articles live in `src/content/blog/NN-<slug>.md` (fields: `tools/README.md`). A released
   article must have `checked: true`, `bismConfirmed: true`, a
   `datePublished`, and no leftover `[...]` note, or the build stops.
 - `/blog/`, the article pages and every "Blog" link (top menu, phone pill,

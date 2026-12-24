@@ -5,6 +5,52 @@ on Thursdays, the same way the Lanterlink site does it. No AI and no person is
 involved when it runs. It is **not switched on**: the timer files in
 `tools/systemd/` are examples only, and nothing is installed.
 
+## What an article may carry
+
+File name `NN-<slug>.md`, from article 100 on `NNN-<slug>.md`; `number` is the
+same number. Besides the fields every article has (`slug`, `title`,
+`description`, `keyword`, `checked`, `bismConfirmed`, `internalLinks`), these
+are optional; an article without them looks as it always did:
+
+```yaml
+h1: "The headline on the page"       # when it differs from the search title
+sources:                             # shown at the end, before the closing notice
+  - title: "Title of the page"
+    publisher: "Who publishes it"
+    url: "https://..."               # https only
+    read: 2026-12-24                 # the day it was read
+    lang: es                         # only when the source is not in English (es, vi)
+image:                               # a picture that explains something
+  file: name-of-the-file.png         # png, jpg, webp or svg; small letters, digits, hyphens
+  alt: "What the picture shows"
+  caption: "A line under it"         # optional
+  width: 1200                        # its real size in pixels; the job checks it
+  height: 480
+reviewedBy:                          # only a real person who agreed to be named
+  name: "..."
+  role: "..."
+dateModified: 2027-01-15             # after a real change to a live article: shows "Updated", moves the sitemap date
+linkFrom: ...                        # notes for whoever edits; no page shows them
+diagram: "..."
+```
+
+- **Translations** show their English article's `sources` (any list of their
+  own is ignored) with one line saying the sources are in English. `h1`,
+  `image` (with its own `alt` and `caption`) and `reviewedBy` come from the
+  translation's own file; without them it has none.
+- **Pictures** go in `ready/images/`; the job puts them in
+  `public/blog-images/` in the same release. They appear after the opening,
+  before the first section heading. On a phone a picture is about 325 pixels
+  wide, so few words in large letters. In a preview build, a draft's picture is
+  read from `<drafts>/images/`.
+- **Related articles** are chosen by how close the English texts are
+  (`src/lib/related.ts`), and every article is linked from at least one other.
+- **Share picture:** `public/share/bism-<lang>.png`, drawn by
+  `tools/share-images/make.sh`. An article's own picture is shared instead only
+  when it is at least 1200 wide and about 1.9 to 1.
+- **By hand:** `npm run check:blog` builds the site and runs the article checks
+  of `tools/check-blog.mjs` on everything released.
+
 ## How an article goes out
 
 1. The 20 drafts live in `~/Documents/bism-blog-drafts/` (outside the website,
@@ -106,7 +152,14 @@ The checks on the build with the translations:
   file with the same address);
 - no bracketed note (`[Bism: …]` or any other `[…]` that is not a link) is
   left in an article, unless the article lists it under `allowedBrackets`;
+- each article's number is the one in its file name; every source has a
+  title, a publisher, a date and an https address; its picture exists and has
+  the size stated (`tools/check-blog.mjs files`);
 - the site builds;
+- on the built site (`tools/check-blog.mjs site`): the sources are shown as
+  listed, every outside link is https and not nofollow, the structured data and
+  the share picture are in place, and every released article, in each language,
+  is linked from another article;
 - each new page exists with its own title, no "Draft" strip, and is not
   hidden from search engines;
 - `/blog/` lists every released article; the sitemap lists `/blog/` and every
@@ -131,6 +184,11 @@ The checks on the build with the translations:
 - **Logs:** `~/.local/state/bism-blog-release/history.log` has one line per run
   (RELEASED, NOTHING-READY, STOPPED, PAUSED, ROLLED-BACK, …); `runs/` has the
   full log of each run.
+- **After changing `tools/blog-release.sh`:** the timer runs a copy. First
+  push the change to `main`, then
+  `cp tools/blog-release.sh ~/.local/bin/bism-blog-release`, then run
+  `~/.local/bin/bism-blog-release --dry-run`. (Since 2026-12-24 the job stops
+  if `tools/check-blog.mjs` is not on `main`.)
 - **Two runs never overlap:** a second one started while the first is still
   working stops at once ("Another release is running") with exit code 75.
 - The job keeps its own copy of the website in
@@ -175,7 +233,7 @@ copies instead of the real thing.
 | `BISM_RELEASE_NOTIFY` | `1` (`0` = no desktop notices; they are still in the log) |
 
 The drafts folder's `ready/es/` and `ready/vi/` hold the translations; they
-need no setting of their own.
+need no setting of their own, nor does `ready/images/`.
 
 ## How it was tested (2026-12-10)
 
