@@ -65,6 +65,12 @@ linkFrom:
     change: "In 'Step 4', after the paragraph that ends 'a licensed residential facility of an appropriate level.\"', add: \"Our guide to [group home levels in California](/blog/group-home-levels-california-adults) explains what each level means.\""
   - slug: "supported-living-vs-family-home-agency"
     change: "In 'Side by side', after the sentence 'For the money side of supported living, see who pays for supported living.', add: \"If a licensed group home is still on your list, read [how group home levels work](/blog/group-home-levels-california-adults).\""
+image:
+  file: group-home-level-staff-hours-en.png
+  alt: "Weekly staff hours for four residents who are home all day, every day. Level 2: 168. Level 3: 180. Level 4: 220. Level 5: 260. Level 6: 312. Level 7: set for each home."
+  caption: "The state's figures, checked in December 2026. The number can be lower when residents are out."
+  width: 1200
+  height: 952
 datePublished: 2026-12-31
 ---
 

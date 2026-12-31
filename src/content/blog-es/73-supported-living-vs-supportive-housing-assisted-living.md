@@ -52,6 +52,11 @@ sources:
     publisher: "Los Angeles County Department of Homeless Services and Housing"
     url: "https://homeless.lacounty.gov/our-partners/"
     read: "2026-12-24"
+image:
+  file: supported-living-supportive-housing-assisted-living-es.png
+  alt: "Vida con apoyo: la ayuda llega al propio hogar de la persona. Vivienda de apoyo: un apartamento alquilado, vinculado a servicios. Vida asistida: la persona se muda a un hogar con licencia que da el cuidado."
+  width: 1200
+  height: 1188
 datePublished: 2026-12-31
 ---
 

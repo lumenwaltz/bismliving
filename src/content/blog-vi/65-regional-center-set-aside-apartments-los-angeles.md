@@ -62,6 +62,11 @@ sources:
     publisher: "Frank D. Lanterman Regional Center"
     url: "https://lanterman.org/wp-content/uploads/2025/08/Lexington-RFP-PI-edits-8-14-25.pdf"
     read: "2026-12-24"
+image:
+  file: set-aside-apartment-two-tracks-vi.png
+  alt: "Hai đường riêng. Căn hộ: hỏi điều phối viên dịch vụ, Trung tâm khu vực giới thiệu người đó, tòa nhà kiểm tra thu nhập và lý lịch, người đó ký hợp đồng thuê nhà. Sự hỗ trợ: hỏi điều phối viên dịch vụ, nhu cầu được đánh giá, Trung tâm khu vực quyết định số giờ, sự hỗ trợ bắt đầu. Cả hai dẫn đến một ngôi nhà có người giúp."
+  width: 1200
+  height: 1361
 datePublished: 2026-12-31
 ---
 

@@ -48,6 +48,11 @@ sources:
     publisher: "California Legislative Information"
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4689.05"
     read: "2026-12-24"
+image:
+  file: ihss-and-self-determination-week-vi.png
+  alt: "Một tuần tự đặt ra. IHSS, 15.5 giờ: mỗi ngày từ 7:30 đến 9:00 sáng, Thứ Ba từ 10:00 sáng đến 12:00 trưa và Thứ Bảy từ 9:00 sáng đến 12:00 trưa. Ngân sách chương trình, 15 giờ: Thứ Hai và Thứ Tư từ 4:00 chiều đến 7:00 tối, Thứ Ba và Thứ Sáu từ 1:00 đến 4:00 chiều, Thứ Năm từ 5:00 chiều đến 8:00 tối. Không có hai khung giờ nào trùng nhau."
+  width: 1200
+  height: 1465
 datePublished: 2026-12-31
 ---
 

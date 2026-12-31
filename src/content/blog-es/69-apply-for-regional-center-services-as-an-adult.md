@@ -52,6 +52,11 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/rc/listings/"
     read: "2026-12-24"
+image:
+  file: regional-center-application-deadlines-es.png
+  alt: "Primer día: usted pide la admisión. Dentro de 15 días hábiles: el Centro Regional hace la admisión. Dentro de 120 días después de la admisión: se termina la evaluación, si hace falta una, o dentro de 60 días en casos urgentes. Dentro de 60 días después de la evaluación: si la persona es elegible, se termina el primer plan."
+  width: 1200
+  height: 1159
 datePublished: 2026-12-31
 ---
 

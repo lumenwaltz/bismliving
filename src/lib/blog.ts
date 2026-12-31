@@ -158,8 +158,10 @@ function withImage(html: string, image: ArticleImage | undefined, slug: string, 
     const kind = image.file.endsWith('.svg') ? 'svg+xml' : image.file.endsWith('.jpg') ? 'jpeg' : image.file.split('.').pop();
     src = `data:image/${kind};base64,${readFileSync(inDrafts).toString('base64')}`;
   }
+  // A picture nearly as tall as it is wide would fill a computer screen.
+  const tall = image.height > image.width * 0.7 ? ' class="tall"' : '';
   const figure =
-    `<figure><img src="${src}" alt="${attr(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">` +
+    `<figure${tall}><img src="${src}" alt="${attr(image.alt)}" width="${image.width}" height="${image.height}" loading="lazy" decoding="async">` +
     `${image.caption ? `<figcaption>${attr(image.caption)}</figcaption>` : ''}</figure>`;
   const at = html.search(/<h2[\s>]/);
   return at < 0 ? html + figure : html.slice(0, at) + figure + html.slice(at);

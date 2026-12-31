@@ -60,6 +60,12 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/individuals-and-families/independent-living-skills-supported-living-services/"
     read: "2026-12-24"
+image:
+  file: living-costs-and-support-paid-separately-vi.png
+  alt: "Hai nguồn tiền riêng. Chi phí sinh hoạt: SSI và tiền lương trả tiền thuê nhà, thực phẩm, điện, ga, nước và điện thoại; CalFresh chỉ để mua thực phẩm. Sự hỗ trợ: Trung tâm khu vực và IHSS trả cho số giờ của nhân viên."
+  caption: "CalFresh chỉ để mua thực phẩm."
+  width: 1200
+  height: 1144
 datePublished: 2026-12-31
 ---
 

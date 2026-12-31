@@ -50,6 +50,12 @@ linkFrom:
   - slug: "regional-center-purchase-of-service-authorization"
     change: "At the end of 'What POS means', add: 'In the Self-Determination Program, the last 12 months of authorizations are [the starting point for the budget](/blog/self-determination-budget-how-calculated).'"
 diagram: "A sum in four boxes, left to right: 'Authorized in the last 12 months', plus 'Agreed but not yet authorized', minus 'Paid outside the program', minus 'One-time costs'. An arrow leads to a fifth box, 'Yearly budget'."
+image:
+  file: self-determination-budget-sum-en.png
+  alt: "The sum: services authorized in the last 12 months, plus services agreed but not yet authorized, minus services paid outside the program, minus one-time costs, equals the yearly budget."
+  caption: "For someone who already has at least 12 months of services."
+  width: 1200
+  height: 969
 datePublished: 2026-12-31
 ---
 

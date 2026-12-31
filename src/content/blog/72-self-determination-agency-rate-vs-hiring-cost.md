@@ -42,6 +42,12 @@ linkFrom:
   - slug: "self-determination-community-living-supports"
     change: "In 'Questions to ask an agency before you put it in the plan', after 'What is your hourly rate, and what does it include?', add: '(See [how to compare a rate with a wage](/blog/self-determination-agency-rate-vs-hiring-cost).)'"
 diagram: "Two stacked bars side by side. Left bar, 'Your own worker': 'Wage' and, on top, 'Employer costs'. Right bar, 'Agency': one block, 'Hourly rate'. Under the left bar, a note: 'Finding, training, scheduling and cover are your job'. A caption says 'Not to scale'."
+image:
+  file: own-worker-or-agency-hourly-cost-en.png
+  alt: "Made-up example of one hour. Your own worker: $24 wage plus $4.80 employer costs, $28.80 in all, and you handle hiring, training, schedules and sick days. An agency: an hourly rate of $40, and the agency handles hiring, training and schedules."
+  caption: "Invented numbers. $40 is not Bism's rate."
+  width: 1200
+  height: 1008
 datePublished: 2026-12-31
 ---
 

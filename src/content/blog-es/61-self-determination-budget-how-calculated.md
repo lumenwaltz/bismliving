@@ -44,6 +44,12 @@ sources:
     publisher: "California State Council on Developmental Disabilities"
     url: "https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf"
     read: "2026-12-24"
+image:
+  file: self-determination-budget-sum-es.png
+  alt: "La cuenta: servicios autorizados en los últimos 12 meses, más los servicios acordados pero todavía no autorizados, menos lo pagado fuera del programa, menos los gastos de una sola vez, es igual al presupuesto anual."
+  caption: "Para alguien que ya tiene por lo menos 12 meses de servicios."
+  width: 1200
+  height: 969
 datePublished: 2026-12-31
 ---
 

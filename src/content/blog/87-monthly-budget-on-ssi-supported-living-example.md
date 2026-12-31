@@ -66,6 +66,12 @@ linkFrom:
     sentence: "In 'Lower living costs', add: 'See what a three-way split does to a month in [our sample budgets on SSI](/blog/monthly-budget-on-ssi-supported-living-example).'"
   - slug: "supported-living-housing-los-angeles"
     sentence: "At the end of 'Being honest about budgets', add: 'We worked through [three sample monthly budgets](/blog/monthly-budget-on-ssi-supported-living-example) for a shared home, a voucher and an affordable studio.'"
+image:
+  file: living-costs-and-support-paid-separately-en.png
+  alt: "Two separate pots of money. Living costs: SSI and wages pay for rent, food, utilities and phone; CalFresh pays for food only. Support: the Regional Center and IHSS pay for staff hours."
+  caption: "CalFresh pays for food only."
+  width: 1200
+  height: 1087
 datePublished: 2026-12-31
 ---
 

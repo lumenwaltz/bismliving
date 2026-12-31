@@ -54,6 +54,11 @@ linkFrom:
   - slug: "self-determination-spending-plan-own-home"
     change: "After the sentence naming IHSS for personal care, add: 'See [which tasks go to IHSS and which to the budget](/blog/self-determination-program-and-ihss).'"
 diagram: "One week as a seven-column grid, Monday to Sunday, marked as a made-up example. A band across every morning, a Tuesday 10:00 to 12:00 block and a Saturday late-morning block are in one color, labeled IHSS. Blocks on Monday, Tuesday, Wednesday, Thursday and Friday afternoons and evenings are in a second color, labeled Program budget. No two blocks overlap. Legend below: 15.5 hours IHSS, 15 hours program."
+image:
+  file: ihss-and-self-determination-week-en.png
+  alt: "Made-up week. IHSS, 15.5 hours: every day 7:30 to 9:00, Tuesday 10:00 to 12:00 and Saturday 9:00 to 12:00. Program budget, 15 hours: Monday and Wednesday 4:00 to 7:00, Tuesday and Friday 1:00 to 4:00, Thursday 5:00 to 8:00. No two blocks overlap."
+  width: 1200
+  height: 1465
 datePublished: 2026-12-31
 ---
 

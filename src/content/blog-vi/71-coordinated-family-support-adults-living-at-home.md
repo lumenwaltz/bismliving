@@ -48,6 +48,11 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/wp-content/uploads/2023/11/2023.11.28-Coordinated-Family-Support-Services-in-the-Self-Determination-Program.pdf"
     read: 2026-12-24
+image:
+  file: coordinated-family-support-steps-vi.png
+  alt: "Năm bước: cho điều phối viên dịch vụ biết, cùng nhóm lập kế hoạch xem qua mẫu đơn của tiểu bang, gặp cơ quan CFS để cơ quan đề nghị một kế hoạch, Trung tâm khu vực quyết định, và nếu được chấp thuận, sự hỗ trợ thường xuyên bắt đầu."
+  width: 1200
+  height: 1135
 datePublished: 2026-12-31
 ---
 

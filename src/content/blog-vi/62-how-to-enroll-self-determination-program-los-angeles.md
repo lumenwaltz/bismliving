@@ -54,6 +54,12 @@ sources:
     publisher: "California Legislature"
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8"
     read: "2026-12-24"
+image:
+  file: self-determination-enrollment-timeline-vi.png
+  alt: "Các mốc thời gian đếm ngược từ ngày bắt đầu. Bất cứ lúc nào trước đó: buổi định hướng, Phần A và Phần B. 12 tuần, cộng thêm tối đa 30 ngày: yêu cầu bằng văn bản một cuộc họp IPP. 12 tuần: họp về IPP và ngân sách. 8 tuần: ngân sách được soạn nháp. 6 tuần: kế hoạch chi tiêu đã soạn xong và đã chọn công ty lo việc chi trả. 4 tuần trở lên: đăng ký với công ty lo việc chi trả. 2 tuần: các văn bản chấp thuận chi trả đã được duyệt. Bắt đầu: kế hoạch chi tiêu bắt đầu."
+  caption: "Lịch trình của Trung tâm Khu vực North Los Angeles County, chúng tôi đọc vào tháng 12 năm 2026. 30 ngày là theo luật tiểu bang. Các trung tâm khác có thể khác."
+  width: 1200
+  height: 1927
 datePublished: 2026-12-31
 ---
 

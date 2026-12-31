@@ -202,6 +202,7 @@
 /* A picture that explains something (frontmatter `image`). */
 .prose figure { margin: 32px 0; }
 .prose figure img { border: 1px solid var(--border); border-radius: 6px; background: var(--paper); }
+.prose figure.tall { max-width: 560px; }
 .prose figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--soft-ink); }
 
 /* Sources: after the text, before the closing notice. */

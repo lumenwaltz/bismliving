@@ -38,6 +38,12 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/wp-content/uploads/2023/12/SDP-Billing-Requirements-for-Services.pdf"
     read: "2026-12-24"
+image:
+  file: own-worker-or-agency-hourly-cost-vi.png
+  alt: "Ví dụ tự đặt ra cho một giờ. Nhân viên tự thuê: lương $24 cộng $4.80 chi phí của chủ thuê, tổng cộng $28.80, và quý vị lo việc tuyển, huấn luyện, xếp lịch và tìm người thay khi nhân viên bị bệnh. Một cơ quan: mức giá $40 mỗi giờ, và cơ quan lo việc tuyển, huấn luyện và xếp lịch."
+  caption: "Các con số là tự đặt ra. $40 không phải là mức giá của Bism."
+  width: 1200
+  height: 1062
 datePublished: 2026-12-31
 ---
 

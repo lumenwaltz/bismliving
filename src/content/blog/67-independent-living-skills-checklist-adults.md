@@ -48,6 +48,11 @@ linkFrom:
     change: "In 'Step 1: Agree on goals with your loved one', add at the end: \"If you are not sure where to begin, [this 40-item skills checklist](/blog/independent-living-skills-checklist-adults) sorts everyday tasks by the help they need.\""
   - slug: "sls-vs-ils-difference"
     change: "In 'Questions to help you decide', after the numbered list, add: \"For question 3, our [skills checklist](/blog/independent-living-skills-checklist-adults) goes task by task.\""
+image:
+  file: independent-living-checklist-next-step-en.png
+  alt: "Does it alone: keep the skill going. Needs teaching: skills training (ILS). Needs someone there and lives with family: county IHSS first, then personal assistance. Needs someone there in a home of their own: supported living (SLS)."
+  width: 1200
+  height: 1061
 datePublished: 2026-12-31
 ---
 

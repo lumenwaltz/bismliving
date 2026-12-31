@@ -60,6 +60,12 @@ sources:
     publisher: "California Department of Social Services"
     url: "https://www.cdss.ca.gov/inforesources/community-care-licensing"
     read: 2026-12-24
+image:
+  file: group-home-level-staff-hours-vi.png
+  alt: "Số giờ làm việc của nhân viên mỗi tuần cho bốn người ở nhà cả ngày, mỗi ngày. Cấp độ 2: 168. Cấp độ 3: 180. Cấp độ 4: 220. Cấp độ 5: 260. Cấp độ 6: 312. Cấp độ 7: được định riêng cho từng nhà."
+  caption: "Số liệu của tiểu bang, kiểm tra vào tháng 12 năm 2026. Con số có thể thấp hơn khi những người ở đó ra ngoài."
+  width: 1200
+  height: 1032
 datePublished: 2026-12-31
 ---
 

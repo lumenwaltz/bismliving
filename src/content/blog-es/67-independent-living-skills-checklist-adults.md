@@ -42,6 +42,11 @@ internalLinks:
     text: "cómo funcionan juntos IHSS y SLS"
   - href: "/es/blog/independent-living-skills-goals-examples"
     text: "20 ejemplos de metas de ILS"
+image:
+  file: independent-living-checklist-next-step-es.png
+  alt: "La hace por su cuenta: conservar la habilidad. Necesita que le enseñen: capacitación en habilidades (ILS). Necesita a alguien presente y vive con su familia: primero IHSS del condado, después asistencia personal. Necesita a alguien presente en su propio hogar: vida con apoyo (SLS)."
+  width: 1200
+  height: 1176
 datePublished: 2026-12-31
 ---
 

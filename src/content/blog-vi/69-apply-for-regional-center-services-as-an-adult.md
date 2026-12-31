@@ -52,6 +52,11 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/rc/listings/"
     read: "2026-12-24"
+image:
+  file: regional-center-application-deadlines-vi.png
+  alt: "Ngày đầu: quý vị xin làm thủ tục tiếp nhận. Trong 15 ngày làm việc: trung tâm làm thủ tục tiếp nhận. Trong 120 ngày sau khi tiếp nhận: việc đánh giá, nếu có, phải hoàn tất, hoặc trong 60 ngày nếu khẩn cấp. Trong 60 ngày sau khi đánh giá xong: nếu người đó hội đủ điều kiện, kế hoạch đầu tiên hoàn tất."
+  width: 1200
+  height: 1159
 datePublished: 2026-12-31
 ---
 

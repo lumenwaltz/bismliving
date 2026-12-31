@@ -60,6 +60,12 @@ linkFrom:
     change: "In 'How long does the switch take?', after 'Ask your service coordinator what the steps and timing are at your Regional Center.', add: 'One Los Angeles County center has published its timing; see [our enrollment timeline](/blog/how-to-enroll-self-determination-program-los-angeles).'"
   - slug: "self-determination-hire-agency-or-own-workers"
     change: "In 'Choosing an FMS right now', add: 'Our [enrollment timeline](/blog/how-to-enroll-self-determination-program-los-angeles) shows when the FMS has to be in place.'"
+image:
+  file: self-determination-enrollment-timeline-en.png
+  alt: "Timeline counted back from the start date. Any time before: orientation, Parts A and B. 12 weeks, plus up to 30 days: ask in writing for the IPP meeting. 12 weeks: IPP and budget meeting. 8 weeks: budget drafted. 6 weeks: spending plan finished and payment company chosen. 4 weeks or more: sign up with the payment company. 2 weeks: payment authorizations approved. Start: spending plan begins."
+  caption: "North Los Angeles County Regional Center's timeline, read in December 2026. The 30 days is state law. Other centers may differ."
+  width: 1200
+  height: 1869
 datePublished: 2026-12-31
 ---
 

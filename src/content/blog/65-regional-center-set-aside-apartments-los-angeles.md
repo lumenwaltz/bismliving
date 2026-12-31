@@ -68,6 +68,11 @@ linkFrom:
     sentence: "In 'What the adult pays for', after the list of ways people make it work, add: 'A few buildings charge rent as a share of income: see [apartments set aside for Regional Center clients](/blog/regional-center-set-aside-apartments-los-angeles).'"
   - slug: "supported-living-glendale-pasadena-burbank-lanterman"
     sentence: "In the housing section, add: 'Lanterman also refers people to [apartments set aside for Regional Center clients](/blog/regional-center-set-aside-apartments-los-angeles).'"
+image:
+  file: set-aside-apartment-two-tracks-en.png
+  alt: "Two separate paths. The apartment: ask the service coordinator, the Regional Center refers the person, the building checks income and background, the person signs the lease. The support: ask the service coordinator, needs are assessed, the Regional Center decides on the hours, support starts. Both lead to a home with help in it."
+  width: 1200
+  height: 1415
 datePublished: 2026-12-31
 ---
 

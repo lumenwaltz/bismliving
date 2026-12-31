@@ -60,6 +60,12 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/individuals-and-families/independent-living-skills-supported-living-services/"
     read: "2026-12-24"
+image:
+  file: living-costs-and-support-paid-separately-es.png
+  alt: "Dos fuentes de dinero separadas. Gastos de vida: el SSI y el sueldo pagan la renta, la comida, la luz, el gas, el agua y el teléfono; CalFresh paga solo la comida. Apoyo: el Centro Regional e IHSS pagan las horas de personal."
+  caption: "CalFresh paga solo la comida."
+  width: 1200
+  height: 1144
 datePublished: 2026-12-31
 ---
 

@@ -48,6 +48,11 @@ sources:
     publisher: "California Legislative Information"
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4689.05"
     read: "2026-12-24"
+image:
+  file: ihss-and-self-determination-week-es.png
+  alt: "Semana inventada. IHSS, 15.5 horas: todos los días de 7:30 a 9:00, martes de 10:00 a 12:00 y sábado de 9:00 a 12:00. Presupuesto del programa, 15 horas: lunes y miércoles de 4:00 a 7:00, martes y viernes de 1:00 a 4:00, jueves de 5:00 a 8:00. Ningún bloque coincide con otro."
+  width: 1200
+  height: 1465
 datePublished: 2026-12-31
 ---
 

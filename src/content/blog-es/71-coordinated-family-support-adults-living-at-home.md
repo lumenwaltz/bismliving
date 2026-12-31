@@ -48,6 +48,11 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/wp-content/uploads/2023/11/2023.11.28-Coordinated-Family-Support-Services-in-the-Self-Determination-Program.pdf"
     read: 2026-12-24
+image:
+  file: coordinated-family-support-steps-es.png
+  alt: "Cinco pasos: decirle al coordinador de servicios, revisar el formulario del estado con el equipo de planificación, reunirse con la agencia, que propone un plan, el Centro Regional decide y, si lo aprueba, empieza el apoyo regular."
+  width: 1200
+  height: 1158
 datePublished: 2026-12-31
 ---
 

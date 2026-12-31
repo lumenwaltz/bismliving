@@ -54,6 +54,11 @@ linkFrom:
     change: "In 'Planning ahead while you can', add a bullet: \"**Ask about Coordinated Family Support.** It can help with backup caregivers and planning for the future while the person still lives at home. [How it works](/blog/coordinated-family-support-adults-living-at-home).\""
   - slug: "ihss-and-supported-living-services"
     change: "After the paragraph that begins 'The person receiving IHSS generally chooses and directs their IHSS provider', add: \"If the person lives with family and the application itself is the hard part, ask the service coordinator about [Coordinated Family Support](/blog/coordinated-family-support-adults-living-at-home).\""
+image:
+  file: coordinated-family-support-steps-en.png
+  alt: "Five steps: tell the service coordinator, go through the state form with the planning team, meet the agency, which proposes a plan, the Regional Center decides, and if approved, regular support starts."
+  width: 1200
+  height: 1101
 datePublished: 2026-12-31
 ---
 

@@ -62,6 +62,11 @@ sources:
     publisher: "Frank D. Lanterman Regional Center"
     url: "https://lanterman.org/wp-content/uploads/2025/08/Lexington-RFP-PI-edits-8-14-25.pdf"
     read: "2026-12-24"
+image:
+  file: set-aside-apartment-two-tracks-es.png
+  alt: "Dos caminos separados. El apartamento: preguntar al coordinador de servicios, el Centro Regional refiere a la persona, el edificio revisa los ingresos y los antecedentes, la persona firma el contrato de alquiler. El apoyo: preguntar al coordinador de servicios, se evalúan las necesidades, el Centro Regional decide las horas, empieza el apoyo. Los dos llevan a un hogar con ayuda."
+  width: 1200
+  height: 1525
 datePublished: 2026-12-31
 ---
 

@@ -58,6 +58,11 @@ linkFrom:
     sentence: "Where the article says what SLS is not, add: 'It is also not the same as [supportive housing or assisted living](/blog/supported-living-vs-supportive-housing-assisted-living).'"
   - slug: "supported-living-housing-los-angeles"
     sentence: "In 'Affordable housing, lotteries and other options', add: 'Some listings say \"supportive housing\", which is [a different thing from supported living](/blog/supported-living-vs-supportive-housing-assisted-living).'"
+image:
+  file: supported-living-supportive-housing-assisted-living-en.png
+  alt: "Supported living: help comes to the person’s own home. Supportive housing: a rented apartment, linked to services. Assisted living: the person moves into a licensed home that gives care."
+  width: 1200
+  height: 1188
 datePublished: 2026-12-31
 ---
 

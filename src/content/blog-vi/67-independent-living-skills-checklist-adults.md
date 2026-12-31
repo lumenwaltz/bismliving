@@ -42,6 +42,11 @@ sources:
     publisher: "California Code of Regulations, Cornell Legal Information Institute"
     url: "https://www.law.cornell.edu/regulations/california/17-CCR-56720"
     read: 2026-12-24
+image:
+  file: independent-living-checklist-next-step-vi.png
+  alt: "Tự làm được: giữ kỹ năng đó. Cần được dạy: huấn luyện kỹ năng (ILS). Cần có người ở bên và sống với gia đình: IHSS của quận trước, sau đó là hỗ trợ cá nhân. Cần có người ở bên trong nhà riêng: sống có hỗ trợ (SLS)."
+  width: 1200
+  height: 1113
 datePublished: 2026-12-31
 ---
 

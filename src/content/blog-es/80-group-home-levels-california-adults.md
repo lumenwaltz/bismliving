@@ -60,6 +60,12 @@ sources:
     publisher: "California Department of Social Services"
     url: "https://www.cdss.ca.gov/inforesources/community-care-licensing"
     read: 2026-12-24
+image:
+  file: group-home-level-staff-hours-es.png
+  alt: "Horas de personal por semana para cuatro residentes que están en casa todo el día, todos los días. Nivel 2: 168. Nivel 3: 180. Nivel 4: 220. Nivel 5: 260. Nivel 6: 312. Nivel 7: se fijan para cada hogar."
+  caption: "Cifras del estado, revisadas en diciembre de 2026. El número puede ser menor cuando los residentes salen."
+  width: 1200
+  height: 1032
 datePublished: 2026-12-31
 ---
 

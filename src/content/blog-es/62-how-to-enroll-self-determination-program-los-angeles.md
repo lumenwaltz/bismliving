@@ -54,6 +54,12 @@ sources:
     publisher: "California Legislature"
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8"
     read: "2026-12-24"
+image:
+  file: self-determination-enrollment-timeline-es.png
+  alt: "Línea de tiempo contada hacia atrás desde la fecha de inicio. En cualquier momento antes: orientación, Partes A y B. 12 semanas, más hasta 30 días: pedir por escrito la reunión del IPP. 12 semanas: reunión del IPP y del presupuesto. 8 semanas: borrador del presupuesto. 6 semanas: plan de gastos terminado y empresa de pagos elegida. 4 semanas o más: inscribirse con la empresa de pagos. 2 semanas: autorizaciones de pago aprobadas. Inicio: empieza el plan de gastos."
+  caption: "Plazos de North Los Angeles County Regional Center, leídos en diciembre de 2026. Los 30 días son de la ley del estado. Otros centros pueden tener plazos distintos."
+  width: 1200
+  height: 1949
 datePublished: 2026-12-31
 ---
 

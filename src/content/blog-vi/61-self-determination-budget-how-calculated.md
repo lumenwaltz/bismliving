@@ -44,6 +44,12 @@ sources:
     publisher: "California State Council on Developmental Disabilities"
     url: "https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf"
     read: "2026-12-24"
+image:
+  file: self-determination-budget-sum-vi.png
+  alt: "Bài tính: dịch vụ đã được chấp thuận trong 12 tháng gần nhất, cộng dịch vụ đã đồng ý nhưng chưa được chấp thuận chi trả, trừ những khoản được trả bên ngoài chương trình, trừ chi phí một lần, bằng ngân sách cả năm."
+  caption: "Dành cho người đã có dịch vụ ít nhất 12 tháng."
+  width: 1200
+  height: 1163
 datePublished: 2026-12-31
 ---
 

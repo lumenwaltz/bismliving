@@ -52,6 +52,11 @@ sources:
     publisher: "Los Angeles County Department of Homeless Services and Housing"
     url: "https://homeless.lacounty.gov/our-partners/"
     read: "2026-12-24"
+image:
+  file: supported-living-supportive-housing-assisted-living-vi.png
+  alt: "Sống có hỗ trợ: sự giúp đỡ đến nhà riêng của người đó. Nhà ở có dịch vụ kèm theo: căn hộ do người đó tự thuê, có liên kết với các dịch vụ. Nhà chăm sóc người cao niên: người đó dọn vào một nơi có giấy phép chăm sóc."
+  width: 1200
+  height: 1188
 datePublished: 2026-12-31
 ---
 

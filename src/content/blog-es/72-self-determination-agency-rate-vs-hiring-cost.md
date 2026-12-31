@@ -38,6 +38,12 @@ sources:
     publisher: "California Department of Developmental Services"
     url: "https://www.dds.ca.gov/wp-content/uploads/2023/12/SDP-Billing-Requirements-for-Services.pdf"
     read: "2026-12-24"
+image:
+  file: own-worker-or-agency-hourly-cost-es.png
+  alt: "Ejemplo inventado de una hora. Su propio trabajador: salario de $24 más $4.80 de costos de empleador, $28.80 en total, y usted se encarga de contratar, capacitar, fijar los horarios y cubrir los días en que el trabajador está enfermo. Una agencia: tarifa de $40 por hora, y la agencia se encarga de contratar, capacitar y fijar los horarios."
+  caption: "Números inventados. $40 no es la tarifa de Bism."
+  width: 1200
+  height: 1172
 datePublished: 2026-12-31
 ---
 

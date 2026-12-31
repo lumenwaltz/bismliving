@@ -57,6 +57,11 @@ linkFrom:
     sentence: "In 'How to use the state's look-up tool', after 'Then call the center to confirm...', add: 'If your loved one has never been a client, see [how to apply as an adult](/blog/apply-for-regional-center-services-as-an-adult), with the adult intake contacts for all seven centers.'"
   - slug: "when-parents-can-no-longer-provide-care"
     sentence: "In the paragraph 'If your relative is not a Regional Center client yet', add at the end: 'See [how to apply as an adult](/blog/apply-for-regional-center-services-as-an-adult) for the records to look for.'"
+image:
+  file: regional-center-application-deadlines-en.png
+  alt: "Day one: you ask for intake. Within 15 working days: the center does the intake. Within 120 days after intake: any assessment is done, or within 60 days in urgent cases. Within 60 days after the assessment: if the person is eligible, the first plan is finished."
+  width: 1200
+  height: 1102
 datePublished: 2026-12-31
 ---
 

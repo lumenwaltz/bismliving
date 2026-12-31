@@ -43,6 +43,10 @@ diagram: "..."
   before the first section heading. On a phone a picture is about 325 pixels
   wide, so few words in large letters. In a preview build, a draft's picture is
   read from `<drafts>/images/`.
+- **Drawings** (steps, sums, bars) are made by `tools/diagrams/make.mjs` from the
+  words in `tools/diagrams/content.mjs`, in the three languages; `--write` also
+  puts them into the released articles. When an article's facts change, change
+  its drawing too.
 - **Related articles** are chosen by how close the English texts are
   (`src/lib/related.ts`), and every article is linked from at least one other.
 - **Share picture:** `public/share/bism-<lang>.png`, drawn by
