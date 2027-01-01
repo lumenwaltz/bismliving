@@ -18,7 +18,7 @@
 /* ---------- Page heading (list, 404) ---------- */
 .page-head {
   padding: 56px 80px 40px;
-  max-width: 980px;
+  max-width: 1200px;
 }
 .page-head h1 {
   font-family: var(--display);
@@ -34,7 +34,7 @@
   color: var(--ink);
   opacity: 0.78;
   margin: 24px 0 0;
-  max-width: 640px;
+  max-width: 820px;
 }
 .eyebrow a { text-decoration: none; }
 .eyebrow a:hover { text-decoration: underline; }
@@ -46,7 +46,6 @@
   padding: 0 80px 120px;
   display: grid;
   gap: 0;
-  max-width: 1100px;
 }
 .post-card {
   border-top: 1px solid var(--border);
@@ -63,7 +62,7 @@
 }
 .post-card h2 a { text-decoration: none; }
 .post-card h2 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.post-card p { margin: 0; color: var(--soft-ink); max-width: 760px; }
+.post-card p { margin: 0; color: var(--soft-ink); max-width: 960px; }
 .post-meta {
   font-family: var(--mono);
   font-size: 12px;
@@ -84,7 +83,7 @@
 .empty-note { padding: 0 80px 120px; color: var(--soft-ink); }
 
 /* ---------- Search box on /blog/ (shown only when its script runs) ---------- */
-.blog-search { padding: 0 80px 28px; max-width: 1100px; }
+.blog-search { padding: 0 80px 28px; }
 .blog-search[hidden], .blog-search__none[hidden], .blog-search__clear[hidden], .post-card[hidden] { display: none; }
 .blog-search__label {
   display: block;
@@ -144,7 +143,7 @@
   text-transform: uppercase;
   color: var(--soft-ink);
 }
-.blog-search__none { padding: 0 80px 120px; max-width: 1100px; }
+.blog-search__none { padding: 0 80px 120px; }
 .blog-search__none p { margin: 0 0 8px; color: var(--soft-ink); }
 .blog-search__none .blog-search__none-title {
   font-family: var(--display);
@@ -160,9 +159,9 @@
 
 /* ---------- Article ---------- */
 .article {
-  max-width: 760px;
+  max-width: 1220px;
   margin: 0 auto;
-  padding: 48px 32px 40px;
+  padding: 48px 80px 40px;
 }
 .article__head h1 {
   font-family: var(--display);
@@ -202,7 +201,7 @@
 /* A picture that explains something (frontmatter `image`). */
 .prose figure { margin: 32px 0; }
 .prose figure img { border: 1px solid var(--border); border-radius: 6px; background: var(--paper); }
-.prose figure.tall { max-width: 560px; }
+.prose figure.tall { max-width: 660px; }
 .prose figcaption { margin-top: 10px; font-size: 15px; line-height: 1.5; color: var(--soft-ink); }
 
 /* Sources: after the text, before the closing notice. */
@@ -340,7 +339,7 @@
 
 /* ---------- Small screens ---------- */
 @media (max-width: 1100px) {
-  .page-head, .post-list, .empty-note, .blog-search, .blog-search__none { padding-left: 32px; padding-right: 32px; }
+  .page-head, .post-list, .empty-note, .blog-search, .blog-search__none, .article { padding-left: 32px; padding-right: 32px; }
 }
 @media (max-width: 700px) {
   .page-head { padding-top: 32px; }
