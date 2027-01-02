@@ -45,9 +45,12 @@ image:
   width: 1200
   height: 1172
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Contratar a su propio trabajador en el Programa de Autodeterminación (SDP) puede costar menos por hora que una agencia. Pero el salario es solo una parte del costo. Antes de comparar, sume los costos de empleador, como los impuestos sobre la nómina, el seguro de compensación para trabajadores y la licencia por enfermedad pagada. La tarifa por hora de una agencia ya debería incluir esos costos para su propio personal.
+Al comparar la tarifa por hora de una agencia con el salario por hora de un trabajador, ¿qué gastos faltan en el salario?
+
+Si contrata directamente a través del Programa de Autodeterminación (SDP), sume los impuestos sobre la nómina, el seguro de compensación laboral y la licencia por enfermedad pagada. La tarifa de una agencia ya debería incluir esos gastos para su personal. Aun así, contratar directamente puede costar menos.
 
 Nosotros somos una agencia, así que lea esto teniéndolo en cuenta. La meta es una cuenta justa que usted pueda hacer por su lado, salga como salga. Para saber [quién hace qué en cada camino](/es/blog/self-determination-hire-agency-or-own-workers), incluido quién es el empleador legal, consulte nuestra guía anterior.
 
@@ -145,6 +148,6 @@ Si lo que más importa es el costo más bajo por hora y alguien de la familia pu
 
 Si prefiere que una agencia se encargue del personal, compare más de una. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

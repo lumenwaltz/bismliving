@@ -21,11 +21,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Once Supported Living Services (SLS) is in the Individual Program Plan (IPP), the next question is who will provide it. Many families start by searching for "a list of supported living agencies." There is no single list. Each Regional Center keeps its own, and they look very different from one another.
+Once Supported Living Services (SLS) are in your Individual Program Plan (IPP), where do you find an agency? Start with your Regional Center's list.
 
-This guide shows where each Los Angeles County Regional Center publishes its list, how to read it, and how to get from a long list to one choice.
+Each center in Los Angeles County publishes its own list. Below you'll find where to look and how to narrow down whom to call.
 
 ## Start with the right Regional Center
 
@@ -96,10 +97,10 @@ The choice is not permanent. The person can choose and change SLS agencies and s
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism serves adults across Los Angeles County and welcomes inquiries from clients of any California Regional Center. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism serves adults across Los Angeles County and welcomes inquiries from clients of any California Regional Center. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 If we are on your short list, ask us the same questions you ask everyone else. We can start the assessment as soon as the Regional Center authorizes it. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/turning-18-conservatorship-supported-decision-making"
     text: "toma de decisiones con apoyo"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Las cajas ya están desempacadas y su hijo o hija adulto duerme en su propio hogar. ¿Y ahora qué?
+La primera semana en una casa nueva pasa rápido. ¿A qué oficinas hay que avisarles ahora del cambio de domicilio? ¿Qué puede esperar hasta que sepa cómo le va con la nueva rutina?
 
 Nuestra guía sobre [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home) cubre los meses anteriores. Esta cubre los primeros tres meses después de mudarse a la vida con apoyo: los trámites que no pueden esperar, la solicitud de los Servicios de Apoyo en el Hogar (IHSS), cómo verificar que el plan corresponda a la vida real y cómo mantenerse cerca sin tomar el control.
 
@@ -83,9 +84,9 @@ Eso todavía deja mucho espacio para la familia:
 
 - **Sea parte del círculo de apoyo.** Las reglas del estado esperan que las agencias de SLS ayuden a formar un círculo de apoyo compuesto en su mayoría por personas no pagadas, «con la participación adecuada de la familia».
 - **Reciba los avisos de las reuniones.** La persona puede pedirle al Centro Regional que los avisos por escrito de las reuniones del IPP y los Avisos de acción (NOA), que son las cartas que inician los plazos de apelación, se le envíen a un representante designado, que puede ser uno de los padres o un familiar.
-- **Pregunte, y luego dé un paso atrás.** Acuerde con su hijo o hija adulto con qué frecuencia se comunicarán, y de qué quiere que usted se entere.
+- **Pregunte, y luego dé un paso atrás.** Acuerde con su hijo adulto o su hija adulta con qué frecuencia se comunicarán, y de qué quiere que usted se entere.
 
-Si su hijo o hija adulto quiere ayuda para tomar decisiones, consulte nuestra guía sobre la [toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making).
+Si su hijo adulto o su hija adulta quiere ayuda para tomar decisiones, consulte nuestra guía sobre la [toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making).
 
 ## Preguntas frecuentes
 
@@ -93,14 +94,14 @@ Si su hijo o hija adulto quiere ayuda para tomar decisiones, consulte nuestra gu
 
 **¿Podemos pedir más horas de SLS en el primer mes?** Sí. Usted puede pedir una reunión del IPP en cualquier momento, y se tiene que realizar dentro de 30 días, o de 7 días si es urgente.
 
-**¿Puedo seguir participando si mi hijo o hija adulto vive por su cuenta?** Sí, de las formas que él o ella acepte. La persona puede pedirle al Centro Regional que le envíe a usted el aviso de las reuniones del IPP.
+**¿Puedo seguir participando si mi hijo adulto o mi hija adulta vive por su cuenta?** Sí, de las formas que él o ella acepte. La persona puede pedirle al Centro Regional que le envíe a usted el aviso de las reuniones del IPP.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, y búsqueda de compañeros de vivienda.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

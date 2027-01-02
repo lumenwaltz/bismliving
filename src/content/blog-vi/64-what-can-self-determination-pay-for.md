@@ -57,9 +57,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2025/02/Offices_of_the_Ombudperson_Report_20250130.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Tiền của Chương Trình Tự Quyết (Self-Determination Program, SDP) có thể trả cho sự hỗ trợ tại nhà, thời gian ra ngoài cộng đồng, chăm sóc thay thế tạm, một số việc đưa đón, công nghệ và những thay đổi trong nhà cần thiết vì khuyết tật. Mỗi khoản mua phải đáp ứng một mục tiêu trong bản kế hoạch của người tham gia. Tiền này không thể trả tiền thuê nhà hay tiền ăn của chính người đó, xe hơi hoặc việc giải trí.
+Trước khi dùng tiền của Chương Trình Tự Quyết (Self-Determination Program, SDP), hãy xem khoản chi đó giúp quý vị đạt mục tiêu nào trong kế hoạch. Mỗi khoản chi đều phải gắn với một mục tiêu.
+
+Ngân sách có thể trả cho việc hỗ trợ tại nhà, sinh hoạt trong cộng đồng, chăm sóc thay thế tạm, một số chuyến đi, công nghệ và việc sửa nhà cần thiết do khuyết tật. Ngân sách không trả tiền nhà, tiền ăn của người tham gia, tiền mua xe hơi hay chi phí giải trí.
 
 Các danh sách dưới đây lấy từ Sở Dịch Vụ Phát Triển (Department of Developmental Services, DDS) của tiểu bang, và chúng tôi đã kiểm tra vào ngày 24 tháng 12 năm 2026. Bài này viết cho trường hợp của một người lớn, và không danh sách nào có thể hứa rằng một khoản sẽ được chấp thuận.
 
@@ -139,6 +142,6 @@ Một cơ quan hỗ trợ chỉ lo được một phần của danh sách ở tr
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Các dịch vụ của chúng tôi gồm hỗ trợ cá nhân, chăm sóc thay thế tạm, hỗ trợ hòa nhập cộng đồng, hỗ trợ đi lại, huấn luyện kỹ năng sinh hoạt hằng ngày, quản lý tiền bạc và chi tiêu, cùng hướng dẫn và hỗ trợ về nhà ở. Những dịch vụ nào phù hợp với kế hoạch chi tiêu của quý vị là do quý vị, nhóm IPP và Trung tâm khu vực của quý vị quyết định. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

@@ -37,9 +37,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Una buena meta del Plan del Programa Individual (IPP) para un adulto nombra algo que la persona quiere en su propia vida, un primer paso con fecha y quién va a ayudar. «Para marzo, voy a comer con mi hermana todos los domingos, y mi hermano me va a llevar» es una meta. «Recibirá 40 horas de apoyo» es un servicio. Escriba primero la meta.
+«Para marzo, voy a comer con mi hermana todos los domingos, y mi hermano me va a llevar».
+
+Esa meta del Plan del Programa Individual (IPP) le dice al equipo qué le importa a usted, cuándo empezará y quién le ayudará. Escriba eso primero. Una frase como «40 horas de apoyo» corresponde a la lista de servicios.
 
 Esta página es para adultos que son clientes de un Centro Regional y para las personas que los ayudan. IPP son las siglas en inglés de Individual Program Plan. La [ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) dice que sus metas tienen que basarse en las necesidades, las preferencias y las decisiones de vida de la persona. Los pasos necesitan un plazo y una manera de ver el progreso.
 
@@ -47,7 +50,7 @@ Esta página es para adultos que son clientes de un Centro Regional y para las p
 
 El formulario del plan del estado, al que todos los planes deben pasar a más tardar a fines de 2027, divide la vida en 12 áreas. La [página del estado sobre el IPP](https://www.dds.ca.gov/rc/ipp/) dice que un plan necesita por lo menos una de ellas, y que un Centro Regional no debería fijar un número. Pero cada servicio que paga el Centro Regional necesita que su área de vida esté en el plan. Antes de dejar fuera un área, compruebe que ningún servicio actual dependa de ella.
 
-1. Lea algunos de los deseos en voz alta con su hijo o hija adulto. Sáltese los que no le despierten interés.
+1. Lea algunos de los deseos en voz alta con su hijo adulto o su hija adulta. Sáltese los que no le despierten interés.
 2. Llene los espacios con sus palabras, y cambie el primer paso para que se ajuste.
 3. Lleve la página a la reunión. La última columna es un apoyo por el que puede preguntar, no una promesa de que se aprobará.
 
@@ -170,8 +173,8 @@ La meta sigue siendo suya. Observe durante un mes hacia qué se acerca y qué re
 
 Muchas de estas metas no necesitan una agencia, solo un primo, una clase o el condado.
 
-Para el apoyo en el hogar, Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS) a adultos en todo el Condado de Los Ángeles. Nuestro personal de apoyo directo completa una formación inicial en planificación centrada en la persona, y hablamos inglés, español y vietnamita. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Para el apoyo en el hogar, Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS) a adultos en todo el Condado de Los Ángeles. Nuestro personal de apoyo directo completa una formación inicial en planificación centrada en la persona, y hablamos inglés, español y vietnamita. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Vea [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) y qué decir en ella. Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Vea [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) y qué decir en ella. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

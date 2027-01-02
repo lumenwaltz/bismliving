@@ -23,9 +23,10 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Con em quý vị đã sống ở nhà tập thể một thời gian. Có thể mọi việc suôn sẻ và giờ đây người đó muốn được tự quyết định nhiều hơn về cuộc sống của mình. Cũng có thể nơi đó chưa bao giờ thật sự phù hợp. Dù thế nào, câu hỏi vẫn là một: làm sao để đi từ một ngôi nhà được cấp phép do người điều hành quản lý đến một ngôi nhà riêng của mình, với sự hỗ trợ đến tận nơi?
+Một người muốn dọn khỏi nhà tập thể có thể vẫn cần người phụ lo bữa ăn, thuốc men hoặc đi lại. Trước khi chọn ngày dọn nhà, hãy hỏi xem họ muốn giữ những thói quen sinh hoạt nào và ai có thể giúp ở chỗ mới.
 
 Bài hướng dẫn này nói về chính việc dọn nhà. Nếu quý vị vẫn đang cân nhắc giữa hai lựa chọn, xin bắt đầu với bài [sống có hỗ trợ và nhà tập thể khác nhau thế nào](/vi/blog/supported-living-vs-group-home).
 
@@ -100,10 +101,10 @@ Những tuần đầu ở nhà mới sẽ có những điều cần làm quen ri
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 «Rời nhà tập thể để tự lập hơn» là một trong những hoàn cảnh chúng tôi nêu trên trang chủ, trong phần những người chúng tôi phục vụ. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ, và giúp tìm người ở chung phù hợp cho những ai muốn ở chung. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

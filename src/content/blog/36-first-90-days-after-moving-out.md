@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/turning-18-conservatorship-supported-decision-making"
     text: "supported decision-making"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-The boxes are unpacked and your adult child is sleeping in their own home. Now what?
+The first week in a new home can go by quickly. Which offices need the new address right away? What can wait until you've had time to see how the daily schedule works?
 
 Our guide to [planning the move from the family home](/blog/adult-child-moving-out-family-home) covers the months before. This one covers the first three months after moving into supported living: the paperwork that can't wait, the IHSS application, checking that the plan matches real life, and how to stay close without taking over.
 
@@ -95,10 +96,10 @@ If your adult child wants help making decisions, see our guide to [supported dec
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. We provide support up to 24 hours a day when the person's plan calls for it, and we offer roommate matching.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

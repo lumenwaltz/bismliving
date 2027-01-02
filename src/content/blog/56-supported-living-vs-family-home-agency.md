@@ -19,11 +19,12 @@ internalLinks:
   - href: "/blog/who-pays-for-supported-living"
     text: "who pays for supported living"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Families who rule out a group home may hear about two other options through the Regional Center. In one, your adult child lives with another family in that family's home. In the other, your adult child lives in a home of their own, with support coming in.
+Would you rather live with another family or have staff come to your own home?
 
-The first is an adult family home, arranged through a Family Home Agency. The second is supported living. Both are home-based, and both are planned through the Individual Program Plan (IPP). This guide compares them side by side. It does not recommend either: the right choice depends on the person.
+A Family Home Agency arranges for you to live in another family's home. With supported living, staff come to the home you rent or own. You can talk through both options at your Individual Program Plan (IPP) meeting.
 
 ## What an adult family home is
 
@@ -55,7 +56,7 @@ An SLS agency sends staff to the person's home for the hours in their plan. Stat
 
 For the money side of supported living, see [who pays for supported living](/blog/who-pays-for-supported-living).
 
-An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Questions that can help you decide
 
@@ -84,8 +85,8 @@ For an adult family home, state rules say the Regional Center arranges a meeting
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. We provide support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home, and we offer roommate matching. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. We provide support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home, and we offer roommate matching. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

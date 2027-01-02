@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de vida con apoyo y de ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Cumplir 18 años es un gran momento para cualquier familia. Cuando su hijo o hija tiene una discapacidad del desarrollo, también puede traer una ola de preguntas. ¿Quién firma ahora los formularios médicos? ¿Necesitamos una tutela de un adulto (conservatorship)? ¿Cómo funciona la toma de decisiones con apoyo en California?
+Cuando su hijo o hija cumple 18 años, ¿quién firma los formularios en el consultorio médico? ¿Y si quiere ayuda para entender las opciones antes de firmar? Son preguntas útiles al hablar de la toma de decisiones con apoyo y de la tutela de un adulto (conservatorship) en California.
 
 Esta guía le da un panorama general en lenguaje sencillo. Sabrá qué cambia a los 18 años, lo básico de la tutela limitada, las opciones menos restrictivas que California pide a las cortes considerar, y cómo se relacionan estas decisiones con los servicios para adultos, como los Servicios de Vida con Apoyo (SLS) y los Servicios de Vida Independiente (ILS). Esto es solo información general. No le dice qué opción es la correcta para su familia. Para recibir asesoramiento sobre su situación, hable con un abogado o con una oficina gratuita de defensa (vea «Dónde conseguir ayuda» más abajo).
 
@@ -31,7 +32,7 @@ Esta guía le da un panorama general en lenguaje sencillo. Sabrá qué cambia a 
 
 En California, una persona de 18 años es un adulto ante la ley. Esto es así tenga o no una discapacidad. En general, ahora tiene el derecho de tomar sus propias decisiones, como dónde vivir, si acepta o no un tratamiento médico y si firma o no contratos.
 
-Para los padres, esto puede sentirse repentino. Es posible que la escuela necesite el permiso de su hijo o hija adulto antes de compartir información con usted. El Departamento de Servicios de Desarrollo (DDS) dice que un adulto atendido por un Centro Regional puede firmar sus propios formularios de consentimiento y de autorización para divulgar información.
+Para los padres, esto puede sentirse repentino. Es posible que la escuela necesite el permiso de su hijo adulto o su hija adulta antes de compartir información con usted. El Departamento de Servicios de Desarrollo (DDS) dice que un adulto atendido por un Centro Regional puede firmar sus propios formularios de consentimiento y de autorización para divulgar información.
 
 Algunas otras cosas cambian, o no cambian, a esta edad:
 
@@ -129,13 +130,13 @@ Muchas familias empiezan a pensar en estas preguntas durante la adolescencia. Un
 
 **¿Qué es un acuerdo de toma de decisiones con apoyo en California?** Es un acuerdo por escrito, en lenguaje sencillo, en el que un adulto nombra a personas para que le ayuden a tomar decisiones. Indica las áreas de apoyo, lo firman el adulto y cada persona de apoyo frente a dos o más testigos adultos sin ningún interés en el acuerdo, o frente a un notario público, y se debería revisar cada dos años. Un acuerdo modificado tiene que firmarse de nuevo.
 
-**¿Puede mi hijo o hija adulto recibir SLS mientras vive conmigo si yo soy su tutor?** Por lo general, no. Los SLS son para una vivienda que el adulto compra o alquila y controla como suya, y no se pueden dar en una vivienda donde vive uno de sus padres o su tutor.
+**¿Puede mi hijo adulto o mi hija adulta recibir SLS mientras vive conmigo si yo soy su tutor?** Por lo general, no. Los SLS son para una vivienda que el adulto compra o alquila y controla como suya, y no se pueden dar en una vivienda donde vive uno de sus padres o su tutor.
 
 **¿Quién me puede ayudar a entender mis opciones?** Su Centro Regional, la Office of Clients' Rights Advocacy (OCRA), Disability Rights California, el Centro de ayuda de la corte de su condado y un abogado que trabaje en derecho de discapacidad o en derecho testamentario y tutelas (probate).
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS a adultos de 18 años o más, con oficina en Glendale. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. No damos asesoramiento legal. Conozca más sobre los [servicios de vida con apoyo y de ILS de Bism](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS a adultos de 18 años o más, con oficina en Glendale. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. No damos asesoramiento legal. Conozca más sobre los [servicios de vida con apoyo y de ILS de Bism](/es/#services).
 
 Si su familia está planeando los servicios para adultos, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar ILS o SLS al IPP.
 

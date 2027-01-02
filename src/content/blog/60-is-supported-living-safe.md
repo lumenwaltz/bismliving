@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/ready-for-supported-living"
     text: "whether your loved one is ready for supported living"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-"Will she be safe on her own?" For many parents, that question is why a move keeps getting put off.
+"Will I be safe in my own place?" One way to start that conversation with an agency is to ask what happens if the person due to help you tonight doesn't arrive.
 
 No home is free of risk, and no rule or agency can promise that nothing will go wrong. What California's rules do is set out how risks are planned for, who checks on the plan, and what must happen when something goes wrong. This guide walks through those safeguards so you can judge a plan by its details.
 
@@ -110,10 +111,10 @@ The first months after a move are when a plan gets tested; our guide to [the fir
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We provide support up to 24 hours a day when the person's plan calls for it. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it.
 
-If worries about safety are what is holding your family back, bring them to us with your questions. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+If worries about safety are what is holding your family back, bring them to us with your questions. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

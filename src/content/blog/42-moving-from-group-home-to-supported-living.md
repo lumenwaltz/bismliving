@@ -21,9 +21,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Your adult child has lived in a group home for a while. Maybe it went well and they now want more say over their own life. Maybe it never fit. Either way, the question is the same: how do you get from a licensed home run by an operator to a home of their own, with support coming to them?
+Someone who wants to leave a group home may still want help with meals, medication or getting around. Before picking a moving date, ask which parts of their routine they want to keep and who could help in the new place.
 
 This guide walks through the move itself. If you are still weighing the two options, start with [how supported living and group homes compare](/blog/supported-living-vs-group-home).
 
@@ -74,7 +75,7 @@ Under state rules, SLS covers help selecting and moving into a home, finding hou
 
 Some of this work can be paid for before the move. Lanterman's written standard, for example, says it may pay an agency or person for up to three months before the move "to secure an appropriate residence and arrange support services." Ask what your Regional Center does.
 
-Keep the home and the support separate. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+Keep the home and the support separate. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 Our guide to [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles) covers budgets, Section 8 and a checklist for touring a home.
 
@@ -98,10 +99,10 @@ The first weeks in a new home bring their own adjustments. See [the first 90 day
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 "Moving from group living toward greater autonomy" is one of the situations we list on our homepage under who we serve. We can start the assessment as soon as the Regional Center authorizes it. We offer support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home, and roommate matching for people who want to share. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

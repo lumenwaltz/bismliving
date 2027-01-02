@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "los servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Las familias suelen preguntar si los Servicios de Vida con Apoyo (SLS) pueden comenzar mientras todos siguen viviendo bajo el mismo techo. La respuesta corta es que, por lo general, no. Pero los años en casa pueden estar llenos de apoyo, y se pueden aprovechar para prepararse para una mudanza.
+¿Pueden empezar los Servicios de Vida con Apoyo (SLS) mientras la persona adulta aún vive con sus padres? Por lo general, no. Puede preguntar qué otros apoyos hay en casa y empezar a preparar la mudanza aunque todavía no tenga una nueva dirección.
 
 ## La regla: los SLS son para el hogar propio de la persona
 
@@ -77,10 +78,10 @@ Planee pronto la parte del dinero. La persona paga la renta, la comida y los ser
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Ofrecemos búsqueda de compañeros de vivienda, y apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere. Nuestro personal habla inglés, español y vietnamita, y nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

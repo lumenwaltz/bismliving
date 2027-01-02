@@ -19,9 +19,12 @@ internalLinks:
   - href: "/blog/bringing-an-advocate-to-your-ipp-meeting"
     text: "bringing an advocate to your IPP meeting"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-You left a voicemail last week and sent an email after that. The date for the next step in your loved one's plan has come and gone, and nobody has called back. There may be an ordinary reason, such as leave or a change of coordinator. Either way, the person's services should not stall while you wait. Many Regional Centers have backup routes for exactly this, and the law sets a few firm dates you can rely on.
+You left a voicemail, followed up by email and still haven't heard back. The date in the plan has come and gone.
+
+Many Regional Centers have another way to reach someone when a coordinator is unavailable. Have your original request and the dates you called or wrote handy when you follow up.
 
 ## What a service coordinator is responsible for
 
@@ -32,8 +35,8 @@ Each Regional Center client has an assigned service coordinator. The law makes t
 Lanterman Regional Center suggests every phone message include:
 
 - Your full name, and the full name of the person served
-- A phone number and good times to call back
-- The reason for your call
+- A phone number and the best times to call you back
+- The exact reason for your call
 
 Email is useful too, because it gives you a dated record. Keep a simple log: the date and time you called, who you spoke with, what they said, and when you left voicemails or sent emails. DDS's guide for families suggests keeping this kind of record.
 
@@ -98,8 +101,8 @@ Complaints and grievances are separate from appeals. Disputes about hours go thr
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

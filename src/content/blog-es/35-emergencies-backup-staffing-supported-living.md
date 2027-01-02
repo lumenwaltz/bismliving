@@ -19,9 +19,10 @@ internalLinks:
   - href: "/es/blog/ipp-meeting-ask-for-sls-ils"
     text: "cómo prepararse para una reunión del IPP"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Un miembro del personal avisa a las 6 a.m. que está enfermo. Se va la luz durante una tormenta. Estos son los momentos que más preocupan a las familias.
+A las seis de la mañana, la persona que iba a trabajar avisa que está enferma. ¿Quién cubrirá el turno? Si se va la luz durante una tormenta, ¿cómo se comunicará con el reemplazo? El plan de respaldo debería responder ambas preguntas.
 
 Esta guía explica lo que las reglas de California exigen a una agencia de vida con apoyo para las emergencias, lo que debe incluir un plan de emergencia, qué hacer cuando un turno no está cubierto y cómo prepararse para los desastres en el Condado de Los Ángeles.
 
@@ -103,10 +104,10 @@ El informe tiene que nombrar a los familiares a quienes la agencia avisó, pero 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

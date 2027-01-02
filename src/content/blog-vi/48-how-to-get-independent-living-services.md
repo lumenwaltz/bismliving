@@ -23,9 +23,12 @@ internalLinks:
   - href: "/vi/blog/adult-services-after-special-education-ends"
     text: "những gì thay đổi khi dịch vụ giáo dục đặc biệt kết thúc"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Con em quý vị muốn tự nấu bữa tối, tự đi xe buýt một mình hay tự quản lý tiền bạc của mình, và có người đã gợi ý Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bài hướng dẫn này đi qua cách nhận dịch vụ sinh hoạt độc lập qua một Trung tâm khu vực ở California, từng bước một, và cách chọn cơ quan cung cấp dịch vụ. Để biết những kỹ năng mà dịch vụ ILS bao gồm, kèm ví dụ, xin xem [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training).
+«Tôi muốn học cách tự nấu bữa tối. Tôi có thể hỏi về Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) được không?»
+
+Khi gọi cho Trung tâm khu vực, quý vị có thể mở lời như vậy. Dưới đây là các bước xin dịch vụ ILS và chọn cơ quan cung cấp dịch vụ. Muốn xem thêm ví dụ, xin đọc bài [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training).
 
 ## Dịch vụ ILS là gì
 
@@ -106,8 +109,8 @@ Nếu Trung tâm khu vực từ chối yêu cầu của quý vị, trung tâm ph
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Một trong những nhóm người chúng tôi phục vụ là người lớn đang «rèn kỹ năng trước một bước chuyển đã định». Bism cung cấp cả dịch vụ SLS lẫn dịch vụ ILS, nên quý vị không phải bắt đầu lại với một cơ quan mới nếu nhu cầu thay đổi.
 
-Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt, và nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó.
+Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt, và nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó.
 
-Khi xin dịch vụ ILS, quý vị có thể nêu tên Bism là cơ quan quý vị muốn dùng. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Khi xin dịch vụ ILS, quý vị có thể nêu tên Bism là cơ quan quý vị muốn dùng. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's supported living services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-"Is my son ready?" "Can my daughter really live on her own?" If you are asking these questions, you are not alone. Many parents of adults with developmental disabilities wonder whether their loved one is ready for supported living, and many adults wonder the same thing about themselves.
+"Can I live in my own place if I still need help every day?"
 
-Here is the hopeful part: readiness for Supported Living Services (SLS) is not about being perfect or doing everything alone. This guide clears up common myths, shares real signs that someone may be ready, offers questions to ask your loved one, and lists small first steps you can take now.
+Yes. With Supported Living Services (SLS), you can plan for that help. Start by thinking through a typical morning. What would you like to do yourself, and when would you want someone there?
 
 ## What "ready" really means in supported living
 
@@ -107,7 +108,7 @@ You do not have to decide everything at once. Try one or two of these:
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's supported living services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's supported living services](/#services).
 
 To talk about whether supported living may be a fit, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

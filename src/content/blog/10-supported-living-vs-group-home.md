@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#faq"
     text: "Bism's FAQ"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-When an adult with a developmental disability moves out of the family home, two options often come up first: a group home or supported living. Both can be good choices. They are built very differently, though, and the right fit depends on the person.
+Who decides when to have dinner, whether a friend can stay over or who else lives in the house?
 
-This guide compares supported living vs group home living in plain terms. You'll learn who controls the home, how rent and rules work, how staffing differs, and some questions to talk through as a family. Our goal isn't to knock group homes. It's to help you choose with clear information.
+If you're weighing a group home and supported living, ask about those daily choices along with rent, house rules and who will be there to help.
 
 ## The basic difference
 
@@ -95,7 +96,7 @@ If your family is still deciding, try small steps first, such as Independent Liv
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our SLS includes daily living support, behavioral and medical coordination, community access and roommate matching. Have questions? See [Bism's FAQ](/#faq).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our SLS includes daily living support, behavioral and medical coordination, community access and roommate matching. Have questions? See [Bism's FAQ](/#faq).
 
 Use the Request services form on bismliving.com and we'll reply within one business day. You can also talk to your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

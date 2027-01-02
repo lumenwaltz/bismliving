@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/supported-living-housing-los-angeles"
     text: "finding housing for supported living in Los Angeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-If you live in Torrance, Long Beach, the beach cities or the harbor area, this guide covers the local details we checked in December 2026. For how supported living works across the county, see our overview of [LA County's 7 Regional Centers](/blog/supported-living-services-los-angeles-county).
+Does Harbor Regional Center serve your address in Torrance, Long Beach, the beach cities or the harbor area? Check your address first, especially if your ZIP code crosses a boundary. We checked the local details in December 2026. See also our guide to [LA County's 7 Regional Centers](/blog/supported-living-services-los-angeles-county).
 
 *Bism is an independent agency. This guide is not written or endorsed by Harbor Regional Center.*
 
@@ -72,7 +73,7 @@ The person pays rent, food and utilities, usually from SSI or other income. Move
 
 People who receive SLS may qualify for a Section 8 Housing Choice Voucher. When we checked in December 2026, the Section 8 waiting lists of Los Angeles County, Long Beach, Redondo Beach and the City of Los Angeles (which includes San Pedro, Wilmington and Harbor City) were all closed to new sign-ups.
 
-An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 For more, see [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles).
 
@@ -94,10 +95,10 @@ Harbor's transportation policy (2012) expects adults to use public transit or pa
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. We offer support up to 24 hours a day when the person's plan calls for it, and roommate matching. We can start the assessment as soon as the Regional Center authorizes it.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

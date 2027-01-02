@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/turning-18-conservatorship-supported-decision-making"
     text: "cumplir 18 años: la tutela de un adulto (conservatorship) y la toma de decisiones con apoyo"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Para muchas familias, la escuela es el único lugar que ha estado ahí todos los días entre semana durante años. Luego, alrededor de los 22 años, se termina. Saber la fecha exacta, y lo que se puede organizar antes, quita mucho del miedo a ese cambio.
+¿Cómo será la mañana del primer lunes sin clases? Pida a la escuela la fecha exacta en que terminarán los servicios de educación especial. Así podrá calcular con cuánto tiempo cuenta para organizar esa primera semana.
 
 Esta guía explica cuándo termina la educación especial en California, cómo funciona la planificación de la transición, qué puede pagar y qué no puede pagar el Centro Regional mientras su hijo o hija sigue en la escuela, y las opciones de vivienda que se abren después.
 
@@ -110,10 +111,10 @@ Las decisiones sobre la autoridad legal suelen surgir al mismo tiempo. Vea [cump
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Bism ahora también acompaña a personas del Programa de Autodeterminación.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Bism ahora también acompaña a personas del Programa de Autodeterminación.
 
 Nuestros servicios incluyen capacitación en habilidades para la vida diaria y apoyo para el empleo y la educación, y nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Si se acerca el último año escolar de su hijo o hija, díganos cuál es el último día previsto y qué le gustaría hacer después. Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Si se acerca el último año escolar de su hijo o hija, díganos cuál es el último día previsto y qué le gustaría hacer después. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

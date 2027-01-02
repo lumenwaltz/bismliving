@@ -54,9 +54,12 @@ image:
   width: 1200
   height: 1465
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Có, một người có thể có cả hai, miễn là không có việc nào được trả tiền hai lần. Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) được dùng trước, cho phần chăm sóc cá nhân và việc nhà mà quận chấp thuận. Sau đó, ngân sách của Chương Trình Tự Quyết (Self-Determination Program, SDP) chỉ trả cho những sự giúp đỡ mà IHSS và các chương trình công cộng khác không đài thọ, như học kỹ năng và đi ra ngoài.
+Quý vị có thể dùng cả IHSS và Chương Trình Tự Quyết, miễn là không trả tiền hai lần cho cùng một việc.
+
+Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) được dùng trước, cho phần chăm sóc cá nhân và việc nhà mà quận chấp thuận. Sau đó, ngân sách của Chương Trình Tự Quyết (Self-Determination Program, SDP) chỉ trả cho những sự giúp đỡ mà IHSS và các chương trình công cộng khác không đài thọ, như học kỹ năng và đi ra ngoài.
 
 Tiểu bang đặt điều này thành một điều kiện mà mọi kế hoạch phải đáp ứng. Trước khi chứng nhận (tức là chính thức đồng ý) một kế hoạch chi tiêu, Trung tâm khu vực phải xác nhận rằng [không có khoản nào trong đó có thể nhận được từ IHSS, Medi-Cal hoặc một dịch vụ công cộng khác](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf). Vì vậy, hãy lo xong số giờ IHSS trước khi viết kế hoạch.
 

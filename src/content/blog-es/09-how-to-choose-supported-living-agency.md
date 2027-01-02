@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-La agencia que elija será parte de la vida diaria de su ser querido, a veces durante años. Su personal puede ayudar con las comidas, el dinero, los medicamentos y los traslados por la ciudad. Por eso conviene ir con calma y comparar antes de decidir.
+Si un miembro del personal se enferma, ¿quién lo reemplaza? ¿Puede elegir quién entra en su casa?
 
-Si usted se pregunta cómo elegir una agencia de vida con apoyo, esta guía le da 15 preguntas para hacer, algunas señales de alerta y un recordatorio de sus derechos. Lleve esta lista a cada entrevista e incluya en la conversación a la persona que recibirá los servicios.
+Lleve estas 15 preguntas a cada entrevista con una agencia de vida con apoyo. La persona que recibirá los servicios puede elegir cuáles hacer primero.
 
 ## Antes de empezar: usted puede elegir
 
@@ -80,7 +81,7 @@ Por lo general, la agencia se elige después de haber pedido SLS en su Plan del 
 Confíe en su instinto. Tenga cuidado si una agencia:
 
 - Le habla a usted, pero no a la persona que recibirá los servicios
-- No puede explicar su plan de respaldo o de guardia
+- No logra explicar con claridad su plan de respaldo o de guardia
 - Promete una cantidad específica de horas antes de cualquier evaluación
 - Quiere ser el arrendador de la persona o tener un interés económico en la vivienda (por lo general, una agencia de SLS no debería; vea más abajo)
 - Parece tener cambios frecuentes de personal y no puede explicar por qué
@@ -107,7 +108,7 @@ Si las cosas no funcionan, empiece por plantearle sus inquietudes directamente a
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita. Crecemos despacio para que los DSP se queden el tiempo suficiente para conocer de verdad a las personas que apoyan. Sus preguntas son bienvenidas. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita. Crecemos despacio para que los DSP se queden el tiempo suficiente para conocer de verdad a las personas que apoyan. Sus preguntas son bienvenidas. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar con su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 

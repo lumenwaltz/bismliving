@@ -58,9 +58,10 @@ linkFrom:
   - slug: "self-determination-24-hour-support"
     change: "In the paragraph that starts 'Timing matters most.', add at the end: 'For the layout of a whole plan, see [a complete example](/blog/self-determination-spending-plan-example-adult).'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-A Self-Determination spending plan is a list of the services a person will buy for the year. Each line shows the goal it serves, the service code, how often it happens and what it costs. The total cannot be more than the person's budget. The example below shows a complete plan.
+A blank spending plan is easier to fill out when you can see a finished one. In the Self-Determination Program (SDP) example below, each line connects a goal to a service code, a schedule and a cost. The year's total has to fit within the budget.
 
 It is for an adult who lives in their own apartment and wants an agency to do most of the support. If you do not have a budget figure yet, start with [how a budget is calculated](/blog/self-determination-budget-how-calculated). If the person is about to leave the family home, see [a spending plan for moving out](/blog/self-determination-spending-plan-own-home).
 
@@ -146,6 +147,6 @@ In a plan like Daniel's, an agency would fill the first two lines. The art class
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

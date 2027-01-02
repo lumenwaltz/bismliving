@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-If your adult son, daughter, brother or sister has a developmental disability, you may have heard the words "supported living" at a Regional Center meeting and wondered what they really mean. Maybe the person you love is the one asking, "When can I have my own place?"
+"When can I have my own place?"
 
-Supported living services in California (often called SLS) are built around exactly that question. SLS helps adults with developmental disabilities live in a home of their own, with support that fits their life. This guide explains what SLS is, what it can include, who it is for, how it is paid for, and how to get started.
+In California, Supported Living Services (SLS) help adults with developmental disabilities live in a home they rent or own. One person might want help keeping up with bills. Another might need someone there overnight.
 
 ## What are supported living services in California?
 
@@ -80,7 +81,7 @@ The person pays their own rent or mortgage, food and utilities, usually with SSI
 
 SLS does not pay rent, but people who receive SLS may qualify for housing help such as a HUD Section 8 Housing Choice Voucher. Many local waiting lists are closed or very long. When we checked in December 2026, the Section 8 waiting lists of Los Angeles County and Pasadena were closed to new sign-ups. Glendale's and Burbank's housing pages also list theirs as closed (Glendale's since 2001). Sign up for notices so you can apply as soon as a list opens, and ask your service coordinator and your SLS agency which housing lists are open now.
 
-There is also a rule that protects the person. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+There is also a rule that protects the person. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 The Regional Center buys SLS when other resources and natural supports (like family and friends) cannot fully meet the need. One of those other resources is In-Home Supportive Services (IHSS) from the county, so many SLS plans combine IHSS hours with SLS hours. For a full breakdown, see [who pays for supported living](/blog/who-pays-for-supported-living).
 
@@ -109,7 +110,7 @@ This process commonly takes several months, so starting early helps. Our [step-b
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS for neurodivergent adults. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Learn more about [Bism's SLS and ILS services](/#services).
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS for neurodivergent adults. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Learn more about [Bism's SLS and ILS services](/#services).
 
 When you are ready to talk, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to your IPP.
 

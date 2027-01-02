@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-At a Regional Center meeting, you may hear two terms that sound almost the same: Supported Living Services (SLS) and Independent Living Services (ILS). Both help adults with developmental disabilities live more independently. Both are funded by the Regional Center. So what is the real difference?
+Think about making dinner. Does the person want to learn to cook a favorite meal? Do they need someone there to help most evenings?
 
-This guide compares SLS vs ILS side by side. You will learn where a person can live with each service, how much help each one usually offers, and how some families use ILS as a first step toward supported living.
+The Regional Center funds both Independent Living Services (ILS) and Supported Living Services (SLS) for adults with developmental disabilities. ILS focuses on learning and keeping skills. SLS can include ongoing help at home.
 
 ## SLS vs ILS at a glance
 
@@ -83,7 +84,7 @@ The good news is that your plan can change. Services are listed in the person's 
 
 Let your loved one's voice lead.
 
-1. Where do you want to live in the next year or two?
+1. Where do you picture yourself living in the next year or two?
 2. Do you mostly need to *learn* skills, or do you need someone to *help* with tasks regularly?
 3. Which tasks feel hard right now: cooking, money, getting around, health, or personal care?
 4. Who already helps you (family, friends, IHSS), and what gaps are left?
@@ -103,7 +104,7 @@ Bring your answers to your service coordinator. Our guide on [how to get support
 
 ## How Bism can help
 
-Bism provides both SLS and ILS for neurodivergent adults, so you do not have to start over with a new agency if needs change. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Learn more about [Bism's SLS and ILS services](/#services).
+Bism provides both SLS and ILS for neurodivergent adults, so you do not have to start over with a new agency if needs change. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Learn more about [Bism's SLS and ILS services](/#services).
 
 Use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

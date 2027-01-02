@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/blog/free-advocacy-help-los-angeles-county"
     text: "trợ giúp bênh vực miễn phí tại Quận Los Angeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Nếu con em quý vị muốn sống trong nhà riêng của mình, quý vị có thể nghe Trung tâm khu vực nói đến hai lựa chọn: sống có hỗ trợ qua một cơ quan được Trung tâm khu vực chấp thuận làm nhà cung cấp dịch vụ, và Chương Trình Tự Quyết (Self-Determination Program, SDP). Cả hai đều có thể trả tiền cho sự giúp đỡ tại nhà. Hai lựa chọn khác nhau ở chỗ ai giữ ngân sách, ai chọn và trả lương cho người làm, và gia đình phải tự lo liệu nhiều đến đâu. Bài hướng dẫn này giải thích từng lựa chọn mà không khuyên chọn bên nào.
+Ai thuê nhân viên đến nhà giúp quý vị? Ai lo trả lương cho họ?
+
+Quý vị có thể nhận hỗ trợ tại nhà qua một cơ quan cung cấp dịch vụ sống có hỗ trợ được Trung tâm khu vực chấp thuận hoặc qua Chương Trình Tự Quyết (Self-Determination Program, SDP). Hai cách này khác nhau ở chỗ ai quản lý ngân sách, chọn nhân viên và lo việc trả lương.
 
 ## Hai cách nhận dịch vụ của Trung tâm khu vực
 
@@ -88,10 +91,10 @@ Nếu một người rời SDP, Trung tâm khu vực phải soạn một IPP m�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Dành cho người tham gia Chương Trình Tự Quyết: Bism nay cũng đồng hành cùng những người tham gia chương trình này khắp Quận Los Angeles. Những dịch vụ chúng tôi cung cấp: Dịch Vụ Sống Có Hỗ Trợ (SLS); Dịch Vụ Sinh Hoạt Độc Lập (ILS); hỗ trợ cá nhân; chăm sóc thay thế tạm; hỗ trợ hòa nhập cộng đồng; hỗ trợ đi lại; hỗ trợ việc làm và học tập; sinh hoạt xã hội và giải trí; huấn luyện kỹ năng sinh hoạt hằng ngày; quản lý tiền bạc và chi tiêu; hướng dẫn và hỗ trợ về nhà ở. Chúng tôi có thể bắt đầu cùng quý vị lên kế hoạch trước khi Trung tâm khu vực chứng nhận ngân sách và kế hoạch chi tiêu (tức là chính thức đồng ý). Nếu quý vị tham gia chương trình này, xin cho chúng tôi biết quý vị đang dùng nhà cung cấp Dịch Vụ Quản Lý Tài Chính (FMS) nào.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

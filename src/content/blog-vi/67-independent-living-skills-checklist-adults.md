@@ -48,9 +48,12 @@ image:
   width: 1200
   height: 1113
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Bảng kiểm tra kỹ năng sống độc lập này gồm 40 việc hằng ngày, chia thành tám nhóm, từ nấu ăn đến trường hợp khẩn cấp. Hãy đánh dấu mỗi việc theo một trong ba cách: tự làm được, cần được dạy, hoặc cần có người ở bên. «Cần được dạy» hướng đến việc huấn luyện kỹ năng. «Cần có người ở bên» hướng đến sự giúp đỡ trực tiếp, tận tay.
+Quý vị đã tự nấu bữa tối được chưa? Có cần người chỉ thêm vài lần hay lần nào nấu cũng cần có người bên cạnh?
+
+Hãy nghĩ đến những câu hỏi đó khi xem từng việc trong bảng. Có 40 việc thường ngày, chia thành tám nhóm, từ nấu ăn đến ứng phó khi có chuyện khẩn cấp.
 
 Bảng này dành cho một người lớn khuyết tật phát triển ở California và những người hiểu rõ họ. Quý vị có thể in trang này hoặc chép lại các bảng. Chúng tôi viết ra để gia đình tự dùng. Đây không phải là mẫu của tiểu bang, không có điểm số, và không thay thế buổi đánh giá của Trung tâm khu vực.
 
@@ -62,7 +65,7 @@ Hãy để người lớn đó trả lời trước, theo cách của họ: nói
 - **Cần được dạy** nghĩa là người đó làm được một phần, hoặc làm được khi có lời nhắc, và có thể học thêm nếu được tập.
 - **Cần có người ở bên** nghĩa là nếu không có ai ở đó thì việc sẽ không được làm, hoặc sẽ không an toàn.
 
-Hãy đánh dấu theo những gì đã diễn ra trong tháng vừa qua, không phải điều đã xảy ra một lần vào một ngày tốt. Nếu con em quý vị chưa từng có dịp để thử, hãy ghi «chưa thử» bên cạnh việc đó. Nhiều người lớn chưa từng được giao cho dùng bếp hay thẻ ngân hàng, và điều đó không cho biết họ có thể học được những gì.
+Hãy đánh dấu theo những gì đã diễn ra trong tháng vừa qua, không phải điều đã xảy ra một lần vào một ngày tốt. Nếu con em quý vị chưa từng có dịp để thử, hãy ghi «chưa thử» bên cạnh việc đó. Nếu từ trước đến giờ vẫn có người khác nấu ăn, cả nhà có thể thử nấu chung một bữa để xem người đó cần tập thêm ở khâu nào.
 
 Hãy bỏ qua dòng nào không quan trọng với người đó.
 
@@ -204,7 +207,7 @@ Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu v�
 
 Nếu phần lớn các dấu của quý vị là «cần có người ở bên» và con em quý vị sống với quý vị, hãy bắt đầu với văn phòng IHSS của quận và điều phối viên dịch vụ của quý vị. Dịch vụ SLS không phải là dịch vụ dành cho nhà của cha mẹ.
 
-Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
 Khi quý vị đã khoanh tròn ba việc, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com và cho chúng tôi biết đó là những việc gì. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 

@@ -19,13 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-For many parents, the idea of an adult child with disabilities moving out brings up two feelings at once. There's hope, because your son or daughter wants a life of their own. And there's worry, because you've been the safety net for a long time.
+You can be glad your adult child wants a place of their own and still wonder who they'll call if something goes wrong at night.
 
-Both feelings are normal. A move like this takes time, planning and teamwork. The good news is that in California, adults with developmental disabilities can get support to live in their own home through Regional Center services like Supported Living Services (SLS) and Independent Living Services (ILS).
-
-This guide covers the emotional side, a realistic timeline, a practical checklist, a way to try things out first, and what the first few months may look like.
+Ask what they'd like to try before moving. A practice run can help you both see where support would make a difference. In California, the Regional Center can help you explore Supported Living Services (SLS) and Independent Living Services (ILS).
 
 ## The emotional side of moving out (for parents and your adult child)
 
@@ -119,7 +118,7 @@ Respect their choices, even the ones you'd make differently. Share what you know
 
 ## How Bism can help
 
-Bism Supported Living provides SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale, and the places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. We coordinate openly with families and loved ones, never around them. We support, we don't steer. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
+Bism Supported Living provides SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale, and the places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. We coordinate openly with families and loved ones, never around them. We support, we don't steer. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
 Planning a move? Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to the IPP.
 

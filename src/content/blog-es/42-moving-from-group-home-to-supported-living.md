@@ -23,9 +23,10 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Su hijo o hija adulto ha vivido en una vivienda grupal por un tiempo. Tal vez le ha ido bien y ahora quiere tener más voz sobre su propia vida. Tal vez nunca fue el lugar adecuado. En cualquier caso, la pregunta es la misma: ¿cómo se pasa de un hogar con licencia administrado por un operador a un hogar propio, con el apoyo que llega hasta donde vive la persona?
+Quien quiere dejar una vivienda grupal puede seguir necesitando apoyo con las comidas, los medicamentos o los traslados. Antes de fijar la fecha de la mudanza, pregúntele qué rutinas quiere conservar y quién podría ayudarle en su nuevo hogar.
 
 Esta guía explica la mudanza en sí. Si todavía está comparando las dos opciones, empiece por [cómo se comparan la vida con apoyo y la vivienda grupal](/es/blog/supported-living-vs-group-home).
 
@@ -100,10 +101,10 @@ Las primeras semanas en un nuevo hogar traen sus propios ajustes. Vea [los prime
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 «Salir de una vivienda grupal hacia mayor autonomía» es una de las situaciones que mencionamos en nuestra página principal, en la sección «A quiénes servimos». Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona, y búsqueda de compañeros de vivienda para quienes quieran compartir la vivienda. Nuestro personal habla inglés, español y vietnamita. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

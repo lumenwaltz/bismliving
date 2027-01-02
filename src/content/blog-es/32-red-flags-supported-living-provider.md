@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/how-to-switch-sls-providers"
     text: "cómo cambiar de proveedor de SLS"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Nuestras [15 preguntas para hacerle a una agencia de vida con apoyo](/es/blog/how-to-choose-supported-living-agency) le ayudan antes de elegir. Esta guía le ayuda a reconocer las señales de alerta, antes o después de que empiecen los servicios, y a actuar.
+Una agencia le ofrece alquilarle un apartamento. Otra le dice que tiene que compartir la vivienda. ¿Qué conviene preguntar antes de aceptar?
+
+Puede llevar a la entrevista nuestra lista de [15 preguntas para hacerle a una agencia de vida con apoyo](/es/blog/how-to-choose-supported-living-agency). También conviene revisar las siete señales de alerta que siguen si ya recibe servicios.
 
 Cada señal de alerta está ligada a una regla o a un derecho de California. Una señal de alerta es un motivo para hacer preguntas, no una prueba de que algo se hizo mal.
 
@@ -97,10 +100,10 @@ Si se perdió la confianza, la persona puede cambiar de agencia. Vea [cómo camb
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

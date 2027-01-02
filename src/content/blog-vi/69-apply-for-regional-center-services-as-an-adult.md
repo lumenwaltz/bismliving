@@ -58,9 +58,12 @@ image:
   width: 1200
   height: 1159
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Có, một người lớn có thể nộp đơn với Trung tâm khu vực ở bất cứ tuổi nào. Khuyết tật phải bắt đầu trước 18 tuổi, nhưng chính việc chẩn đoán có thể đến sau. Hãy gọi, gửi email hoặc điền mẫu đơn của trung tâm phục vụ địa chỉ của người đó, và xin làm thủ tục tiếp nhận (intake). Phần khó thường là bằng chứng từ thời thơ ấu, nên hãy bắt đầu tìm hồ sơ ngay bây giờ.
+Người lớn ở tuổi nào cũng có thể nộp đơn xin dịch vụ của Trung tâm khu vực tại California. Khuyết tật phải xuất hiện trước 18 tuổi, nhưng có thể mãi về sau mới được chẩn đoán.
+
+Để xin làm thủ tục tiếp nhận (intake), quý vị có thể gọi, gửi email hoặc điền mẫu đơn của trung tâm phụ trách nơi mình ở. Trong lúc chờ, hãy bắt đầu tìm lại hồ sơ từ thời nhỏ.
 
 Khuyết tật đó cũng phải thuộc một trong các loại được chấp nhận: khuyết tật trí tuệ, bại não, động kinh, tự kỷ, hoặc một tình trạng liên quan mật thiết đến khuyết tật trí tuệ hoặc cần cách điều trị tương tự. Tình trạng đó phải được dự đoán sẽ tiếp tục kéo dài, và gây hạn chế nghiêm trọng trong ít nhất ba trong số bảy lĩnh vực của đời sống hằng ngày. Toàn bộ các điều kiện nằm trong bài [ai hội đủ điều kiện nhận Dịch Vụ Sống Có Hỗ Trợ](/vi/blog/who-qualifies-for-supported-living-services).
 
@@ -75,7 +78,7 @@ Xin đừng chờ đến khi có một bộ hồ sơ hoàn hảo. Thời hạn �
 
 [Bài hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2025/02/Guide_to_Californias_Regional_Center_Services_System.pdf) nói rằng không cần có chẩn đoán mới được yêu cầu. Việc đánh giá không mất tiền. Bất cứ ai cũng có thể giới thiệu, kể cả chính người lớn đó.
 
-**Những gì nên nói qua điện thoại:**
+**Quý vị có thể nói gì qua điện thoại:**
 
 «Tôi xin làm thủ tục tiếp nhận (intake) cho một người lớn, (số tuổi) tuổi, chưa từng là khách hàng của Trung tâm khu vực. Khuyết tật đã bắt đầu từ thời thơ ấu. Xin ghi nhận hôm nay, (ngày), là ngày chúng tôi yêu cầu. Quý vị cần gì từ chúng tôi, và ai sẽ gọi lại cho chúng tôi?»
 
@@ -165,8 +168,8 @@ Câu trả lời «không» cũng không phải là mãi mãi. Tiểu bang cho b
 
 Bism không thể nộp đơn thay quý vị hay tác động đến việc ai được xác định là hội đủ điều kiện. Dịch vụ của chúng tôi bắt đầu sau khi một người đã là khách hàng của Trung tâm khu vực và sự hỗ trợ đó có trong kế hoạch của họ. Trước lúc đó, nhóm tiếp nhận của trung tâm và một người bênh vực miễn phí là những người quý vị nên tìm đến.
 
-Một khi người đó được xác định là hội đủ điều kiện, kế hoạch đầu tiên phải hoàn tất trong vòng 60 ngày sau khi việc đánh giá kết thúc. Đó là lúc nên hỏi về [dịch vụ sinh hoạt độc lập](/vi/blog/how-to-get-independent-living-services) hoặc sống có hỗ trợ. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), và phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Một khi người đó được xác định là hội đủ điều kiện, kế hoạch đầu tiên phải hoàn tất trong vòng 60 ngày sau khi việc đánh giá kết thúc. Đó là lúc nên hỏi về [dịch vụ sinh hoạt độc lập](/vi/blog/how-to-get-independent-living-services) hoặc sống có hỗ trợ. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), và phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/self-determination-community-living-supports"
     text: "sống có hỗ trợ trong Chương Trình Tự Quyết"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Quý vị đã tìm được một cơ quan cung cấp dịch vụ sống có hỗ trợ mà mình ưng ý. Rồi quý vị biết rằng cơ quan đó được một Trung tâm khu vực khác «chấp thuận làm nhà cung cấp dịch vụ» (vendored), không phải Trung tâm khu vực đang phục vụ người thân của quý vị. Quý vị có còn dùng cơ quan đó được không?
+«Gia đình tôi đã tìm được cơ quan ưng ý, nhưng cơ quan này được một Trung tâm khu vực khác chấp thuận làm nhà cung cấp dịch vụ. Chúng tôi có chọn được cơ quan này không?»
 
 Thường là được, nhưng chính Trung tâm khu vực của quý vị phải đồng ý sử dụng và trả tiền cho cơ quan đó. Một luật tiểu bang có hiệu lực từ tháng 7 năm 2026 cũng đặt thêm một quy định mới cho các cơ quan, và hướng dẫn bổ sung phải được ban hành chậm nhất là ngày 1 tháng 3 năm 2028. Bài hướng dẫn này giải thích cách làm hiện nay, những gì đã thay đổi, và các bước cần làm.
 
@@ -81,10 +82,10 @@ Chương trình có các bước riêng. Trung tâm khu vực chứng nhận (t�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Bism nay cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết, khắp Quận Los Angeles. Nếu gia đình quý vị đang cân nhắc tham gia chương trình này, Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

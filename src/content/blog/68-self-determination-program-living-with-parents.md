@@ -52,9 +52,12 @@ linkFrom:
   - slug: "when-parents-can-no-longer-provide-care"
     change: "Where the article lists help that can start before a move, add: 'Some families use the [Self-Determination Program while the person still lives at home](/blog/self-determination-program-living-with-parents).'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Yes, an adult who lives with parents and already gets Regional Center services [can join the Self-Determination Program](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf). The budget can pay for support staff, time out in the community, respite and some rides. It cannot pay you rent, buy the family's groceries or fund general work on the house.
+Living with your parents? If you're an adult who already receives Regional Center services, you [can join the Self-Determination Program](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf).
+
+The budget can cover support staff, time in the community, respite and some rides. It can't pay rent to your parents, buy the family's groceries or cover general work on the house.
 
 Traditional supported living is different: it is not available in a parent's home. For that question, read [supported living services while living with parents](/blog/sls-while-living-with-parents). For the basics of budgets and who pays whom, see [how the program works](/blog/self-determination-program-vs-supported-living).
 
@@ -140,7 +143,7 @@ A plan built at home can make that day easier. If a move does come, a change in 
 
 ## How Bism can help
 
-Bism Supported Living works with adults across Los Angeles County, including people in the Self-Determination Program. Among the services we provide are daily living skills training, community integration supports, respite services, personal assistance and transportation assistance. Whether each one fits your plan is for your family, the IPP team and the Regional Center to decide.
+Bism Supported Living works with adults across Los Angeles County, including people in the Self-Determination Program. Among the services we provide are daily living skills training, community integration supports, respite services, personal assistance and transportation assistance. Talk with your IPP team and the Regional Center about which services fit your goals. You can involve family if you wish.
 
 We may not be what you need. If your adult child wants one person they already know, hiring that person directly could suit them better than an agency. If you mainly need someone to coordinate everything around the family, ask your service coordinator about Coordinated Family Support first.
 

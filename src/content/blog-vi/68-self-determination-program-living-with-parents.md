@@ -47,9 +47,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Có, một người lớn sống cùng cha mẹ và đang nhận dịch vụ của Trung tâm khu vực [có thể tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP)](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf). Ngân sách có thể trả cho nhân viên hỗ trợ, thời gian ra ngoài cộng đồng, chăm sóc thay thế tạm và một số chuyến đưa đón. Ngân sách không thể trả tiền thuê nhà cho quý vị, mua thực phẩm cho gia đình hay trả cho việc sửa sang nhà nói chung.
+Quý vị đã trưởng thành và vẫn sống với cha mẹ? Nếu đang nhận dịch vụ của Trung tâm khu vực, quý vị [có thể tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP)](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf).
+
+Ngân sách có thể trả cho nhân viên hỗ trợ, sinh hoạt trong cộng đồng, chăm sóc thay thế tạm và một số chuyến đưa đón. Ngân sách không dùng để trả tiền thuê nhà cho cha mẹ, mua thức ăn cho gia đình hay sửa sang nhà cửa nói chung.
 
 Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) theo cách truyền thống thì khác: dịch vụ này không thể được cung cấp trong nhà của cha mẹ. Về câu hỏi đó, xin đọc [dịch vụ SLS khi sống với cha mẹ](/vi/blog/sls-while-living-with-parents). Về những điều cơ bản của ngân sách và ai trả tiền cho ai, xin xem [chương trình hoạt động như thế nào](/vi/blog/self-determination-program-vs-supported-living). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
@@ -135,7 +138,7 @@ Một kế hoạch được xây dựng khi còn ở nhà có thể giúp ngày 
 
 ## Bism có thể giúp gì
 
-Bism Supported Living phục vụ người lớn khắp Quận Los Angeles, kể cả những người tham gia Chương Trình Tự Quyết. Trong số các dịch vụ chúng tôi cung cấp có huấn luyện kỹ năng sinh hoạt hằng ngày, hỗ trợ hòa nhập cộng đồng, chăm sóc thay thế tạm, hỗ trợ cá nhân và hỗ trợ đi lại. Mỗi dịch vụ có phù hợp với kế hoạch của quý vị hay không là do gia đình quý vị, nhóm IPP và Trung tâm khu vực quyết định.
+Bism Supported Living phục vụ người lớn khắp Quận Los Angeles, kể cả những người tham gia Chương Trình Tự Quyết. Trong số các dịch vụ chúng tôi cung cấp có huấn luyện kỹ năng sinh hoạt hằng ngày, hỗ trợ hòa nhập cộng đồng, chăm sóc thay thế tạm, hỗ trợ cá nhân và hỗ trợ đi lại. Quý vị hãy cùng nhóm IPP và Trung tâm khu vực bàn xem dịch vụ nào phù hợp với mục tiêu của mình. Nếu muốn, quý vị có thể mời gia đình cùng tham gia.
 
 Có thể chúng tôi không phải là nơi phù hợp với quý vị. Nếu con em quý vị muốn một người mà họ đã quen biết, trực tiếp thuê người đó có thể hợp với họ hơn là dùng một cơ quan. Nếu điều quý vị cần nhất là có người phối hợp mọi việc xoay quanh gia đình, trước hết hãy hỏi điều phối viên dịch vụ về Hỗ Trợ Gia Đình Phối Hợp.
 

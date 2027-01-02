@@ -42,9 +42,12 @@ linkFrom:
   - slug: "ipp-meeting-ask-for-sls-ils"
     change: "After the paragraph that ends 'Write your questions down ahead of time.', add: \"If you are asking for ILS, these [sample goals](/blog/independent-living-skills-goals-examples) show the wording that can be measured.\""
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-A good independent living skills goal says what the person will do, how often, with how much help, and by when. "Learn to cook" is too vague to check. "By June 30, I will cook two dinners a week, with staff in the next room" can be checked by anyone.
+"By June 30, I will cook two dinners a week, with staff in the next room."
+
+That gives you a way to check your progress. When you write your own goal, include what you want to do, how often, how much help you'll need and when you'd like to be doing it.
 
 The 20 examples below are for adults who get Independent Living Services (ILS) from a California Regional Center, or are about to ask for it. ILS is training in everyday skills, at home and around town; here is [what ILS teaches](/blog/independent-living-skills-training). Most goal lists online are written for school plans, with scores and trials. Adults need goals that fit a normal week.
 
@@ -151,7 +154,7 @@ This page covers ILS only. For work, health, friendships and where to live, see 
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Bism supports adults across Los Angeles County, and our staff speak English, Spanish and Vietnamese.
 
-We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. If your adult child already has an ILS agency they like, you do not need us to improve the goals. Take this page to that agency.
+We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If your adult child already has an ILS agency they like, you do not need us to improve the goals. Take this page to that agency.
 
 If you are looking for an agency, pick one goal from the tables and change it to fit. Then use the Request services form on bismliving.com and paste it in. We will reply within one business day.
 

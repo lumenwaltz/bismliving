@@ -49,9 +49,12 @@ image:
   width: 1200
   height: 1008
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Hiring your own worker in the Self-Determination Program can cost less per hour than an agency. But the wage is only part of the cost. Add employer costs, such as payroll taxes, workers' compensation and paid sick leave, before you compare. An agency's hourly rate should already include those costs for its own staff.
+When you compare an agency's hourly rate with a worker's hourly wage, what's missing from the wage?
+
+If you hire directly through the Self-Determination Program (SDP), add payroll taxes, workers' compensation and paid sick leave. An agency's rate should already include those costs for its employees. Hiring directly may still cost less.
 
 We are an agency, so read this with that in mind. The aim is a fair sum you can do yourself, whichever way it comes out. For [who does what in each route](/blog/self-determination-hire-agency-or-own-workers), including who the legal employer is, see our earlier guide.
 
@@ -149,6 +152,6 @@ If the lowest cost per hour matters most and someone in the family can manage a 
 
 If you would rather have an agency handle the staffing, compare more than one. Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

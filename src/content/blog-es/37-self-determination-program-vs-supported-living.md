@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/free-advocacy-help-los-angeles-county"
     text: "ayuda gratuita de defensa en el Condado de Los Ángeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si su hijo o hija adulto quiere vivir en su propio hogar, es posible que en el Centro Regional le mencionen dos opciones: la vida con apoyo por medio de una agencia vendorizada, y el Programa de Autodeterminación (SDP). Las dos pueden pagar ayuda en el hogar. Se diferencian en quién maneja el presupuesto, quién elige y paga a los trabajadores, y cuánto le toca administrar a la familia. Esta guía explica cada una sin recomendar ninguna.
+¿Quién contrata a las personas que van a su casa? ¿Quién se encarga de pagarles?
+
+Puede recibir apoyo en casa a través de una agencia de vida con apoyo vendorizada por el Centro Regional o del Programa de Autodeterminación (SDP). Lo que cambia es quién administra el presupuesto, elige al personal y se ocupa de la nómina.
 
 ## Dos maneras de recibir servicios del Centro Regional
 
@@ -88,10 +91,10 @@ Si una persona sale del SDP, el Centro Regional tiene que escribir un nuevo IPP 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Para las personas del Programa de Autodeterminación: Bism ahora también acompaña a participantes del programa en todo el Condado de Los Ángeles. Lo que ofrecemos: Servicios de Vida con Apoyo (SLS); Servicios de Vida Independiente (ILS); asistencia personal; servicios de relevo; apoyos de integración comunitaria; ayuda con el transporte; apoyo para el empleo y la educación; actividades sociales y recreativas; capacitación en habilidades para la vida diaria; manejo del dinero y presupuesto; y orientación y asistencia en temas de vivienda. Podemos empezar a planificar con usted antes de que el Centro Regional certifique el presupuesto y el plan de gastos (es decir, antes de que les dé su visto bueno). Si usted participa en el programa, díganos qué proveedor de Servicios de Gestión Financiera (FMS) usa.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

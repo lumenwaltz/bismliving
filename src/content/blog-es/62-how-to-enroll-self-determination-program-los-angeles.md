@@ -61,9 +61,12 @@ image:
   width: 1200
   height: 1949
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Para entrar al Programa de Autodeterminación (SDP), usted termina una orientación del estado en dos partes, luego trabaja con el Centro Regional en un presupuesto y un plan de gastos, y se inscribe con una empresa de pagos. Todavía no hay un calendario único para todos los Centros Regionales. [El calendario de North Los Angeles County Regional Center](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) (Centro Regional del Norte del Condado de Los Ángeles, NLACRC) pone la reunión del presupuesto 12 semanas antes de la fecha de inicio.
+Para participar en el Programa de Autodeterminación (SDP), complete las dos partes de la orientación estatal, prepare el presupuesto y el plan de gastos con el Centro Regional e inscríbase con una empresa que se encargue de los pagos.
+
+Los plazos varían. [El calendario de North Los Angeles County Regional Center](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) (Centro Regional del Norte del Condado de Los Ángeles, NLACRC) sitúa la reunión del presupuesto 12 semanas antes del inicio.
 
 ¿Todavía lo está pensando? Empiece por [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 

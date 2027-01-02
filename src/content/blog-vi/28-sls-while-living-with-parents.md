@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Các gia đình thường hỏi Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể bắt đầu trong khi cả nhà vẫn sống chung một mái nhà hay không. Câu trả lời ngắn gọn là thông thường không được. Nhưng những năm sống ở nhà vẫn có thể có nhiều sự hỗ trợ, và có thể dùng để chuẩn bị cho việc dọn ra ở riêng.
+Người đã trưởng thành nhưng vẫn sống chung với cha mẹ có thể bắt đầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) không? Thông thường là không. Quý vị vẫn có thể hỏi về các dịch vụ khác tại nhà và chuẩn bị cho việc ra ở riêng ngay cả khi chưa tìm được chỗ ở mới.
 
 ## Quy định: dịch vụ SLS dành cho nhà riêng của người đó
 
@@ -77,10 +78,10 @@ Hãy lo phần tiền bạc từ sớm. Người đó tự trả tiền thuê nh
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Chúng tôi giúp tìm người ở chung phù hợp, và hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt, và văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

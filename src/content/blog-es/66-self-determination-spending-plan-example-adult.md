@@ -53,9 +53,10 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2024/04/SDP-Billing-Requirements-for-Other-Rates.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Un plan de gastos del Programa de Autodeterminación (SDP) es una lista de los servicios que una persona va a comprar durante el año. Cada línea muestra la meta a la que responde, el código de servicio, con qué frecuencia se da y cuánto cuesta. El total no puede pasar del presupuesto de la persona. El ejemplo de abajo muestra un plan completo.
+Para llenar un plan de gastos, ayuda tener a mano uno ya completo. En el ejemplo del Programa de Autodeterminación (SDP) que sigue, cada renglón relaciona una meta con un código de servicio, la frecuencia y el costo. El total del año debe quedar dentro del presupuesto.
 
 Es para un adulto que vive en su propio apartamento y quiere que una agencia dé la mayor parte del apoyo. Si todavía no tiene la cifra del presupuesto, empiece por [cómo se calcula el presupuesto](/es/blog/self-determination-budget-how-calculated). Si la persona está por dejar el hogar familiar, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home).
 
@@ -141,6 +142,6 @@ En un plan como el de Daniel, una agencia cubriría las dos primeras líneas. La
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

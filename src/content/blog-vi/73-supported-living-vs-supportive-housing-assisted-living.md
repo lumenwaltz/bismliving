@@ -58,11 +58,18 @@ image:
   width: 1200
   height: 1188
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Sống có hỗ trợ (supported living) là sự giúp đỡ đến tận nhà cho một người lớn khuyết tật phát triển, trong ngôi nhà người đó sở hữu hoặc thuê. Nhà ở có dịch vụ kèm theo (supportive housing) là căn hộ giá thấp có liên kết với các dịch vụ, thường dành cho người đã từng vô gia cư. Nhà chăm sóc người cao niên (assisted living) là cơ sở chăm sóc có giấy phép, chủ yếu dành cho người từ 60 tuổi trở lên. Ở California, Trung tâm khu vực là nơi thu xếp loại thứ nhất.
+Ba tên tiếng Anh này rất dễ lẫn. Để phân biệt, quý vị xem người đó sống ở đâu và ai hỗ trợ họ.
 
-Các tên này rất dễ nhầm, và nhầm tên thì mất thời gian. Quý vị có thể gọi đến các nhà chăm sóc người cao niên để hỏi cho một người 27 tuổi, hoặc ghi tên vào một danh sách nhà ở vốn không dành cho gia đình mình. Nếu con em quý vị đã có hồ sơ ở Trung tâm khu vực, trang này có thể giúp quý vị bớt được vài cuộc gọi như vậy.
+Sống có hỗ trợ (supported living) là sự giúp đỡ đến tận nhà cho một người lớn khuyết tật phát triển, trong ngôi nhà người đó sở hữu hoặc thuê.
+
+Nhà ở có dịch vụ kèm theo (supportive housing) là căn hộ giá thấp có liên kết với các dịch vụ, thường dành cho người đã từng vô gia cư.
+
+Nhà chăm sóc người cao niên (assisted living) là cơ sở chăm sóc có giấy phép, chủ yếu dành cho người từ 60 tuổi trở lên.
+
+Ở California, Trung tâm khu vực thu xếp dịch vụ sống có hỗ trợ.
 
 ## Ba loại đặt cạnh nhau
 
@@ -135,8 +142,8 @@ Sống có hỗ trợ và nhà chăm sóc người cao niên nhìn chung không 
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS), tức là cột đầu tiên của bảng, và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), tức là huấn luyện các kỹ năng sinh hoạt hằng ngày. Chúng tôi không có nhà chăm sóc người cao niên hay tòa nhà ở có dịch vụ kèm theo trong danh sách dịch vụ của mình. Nếu người đó muốn một trong hai loại này, những nơi nên gọi trước ở trên sẽ giúp quý vị được nhiều hơn chúng tôi.
 
-Nếu quý vị thấy sống có hỗ trợ là phù hợp, Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Về chuyện tiền bạc, xin đọc bài [ai trả tiền cho sống có hỗ trợ](/vi/blog/who-pays-for-supported-living).
+Nếu quý vị thấy sống có hỗ trợ là phù hợp, Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Về chuyện tiền bạc, xin đọc bài [ai trả tiền cho sống có hỗ trợ](/vi/blog/who-pays-for-supported-living).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

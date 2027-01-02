@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/ready-for-supported-living"
     text: "si su ser querido está listo para la vida con apoyo"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-«¿Va a estar segura viviendo sola?». Para muchos padres, esa pregunta es la razón por la que la mudanza se sigue posponiendo.
+«¿Estaré a salvo en mi propia casa?» Para empezar la conversación con una agencia, puede preguntar qué pasaría si esta noche no llegara la persona que debía ayudarle.
 
 Ningún hogar está libre de riesgos, y ninguna regla ni agencia puede prometer que nada saldrá mal. Lo que hacen las reglas de California es establecer cómo se planifican los riesgos, quién revisa el plan y qué tiene que pasar cuando algo sale mal. Esta guía repasa esas protecciones para que usted pueda juzgar un plan por sus detalles.
 
@@ -108,14 +109,14 @@ Los primeros meses después de una mudanza son cuando un plan se pone a prueba; 
 
 **¿Nos van a avisar si pasa algo?** La agencia tiene que informar los incidentes especiales al Centro Regional, pero la regla no le exige avisarle a la familia. Pregunte cómo y cuándo lo hará.
 
-**¿Mi hijo o hija adulto todavía puede tomar decisiones que nos parecen arriesgadas?** En general, sí. Las personas que reciben SLS tienen derecho a tomar decisiones que dan forma a su vida, y los SLS las apoyan para enfrentar las consecuencias. Mencione las preocupaciones concretas en la reunión del IPP para que el plan las tome en cuenta.
+**¿Mi hijo adulto o mi hija adulta todavía puede tomar decisiones que nos parecen arriesgadas?** En general, sí. Las personas que reciben SLS tienen derecho a tomar decisiones que dan forma a su vida, y los SLS las apoyan para enfrentar las consecuencias. Mencione las preocupaciones concretas en la reunión del IPP para que el plan las tome en cuenta.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Si las preocupaciones sobre la seguridad son lo que frena a su familia, cuéntenoslas junto con sus preguntas. Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Si las preocupaciones sobre la seguridad son lo que frena a su familia, cuéntenoslas junto con sus preguntas. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

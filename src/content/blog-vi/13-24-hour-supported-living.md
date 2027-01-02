@@ -21,13 +21,14 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Có những người lớn cần có người ở gần bên mọi lúc. Có thể con trai quý vị hay lên cơn động kinh ban đêm. Có thể con gái quý vị có những nhu cầu về an toàn không dừng lại khi trời tối. Nếu vậy, có lẽ quý vị đã từng nghe nói rằng sống trong nhà riêng của mình là điều không thể.
+Nếu ban đêm cũng cần có người phụ giúp thì có thể ra ở riêng được không?
 
-Đó chưa phải là toàn bộ sự thật. Ở California, sống có hỗ trợ 24 giờ là điều có thể. Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể được lên kế hoạch để lo trọn cả ngày lẫn đêm khi nhu cầu đã được đánh giá của một người đòi hỏi như vậy. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
+Được. Ở California, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) có thể bao gồm cả 24 giờ mỗi ngày nếu kết quả đánh giá cho thấy người đó cần được hỗ trợ suốt ngày đêm. Quý vị có thể hỏi cơ quan xem nhân viên trực đêm sẽ làm gì nếu người đó cần giúp lúc hai giờ sáng.
 
-Bài hướng dẫn này giải thích cách hỗ trợ suốt ngày đêm tại nhà vận hành ra sao, thường được sắp xếp thế nào, hỗ trợ ban đêm có thể trông như thế nào, và quý vị có thể làm gì nếu Trung tâm khu vực (Regional Center) từ chối.
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 ## Sống có hỗ trợ 24 giờ có được phép ở California không?
 
@@ -104,7 +105,7 @@ Việc kháng cáo có thể gồm một cuộc họp không chính thức, bu�
 
 ## Bism có thể giúp gì
 
-Dịch Vụ Sống Có Hỗ Trợ (SLS) của Bism mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi phát triển chậm để nhân viên gắn bó đủ lâu, đủ hiểu người mà họ hỗ trợ. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale. Tìm hiểu thêm về [dịch vụ SLS của Bism](/vi/#services).
+Dịch Vụ Sống Có Hỗ Trợ (SLS) của Bism mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi phát triển chậm để nhân viên gắn bó đủ lâu, đủ hiểu người mà họ hỗ trợ. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Văn phòng của chúng tôi ở Glendale. Tìm hiểu thêm về [dịch vụ SLS của Bism](/vi/#services).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS vào IPP.
 

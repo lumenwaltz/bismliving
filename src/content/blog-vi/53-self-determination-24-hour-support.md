@@ -25,11 +25,12 @@ internalLinks:
   - href: "/vi/blog/self-determination-spending-plan-own-home"
     text: "kế hoạch chi tiêu khi dọn ra ở riêng"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Nếu con em quý vị cần có người ở gần cả ngày lẫn đêm, quý vị có thể có hai câu hỏi về Chương Trình Tự Quyết (Self-Determination Program, SDP). Chương trình có thể trả tiền cho sự hỗ trợ suốt ngày đêm không? Và nếu có, rốt cuộc quý vị có phải tự mình điều hành một đội nhân viên làm việc 24 giờ không?
+Chương Trình Tự Quyết (Self-Determination Program, SDP) có thể chi trả cho việc hỗ trợ suốt ngày đêm không? Nếu nhân viên trực đêm báo bệnh thì ai lo tìm người thay?
 
-Câu trả lời ngắn gọn: chương trình có thể trả tiền cho một kế hoạch hỗ trợ cả ngày lẫn đêm, nhưng không tạo ra một ngân sách lớn hơn, và gia đình phải lo liệu nhiều hay ít tùy vào việc quý vị thuê ai. Bài hướng dẫn này giải thích cả hai điều. Về cách hỗ trợ 24 giờ hoạt động trong dịch vụ sống có hỗ trợ truyền thống, xin xem [sống có hỗ trợ 24 giờ](/vi/blog/24-hour-supported-living). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Về những điều cơ bản của chương trình, xin xem [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
+Chương trình có thể chi trả cho việc hỗ trợ suốt ngày đêm, nhưng ngân sách không tăng thêm khi quý vị tham gia. Nếu tự thuê nhân viên, quý vị lo tìm người thay. Nếu dùng dịch vụ của một cơ quan, hãy hỏi cách họ thu xếp khi nhân viên nghỉ. Về cách hỗ trợ 24 giờ hoạt động trong dịch vụ sống có hỗ trợ truyền thống, xin xem [sống có hỗ trợ 24 giờ](/vi/blog/24-hour-supported-living). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Về những điều cơ bản của chương trình, xin xem [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
 
 ## Chương trình có cho phép hỗ trợ 24 giờ không?
 
@@ -109,8 +110,8 @@ Thời gian là điều quan trọng nhất. Các dịch vụ truyền thống c
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Sự hỗ trợ của Bism có thể lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Đối với các dịch vụ truyền thống: chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Đối với các dịch vụ truyền thống: chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

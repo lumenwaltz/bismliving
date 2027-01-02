@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#faq"
     text: "Our FAQ"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Many families ask the same question when they first hear about supported living: "Would my son or daughter even qualify?" It is a fair question. The rules can feel confusing, and nobody wants to get their hopes up for nothing.
+"Would my son or daughter qualify for supported living?"
 
-This guide explains who qualifies for supported living services in California, in plain language. Eligibility happens in two layers. First, the person needs to be eligible for Regional Center services. Second, they need to meet a few rules that are specific to Supported Living Services (SLS). We will also cover how to apply if your loved one is not a Regional Center client yet.
+There are two questions to check in California. Is the person eligible for Regional Center services? Do they meet the requirements for Supported Living Services (SLS)? If they haven't applied to a Regional Center yet, we've included the steps below.
 
 ## Two layers of eligibility
 
@@ -126,7 +127,7 @@ A "no" is not always the final answer. If the Regional Center finds the person n
 
 ## How Bism can help
 
-Bism is a Regional Center vendored provider of SLS and ILS for adults 18 and older. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. If you are not sure where your loved one stands, we are happy to talk it through. [Our FAQ](/#faq) covers more common questions.
+Bism is a Regional Center vendored provider of SLS and ILS for adults 18 and older. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If you are not sure where your loved one stands, we are happy to talk it through. [Our FAQ](/#faq) covers more common questions.
 
 Use the Request services form on bismliving.com and we will reply within one business day. If your loved one is already a Regional Center client, you can also ask your service coordinator about adding SLS to the IPP.
 

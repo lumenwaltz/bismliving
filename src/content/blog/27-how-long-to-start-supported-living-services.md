@@ -19,9 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-"How long will this take?" is often the first question families ask about Supported Living Services (SLS). Disability Rights California says it can take up to six months from first asking for SLS to moving into a home. North Los Angeles County Regional Center (NLACRC) tells families it can take three months to a year to finish the person's support plan.
+How long does it take to arrange Supported Living Services (SLS)? It depends partly on which step you're timing.
+
+Disability Rights California says it can take up to six months from first asking for SLS to moving into a home. North Los Angeles County Regional Center (NLACRC) tells families it can take three months to a year to finish the person's support plan.
 
 One reason is that state law sets deadlines for some stages and none for others. This guide shows which is which. For the steps themselves, see our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services).
 
@@ -98,8 +101,8 @@ If the Regional Center says no to SLS or offers less than you asked for, you hav
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. We can start the assessment as soon as the Regional Center authorizes it. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. We can start the assessment as soon as the Regional Center authorizes it. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

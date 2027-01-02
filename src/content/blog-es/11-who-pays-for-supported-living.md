@@ -21,13 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Cuando las familias oyen hablar por primera vez de la vida con apoyo, una de las primeras preguntas es sobre el dinero. ¿Quién paga la vida con apoyo? ¿Tendrá usted que pagarle al personal? ¿Y la renta, la comida y la cuenta de la luz?
+¿Quién paga al personal? ¿Y quién paga la renta?
 
-La respuesta corta es que la vida con apoyo tiene dos partes, y cada parte se paga de una manera distinta. El apoyo en sí (el personal que ayuda con la vida diaria) por lo general lo financia el Centro Regional. El costo de vivir en la vivienda (renta, comida, servicios públicos) por lo general lo paga el adulto, a menudo con Seguridad de Ingreso Suplementario (SSI) u otros ingresos.
-
-Esta guía explica los dos lados. También verá información sobre los gastos de mudanza, los Servicios de Apoyo en el Hogar (IHSS), la Sección 8 y algunos consejos honestos de presupuesto para vivir en el Condado de Los Ángeles.
+En la vida con apoyo, el Centro Regional suele pagar al personal que ayuda con las tareas diarias. La persona adulta suele cubrir la renta, la comida y los servicios básicos con el SSI u otros ingresos. Conviene hacer esas cuentas antes de firmar el contrato de alquiler.
 
 ## Dos partes separadas: servicios y gastos de vida
 
@@ -104,7 +103,7 @@ Empiece a ahorrar con tiempo si puede. Tenga en cuenta que el SSI tiene un lími
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
 ¿Quiere hablar con nosotros? Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS o ILS al IPP.
 

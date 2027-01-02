@@ -19,13 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's supported living services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-If you're planning for supported living, you'll probably hear the letters "IHSS" early and often. Your service coordinator may ask whether your adult child has applied. An SLS agency may ask how many IHSS hours they have. It can feel like one more program to figure out.
+An agency asks how many IHSS hours you have. Why does that matter if you're applying for Supported Living Services (SLS)?
 
-Here's the good news. IHSS and supported living are designed to work side by side. In many supported living plans in California, IHSS covers part of the help a person needs, and Supported Living Services (SLS) covers the rest.
-
-This guide explains what IHSS is, why the Regional Center asks you to apply for it, how the two kinds of hours fit together, and how to keep everyone coordinated.
+In many California plans, In-Home Supportive Services (IHSS) covers some daily tasks. The planning team looks at what help is still needed when working out SLS hours.
 
 ## What is IHSS?
 
@@ -97,7 +96,7 @@ When IHSS and SLS work together, communication matters. A few things to sort out
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale. We coordinate openly with families and loved ones, never around them. Learn more about [Bism's supported living services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale. We coordinate openly with families and loved ones, never around them. Learn more about [Bism's supported living services](/#services).
 
 Have questions about blending IHSS and SLS? Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to the IPP.
 

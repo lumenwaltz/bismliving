@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/who-pays-for-supported-living"
     text: "who pays for supported living"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-If you live in the San Gabriel or Pomona Valley, this guide covers the local details we checked in December 2026. For how supported living works across the county, see our overview of [LA County's 7 Regional Centers](/blog/supported-living-services-los-angeles-county).
+If you live in the San Gabriel or Pomona Valley, you may be looking for the right number to call or wondering how to ask for help at home. We checked the local contacts and service guidelines in December 2026. For other areas, see [LA County's 7 Regional Centers](/blog/supported-living-services-los-angeles-county).
 
 *Bism is an independent agency. This guide is not written or endorsed by San Gabriel/Pomona Regional Center.*
 
@@ -74,7 +75,7 @@ People who receive SLS may qualify for a Section 8 Housing Choice Voucher. When 
 
 SG/PRC has also worked on housing: an accessory dwelling unit (ADU) it says was the first in California designed specifically for people it serves, and the Prisma Artist Lofts in Pomona, where 11 of 75 units are to be set aside for people it serves.
 
-An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Getting around
 
@@ -94,10 +95,10 @@ SG/PRC may pay for mobility training, and its Transportation Unit (transportatio
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. We offer support up to 24 hours a day when the person's plan calls for it, and roommate matching. We can start the assessment as soon as the Regional Center authorizes it.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

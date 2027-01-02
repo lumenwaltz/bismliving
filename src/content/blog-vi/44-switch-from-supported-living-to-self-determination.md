@@ -27,9 +27,10 @@ internalLinks:
   - href: "/vi/blog/free-advocacy-help-los-angeles-county"
     text: "trợ giúp bênh vực miễn phí tại Quận Los Angeles"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Nếu con em quý vị đã có Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), Chương Trình Tự Quyết (Self-Determination Program, SDP) có thể trông như một bước nhảy lớn. Trên thực tế, đây là một sự chuyển đổi có kế hoạch, với một ngày quan trọng. Buổi định hướng của tiểu bang đặt ra quy tắc: Các dịch vụ truyền thống của Trung tâm khu vực ngưng vào ngày liền trước ngày bắt đầu chương trình, và các dịch vụ trong kế hoạch chi tiêu bắt đầu đúng vào ngày bắt đầu chương trình.
+Khi chuyển từ Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) sang Chương Trình Tự Quyết (Self-Determination Program, SDP), quý vị nhớ đánh dấu hai ngày trên lịch. Theo hướng dẫn trong buổi định hướng của tiểu bang, các dịch vụ truyền thống của Trung tâm khu vực kết thúc vào ngày ngay trước khi quý vị tham gia chương trình. Các dịch vụ trong kế hoạch chi tiêu bắt đầu đúng ngày quý vị tham gia.
 
 Vì vậy, mục tiêu rất dễ nói: chuẩn bị sẵn mọi thứ để ngày cuối cùng của dịch vụ SLS và ngày đầu tiên của kế hoạch mới nối liền nhau. Bài hướng dẫn này chỉ cách làm. Về chương trình là gì và khác với dịch vụ SLS ra sao, xin xem [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
@@ -115,8 +116,8 @@ Nếu quý vị cần một cuộc họp IPP để lên kế hoạch chuyển tr
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết, nên chúng tôi có thể trao đổi với quý vị về cả hai cách.
 
-Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Các dịch vụ được trả qua chương trình bắt đầu vào ngày bắt đầu của người đó. Đối với các dịch vụ truyền thống: chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Các dịch vụ được trả qua chương trình bắt đầu vào ngày bắt đầu của người đó. Đối với các dịch vụ truyền thống: chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

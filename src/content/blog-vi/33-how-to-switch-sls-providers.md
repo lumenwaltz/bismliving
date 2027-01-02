@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/blog/ipp-meeting-ask-for-sls-ils"
     text: "chuẩn bị cho cuộc họp IPP"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Có lúc một cơ quan cung cấp dịch vụ sống có hỗ trợ không còn phù hợp nữa. Nhân viên cứ thay đổi liên tục, gọi điện không ai trả lời, hoặc đơn giản là người đó muốn một điều gì khác. Nhiều gia đình lo rằng đổi cơ quan nghĩa là phải dọn nhà. Thường thì không phải vậy. Bài hướng dẫn này giải thích quyền được đổi, các bước cần làm, và cách giữ được căn nhà cũng như tránh bị gián đoạn hỗ trợ.
+«Nếu đổi cơ quan cung cấp dịch vụ sống có hỗ trợ, tôi có phải dọn nhà không?» Thường thì quý vị vẫn ở được nhà hiện tại.
+
+Trước khi chọn ngày chuyển sang cơ quan mới, hãy hỏi ai sẽ lo ca cuối ở cơ quan cũ và ca đầu ở cơ quan mới.
 
 ## Quý vị có quyền đổi cơ quan cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS)
 
@@ -90,10 +93,10 @@ Hãy nhờ điều phối viên dịch vụ ghi bằng văn bản ngày cuối c
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi giúp tìm người ở chung phù hợp, và hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

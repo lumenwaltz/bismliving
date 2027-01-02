@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/turning-18-conservatorship-supported-decision-making"
     text: "tròn 18 tuổi: quyền bảo hộ và hỗ trợ ra quyết định"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Với nhiều gia đình, trường học là nơi duy nhất luôn có mặt mỗi ngày trong tuần suốt nhiều năm. Rồi đến khoảng tuổi 22, việc học dừng lại. Biết chính xác ngày đó, và những gì có thể sắp xếp trước, sẽ giúp bớt đi rất nhiều nỗi lo về sự thay đổi này.
+Sáng thứ Hai đầu tiên sau khi nghỉ học hẳn, con sẽ làm gì? Hãy hỏi trường ngày chính xác các dịch vụ giáo dục đặc biệt sẽ kết thúc. Biết ngày đó, gia đình sẽ dễ tính xem cần chuẩn bị từ khi nào cho tuần đầu tiên.
 
 Bài hướng dẫn này giải thích khi nào giáo dục đặc biệt kết thúc ở California, việc lập kế hoạch chuyển tiếp diễn ra thế nào, những gì Trung tâm khu vực có thể và không thể trả tiền trong lúc con em quý vị còn đi học, và những lựa chọn nơi ở mở ra sau đó.
 
@@ -110,10 +111,10 @@ Các quyết định về thẩm quyền pháp lý thường được đặt ra 
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Bism nay cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Bism nay cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP).
 
 Các dịch vụ của chúng tôi gồm huấn luyện kỹ năng sinh hoạt hằng ngày và hỗ trợ việc làm và học tập, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận.
 
-Nếu năm học cuối của con em quý vị sắp đến, xin cho chúng tôi biết ngày học cuối cùng dự kiến và điều con em quý vị mong muốn làm tiếp theo. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Nếu năm học cuối của con em quý vị sắp đến, xin cho chúng tôi biết ngày học cuối cùng dự kiến và điều con em quý vị mong muốn làm tiếp theo. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

@@ -53,9 +53,10 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2024/04/SDP-Billing-Requirements-for-Other-Rates.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Kế hoạch chi tiêu của Chương Trình Tự Quyết (Self-Determination Program, SDP) là danh sách những dịch vụ mà một người sẽ mua trong năm. Mỗi khoản cho thấy khoản đó phục vụ mục tiêu nào, mã dịch vụ, mức độ thường xuyên và chi phí. Tổng số không được vượt quá ngân sách của người đó. Ví dụ dưới đây là một bản kế hoạch đầy đủ.
+Khi lập kế hoạch chi tiêu, có sẵn một mẫu đã điền thì dễ hình dung hơn. Trong ví dụ về Chương Trình Tự Quyết (Self-Determination Program, SDP) dưới đây, mỗi dòng ghi mục tiêu, mã dịch vụ, số lần sử dụng và chi phí. Tổng chi phí cả năm không được vượt quá ngân sách.
 
 Ví dụ này dành cho một người lớn sống trong căn hộ riêng của mình và muốn một cơ quan làm phần lớn việc hỗ trợ. Nếu quý vị chưa có con số ngân sách, xin bắt đầu với bài [cách tính ngân sách](/vi/blog/self-determination-budget-how-calculated). Nếu người đó sắp rời nhà gia đình, xin xem [kế hoạch chi tiêu cho việc dọn nhà](/vi/blog/self-determination-spending-plan-own-home).
 
@@ -141,6 +142,6 @@ Trong một kế hoạch như của Daniel, một cơ quan sẽ lo hai khoản �
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

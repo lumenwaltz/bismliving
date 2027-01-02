@@ -19,9 +19,12 @@ internalLinks:
   - href: "/blog/service-coordinator-not-responding"
     text: "what to do when your service coordinator is not responding"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-You have talked it over as a family, and your adult son or daughter wants Supported Living Services (SLS) or Independent Living Services (ILS). The next step is to tell the Regional Center. A phone call works, but a short letter or email is easier to point back to later. This guide explains what to put in it, gives a sample you can copy, and says what the Regional Center has to do once it arrives.
+You can ask your Regional Center for Supported Living Services (SLS) or Independent Living Services (ILS) by phone. A short email or letter gives you a record of what you asked for and when.
+
+The sample below is written in the first person so the adult requesting services can adapt it in their own words.
 
 For the whole process from start to finish, see [how to get supported living services](/blog/how-to-get-supported-living-services).
 
@@ -113,8 +116,8 @@ If the Regional Center says no to your request, it must either have your agreeme
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese.
 
-If you would like Bism to be the agency, you can name Bism as your chosen agency in the letter. We can start the assessment as soon as the Regional Center authorizes it. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+If you would like Bism to be the agency, you can name Bism as your chosen agency in the letter. We can start the assessment as soon as the Regional Center authorizes it. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

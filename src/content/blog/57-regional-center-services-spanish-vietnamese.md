@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/free-advocacy-help-los-angeles-county"
     text: "free advocacy help in Los Angeles County"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-You do not need to speak English to get Regional Center services for your loved one. California law says the Regional Center must plan in the preferred language of the person or, when appropriate, their family, provide the plan in that language, and provide an interpreter during an appeal.
+You don't need to speak English to get Regional Center services. California law requires the Regional Center to use the preferred language of the person or, when appropriate, their family during planning. It must also provide the written plan in that language and an interpreter during an appeal.
 
 This guide explains those rights, what Regional Centers in Los Angeles County say they offer, and how to find support staff who speak your language. For the basics, see [what a Regional Center does](/blog/what-regional-centers-do).
 
@@ -97,8 +98,8 @@ These sit well alongside our [questions to ask a supported living agency](/blog/
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish, and Vietnamese, and this site is available in all three. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our office is at 201 N Brand Blvd, Suite 200, in Glendale.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish, and Vietnamese, and this site is available in all three. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our office is at 201 N Brand Blvd, Suite 200, in Glendale.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-The agency you pick will be part of your loved one's daily life, sometimes for years. Its staff may help with meals, money, medications and getting around town. So it makes sense to slow down and compare before you decide.
+If a staff member calls in sick, who comes instead? How much say will you have in who comes into your home?
 
-If you are wondering how to choose a supported living agency, this guide gives you 15 questions to ask, a few red flags to watch for, and a reminder of your rights. Take this list to every interview, and include the person who will receive services in the conversation.
+Take these 15 questions to each supported living agency you interview. Let the person who'll be getting support choose which ones to ask first.
 
 ## Before you start: you have a choice
 
@@ -78,14 +79,14 @@ Choosing the agency usually happens after you've asked for SLS in your IPP and b
 Trust your instincts. Be careful if an agency:
 
 - Talks to you but not to the person who will receive services
-- Can't explain its backup or on-call plan
+- Can't clearly explain its backup or on-call plan
 - Promises a specific number of hours before any assessment
 - Wants to be the person's landlord or have a money stake in the home (an SLS agency generally should not; see below)
 - Seems to have frequent staff changes and can't explain why
 - Pressures you to sign up quickly
 - Gives vague answers about training
 
-An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## What if you choose an agency and it doesn't work out?
 
@@ -105,7 +106,7 @@ If things aren't working, start by raising concerns with the agency directly. If
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese. We grow slowly so DSPs stay long enough to know the people they support. We'd welcome your questions. Learn more about [Bism's SLS and ILS services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese. We grow slowly so DSPs stay long enough to know the people they support. We'd welcome your questions. Learn more about [Bism's SLS and ILS services](/#services).
 
 Use the Request services form on bismliving.com and we'll reply within one business day. You can also talk to your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

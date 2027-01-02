@@ -47,9 +47,12 @@ sources:
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-La mayor ventaja del Programa de Autodeterminación (SDP) de California es poder elegir: la persona decide quién le ayuda y qué se compra con el presupuesto. El mayor costo es el trabajo: buscar a las personas, revisar las hojas de horas y no pasarse de un presupuesto que no aumenta por entrar al programa. La mayoría de los participantes de una encuesta estatal lo recomendaría, aunque el papeleo fue la queja principal en sus grupos de conversación.
+¿Cuánto quiere participar en la contratación y quién revisará las hojas de horas? En el Programa de Autodeterminación (SDP) de California, usted elige quién le ayuda y cómo usar el presupuesto dentro de las reglas del programa. Buscar personal y llevar las cuentas toma tiempo, y el presupuesto no aumenta por inscribirse.
+
+La mayoría de los participantes de una encuesta estatal lo recomendaría, aunque el papeleo fue la queja principal en sus grupos de conversación.
 
 Este artículo no le dice que entre ni que se quede fuera. El programa está abierto a personas que ya reciben servicios del Centro Regional y no viven en un centro de atención médica a largo plazo con licencia. Si el programa es nuevo para usted, empiece por [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
@@ -144,7 +147,7 @@ Si tiene buenas respuestas, mire [los pasos para inscribirse en Los Ángeles](/e
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Acompañamos a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Ofrecemos apoyo en los dos caminos, así que tenga eso en cuenta al valorar nuestra opinión. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Acompañamos a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Ofrecemos apoyo en los dos caminos, así que tenga eso en cuenta al valorar nuestra opinión. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Si lo que más necesita es alguien que se encargue del papeleo del programa, no somos la agencia indicada. Pregúntele a su coordinador de servicios por un facilitador y un FMS. Si quiere hablar sobre el apoyo diario en el hogar en cualquiera de los dos caminos, use el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 

@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/blog/bringing-an-advocate-to-your-ipp-meeting"
     text: "mang theo người bênh vực đến cuộc họp IPP"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Tuần trước quý vị đã để lại lời nhắn thoại, rồi sau đó gửi thêm một email. Ngày hẹn cho bước tiếp theo trong kế hoạch của người thân quý vị đã qua, mà vẫn chưa ai gọi lại. Có thể có một lý do bình thường, chẳng hạn điều phối viên đang nghỉ phép hoặc vừa có điều phối viên mới. Dù thế nào, dịch vụ của người đó cũng không nên bị đình trệ trong lúc quý vị chờ. Nhiều Trung tâm khu vực có sẵn cách liên lạc dự phòng cho đúng trường hợp này, và luật đặt ra một vài thời hạn chắc chắn mà quý vị có thể dựa vào.
+Quý vị đã để lại lời nhắn rồi gửi thêm email. Ngày hẹn trong kế hoạch đã qua mà vẫn chưa có ai trả lời.
+
+Nhiều Trung tâm khu vực có cách liên lạc khác khi điều phối viên vắng mặt. Khi hỏi lại, quý vị nên có sẵn yêu cầu ban đầu và những ngày mình đã gọi hoặc gửi thư.
 
 ## Điều phối viên dịch vụ chịu trách nhiệm những gì
 
@@ -34,8 +37,8 @@ Mỗi khách hàng của Trung tâm khu vực đều có một điều phối vi
 Trung tâm Khu vực Lanterman (Lanterman Regional Center) đề nghị mỗi lời nhắn qua điện thoại nên có:
 
 - Họ tên đầy đủ của quý vị, và họ tên đầy đủ của người được phục vụ
-- Một số điện thoại và những giờ tiện để gọi lại
-- Lý do quý vị gọi
+- Số điện thoại liên lạc cùng khung giờ thuận tiện để gọi lại
+- Lý do cụ thể của cuộc gọi
 
 Email cũng hữu ích, vì giúp quý vị có một bằng chứng có ghi ngày. Hãy ghi chép đơn giản: ngày giờ quý vị gọi, quý vị đã nói chuyện với ai, họ nói gì, và những lúc quý vị để lại lời nhắn thoại hoặc gửi email. Tài liệu hướng dẫn cho gia đình của DDS đề nghị giữ loại ghi chép này.
 
@@ -100,8 +103,8 @@ Các khiếu nại, kể cả khiếu nại về quyền và đơn khiếu nại
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
-Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

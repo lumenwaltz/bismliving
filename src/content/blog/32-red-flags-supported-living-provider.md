@@ -19,15 +19,18 @@ internalLinks:
   - href: "/blog/how-to-switch-sls-providers"
     text: "how to switch SLS providers"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Our [15 questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) help before you choose. This guide helps you spot warning signs, before or after services start, and act on them.
+An agency offers to rent you an apartment. Another says you have to take a roommate. What should you ask before you agree?
+
+You can take our [15 questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) to an interview. The seven warning signs below are worth checking even if services have already started.
 
 Each red flag is tied to a California rule or right. A red flag is a reason to ask questions, not proof of wrongdoing.
 
 ## 1. The agency wants to be the landlord
 
-An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 **What to do:** Ask whose name is on the lease. If the agency is involved, ask whether a written proposal went to the Regional Center, and tell your service coordinator.
 
@@ -95,10 +98,10 @@ If trust is gone, the person can change agencies. See [how to switch SLS provide
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

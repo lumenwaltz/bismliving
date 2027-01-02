@@ -51,11 +51,14 @@ image:
   width: 1200
   height: 1163
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Với người đang nhận dịch vụ, ngân sách của Chương Trình Tự Quyết (Self-Determination Program, SDP) bắt đầu bằng tổng số tiền các dịch vụ mà Trung tâm khu vực đã chấp thuận trong 12 tháng gần nhất. Trung tâm khu vực cộng thêm những dịch vụ cần thiết mà nhóm lập kế hoạch đã đồng ý nhưng chưa được chấp thuận chi trả. Sau đó trung tâm trừ đi các khoản chi một lần và những gì trung tâm trả bên ngoài chương trình.
+Nếu nhân viên của cơ quan không đến được vài buổi thì những giờ nào được tính vào ngân sách Chương Trình Tự Quyết (Self-Determination Program, SDP)? Với người đã nhận dịch vụ đủ một năm, trước hết hãy xem tổng số tiền Trung tâm khu vực **đã chấp thuận** cho các dịch vụ trong 12 tháng qua.
 
-Đây là cách tính cho người đã có dịch vụ ít nhất 12 tháng. Nếu chưa có đủ thời gian đó, Trung tâm khu vực tính tổng chi phí của các dịch vụ người đó cần, thường theo mức trung bình mà trung tâm trả cho mỗi dịch vụ. Nếu trong 12 tháng đó có dưới $2,000 dịch vụ được chấp thuận, nhóm lập kế hoạch cũng phải bàn về những nhu cầu chưa được đáp ứng. Nếu tất cả những điều này còn mới với quý vị, xin bắt đầu với bài [chương trình hoạt động như thế nào](/vi/blog/self-determination-program-vs-supported-living).
+Trung tâm cộng thêm chi phí cho những dịch vụ cần thiết mà nhóm lập kế hoạch đã đồng ý nhưng chưa được chấp thuận chi trả. Sau đó, trung tâm trừ các khoản chi một lần và các khoản trung tâm trả ngoài chương trình.
+
+Nếu chưa nhận dịch vụ đủ 12 tháng, Trung tâm khu vực tính tổng chi phí của các dịch vụ người đó cần, thường theo mức trung bình mà trung tâm trả cho mỗi dịch vụ. Nếu trong 12 tháng đó có dưới $2,000 dịch vụ được chấp thuận, nhóm lập kế hoạch cũng phải bàn về những nhu cầu chưa được đáp ứng. Nếu tất cả những điều này còn mới với quý vị, xin bắt đầu với bài [chương trình hoạt động như thế nào](/vi/blog/self-determination-program-vs-supported-living).
 
 ## Bốn phần của bài tính
 
@@ -147,6 +150,6 @@ Bism không thể tính ngân sách, chấp thuận ngân sách hay cho quý v�
 
 Điều chúng tôi có thể giúp là chính sự hỗ trợ hằng ngày. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

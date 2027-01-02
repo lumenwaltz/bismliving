@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/sls-denied-regional-center"
     text: "what to do if SLS is denied or cut"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Some families are told that their loved one's behavior is "too much" for supported living. Others have seen a placement end after a hard few months and wonder whether a home of their own is still possible.
+If a previous living arrangement ended after a crisis, it's reasonable to ask what would be different this time. Who knows the early signs that someone needs help? Who can staff call, day or night?
 
 This guide covers who writes each part of the plan, the crisis services in Los Angeles County, the numbers official sources give, and what to ask an agency. It gives no clinical, medical or behavioral advice: that comes from the person's own doctors and behavior professionals.
 
@@ -112,10 +113,10 @@ If needs have changed, you can ask for an IPP meeting at any time. The Regional 
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We provide support up to 24 hours a day when the person's plan calls for it, and our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it.
 
-Tell us about your loved one, including the support they need and any plans already in place. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Tell us about your loved one, including the support they need and any plans already in place. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

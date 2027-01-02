@@ -23,11 +23,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Usted ya hizo la parte difícil. Los Servicios de Vida con Apoyo (SLS) están en el Plan del Programa Individual (IPP) de su ser querido. Luego, el coordinador de servicios le devuelve la llamada: no hay ninguna agencia disponible, o ninguna puede aceptar a su ser querido en este momento.
+Su Plan del Programa Individual (IPP) incluye los Servicios de Vida con Apoyo (SLS), pero todas las agencias a las que ha llamado le dicen que no tienen cupo.
 
-Es un problema real, pero no es el final del camino. El Centro Regional todavía tiene trabajo por hacer, y usted también puede actuar. Esto es lo que puede hacer mientras tanto. Para ver todos los pasos y los tiempos para obtener SLS, vea [cuánto se tarda en empezar los SLS](/es/blog/how-long-to-start-supported-living-services).
+Pregunte a su coordinador de servicios con qué agencias se ha comunicado el Centro Regional y qué apoyo hay mientras espera. Para conocer los pasos y los plazos habituales, consulte [cuánto se tarda en empezar los SLS](/es/blog/how-long-to-start-supported-living-services).
 
 ## Primero, averigüe qué significa «no hay agencia»
 
@@ -96,10 +97,10 @@ Puede recibir ayuda en cualquier etapa:
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism sirve a adultos en todo el Condado de Los Ángeles y recibe consultas de clientes de cualquier Centro Regional de California. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism sirve a adultos en todo el Condado de Los Ángeles y recibe consultas de clientes de cualquier Centro Regional de California. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Si le dijeron que no hay ninguna agencia disponible, pregúntenos si podemos ayudar. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona, y nuestro personal habla inglés, español y vietnamita. Bism ahora también acompaña a personas del Programa de Autodeterminación en todo el Condado de Los Ángeles. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

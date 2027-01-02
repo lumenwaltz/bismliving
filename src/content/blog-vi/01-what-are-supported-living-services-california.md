@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Nếu con trai, con gái, anh chị em đã trưởng thành của quý vị có khuyết tật phát triển, có lẽ quý vị đã nghe đến chữ «sống có hỗ trợ» (supported living) trong một buổi họp ở Trung tâm khu vực và tự hỏi điều đó thật sự có nghĩa là gì. Cũng có thể chính người thân của quý vị đang hỏi: «Khi nào tôi mới được có chỗ ở của riêng mình?»
+«Khi nào con mới được ra ở riêng?»
 
-Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) ở California được xây dựng xoay quanh đúng câu hỏi đó. Dịch vụ SLS giúp người lớn khuyết tật phát triển sống trong nhà riêng của mình, với sự hỗ trợ hợp với cuộc sống của họ. Bài hướng dẫn này giải thích dịch vụ SLS là gì, có thể gồm những gì, dành cho ai, được chi trả ra sao và cách bắt đầu.
+Ở California, Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) giúp người lớn khuyết tật phát triển sống trong căn nhà do mình thuê hoặc đứng tên sở hữu. Có người cần được nhắc trả hóa đơn đúng hạn. Có người cần nhân viên ở lại qua đêm.
 
 ## Dịch Vụ Sống Có Hỗ Trợ ở California là gì?
 
@@ -111,7 +112,7 @@ Quy trình này thường mất vài tháng, nên bắt đầu sớm sẽ có l�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn khuyết tật phát triển. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi phát triển chậm để nhân viên gắn bó đủ lâu, đủ hiểu người mà họ hỗ trợ. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn khuyết tật phát triển. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi phát triển chậm để nhân viên gắn bó đủ lâu, đủ hiểu người mà họ hỗ trợ. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Khi quý vị sẵn sàng trò chuyện, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS vào IPP của quý vị.
 

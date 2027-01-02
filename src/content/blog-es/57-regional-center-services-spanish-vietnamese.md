@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/free-advocacy-help-los-angeles-county"
     text: "ayuda gratuita de defensa en el Condado de Los Ángeles"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Usted no necesita hablar inglés para obtener servicios del Centro Regional para su ser querido. La ley de California dice que el Centro Regional tiene que hacer la planificación en el idioma preferido de la persona o, cuando corresponda, de su familia, entregar el plan en ese idioma y proporcionar un intérprete durante una apelación.
+No hace falta hablar inglés para recibir servicios del Centro Regional. La ley de California exige que el Centro Regional use el idioma que prefiera la persona o, cuando corresponda, su familia durante la planificación. También debe entregar el plan escrito en ese idioma y proporcionar un intérprete durante una apelación.
 
 Esta guía explica esos derechos, lo que los Centros Regionales del Condado de Los Ángeles dicen que ofrecen y cómo encontrar personal de apoyo que hable su idioma. Para lo básico, vea [lo que hace un Centro Regional](/es/blog/what-regional-centers-do).
 
@@ -95,12 +96,12 @@ Estas preguntas van bien junto con nuestras [preguntas para hacerle a una agenci
 
 **¿Cuánto tarda un IPP traducido?** La ley dice que dentro de los 45 días después de su solicitud, si lo pide en un idioma umbral. El español y el vietnamita están en la lista de idiomas umbral del Condado de Los Ángeles.
 
-**¿El plan de mi hijo o hija adulto puede estar en inglés y nuestra copia en español?** La ley dice que el Centro Regional entrega el plan en el idioma preferido de la persona, de la familia o de los dos. Pida los dos, y asegúrese de que los dos idiomas queden escritos en el IPP.
+**¿El plan de mi hijo adulto o mi hija adulta puede estar en inglés y nuestra copia en español?** La ley dice que el Centro Regional entrega el plan en el idioma preferido de la persona, de la familia o de los dos. Pida los dos, y asegúrese de que los dos idiomas queden escritos en el IPP.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita, y este sitio está disponible en los tres idiomas. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita, y este sitio está disponible en los tres idiomas. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

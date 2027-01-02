@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Cơ quan quý vị chọn sẽ là một phần trong cuộc sống hằng ngày của người thân của quý vị, có khi trong nhiều năm. Nhân viên của cơ quan có thể giúp chuyện bữa ăn, tiền bạc, thuốc men và việc đi lại trong thành phố. Vì vậy, quý vị nên thong thả so sánh trước khi quyết định.
+Nếu nhân viên nghỉ bệnh thì ai đến thay? Quý vị có được chọn người đến nhà mình không?
 
-Nếu quý vị đang băn khoăn không biết chọn cơ quan cung cấp dịch vụ sống có hỗ trợ như thế nào, bài hướng dẫn này đưa ra 15 câu nên hỏi, vài dấu hiệu cần cảnh giác, và nhắc lại quyền của quý vị. Hãy mang danh sách này theo mỗi lần phỏng vấn, và mời người sẽ nhận dịch vụ cùng tham gia cuộc trò chuyện.
+Khi gặp từng cơ quan cung cấp dịch vụ sống có hỗ trợ, quý vị có thể mang theo 15 câu hỏi dưới đây. Hãy để người sẽ nhận dịch vụ chọn những câu họ muốn hỏi trước.
 
 ## Trước khi bắt đầu: quý vị có quyền lựa chọn
 
@@ -107,7 +108,7 @@ Nếu mọi việc không ổn, hãy bắt đầu bằng cách nói thẳng nh�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi phát triển chậm để nhân viên gắn bó đủ lâu, đủ hiểu người mà họ hỗ trợ. Chúng tôi rất mong nhận được câu hỏi của quý vị. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi phát triển chậm để nhân viên gắn bó đủ lâu, đủ hiểu người mà họ hỗ trợ. Chúng tôi rất mong nhận được câu hỏi của quý vị. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể trao đổi với điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP của quý vị.
 

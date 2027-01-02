@@ -21,13 +21,14 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Với nhiều cha mẹ, ý nghĩ con em khuyết tật của mình dọn ra ở riêng mang đến hai cảm xúc cùng lúc. Có niềm hy vọng, vì con trai hay con gái quý vị muốn có cuộc sống của riêng mình. Và có nỗi lo, vì từ lâu quý vị đã là chỗ dựa an toàn cho con.
+Con đã lớn và muốn ra ở riêng. Quý vị mừng cho con nhưng có lẽ vẫn lo, lỡ nửa đêm có chuyện thì con sẽ gọi cho ai?
 
-Cả hai cảm xúc đều bình thường. Một lần dọn nhà như vậy cần thời gian, sự chuẩn bị và sự chung tay. Tin vui là ở California, người lớn khuyết tật phát triển có thể được hỗ trợ để sống trong nhà riêng của mình qua các dịch vụ của Trung tâm khu vực (Regional Center) như Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Hãy hỏi xem trước khi dọn đi, con muốn thử tự làm việc gì. Thử trước như vậy sẽ giúp cả nhà biết lúc nào con cần người phụ. Ở California, quý vị có thể hỏi Trung tâm khu vực về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS).
 
-Bài hướng dẫn này nói về mặt cảm xúc, một lịch trình thực tế, một danh sách việc cần làm, một cách để thử trước, và những tháng đầu có thể diễn ra thế nào.
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## Mặt cảm xúc của việc dọn ra ở riêng (cho cha mẹ và cho con em quý vị)
 
@@ -121,7 +122,7 @@ Hãy tôn trọng lựa chọn của con, kể cả những lựa chọn mà qu�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale, và chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Chúng tôi trao đổi cởi mở với gia đình và người thân, không bao giờ làm sau lưng họ. Chúng tôi hỗ trợ — không áp đặt. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism Supported Living cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Văn phòng của chúng tôi ở Glendale, và chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Chúng tôi trao đổi cởi mở với gia đình và người thân, không bao giờ làm sau lưng họ. Chúng tôi hỗ trợ — không áp đặt. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Quý vị đang chuẩn bị dọn nhà? Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP.
 

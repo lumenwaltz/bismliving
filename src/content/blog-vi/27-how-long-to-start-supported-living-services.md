@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-«Việc này sẽ mất bao lâu?» thường là câu hỏi đầu tiên các gia đình hỏi về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết có thể mất đến sáu tháng, tính từ lúc mới xin dịch vụ SLS đến lúc dọn vào nhà. Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) cho các gia đình biết có thể mất từ ba tháng đến một năm để hoàn tất kế hoạch hỗ trợ của người đó.
+Xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) mất bao lâu? Còn tùy quý vị muốn biết bao lâu thì xong kế hoạch hay bao lâu thì dọn vào nhà.
+
+Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết có thể mất đến sáu tháng, tính từ lúc mới xin dịch vụ SLS đến lúc dọn vào nhà. Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) cho các gia đình biết có thể mất từ ba tháng đến một năm để hoàn tất kế hoạch hỗ trợ của người đó.
 
 Một lý do là luật tiểu bang đặt thời hạn cho một số giai đoạn, còn những giai đoạn khác thì không có. Bài hướng dẫn này cho thấy giai đoạn nào có, giai đoạn nào không. Về chính các bước, xin xem [hướng dẫn từng bước để có dịch vụ SLS](/vi/blog/how-to-get-supported-living-services) của chúng tôi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
@@ -100,8 +103,8 @@ Nếu Trung tâm khu vực từ chối dịch vụ SLS hoặc chỉ cho ít hơn
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

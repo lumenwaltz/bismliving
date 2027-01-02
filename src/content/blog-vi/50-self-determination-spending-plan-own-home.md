@@ -27,9 +27,12 @@ internalLinks:
   - href: "/vi/blog/self-determination-24-hour-support"
     text: "hỗ trợ 24 giờ trong chương trình"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Khi một người lớn trong Chương Trình Tự Quyết (Self-Determination Program, SDP) tính dọn ra khỏi nhà gia đình, kế hoạch chi tiêu là nơi chi trả cho sự hỗ trợ dành cho việc dọn nhà đó. Sự giúp đỡ tìm căn hộ, sự hỗ trợ tại nhà sau khi dọn đến và một số thiết bị đều có thể được ghi vào kế hoạch. Tiền thuê nhà thì không. Và không khoản nào trong kế hoạch có thể được trả cho đến khi Trung tâm khu vực đã chứng nhận (tức là chính thức đồng ý) kế hoạch.
+Chương Trình Tự Quyết (Self-Determination Program, SDP) có thể chi trả cho người phụ quý vị tìm căn hộ. Tiền thuê nhà thì quý vị phải lo riêng.
+
+Kế hoạch chi tiêu cũng có thể bao gồm khoản hỗ trợ tại nhà sau khi dọn vào và một số thiết bị. Trung tâm khu vực phải chứng nhận (chính thức đồng ý) kế hoạch rồi mới có thể chi trả các khoản này.
 
 Bài hướng dẫn này nói về những gì nên ghi vào, những gì nên để ra ngoài và cách thay đổi kế hoạch khi đến lúc dọn nhà. Về mặt tình cảm và thực tế của việc dọn ra ở riêng, xin xem [lên kế hoạch cho việc con em quý vị dọn ra ở riêng](/vi/blog/adult-child-moving-out-family-home). Về những điều cơ bản của chương trình, xin xem [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
 
@@ -93,7 +96,7 @@ Mỗi kế hoạch mỗi khác. Đây chỉ là một cách sắp xếp ghi chú
 4. Đưa đón hoặc công nghệ, nếu các chương trình khác không chi trả: (món đồ và chi phí ước tính).
 5. Tổng cộng: không được vượt quá ngân sách.
 
-Ai cung cấp mỗi dịch vụ là do quý vị chọn. [Một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers) so sánh các cách. Về Section 8 và chính việc tìm nhà, xin xem [tìm nhà ở tại Los Angeles](/vi/blog/supported-living-housing-los-angeles).
+Là người tham gia chương trình, quý vị chọn nơi hoặc người cung cấp từng dịch vụ trong số những bên hội đủ điều kiện. Nếu muốn, quý vị có thể nhờ gia đình cùng bàn. [Một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers) so sánh các cách. Về Section 8 và chính việc tìm nhà, xin xem [tìm nhà ở tại Los Angeles](/vi/blog/supported-living-housing-los-angeles).
 
 ## Câu hỏi thường gặp
 
@@ -107,8 +110,8 @@ Ai cung cấp mỗi dịch vụ là do quý vị chọn. [Một cơ quan hay t�
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Các dịch vụ của chúng tôi gồm sống có hỗ trợ, dịch vụ sinh hoạt độc lập, huấn luyện kỹ năng sinh hoạt hằng ngày, quản lý tiền bạc và chi tiêu, hỗ trợ hòa nhập cộng đồng, hỗ trợ đi lại, hướng dẫn và hỗ trợ về nhà ở, cùng một số dịch vụ khác. Chúng tôi giúp tìm người ở chung phù hợp. Sự hỗ trợ có thể lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Đối với các dịch vụ truyền thống: chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Đối với các dịch vụ truyền thống: chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

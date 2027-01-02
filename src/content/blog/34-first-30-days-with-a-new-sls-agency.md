@@ -19,9 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-The plan is approved, the agency is chosen and the move is close. Starting with a supported living agency is exciting, and the first month can also feel uncertain. Who comes when? Who do you call at night? What should already be in place?
+Before the first shift, ask for names and times. Who's coming, when should you expect them and whom can you call if nobody shows up? Keep the answers somewhere you can find them at night.
 
 We did not find a rule that sets out a 30-day plan for a new Supported Living Services (SLS) agency. What the state's rules and the Regional Centers' own standards do set are a few duties with dates attached, and a set of rights that matter most in the early weeks. This guide puts them in order, with what families can ask for and the warning signs to act on.
 
@@ -46,7 +47,7 @@ A few practical points:
 
 - The number to call at any hour, and who answers
 - What to do in a fire, earthquake or medical emergency
-- Where medical information and emergency contacts are kept
+- Where medical information and emergency contacts are kept in the home
 
 ## Weeks two to four: settling in
 
@@ -97,10 +98,10 @@ If the Regional Center later cuts or ends services, see [what to do if the Regio
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our office is at 201 N Brand Blvd, Suite 200, Glendale. Our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

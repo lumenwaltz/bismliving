@@ -60,9 +60,12 @@ linkFrom:
   - slug: "supported-living-housing-los-angeles"
     sentence: "Add where the article discusses choosing an area: 'If the person is coming from another county or state, read [what carries over in a move](/blog/moving-to-los-angeles-regional-center-services) before signing a lease.'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-It depends on where the person is moving from. Inside California, Regional Center eligibility moves with them. The services in their plan must be authorized, if available, until a new plan is written. From another state, services do not follow. The person applies in California as a new client, so plan for a gap in support and gather records before you leave.
+Moving to Los Angeles from **another California county**? You keep your Regional Center eligibility. The services in your plan must be authorized, if available, until a new plan is written.
+
+Moving from **another state**? You'll need to apply in California as a new client. Gather records before you leave and plan for a gap in support.
 
 ## What moves with the person, and what does not
 
@@ -148,10 +151,10 @@ Then ask that center which supported living agencies are taking new people, and 
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS). Bism supports adults across Los Angeles County, and staff speak English, Spanish and Vietnamese. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS). Bism supports adults across Los Angeles County, and staff speak English, Spanish and Vietnamese. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 If you are coming from another California county, your service coordinator leads the transfer. Once you know the likely address, ask the new Regional Center which agencies it can use, and whether Bism could be one of them. We can start the assessment as soon as the Regional Center authorizes it. If you are coming from another state, the Regional Center comes first. We cannot begin until the person is found eligible and support is in their plan.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

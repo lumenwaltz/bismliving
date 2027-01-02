@@ -54,9 +54,12 @@ image:
   width: 1200
   height: 1135
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Hỗ Trợ Gia Đình Phối Hợp (Coordinated Family Support, CFS) là một dịch vụ của California dành cho người lớn từ 18 tuổi trở lên đang là khách hàng của Trung tâm khu vực và sống cùng gia đình. Một nhân viên giúp người đó và gia đình tìm dịch vụ, sắp xếp các buổi hẹn và người dự phòng, lên kế hoạch cho tương lai và rèn kỹ năng tại nhà. Quý vị xin dịch vụ này qua điều phối viên dịch vụ.
+Nếu sống cùng gia đình và cần người phụ sắp xếp các buổi hẹn, tìm dịch vụ hoặc lo phương án dự phòng, quý vị có thể hỏi điều phối viên dịch vụ về Hỗ Trợ Gia Đình Phối Hợp (Coordinated Family Support, CFS).
+
+Ở California, dịch vụ này dành cho khách hàng của Trung tâm khu vực từ 18 tuổi trở lên sống cùng gia đình. Nhân viên cũng có thể giúp quý vị tập các kỹ năng tại nhà và tính chuyện lâu dài.
 
 Dịch vụ này được lập ra sau khi [các gia đình cho tiểu bang biết](https://www.dds.ca.gov/wp-content/uploads/2023/06/CFS-Fact-Sheet-Individual-Family-3.2023-English.pdf) rằng có quá ít sự giúp đỡ cho những người lớn chọn ở lại trong nhà của gia đình. Nếu mọi cuộc gọi đều do quý vị gọi, mọi mẫu đơn đều do quý vị điền, và không có ai thay quý vị, thì đây là dịch vụ nên biết đến. Người thân của quý vị chưa là khách hàng của Trung tâm khu vực? Hãy bắt đầu với [cách nộp đơn khi đã là người lớn](/vi/blog/apply-for-regional-center-services-as-an-adult).
 
@@ -152,7 +155,7 @@ Với Hỗ Trợ Gia Đình Phối Hợp, người đầu tiên cần gọi là 
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Dịch vụ ILS có thể bắt đầu trong khi con em quý vị còn sống với quý vị: dịch vụ ILS của chúng tôi dạy chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Nếu sau này con em quý vị muốn có nhà riêng, chúng tôi cũng cung cấp dịch vụ SLS.
 
-Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
 Nếu quý vị đang nghĩ đến việc rèn kỹ năng hoặc việc dọn ra ở riêng sau này, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com và cho chúng tôi biết đó là việc nào. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 

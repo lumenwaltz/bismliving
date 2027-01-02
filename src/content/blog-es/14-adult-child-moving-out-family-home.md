@@ -3,7 +3,7 @@ number: 14
 slug: "adult-child-moving-out-family-home"
 lang: es
 title: "La mudanza: cómo planificar la salida de su hijo adulto o hija adulta del hogar familiar"
-description: "¿Su hijo o hija adulto con discapacidad se va a mudar? Vea un calendario realista, una lista práctica y consejos para los primeros 90 días en su nuevo hogar."
+description: "¿Se muda su hijo adulto o su hija adulta con discapacidad? Vea un calendario realista, una lista práctica y consejos para los primeros 90 días en su nuevo hogar."
 keyword: "hijo adulto con discapacidad independizarse"
 checked: true
 bismConfirmed: true
@@ -21,13 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Para muchos padres, la idea de que un hijo adulto o una hija adulta con discapacidad se independice y se mude de la casa despierta dos sentimientos a la vez. Hay esperanza, porque su hijo o hija quiere tener una vida propia. Y hay preocupación, porque usted ha sido su red de seguridad durante mucho tiempo.
+Puede alegrarle que su hijo adulto o su hija adulta quiera vivir por su cuenta y al mismo tiempo preguntarse a quién llamará si algo sale mal de noche.
 
-Los dos sentimientos son normales. Una mudanza así requiere tiempo, planificación y trabajo en equipo. La buena noticia es que, en California, los adultos con discapacidades del desarrollo pueden recibir apoyo para vivir en su propio hogar por medio de servicios del Centro Regional como los Servicios de Vida con Apoyo (SLS) y los Servicios de Vida Independiente (ILS).
-
-Esta guía cubre el lado emocional, un calendario realista, una lista práctica, una forma de probar primero y cómo pueden ser los primeros meses.
+Pregúntele qué le gustaría probar antes de mudarse. Un ensayo puede ayudarles a ver en qué momentos haría falta apoyo. En California pueden consultar al Centro Regional sobre los Servicios de Vida con Apoyo (SLS) y los Servicios de Vida Independiente (ILS).
 
 ## El lado emocional de la mudanza (para los padres y para su hijo adulto o hija adulta)
 
@@ -121,7 +120,7 @@ Respete sus decisiones, aun las que usted tomaría de otra manera. Comparta con 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living ofrece SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale, y nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Apoyamos — no dirigimos. Nuestro personal habla inglés, español y vietnamita. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism Supported Living ofrece SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale, y nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Apoyamos — no dirigimos. Nuestro personal habla inglés, español y vietnamita. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
 ¿Está planificando una mudanza? Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS o ILS al IPP.
 

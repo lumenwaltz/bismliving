@@ -21,13 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de vida con apoyo de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si está planificando la vida con apoyo, probablemente oirá las letras «IHSS» muy pronto y muchas veces. Su coordinador de servicios puede preguntarle si su hijo adulto o hija adulta ya hizo la solicitud. Una agencia de Servicios de Vida con Apoyo (SLS) puede preguntar cuántas horas de IHSS tiene. Puede parecer un programa más que hay que entender.
+Una agencia le pregunta cuántas horas de IHSS tiene. ¿Por qué importa ese dato si está solicitando Servicios de Vida con Apoyo (SLS)?
 
-Esta es la buena noticia. IHSS y la vida con apoyo están diseñados para funcionar lado a lado. En muchos planes de vida con apoyo en California, IHSS cubre parte de la ayuda que una persona necesita, y los Servicios de Vida con Apoyo (SLS) cubren el resto.
-
-Esta guía explica qué es IHSS, por qué el Centro Regional le pide que lo solicite, cómo se combinan los dos tipos de horas y cómo mantener a todos coordinados.
+En muchos planes de California, los Servicios de Apoyo en el Hogar (IHSS) cubren parte de las tareas diarias. Para calcular las horas de SLS, el equipo de planificación revisa qué apoyos todavía hacen falta.
 
 ## ¿Qué es IHSS?
 
@@ -99,7 +98,7 @@ Cuando IHSS y los SLS funcionan juntos, la comunicación importa. Algunas cosas 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Conozca más sobre los [servicios de vida con apoyo de Bism](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Conozca más sobre los [servicios de vida con apoyo de Bism](/es/#services).
 
 ¿Tiene preguntas sobre cómo combinar IHSS y SLS? Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS al Plan del Programa Individual (IPP).
 

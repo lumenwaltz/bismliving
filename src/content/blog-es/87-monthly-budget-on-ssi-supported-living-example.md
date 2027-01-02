@@ -67,11 +67,16 @@ image:
   width: 1200
   height: 1144
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
+
+Después de pagar la renta, ¿cuánto quedaría para la comida, el teléfono y alguna salida a comer?
 
 Un adulto cuyo único ingreso es la Seguridad de Ingreso Suplementario (SSI) por lo general no puede alquilar un estudio a precio de mercado en Los Ángeles. El pago completo de 2027 para un adulto con discapacidad que vive por su cuenta es de $1,268.94 al mes, y un estudio por lo general cuesta más. Puede funcionar con una vivienda compartida, un vale de vivienda o un apartamento de renta baja. El personal de apoyo se paga aparte.
 
 Ese último punto cambia la pregunta. Usted no está preguntando si el SSI alcanza para la renta y el cuidado. Está preguntando si alcanza para la renta, la comida, un teléfono y alguna diversión. Los presupuestos de abajo son para un adulto que recibe servicios del Centro Regional.
+
+Los presupuestos de ejemplo son para una persona adulta que recibe servicios del Centro Regional.
 
 ## El número del que parte todo
 
@@ -155,8 +160,8 @@ Esta página no puede decirle qué es lo correcto para los beneficios de una per
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS, y acompaña a adultos en todo el Condado de Los Ángeles. No pagamos la renta, y no podemos adelantar a nadie en una lista de vivienda. Ofrecemos búsqueda de compañeros de vivienda, algo que importa si el mes que le conviene es el de la casa compartida.
 
-Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Si todavía busca un lugar, empiece por [encontrar vivienda en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
+Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si todavía busca un lugar, empiece por [encontrar vivienda en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

@@ -68,9 +68,12 @@ image:
   width: 1200
   height: 1525
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Algunos edificios de vivienda asequible del Condado de Los Ángeles reservan apartamentos para clientes de un Centro Regional. Por lo general, se entra por un referido del Centro Regional, no por el sorteo público del edificio. Un mapa del estado de julio de 2026 muestra 116 de estos apartamentos en ocho proyectos del condado e indica que cuatro proyectos están terminados. Un quinto también se terminó en 2026. Empiece por preguntarle al coordinador de servicios de la persona.
+Pregunte a su coordinador de servicios por los apartamentos reservados para clientes del Centro Regional en el Condado de Los Ángeles. Por lo general, para estas viviendas se necesita que el centro le remita al edificio. El sorteo público es un trámite aparte.
+
+Un mapa del estado de julio de 2026 muestra 116 de estos apartamentos en ocho proyectos del condado e indica que cuatro proyectos están terminados. Un quinto también se terminó en 2026.
 
 Esta guía es para familias que ya tienen el apoyo a la vista, pero todavía no una vivienda. Para todo lo demás sobre cómo encontrar un lugar, consulte [los vales, los sorteos y la búsqueda en general](/es/blog/supported-living-housing-los-angeles).
 
@@ -169,10 +172,10 @@ Avance con las dos cosas al mismo tiempo. Si el apoyo empieza tarde, la persona 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Bism no puede poner a nadie en la lista de vivienda de un Centro Regional ni elegir quién recibe un apartamento. Si lo único que falta es la vivienda, la primera llamada que conviene hacer es a su coordinador de servicios. Si la persona también va a necesitar apoyo en el hogar, podemos hablar de esa parte ahora, para que usted planifique las dos mitades al mismo tiempo. Ofrecemos búsqueda de compañeros de vivienda.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

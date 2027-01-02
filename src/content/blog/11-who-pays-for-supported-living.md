@@ -19,13 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-When families first hear about supported living, one of the first questions is about money. Who pays for supported living? Will you have to pay for staff? What about rent, groceries and the electric bill?
+Who pays the staff? Who pays the rent?
 
-The short answer is that supported living has two parts, and each part is paid for in a different way. The support itself (the staff who help with daily life) is usually funded by the Regional Center. The cost of living in the home (rent, food, utilities) is usually paid by the adult, often with SSI or other income.
-
-This guide walks through both sides. You'll also learn about move-in costs, IHSS, Section 8, and some honest budgeting tips for life in Los Angeles County.
+In supported living, the Regional Center usually pays for staff to help with daily life. The adult usually pays for rent, groceries and utilities out of SSI or other income. It helps to work out those costs before signing a lease.
 
 ## Two separate buckets: services and living costs
 
@@ -36,7 +35,7 @@ It helps to think of two buckets:
 - **Services:** staff support with things like cooking, cleaning, personal care, managing money, getting to medical appointments and taking part in the community. This is usually funded by the Regional Center.
 - **Living costs:** rent or mortgage, food, utilities, phone, clothing and personal spending. These are paid by the adult with their own income.
 
-This split is on purpose. It is part of what makes the home truly the person's own. It is also why an SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+This split is on purpose. It is part of what makes the home truly the person's own. It is also why an SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## What the Regional Center pays for in supported living
 
@@ -102,7 +101,7 @@ Start saving early if you can. Keep in mind that SSI has a savings limit: for on
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Learn more about [Bism's SLS and ILS services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Learn more about [Bism's SLS and ILS services](/#services).
 
 Ready to talk? Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to the IPP.
 

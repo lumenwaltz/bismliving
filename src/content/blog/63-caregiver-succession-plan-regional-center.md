@@ -50,9 +50,12 @@ linkFrom:
   - slug: "adult-child-moving-out-family-home"
     sentence: "In 'When to start: a realistic timeline', after the list, add: 'If no move is planned yet, a [caregiver succession plan](/blog/caregiver-succession-plan-regional-center) is a good first step.'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-A caregiver succession plan says who will support your adult child, and where they might live, once you no longer can. When a client is cared for in the family home, the Regional Center must raise this by the person's 22nd birthday, and every year after. The adult, or their representative, decides whether to write a plan.
+Who would help your adult child if you couldn't, and where would they want to live? A caregiver succession plan puts those answers in writing.
+
+When a client is cared for in the family home, the Regional Center must raise this by the person's 22nd birthday, and every year after. The adult, or their representative, decides whether to write a plan.
 
 This is for parents who are still managing and want to use that yearly talk well. If the crisis is already here, read [what to do when a parent can no longer provide care](/blog/when-parents-can-no-longer-provide-care) instead.
 
@@ -169,10 +172,10 @@ Then test the plan. First show the backup person the medicines and the daily rou
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS). Bism supports adults across Los Angeles County, including people moving from a family home to their own. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese.
+Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS). Bism supports adults across Los Angeles County, including people moving from a family home to their own. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese.
 
 Bism does not give legal advice. If your adult child will move into a relative's own home, supported living may not fit, so ask your service coordinator which services do. If a home of their own is one of the choices on the form, you can ask us about SLS. Our guide to [a planned move out of the family home](/blog/adult-child-moving-out-family-home) shows the usual steps.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

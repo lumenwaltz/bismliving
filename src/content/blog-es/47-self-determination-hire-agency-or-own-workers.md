@@ -27,9 +27,12 @@ internalLinks:
   - href: "/es/blog/self-determination-24-hour-support"
     text: "el apoyo las 24 horas en el programa"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-En el Programa de Autodeterminación (SDP), la persona (con ayuda de su familia, si la quiere) decide quién le da el apoyo. La ley describe las opciones: comprar servicios a proveedores o negocios locales, contratar a sus propios trabajadores de apoyo, o hacer un arreglo único con recursos de la comunidad. Para la ayuda en el hogar, los dos caminos principales son una agencia que emplea al personal o trabajadores que usted contrata directamente. Un plan puede combinar los dos.
+En el Programa de Autodeterminación (SDP), usted elige quién le brinda apoyo. Si quiere, puede pedirle a su familia que le ayude a decidir.
+
+Para recibir ayuda en casa, puede recurrir a una agencia que contrate al personal, contratar directamente a sus trabajadores o combinar ambas opciones. También hay otras formas de organizar el apoyo con negocios y recursos de la comunidad.
 
 Ninguno es el correcto para todos. Esta guía explica lo que le pide cada camino, para que usted pueda decidir. Para lo básico del programa, consulte [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
@@ -110,7 +113,7 @@ El sitio web del DDS indica qué empresas de FMS hay en cada Centro Regional y q
 - ¿El presupuesto alcanza para los costos de empleador además de los salarios?
 - ¿Qué FMS de nuestro Centro Regional ofrece el modelo que queremos?
 
-Para una lista más completa, consulte nuestras [preguntas para hacerle a una agencia de vida con apoyo](/es/blog/how-to-choose-supported-living-agency). Si su hijo o hija adulto tiene ahora Servicios de Vida con Apoyo (SLS), consulte [cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination). Si su hijo o hija planea mudarse o necesita apoyo de día y de noche, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home) y [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
+Para una lista más completa, consulte nuestras [preguntas para hacerle a una agencia de vida con apoyo](/es/blog/how-to-choose-supported-living-agency). Si su hijo adulto o su hija adulta tiene ahora Servicios de Vida con Apoyo (SLS), consulte [cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination). Si su hijo o hija planea mudarse o necesita apoyo de día y de noche, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home) y [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
 
 ## Preguntas frecuentes
 
@@ -124,8 +127,8 @@ Para una lista más completa, consulte nuestras [preguntas para hacerle a una ag
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita.
 
-Nuestros servicios incluyen vida con apoyo, servicios de vida independiente, asistencia personal, servicios de relevo, apoyos de integración comunitaria, ayuda con el transporte, apoyo para el empleo y la educación, actividades sociales y recreativas, capacitación en habilidades para la vida diaria, manejo del dinero y presupuesto, y orientación y asistencia en temas de vivienda. Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Nuestros servicios incluyen vida con apoyo, servicios de vida independiente, asistencia personal, servicios de relevo, apoyos de integración comunitaria, ayuda con el transporte, apoyo para el empleo y la educación, actividades sociales y recreativas, capacitación en habilidades para la vida diaria, manejo del dinero y presupuesto, y orientación y asistencia en temas de vivienda. Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

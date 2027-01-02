@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#faq"
     text: "preguntas comunes sobre SLS e ILS"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si su hijo o hija adulto quiere más independencia, la reunión del Plan del Programa Individual (IPP) con su Centro Regional es donde esa conversación se convierte en un plan. Es la reunión en la que se escriben las metas y en la que se pueden agregar servicios como los Servicios de Vida con Apoyo (SLS) o los Servicios de Vida Independiente (ILS).
+«Quiero vivir por mi cuenta. Necesito ayuda para hacer las compras y cocinar».
 
-Muchas familias llegan a esta reunión sin saber bien qué decir. Esta guía explica qué es una reunión del IPP en el Centro Regional, cómo prepararse, qué llevar y cómo pedir con claridad el apoyo que su ser querido necesita.
+Una meta y un par de ejemplos le dan al equipo del Centro Regional un punto de partida. En la reunión del Plan del Programa Individual (IPP) puede hablar de lo que quiere incluir en el plan y preguntar por los Servicios de Vida con Apoyo (SLS) o los Servicios de Vida Independiente (ILS).
 
 ## ¿Qué es un IPP?
 
@@ -108,7 +109,7 @@ Si el Centro Regional le dice que no a su solicitud, tiene que contar con su acu
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Si se está preparando para pedir SLS o ILS, con gusto hablamos con usted sobre los servicios que ofrecemos, y nuestro personal habla inglés, español y vietnamita. Vea las [preguntas comunes sobre SLS e ILS](/es/#faq).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si se está preparando para pedir SLS o ILS, con gusto hablamos con usted sobre los servicios que ofrecemos, y nuestro personal habla inglés, español y vietnamita. Vea las [preguntas comunes sobre SLS e ILS](/es/#faq).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede comunicarse con su coordinador de servicios del Centro Regional para pedir una reunión del IPP sobre agregar SLS o ILS.
 

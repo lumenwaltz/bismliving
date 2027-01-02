@@ -19,9 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Once supported living starts, the person your family will likely see most is the Direct Support Professional, or DSP: the staff member who comes to the home and helps with the tasks in the plan. California's Supported Living Services (SLS) rules call these workers "direct service staff."
+A Direct Support Professional (DSP) comes to your home to help with the tasks in your plan. California's Supported Living Services (SLS) rules use the term "direct service staff" for these workers.
 
 This guide explains what the job includes, what it does not, which training rules apply where, and how families can work with staff. For the basics, start with our guide to [supported living services in California](/blog/what-are-supported-living-services-california).
 
@@ -65,7 +66,7 @@ The SLS rules list "locating and scheduling appropriate medical services" as SLS
 | Yearly SLS training | The same SLS staff | At least once a year, on SLS practice and how the agency meets IPP goals. |
 | DSP University | Voluntary | Free and online. DDS launched it on May 6, 2026. It is planned to have three tiers of about 48 hours each; part of the first tier was available at launch. Open to DSPs in community settings who work for a Regional Center service provider. |
 
-A supported living home is, by the rules' own definition, not a licensed care facility. The 70-hour rule is written for licensed facilities; for SLS, the rules require the agency's orientation and yearly training. The Regional Center may waive those for an agency serving no more than one home if quality will not suffer.
+A supported living home is, by the rules' own definition, not a licensed care facility. The 70-hour rule applies to licensed facilities. For SLS, staff must attend orientation within their first two weeks on the job and receive training at least once a year. The Regional Center may waive those for an agency serving no more than one home if quality will not suffer.
 
 SLS staff must also be able to give first aid and CPR "as appropriate to the need" of the person they support, and hold any license the work legally requires.
 
@@ -95,10 +96,10 @@ If you suspect abuse or neglect of an older or dependent adult in Los Angeles Co
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/free-advocacy-help-los-angeles-county"
     text: "trợ giúp bênh vực miễn phí tại Quận Los Angeles"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Quý vị không cần nói tiếng Anh mới nhận được dịch vụ của Trung tâm khu vực cho người thân của mình. Luật California ghi rằng Trung tâm khu vực phải lập kế hoạch bằng ngôn ngữ ưa dùng của người đó, hoặc của gia đình khi thích hợp, phải cung cấp bản kế hoạch bằng ngôn ngữ đó, và phải cung cấp thông dịch viên trong quá trình kháng cáo.
+Quý vị không cần biết tiếng Anh mới nhận được dịch vụ của Trung tâm khu vực. Theo luật California, khi lập kế hoạch, Trung tâm khu vực phải dùng ngôn ngữ mà người nhận dịch vụ hoặc gia đình họ (khi thích hợp) muốn dùng. Trung tâm cũng phải cung cấp bản kế hoạch bằng ngôn ngữ đó và có thông dịch viên trong quá trình kháng cáo.
 
 Bài hướng dẫn này giải thích những quyền đó, những gì các Trung tâm khu vực ở Quận Los Angeles cho biết họ cung cấp, và cách tìm nhân viên hỗ trợ nói được ngôn ngữ của quý vị. Để biết những điều cơ bản, xin xem [Trung tâm khu vực làm gì](/vi/blog/what-regional-centers-do).
 
@@ -99,8 +100,8 @@ Những câu này đi cùng rất hợp với [những câu nên hỏi một cơ
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt, và trang web này có cả ba thứ tiếng. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt, và trang web này có cả ba thứ tiếng. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

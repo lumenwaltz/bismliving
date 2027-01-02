@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#faq"
     text: "Nuestras preguntas frecuentes"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Muchas familias se hacen la misma pregunta cuando oyen hablar por primera vez de la vida con apoyo: «¿Mi hijo o hija de verdad calificaría?». Es una pregunta justa. Las reglas pueden parecer confusas, y nadie quiere ilusionarse en vano.
+«¿Mi hijo o mi hija reúne los requisitos para la vida con apoyo?»
 
-Esta guía explica en lenguaje sencillo quién califica para los servicios de vida con apoyo en California. La elegibilidad tiene dos niveles. Primero, la persona tiene que ser elegible para recibir servicios del Centro Regional. Segundo, tiene que cumplir algunas reglas propias de los Servicios de Vida con Apoyo (SLS). También explicaremos cómo presentar la solicitud si su ser querido todavía no es cliente de un Centro Regional.
+En California conviene revisar dos cosas. ¿La persona cumple los requisitos para recibir servicios del Centro Regional? ¿Cumple también los de los Servicios de Vida con Apoyo (SLS)? Si aún no ha presentado una solicitud al Centro Regional, más adelante explicamos cómo hacerlo.
 
 ## Dos niveles de elegibilidad
 
@@ -82,7 +83,7 @@ Una vez que la persona es cliente de un Centro Regional, los SLS tienen algunos 
 - **Viven, o quieren vivir, en una vivienda de la que son dueños o que alquilan, y que controlan como suya**
 - **No viven en el hogar de uno de los padres ni de un tutor (conservator)**
 
-Ese último punto es importante. Los SLS no se brindan en el hogar de uno de los padres ni en el hogar de un tutor. Si su hijo o hija adulto tiene un tutor, o usted está pensando en uno, nuestro artículo sobre [la tutela de un adulto (conservatorship) y la toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making) explica las opciones.
+Ese último punto es importante. Los SLS no se brindan en el hogar de uno de los padres ni en el hogar de un tutor. Si su hijo adulto o su hija adulta tiene un tutor, o usted está pensando en uno, nuestro artículo sobre [la tutela de un adulto (conservatorship) y la toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making) explica las opciones.
 
 ### El nivel de discapacidad no es un obstáculo
 
@@ -122,13 +123,13 @@ Un «no» no siempre es la respuesta final. Si el Centro Regional determina que 
 
 **¿Los ingresos de la familia afectan la elegibilidad?** No. Los ingresos de la familia y la situación migratoria no afectan la elegibilidad para el Centro Regional.
 
-**Mi hijo o hija adulto tiene 30 años y nunca recibió servicios del Centro Regional. ¿Todavía podemos presentar la solicitud?** Por lo general, sí. Lo que importa es que la discapacidad del desarrollo haya comenzado antes de los 18 años, no cuándo presentó la solicitud por primera vez.
+**Mi hijo adulto o mi hija adulta tiene 30 años y nunca recibió servicios del Centro Regional. ¿Todavía podemos presentar la solicitud?** Por lo general, sí. Lo que importa es que la discapacidad del desarrollo haya comenzado antes de los 18 años, no cuándo presentó la solicitud por primera vez.
 
 **¿Alguien puede recibir SLS mientras vive con sus padres?** Por lo general, no. Los SLS son para una vivienda de la que la persona es dueña o que alquila, no para el hogar de uno de los padres o de un tutor. Los Servicios de Vida Independiente (ILS) se pueden brindar en el hogar de uno de los padres.
 
 ## Cómo puede ayudar Bism
 
-Bism es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS a adultos de 18 años o más. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Si tiene dudas sobre la situación de su ser querido, con gusto lo conversamos con usted. [Nuestras preguntas frecuentes](/es/#faq) responden otras preguntas comunes.
+Bism es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS a adultos de 18 años o más. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si tiene dudas sobre la situación de su ser querido, con gusto lo conversamos con usted. [Nuestras preguntas frecuentes](/es/#faq) responden otras preguntas comunes.
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. Si su ser querido ya es cliente de un Centro Regional, también puede preguntarle a su coordinador de servicios sobre agregar SLS al IPP.
 

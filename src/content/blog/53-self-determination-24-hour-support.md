@@ -23,11 +23,12 @@ internalLinks:
   - href: "/blog/self-determination-spending-plan-own-home"
     text: "a spending plan for moving out"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-If your adult child needs someone nearby day and night, you may have two questions about the Self-Determination Program. Can it pay for round-the-clock support? And if it can, will you end up running a 24-hour staff on your own?
+Can the Self-Determination Program (SDP) pay for support around the clock? If someone calls in sick on the night shift, who finds a replacement?
 
-The short answers: the program can pay for a day-and-night plan, but it does not create a bigger budget, and how much of the running falls on the family depends on whom you hire. This guide explains both. For how 24-hour support works in traditional supported living, see [24-hour supported living](/blog/24-hour-supported-living). For the program basics, see [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
+The program can pay for support day and night, but joining doesn't increase your budget. If you hire workers directly, you arrange coverage. If you use an agency, ask how it covers missed shifts. For how 24-hour support works in traditional supported living, see [24-hour supported living](/blog/24-hour-supported-living). For the program basics, see [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
 ## Is 24-hour support allowed in the program?
 
@@ -107,8 +108,8 @@ Timing matters most. Traditional Regional Center services stop the day before th
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Bism's support is available up to 24 hours a day when the person's plan calls for it, delivered in the person's own home. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese.
 
-Bism can start planning with you before your budget and spending plan are approved. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism can start planning with you before your budget and spending plan are approved. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

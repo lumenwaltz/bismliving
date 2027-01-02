@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/turning-18-conservatorship-supported-decision-making"
     text: "hỗ trợ ra quyết định"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Đồ đạc đã dỡ xong và con em quý vị đang ngủ trong chính ngôi nhà của mình. Giờ thì sao?
+Tuần đầu ở nhà mới trôi qua rất nhanh. Những nơi nào cần được báo ngay về địa chỉ mới? Việc nào có thể chờ đến khi quý vị biết giờ giấc sinh hoạt có phù hợp hay không?
 
 Bài hướng dẫn của chúng tôi về [lên kế hoạch dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home) nói về những tháng trước khi dọn. Bài này nói về ba tháng đầu tiên sau khi dọn ra sống có hỗ trợ: những giấy tờ không thể chờ, đơn xin IHSS, kiểm tra xem kế hoạch có khớp với cuộc sống thực tế không, và cách giữ gần gũi mà không giành làm thay mọi chuyện.
 
@@ -97,10 +98,10 @@ Nếu con em quý vị muốn được giúp khi ra quyết định, xin xem bà
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, và giúp tìm người ở chung phù hợp.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-El Condado de Los Ángeles es enorme. Se extiende desde la playa hasta el desierto alto e incluye decenas de ciudades. Por eso, cuando su familia empieza a buscar servicios de vida con apoyo en Los Ángeles, una de las primeras preguntas es sencilla: ¿con quién tenemos que hablar?
+¿A qué Centro Regional debe llamar para preguntar por la vida con apoyo en el Condado de Los Ángeles? Tenga a mano su dirección completa.
 
-La respuesta depende de dónde vive. Al Condado de LA lo atienden 7 Centros Regionales distintos, y cada uno cubre su propia parte del condado. Las zonas siguen los distritos de salud del condado, no los límites de las ciudades, y algunos códigos postales están divididos entre dos o incluso tres Centros Regionales. Esta guía presenta esos Centros Regionales, explica cómo el proceso es el mismo en todas partes pero las políticas locales pueden variar, ofrece una mirada honesta a la vivienda en Los Ángeles y comparte consejos para elegir un proveedor que conozca su Centro Regional.
+Los siete Centros Regionales del condado se dividen el territorio según los distritos de salud. Un mismo código postal puede abarcar zonas de dos o hasta tres centros.
 
 ## Qué son los servicios de vida con apoyo
 
@@ -107,7 +108,7 @@ Nuestra lista de [preguntas para hacerle a una agencia de vida con apoyo](/es/bl
 
 ## Cómo puede ayudar Bism
 
-Bism ofrece SLS y Servicios de Vida Independiente (ILS) a adultos neurodivergentes. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale, y nuestro personal habla inglés, español y vietnamita. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism ofrece SLS y Servicios de Vida Independiente (ILS) a adultos neurodivergentes. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale, y nuestro personal habla inglés, español y vietnamita. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar con su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 

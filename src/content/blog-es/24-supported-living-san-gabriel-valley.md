@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/who-pays-for-supported-living"
     text: "quién paga la vida con apoyo"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si usted vive en el Valle de San Gabriel o en el Valle de Pomona, esta guía reúne los detalles locales que verificamos en diciembre de 2026. Para saber cómo funciona la vida con apoyo en todo el condado, lea nuestro resumen sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
+Si vive en el Valle de San Gabriel o en el de Pomona, aquí encontrará a qué número llamar y cómo pedir apoyo en casa. Verificamos los teléfonos y las pautas de servicio en diciembre de 2026. Para otras zonas, consulte nuestra guía sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
 
 *Bism es una agencia independiente. Esta guía no fue escrita ni respaldada por San Gabriel/Pomona Regional Center (Centro Regional San Gabriel/Pomona).*
 
@@ -92,14 +93,14 @@ SG/PRC puede pagar la capacitación en movilidad, y su Unidad de Transporte (Tra
 
 **Vivo en Pasadena. ¿Mi Centro Regional es SG/PRC o Lanterman?** Depende de su dirección, y algunos códigos postales de Pasadena y Altadena se comparten. Escriba la dirección completa de su casa en el buscador del estado en dds.ca.gov/rc/lookup-rcs-by-county para confirmarlo.
 
-**¿Puede mi hijo o hija adulto recibir ILS mientras vive con nosotros en el Valle de San Gabriel?** Sí, en general, cuando el equipo del IPP está de acuerdo en que los ILS le van a ayudar.
+**¿Puede mi hijo adulto o mi hija adulta recibir ILS mientras vive con nosotros en el Valle de San Gabriel?** Sí, en general, cuando el equipo del IPP está de acuerdo en que los ILS le van a ayudar.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, y búsqueda de compañeros de vivienda. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

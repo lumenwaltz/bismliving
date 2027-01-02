@@ -73,11 +73,16 @@ image:
   width: 1200
   height: 1087
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
+
+After rent, how much would be left for groceries, a phone and an occasional meal out?
 
 An adult whose only income is SSI usually cannot rent a studio at market price in Los Angeles. The full 2027 payment for a disabled adult living on their own is $1,268.94 a month, and a studio usually costs more. It can work with a shared home, a housing voucher or a low-rent apartment. Support staff are paid for separately.
 
 That last point changes the question. You are not asking whether SSI can pay for rent and care. You are asking whether it can pay for rent, food, a phone and a bit of life. The budgets below are for an adult who gets Regional Center services.
+
+The sample budgets below are for an adult who receives Regional Center services.
 
 ## The number everything starts from
 
@@ -161,8 +166,8 @@ This page can't tell you what is right for one person's benefits. A benefits cou
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS, and supports adults across Los Angeles County. We don't pay rent, and we can't move anyone up a housing list. Roommate matching is offered, which matters if the shared house is the month that fits.
 
-We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. If you are still looking for a place, start with [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles).
+We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If you are still looking for a place, start with [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

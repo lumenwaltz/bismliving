@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de vida con apoyo de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Su ser querido quiere un lugar propio, y usted ha oído que los Servicios de Vida con Apoyo (SLS) podrían ayudar. Pero ¿por dónde se empieza realmente? ¿A quién llama, qué pide y cuánto tiempo va a tardar?
+Si ya tiene un coordinador de servicios en el Centro Regional, puede empezar con una llamada. «Me gustaría vivir en mi propio hogar. ¿Podemos hablar de los Servicios de Vida con Apoyo (SLS)?»
 
-Esta guía explica cómo obtener servicios de vida con apoyo a través de su Centro Regional de California, un paso a la vez. Usted sabrá qué pasa en cada etapa, cuánto suele tardar el proceso y qué hábitos sencillos ayudan a que las cosas avancen. Los pasos son parecidos en todos los Centros Regionales, pero los detalles locales pueden variar, así que siempre consulte con su coordinador de servicios.
+Pregunte cuál es el siguiente paso y cuándo puede esperar una respuesta. Los pasos son parecidos en toda California, aunque algunos detalles varían según el Centro Regional.
 
 ## Antes de empezar
 
@@ -103,7 +104,7 @@ A veces el Centro Regional dice que no, u ofrece menos de lo que usted pidió. S
 
 ## Cómo puede ayudar Bism
 
-Bism es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Si elige a Bism, podemos realizar la evaluación de SLS y trabajar con usted y con su coordinador de servicios en un plan organizado alrededor de la persona. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre los [servicios de vida con apoyo de Bism](/es/#services).
+Bism es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si elige a Bism, podemos realizar la evaluación de SLS y trabajar con usted y con su coordinador de servicios en un plan organizado alrededor de la persona. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre los [servicios de vida con apoyo de Bism](/es/#services).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede pedirle a su coordinador de servicios que agregue SLS a su IPP y que indique a Bism como la agencia que usted eligió.
 

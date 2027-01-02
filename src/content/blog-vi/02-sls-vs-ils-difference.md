@@ -21,11 +21,14 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Trong một buổi họp ở Trung tâm khu vực, quý vị có thể nghe hai tên gọi nghe gần như giống nhau: Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Cả hai đều giúp người lớn khuyết tật phát triển sống tự lập hơn. Cả hai đều do Trung tâm khu vực tài trợ. Vậy thật sự khác nhau ở chỗ nào?
+Lấy chuyện nấu bữa tối làm ví dụ. Người thân của quý vị muốn học nấu món mình thích? Hay họ cần có người phụ nấu hầu như mỗi tối?
 
-Bài hướng dẫn này so sánh dịch vụ SLS và ILS song song với nhau. Quý vị sẽ biết với mỗi dịch vụ, người đó có thể sống ở đâu, mỗi dịch vụ thường giúp đỡ nhiều đến mức nào, và cách một số gia đình dùng dịch vụ ILS làm bước đầu tiên trước khi chuyển sang sống có hỗ trợ.
+Trung tâm khu vực tài trợ cả Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) lẫn Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) cho người lớn khuyết tật phát triển. Dịch vụ ILS chú trọng việc học và duy trì kỹ năng. Dịch vụ SLS có thể bao gồm việc hỗ trợ thường xuyên tại nhà.
+
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 ## So sánh nhanh dịch vụ SLS và ILS
 
@@ -105,7 +108,7 @@ Xin mang những câu trả lời này đến gặp điều phối viên dịch 
 
 ## Bism có thể giúp gì
 
-Bism cung cấp cả dịch vụ SLS lẫn dịch vụ ILS cho người lớn khuyết tật phát triển, nên quý vị không phải bắt đầu lại với một cơ quan mới nếu nhu cầu thay đổi. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Dịch Vụ Sống Có Hỗ Trợ (SLS) của chúng tôi mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism cung cấp cả dịch vụ SLS lẫn dịch vụ ILS cho người lớn khuyết tật phát triển, nên quý vị không phải bắt đầu lại với một cơ quan mới nếu nhu cầu thay đổi. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Dịch Vụ Sống Có Hỗ Trợ (SLS) của chúng tôi mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP của quý vị.
 

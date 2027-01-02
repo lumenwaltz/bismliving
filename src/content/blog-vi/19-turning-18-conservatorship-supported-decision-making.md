@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ sống có hỗ trợ và dịch vụ ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Sinh nhật 18 tuổi là một dấu mốc lớn với bất kỳ gia đình nào. Khi con em quý vị bị khuyết tật phát triển, dấu mốc này cũng có thể kéo theo rất nhiều câu hỏi. Bây giờ ai sẽ ký giấy tờ y tế? Gia đình có cần xin quyền bảo hộ không? Hỗ trợ ra quyết định ở California diễn ra như thế nào?
+Khi con tròn 18 tuổi, ai sẽ ký giấy tờ ở phòng mạch? Nếu con muốn có người giải thích từng lựa chọn trước khi ký thì sao? Gia đình có thể bắt đầu từ những câu hỏi này khi tìm hiểu về việc hỗ trợ ra quyết định và quyền bảo hộ ở California.
 
 Bài hướng dẫn này giới thiệu tổng quát bằng lời lẽ dễ hiểu. Quý vị sẽ biết những gì thay đổi khi tròn 18 tuổi, những điều cơ bản về quyền bảo hộ hạn chế, những lựa chọn ít hạn chế hơn mà California yêu cầu tòa án phải xem xét, và các lựa chọn này liên quan thế nào đến dịch vụ dành cho người lớn như Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Đây chỉ là thông tin tổng quát. Bài viết không cho quý vị biết lựa chọn nào là đúng cho gia đình mình. Để được tư vấn về hoàn cảnh riêng, xin nói chuyện với một luật sư hoặc một văn phòng bênh vực miễn phí (xem phần «Nơi tìm trợ giúp» bên dưới). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
@@ -135,7 +136,7 @@ Nhiều gia đình bắt đầu nghĩ đến những câu hỏi này từ tuổi
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn từ 18 tuổi trở lên, có văn phòng tại Glendale. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi không đưa ra lời khuyên pháp lý. Tìm hiểu thêm về [dịch vụ sống có hỗ trợ và dịch vụ ILS của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn từ 18 tuổi trở lên, có văn phòng tại Glendale. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi không đưa ra lời khuyên pháp lý. Tìm hiểu thêm về [dịch vụ sống có hỗ trợ và dịch vụ ILS của Bism](/vi/#services).
 
 Nếu gia đình quý vị đang chuẩn bị cho dịch vụ người lớn, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ ILS hoặc SLS vào IPP.
 

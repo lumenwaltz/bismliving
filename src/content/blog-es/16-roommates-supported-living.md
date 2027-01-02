@@ -21,11 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "nuestros servicios de vida con apoyo"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Muchas familias empiezan a pensar en un compañero de vivienda en la vida con apoyo por una razón sencilla: la renta en Los Ángeles es alta. Otras esperan que un compañero de vivienda traiga amistad. Algunos adultos quieren un lugar solo para ellos, y eso también está bien.
-
-Si usted o su hijo adulto o hija adulta está por comenzar los Servicios de Vida con Apoyo (SLS), esta guía explica si es obligatorio tener un compañero de vivienda, las ventajas y desventajas, cómo funciona la búsqueda, qué preguntarle a un posible compañero y qué hacer si las cosas dejan de funcionar.
+Para recibir Servicios de Vida con Apoyo (SLS) no hace falta compartir la vivienda. En Los Ángeles puede resultar más fácil pagar la renta entre dos, pero también conviene hablar de la convivencia. ¿Cuánto silencio necesita por la noche? ¿Con qué frecuencia recibe visitas?
 
 ## ¿Es obligatorio tener un compañero de vivienda en la vida con apoyo?
 
@@ -117,7 +116,7 @@ Si le preocupa el papel de la agencia, recuerde que usted puede cambiar de prove
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. La búsqueda de compañeros de vivienda forma parte de [nuestros servicios de vida con apoyo](/es/#services). Nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. La búsqueda de compañeros de vivienda forma parte de [nuestros servicios de vida con apoyo](/es/#services). Nuestro personal habla inglés, español y vietnamita.
 
 Para hablar sobre la vida con apoyo o la búsqueda de compañeros de vivienda, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS a su IPP.
 

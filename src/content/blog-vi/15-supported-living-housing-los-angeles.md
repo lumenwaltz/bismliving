@@ -21,13 +21,12 @@ internalLinks:
   - href: "/vi/#faq"
     text: "phần Câu hỏi thường gặp của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Tìm chỗ ở thường là phần khó nhất của sống có hỗ trợ. Có thể quý vị đã được Trung tâm khu vực (Regional Center) đồng ý và đã chọn được cơ quan, nhưng vẫn thấy bế tắc ở một câu hỏi: rốt cuộc con em mình sẽ sống ở đâu?
+Có khi quý vị đã chọn được cơ quan hỗ trợ mà vẫn chưa tìm được chỗ ở vừa túi tiền tại Los Angeles. Sau khi trừ tiền chợ, điện, nước, ga và đi lại, mỗi tháng còn bao nhiêu để trả tiền nhà?
 
-Nếu quý vị đang tìm nhà ở cho người lớn khuyết tật phát triển tại Los Angeles, quý vị không đơn độc, và quý vị không làm gì sai cả. LA là nơi thuê nhà đắt đỏ. Nhưng vẫn có những lựa chọn thật sự, và một kế hoạch rõ ràng giúp việc tìm kiếm bớt choáng ngợp.
-
-Bài hướng dẫn này nói về cách nhà ở vận hành trong sống có hỗ trợ, một cái nhìn thật lòng về ngân sách, Section 8 và nhà ở giá phải chăng, người ở chung, và một danh sách giúp chọn một ngôi nhà an toàn.
+Dựa vào số tiền đó, quý vị có thể cân nhắc việc ở chung, nộp đơn xin thuê nhà giá phải chăng hoặc tìm nơi đang nhận ghi danh vào danh sách chờ Section 8.
 
 ## Bắt đầu từ điều cơ bản: ngôi nhà thuộc về người đó
 
@@ -130,7 +129,7 @@ Quan trọng nhất, hãy hỏi con em quý vị cảm thấy thế nào về ch
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Dịch vụ SLS của chúng tôi có giúp tìm người ở chung phù hợp. Xem thêm các câu trả lời trong [phần Câu hỏi thường gặp của Bism](/vi/#faq).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Dịch vụ SLS của chúng tôi có giúp tìm người ở chung phù hợp. Xem thêm các câu trả lời trong [phần Câu hỏi thường gặp của Bism](/vi/#faq).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP.
 

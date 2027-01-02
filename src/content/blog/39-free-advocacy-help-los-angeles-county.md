@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/self-determination-program-vs-supported-living"
     text: "the Self-Determination Program"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-When a Regional Center says no, cuts hours or stops answering, you may wonder whether the only option is a private lawyer. In Los Angeles County there are offices that give free help to adults with developmental disabilities and their families, and others that explain rights and options. Each does different things, and none can take every case.
+If your Regional Center cuts hours, denies a request or stops returning calls, there are places in Los Angeles County you can call for free help. Some offices can take a case. Others can explain your rights and help you decide what to do next. No office can take every case.
 
 We copied the phone numbers and addresses from each office's own website in December 2026. Call before you visit.
 
@@ -111,8 +112,8 @@ Have the person's recent IPP and any notice ready when you call. Our guide to [b
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

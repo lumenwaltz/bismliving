@@ -54,9 +54,12 @@ image:
   width: 1200
   height: 1158
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-El Apoyo Familiar Coordinado (CFS) es un servicio de California para adultos de 18 años o más que son clientes de un Centro Regional y viven con su familia. Un trabajador ayuda al adulto y a la familia a encontrar servicios, organizar citas y ayuda de respaldo, planificar para el futuro y desarrollar habilidades en casa. Se pide por medio del coordinador de servicios.
+Si vive con su familia y necesita ayuda para organizar citas, encontrar servicios o preparar un plan de respaldo, pregunte a su coordinador de servicios por el Apoyo Familiar Coordinado (CFS).
+
+En California, el CFS está dirigido a clientes de un Centro Regional de 18 años o más que viven con su familia. Un trabajador también puede ayudarle a practicar habilidades en casa y hacer planes para el futuro.
 
 Se creó después de que [las familias le dijeron al estado](https://www.dds.ca.gov/wp-content/uploads/2023/06/CFS-Fact-Sheet-Individual-Family-3.2023-English.pdf) que había muy poco para los adultos que eligen quedarse en el hogar familiar. Si usted hace todas las llamadas, llena todos los formularios y no tiene a nadie que tome su lugar, este es el servicio que le conviene conocer. ¿Todavía no es cliente? Empiece por [cómo solicitar los servicios siendo adulto](/es/blog/apply-for-regional-center-services-as-an-adult).
 
@@ -152,7 +155,7 @@ Para el Apoyo Familiar Coordinado, la primera llamada es a su coordinador de ser
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Los ILS pueden empezar mientras su hijo o hija vive con usted: los nuestros enseñan presupuesto, cocina, transporte y autodefensa. Si más adelante su hijo o hija quiere un hogar propio, también ofrecemos SLS.
 
-Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
 Si en su lista hay habilidades o una mudanza futura, use el formulario «Solicitar servicios» en bismliving.com y díganos cuál de las dos cosas. Le responderemos en un día hábil.
 

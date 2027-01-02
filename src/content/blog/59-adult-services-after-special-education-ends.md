@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/turning-18-conservatorship-supported-decision-making"
     text: "turning 18: conservatorship and supported decision-making"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-For many families, school is the one place that has been there every weekday for years. Then, somewhere around 22, it stops. Knowing the exact date, and what can be lined up before it, takes a lot of the fear out of that change.
+What will Monday morning look like once school ends? Ask the school for the exact date special education services will end, then work backward to plan for that first week.
 
 This guide explains when special education ends in California, how transition planning works, what the Regional Center can and cannot pay for while your young adult is still in school, and the living options that open up after.
 
@@ -108,10 +109,10 @@ Decisions about legal authority often come up at the same time. See [turning 18:
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Bism now also works with people in the Self-Determination Program.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Bism now also works with people in the Self-Determination Program.
 
 Our services include daily living skills training and employment and education support, and our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it.
 
-If your young adult's last school year is coming up, tell us the expected last day and what they hope to do next. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+If your young adult's last school year is coming up, tell us the expected last day and what they hope to do next. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -45,9 +45,12 @@ image:
   width: 1200
   height: 1062
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Trong Chương Trình Tự Quyết (Self-Determination Program, SDP), tự thuê nhân viên có thể tốn ít hơn cho mỗi giờ so với dùng một cơ quan. Nhưng tiền lương chỉ là một phần của chi phí. Trước khi so sánh, hãy cộng thêm các chi phí của chủ thuê, như thuế lương, bảo hiểm bồi thường cho người lao động (workers' compensation) và ngày nghỉ bệnh có lương. Còn mức giá mỗi giờ của một cơ quan thì nên gồm sẵn những chi phí đó cho nhân viên của họ.
+Khi so sánh giá mỗi giờ của cơ quan với lương mỗi giờ của nhân viên, quý vị còn phải tính thêm những khoản nào ngoài tiền lương?
+
+Nếu tự thuê người qua Chương Trình Tự Quyết (Self-Determination Program, SDP), hãy cộng thêm thuế lương, bảo hiểm bồi thường cho người lao động và tiền nghỉ bệnh có lương. Giá của cơ quan thường đã tính các khoản này cho nhân viên của họ. Tính đủ rồi, tự thuê người vẫn có thể ít tốn hơn.
 
 Chúng tôi là một cơ quan, vì vậy xin quý vị nhớ điều đó khi đọc bài này. Mục đích là đưa ra một bài tính công bằng mà quý vị có thể tự làm, dù kết quả nghiêng về bên nào. Để biết bên nào làm việc gì, kể cả ai là chủ thuê theo pháp luật, xin xem bài hướng dẫn trước của chúng tôi về việc [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers).
 
@@ -145,6 +148,6 @@ Nếu điều quan trọng nhất là chi phí thấp nhất cho mỗi giờ, v�
 
 Nếu quý vị muốn để một cơ quan lo việc nhân viên, hãy so sánh ít nhất hai nơi. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

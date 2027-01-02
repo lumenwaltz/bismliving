@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's supported living services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Your loved one wants a place of their own, and you have heard that Supported Living Services (SLS) could help. But where do you actually start? Who do you call, what do you ask for, and how long will it take?
+If you already have a Regional Center service coordinator, you can start with a call. "I'd like to live in my own place. Can we talk about Supported Living Services (SLS)?"
 
-This guide explains how to get supported living services through your California Regional Center, one step at a time. You will learn what happens at each stage, how long the process usually takes, and simple habits that help keep things moving. The steps are similar across Regional Centers, but local details can differ, so always check with your service coordinator.
+Ask what happens next and when to expect a reply. The steps are similar across California, though some details vary by Regional Center.
 
 ## Before you begin
 
@@ -101,7 +102,7 @@ Sometimes the Regional Center says no, or offers less than you asked for. If the
 
 ## How Bism can help
 
-Bism is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. If you choose Bism, we can carry out the SLS assessment and work with you and your service coordinator on a plan built around the person. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's supported living services](/#services).
+Bism is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If you choose Bism, we can carry out the SLS assessment and work with you and your service coordinator on a plan built around the person. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's supported living services](/#services).
 
 Use the Request services form on bismliving.com and we will reply within one business day. You can also ask your service coordinator to add SLS to your IPP and name Bism as your chosen agency.
 
