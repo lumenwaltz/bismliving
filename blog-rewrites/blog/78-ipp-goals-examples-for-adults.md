@@ -3,10 +3,10 @@ number: 78
 slug: "ipp-goals-examples-for-adults"
 title: "IPP Goals for Adults: Examples You Can Bring to the Meeting"
 h1: "30 IPP Goals for Adults, With Blanks for the Person's Own Words"
-description: "Thirty IPP goals for adults with developmental disabilities, organized by life area, with blanks to fill in, a concrete first step, and supports to ask about."
+description: "Thirty IPP goals for adults with developmental disabilities, by life area, with blanks to fill in, a first step for each and the support to ask about."
 keyword: "ipp goals examples for adults regional center"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/independent-living-skills-goals-examples"
@@ -44,19 +44,21 @@ linkFrom:
 datePublished: 2026-12-31
 ---
 
-Sitting down to write Individual Program Plan (IPP) goals can feel strangely formal, when what you're really talking about is a real person's everyday life. A strong IPP goal for an adult names something they genuinely want, sets a concrete first step with a date, and says who will help make it happen. "By March, I will eat with my sister every Sunday, and my brother will drive me" is a goal. "Will receive 40 hours of support" is a service—and it always works best to write the goal first.
+"By March, I will eat with my sister every Sunday, and my brother will drive me."
 
-This guide is built for adults who are Regional Center clients and the family members or supporters preparing alongside them. [State law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) says IPP goals must grow out of the person's own needs, preferences, and life choices, with clear time limits and a simple way to see progress.
+That IPP goal tells the team what matters to you, when you'll start and who will help. Write that part first. A phrase like "40 hours of support" belongs in the list of services.
+
+This page is for adults who are Regional Center clients and the people helping them. IPP means Individual Program Plan. [State law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) says its goals must rest on the person's needs, preferences and life choices. The steps need a time limit and a way to see progress.
 
 ## How to use the list
 
-California's standardized IPP form—scheduled to be used for every plan by the end of 2027—organizes life into 12 areas. The [state's IPP page](https://www.dds.ca.gov/rc/ipp/) notes that a plan needs at least one life area and that a Regional Center shouldn't impose a set quota. Keep one practical rule in mind, though: every service the Regional Center funds has to connect to its matching life area in the plan. Before you leave an area blank, double-check that no current service depends on it.
+The state's plan form, due to be used for every plan by the end of 2027, sorts life into 12 areas. The [state's IPP page](https://www.dds.ca.gov/rc/ipp/) says a plan needs at least one of them, and that a Regional Center should not set a number. But each service the Regional Center pays for needs its life area in the plan. Before you leave an area out, check that no current service depends on it.
 
-1. Read a few of these wishes out loud with your adult child, and skip anything that gets a shrug.
-2. Fill in the blanks using their own words, then adjust the first step so it fits their real routine.
-3. Bring your marked-up list to the meeting. Think of the last column as a starting point for supports to ask about—not a guarantee that every item will be approved.
+1. Read some of the wishes aloud with your adult child. Skip any that get a shrug.
+2. Fill the blanks with their words, and change the first step to fit.
+3. Bring the page to the meeting. The last column is a support to ask about, not a promise that it will be approved.
 
-Throughout these examples, "I" means the adult client. A plan can be written in first person whenever the person asks for it.
+"I" is the adult. A plan can be written that way if the person asks.
 
 ## 30 goals to fill in
 
@@ -84,7 +86,7 @@ On the form: Relationships (6 to 9); Personal/Emotional Growth (10).
 | 9. I want to know who will help me when my (parent) cannot. | By summer, my family and I will write it down. | Service coordinator; brothers and sisters |
 | 10. I want to remember (person who died) by (what I want to do). | On (date), I will visit or make a photo book. | Family; a grief counselor |
 
-For goal 9, you can start with our template for [a written plan for that day](/blog/caregiver-succession-plan-regional-center).
+For goal 9, use our form for [a written plan for that day](/blog/caregiver-succession-plan-regional-center).
 
 ### Work, learning and money
 
@@ -134,22 +136,22 @@ On the form: Choice/Advocacy (26 to 28); Safety Considerations (29, 30).
 | 29. I want to be alone at home for (how long) and feel safe. | By April, I will try 30 minutes, with a call at the end. | Skills training; phone or door device |
 | 30. I want to know what to do if someone hurts or pressures me. | By March, I will name two people I would tell. | Safety class; service coordinator |
 
-Make sure the whole planning team agrees on goals 24 and 29 before anyone tries them out. One extra note on goal 29: if your loved one receives protective supervision through In-Home Supportive Services (IHSS)—which is designed for people who need someone present 24 hours a day—ask carefully how that goal should be worded before putting it on paper.
+Agree on goals 24 and 29 with the whole team before anyone tries them. If the person gets protective supervision from In-Home Supportive Services (IHSS), which is for people who need someone there 24 hours a day, ask how goal 29 should be worded.
 
-Looking for goals focused on cooking, paying bills, or learning bus routes? See our [20 worded examples for skills training](/blog/independent-living-skills-goals-examples).
+For cooking, bills and bus routes, use our [20 worded examples for skills training](/blog/independent-living-skills-goals-examples).
 
 ## Turn a service request into a goal
 
-When you walk into a meeting asking for more support hours, the team needs to see the real life behind the request. A great way to translate it is to ask: **what would be different in an ordinary week?** Here are two made-up examples—each will still need a target date and a named helper once you put it in the plan:
+If you plan to ask for more hours, the team needs to know what they are for. Ask: **what would be different in an ordinary week?** Here are two made-up examples. Each still needs a date and a helper.
 
 - "More hours" becomes "I want to be out in the evening twice a month, and come home when I am ready."
 - "Supported living" becomes "I want my own front door, near my job, with help at breakfast and bedtime."
 
-If moving into their own place is on your loved one's mind, take a look at the [signs that someone is ready to move](/blog/ready-for-supported-living) first.
+If the wish is to move out, read the [signs that someone is ready to move](/blog/ready-for-supported-living) first.
 
 ## One goal, all the way through the form
 
-Every life area on California's IPP form asks the exact same five prompts, drawn from the [state's guide for Regional Centers](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf). "Important to" captures what brings joy and meaning to the person's life; "Important for" captures what keeps them healthy and safe. Let's see how that looks for Marco, 34—an invented example using goal 25:
+Each life area on the form has the same five prompts. They come from the [state's guide for Regional Centers](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf). "Important to" is what matters most to the person. "Important for" is what keeps them healthy and safe. Marco, 34, is invented. He is using goal 25.
 
 | Prompt on the form | Marco's answer (invented) |
 |---|---|
@@ -159,24 +161,24 @@ Every life area on California's IPP form asks the exact same five prompts, drawn
 | What is important for me? | Taking my seizure medicine at 9. Getting home safely. |
 | What needs to be done? | If the team agrees, my agency moves four hours to Friday nights, starting in March. My cousin buys tickets. I set a 9:00 alarm. We check in June. |
 
-Notice how the final line spells out who owns each piece and exactly when it begins.
+The last line says who does each part and when it starts.
 
 ## If the person does not use speech
 
-Even when an adult doesn't use spoken words, the goal still belongs completely to them. Spend a month paying close attention to what they lean toward and what they push away, then put what you observed into plain language: "Ana smiles and stays longer when there is water. By June, she will go to the pool every Saturday with her brother." (Ana is invented.) Only write the goal in first person ("I") if the people who know them best feel sure it reflects their voice—otherwise use their name, just like here, and note in the plan how you know what they enjoy.
+The goal is still theirs. Watch for a month what they move toward and what they push away. Then write what you saw: "Ana smiles and stays longer when there is water. By June, she will go to the pool every Saturday with her brother." (Ana is invented.) Use "I" only if the people who know them best are sure. Otherwise write their name, as here. Say in the plan how you know.
 
 ## Frequently asked questions
 
-**What if we want something the person does not want?** If your concern is about health or safety, that belongs under "important for." Even then, keep the goal itself rooted in what your loved one actually cares about. A parent might worry about weight while the adult simply loves to dance—building in dancing twice a week honors both at once.
+**What if we want something the person does not want?** If it is about health or safety, write it under "important for". Either way, keep the goal theirs. A parent may care about weight and the person about dancing. Dancing twice a week can serve both.
 
-**How do we know if a goal is working?** The state's [Your Plan booklet](https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf) recommends checking in about every six months. Look at two simple questions: did the first step happen, and does your loved one still want this? People's interests change, and they're always allowed to drop a goal that no longer excites them—just check first that no current service relies on that life area.
+**How do we know if a goal is working?** The state's [Your Plan booklet](https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf) suggests a check about every six months. Ask whether the first step happened, and whether the person still wants it. They can drop a goal they no longer care about. Check first that no current service depends on that life area.
 
 ## How Bism can help
 
-Plenty of meaningful IPP goals don't require an agency at all—just a cousin, a neighborhood class, or a county program.
+Many of these goals need no agency, only a cousin, a class or the county.
 
-When your loved one does need support at home, Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS) serving adults across Los Angeles County. Every direct support staff member completes onboarding in person-centered planning, and our team speaks English, Spanish, and Vietnamese. We're vendored directly with Frank D. Lanterman Regional Center; if a different Regional Center serves you, it has to agree to use our services, and we're glad to check that alongside your service coordinator.
+For support at home, Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS), for adults across Los Angeles County. Our direct support staff complete onboarding in person-centered planning, and we speak English, Spanish and Vietnamese. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-Getting ready for your next meeting? Read [how to prepare and what to say](/blog/ipp-meeting-ask-for-sls-ils). Whenever you'd like to talk through home support, fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+See [how to prepare and what to say](/blog/ipp-meeting-ask-for-sls-ils) at the meeting. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

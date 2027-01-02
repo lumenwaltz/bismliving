@@ -2,10 +2,10 @@
 number: 8
 slug: "sls-assessment-what-to-expect"
 title: "The SLS Assessment: What to Expect, Step by Step"
-description: "Wondering what happens during an SLS assessment? Learn who conducts it, what the state questionnaire covers, how support hours are planned, and how your family can help."
+description: "What happens during an SLS assessment? Learn who does it, the standardized questionnaire, how support hours are planned and how your family can help."
 keyword: "SLS assessment"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/how-to-get-supported-living-services"
@@ -21,99 +21,99 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-You've finally asked the Regional Center for Supported Living Services (SLS), and now someone tells you the next step is an "SLS assessment." Hearing the word *assessment* makes plenty of parents tense up. Is it a test your loved one has to pass?
+Do you have to pass a test to get Supported Living Services (SLS)? No. During an assessment, the agency gets to know you and asks what help you'd need in your own home.
 
-The short answer is no. An SLS assessment isn't a pass-or-fail exam—it's simply a thoughtful process of getting to know your loved one and mapping out the support they'll need to live comfortably and safely in their own home. Below, we'll walk through who conducts the assessment, what actually happens along the way, how support hours come together, and how your family can help make it a smooth experience.
+It helps to describe an ordinary day, including the things someone else does for you now.
 
 ## Where the SLS assessment fits in the process
 
-Getting SLS up and running usually follows seven steps:
+Getting SLS usually follows a path like this:
 
-1. Let your Regional Center service coordinator know you want to pursue SLS.
-2. Attend an SLS orientation if your Regional Center requires one (some centers ask you to do this before the IPP meeting).
-3. Request an Individual Program Plan (IPP) meeting to talk through the goal.
-4. Choose an SLS agency that feels like a good fit.
-5. Wait for the Regional Center to arrange and pay for an SLS assessment, which is usually carried out by that agency.
-6. Let the agency draft a tailored service plan.
-7. Review and approve the plan as an IPP team—which may take another IPP meeting.
+1. Tell your Regional Center service coordinator that you want SLS.
+2. Attend an SLS orientation if your Regional Center requires one. Some Regional Centers ask you to do this before the IPP meeting.
+3. Ask for an Individual Program Plan (IPP) meeting to discuss it.
+4. Choose an SLS agency.
+5. The Regional Center arranges and pays for an SLS assessment, which is usually done by that agency.
+6. The agency writes a service plan.
+7. The IPP team reviews and approves the plan. You may need another IPP meeting for this.
 
-In short, the assessment sits right between your initial request and the start of services. For the big picture, take a look at [the full SLS process](/blog/how-to-get-supported-living-services). And if you haven't had that first IPP meeting yet, start with our guide to [preparing for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils).
+So the assessment comes after the request and before services begin. For the full picture, see [the full SLS process](/blog/how-to-get-supported-living-services). If you haven't had the IPP meeting yet, start with our guide to [preparing for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils).
 
 ## Who does the SLS assessment?
 
-In most cases, the assessment is done by the SLS agency you choose, and the Regional Center covers the cost. A few Regional Centers assign someone else to handle it, so check with your service coordinator to be sure. Before choosing, you're free to interview as many agencies as you'd like—ask your service coordinator for a list of vendored providers, or bring up an agency you already know.
+The assessment is usually done by the SLS agency you choose, and the Regional Center pays for it. Some Regional Centers have someone else do it, so ask your service coordinator. You can interview several agencies before picking one, ask your service coordinator for a list, or name an agency you already know.
 
-Because the agency doing the assessment is often the same one that will support your loved one day to day, treat this stage as a two-way fit check. Pay close attention to how the staff listen to your loved one and how openly they communicate with your family.
+Because the same agency may go on to provide services, the assessment is also a chance for both sides to see if it's a good fit. Pay attention to how the agency's staff listen to the person and treat your family.
 
 ## What happens during an SLS assessment
 
-Every agency has its own rhythm, yet most thorough assessments cover three main parts.
+Every agency works a little differently, but an assessment usually covers areas like these.
 
 ### Getting to know the person
 
-The agency spends real time with your loved one and may meet with them more than once. They're looking to understand:
+The agency spends time with the person, and may meet them more than once. They want to learn:
 
-- What your loved one wants for their life and their own home
-- Their strengths, interests, and everyday routines
-- What they handle independently, where they need a hand, and how they communicate best
-- Health needs, medications, and ongoing appointments
-- Any behaviors or safety concerns that call for a clear plan
-- Who is already in their corner, including family, friends, and neighbors
+- What the person wants for their life and their home
+- Their strengths, interests and routines
+- What they can do alone, what they need help with, and how they communicate
+- Health needs, medications and appointments
+- Any behaviors or safety concerns that need a plan
+- Who is already in their life, such as family, friends and neighbors
 
-A person-centered assessment puts the adult's own goals at the center. Your family's insight and history are genuinely valuable, while the final plan should reflect the life your loved one wants to build.
+A person-centered assessment puts the adult's own goals first. Families share helpful history, but the plan should reflect what the person wants.
 
 ### The standardized SLS questionnaire
 
-Alongside the agency's assessment, the IPP team fills out a brief state questionnaire about the person's supports. Among other things, it checks whether the planned medical, safety, and emergency supports are solid, and whether In-Home Supportive Services (IHSS) and help from family and friends are being used as fully as possible. Ask your service coordinator or agency how your Regional Center handles this step.
+The IPP team also fills out a short state questionnaire about the person's supports, and uses it together with the agency's assessment. It asks, for example, whether the planned medical, safety and emergency supports are enough, and whether In-Home Supportive Services (IHSS) and help from family and friends are being used as fully as possible. Ask your service coordinator or the agency how this works at your Regional Center.
 
 ### Building the support plan
 
-Pulling everything together, the agency writes a detailed service plan that typically lays out:
+Using what they learn, the agency writes a service plan. It usually covers:
 
-- **Support hours.** How many hours of support are needed, at what times of day, and for which everyday tasks.
-- **IHSS.** Regional Centers generally require anyone who may qualify for In-Home Supportive Services (IHSS) to apply, and they won't fund SLS to replace IHSS. That's why many plans blend IHSS hours with SLS hours. Read more about [how IHSS and SLS work together](/blog/ihss-and-supported-living-services).
-- **Natural supports.** The ongoing help that family, friends, or neighbors already provide and genuinely want to continue providing.
-- **Backup and emergency planning.** Who steps in if a staff member calls out sick, who to reach overnight, and what the plan is for a fire, earthquake, or medical emergency.
-- **Home and community goals.** Finding the right apartment or house, choosing housemates if wanted, getting around town, and building a real social life.
+- **Support hours.** How many hours of help, at what times of day, and for which tasks.
+- **IHSS.** The Regional Center generally requires people who may qualify for In-Home Supportive Services (IHSS) to apply, and won't buy SLS to replace IHSS. Many plans combine IHSS hours and SLS hours. Learn more about [how IHSS and SLS work together](/blog/ihss-and-supported-living-services).
+- **Natural supports.** Help that family, friends or neighbors already give and want to keep giving.
+- **Backup and emergency planning.** Who covers if a staff member is sick, who to call at night, and what to do in a fire, earthquake or medical emergency.
+- **Home and community goals.** Finding housing, choosing roommates if wanted, getting around and building a social life.
 
-For adults with higher support needs, the plan may include overnight help or staff around the clock. Under California law, support should be available as often and for as long as it's needed—though the exact hours approved depend on the person's assessed needs and the Regional Center's review of the plan. See our guide to [24-hour supported living](/blog/24-hour-supported-living) for more on how that works.
+For people with high needs, the plan may include overnight support or staff around the clock. The law says support should be available as often and for as long as it is needed. How many hours are approved depends on the person's assessed needs and on the Regional Center's review of the plan. See our guide to [24-hour supported living](/blog/24-hour-supported-living).
 
 ## How long does an SLS assessment take?
 
-Timing depends on the agency, your Regional Center, and how detailed your loved one's support needs are. When you interview agencies, ask how long their assessments typically take. Keep in mind that the overall journey to SLS—from your first request to move-in and services beginning—commonly takes several months.
+It varies by agency, by Regional Center and by how complex the person's needs are. Ask each agency you talk to how long its assessment usually takes. The whole SLS process, from first request to services starting, commonly takes several months.
 
-You can help keep momentum up by replying promptly to the agency's questions, gathering documents early, and checking in periodically with your service coordinator.
+You can help keep things moving by answering the agency's questions quickly, sharing documents early and staying in touch with your service coordinator.
 
 ## How families can help the assessment go well
 
-Nobody knows your loved one quite like you do, and your perspective makes a real difference. Here are five practical ways to help:
+You know your loved one well, and your input matters. Here are some ways to help:
 
-- **Write down a typical day.** Jot down how mornings, meals, evenings, overnight hours, and weekends really go—and where help makes things smoother.
-- **Pull documents together early.** Gather the current IPP, medical summaries, medication lists, behavior support plans, and recent evaluations.
-- **Be honest about what's hard.** It's completely natural to want to highlight your loved one's strengths, and you should. Still, a support plan built around honest, real-world needs is far more likely to hold up once they move in.
-- **Leave space for your loved one's voice.** Give them room to answer for themselves, stepping in with support only when they need it.
-- **Be clear about your own role.** Let the agency know what help you're happy to keep giving—and what you can't sustainably take on anymore.
+- **Write down a typical day.** Describe mornings, meals, evenings, nights and weekends, and where help is needed.
+- **Gather documents.** The current IPP, medical information, medication lists, behavior plans and recent evaluations.
+- **Be honest about needs.** It's natural to want to show the person at their best. A plan built on real needs is more likely to work.
+- **Make room for the person's voice.** Let them answer for themselves, with support if needed.
+- **Name your own role.** Tell the agency what support you plan to keep giving and what you can't do anymore.
 
 ## What happens after the SLS assessment
 
-Once the agency finishes the service plan, the IPP team reviews it together, which may call for another IPP meeting. When everyone agrees, the plan gets written into the IPP and the real-world setup begins—housing, staffing, and move-in planning can all move forward.
+Once the agency finishes the service plan, the IPP team reviews it, which may take another IPP meeting. If the team agrees, the plan is added to the IPP and services can be set up. Planning for housing, staff and move-in can then move forward.
 
-If the Regional Center disagrees with part of the plan or wants to approve fewer hours, it can't make that call informally: it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining its reasons and your appeal rights. If you receive a Notice of Action, move quickly. You have 60 days from the day you received the notice to appeal. And if the Regional Center is cutting or ending a service your loved one already receives and you want it to continue while you appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. If you'd like free guidance, you can reach out to the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California.
+If the Regional Center disagrees with part of the plan or wants fewer hours, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights. Act quickly. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. Free help is available from the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California.
 
 ## Frequently asked questions
 
-**Is the SLS assessment a test my child has to pass?** No. It's simply a way to understand your loved one's needs and build a support plan around them. "Readiness" isn't a pass-or-fail test the Regional Center gets to set on its own, and nobody should be denied SLS simply because of the type or level of their disability.
+**Is the SLS assessment a test my child has to pass?** No. It's a way to understand needs and plan support. "Readiness" is not a test the Regional Center sets on its own, and SLS shouldn't be denied just because of the type or level of disability.
 
-**Who pays for the SLS assessment?** The Regional Center pays for it, and it's usually carried out by the SLS agency you choose.
+**Who pays for the SLS assessment?** The Regional Center pays for it. It is usually done by the agency you choose.
 
-**Can we change agencies after the assessment?** Yes. You always have the right to choose—and change—your SLS provider.
+**Can we change agencies after the assessment?** Yes. You can choose and change your SLS provider.
 
-**Does the SLS assessment decide how many hours we get?** The agency recommends the support hours in its plan, and the full IPP team makes the decision together.
+**Does the SLS assessment decide how many hours we get?** The agency recommends hours in its plan, and the IPP team decides together.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center; if your family is served by a different Regional Center, that center simply needs to agree to use our services, and we'll gladly check on that with your service coordinator. Every Direct Support Professional on our team completes onboarding in person-centered planning, positive behavior support, and trauma-informed care, followed by ongoing training. Just as important, we coordinate openly with families and loved ones—never around them. We support, we don't steer. And as soon as your Regional Center authorizes an assessment, we're ready to get started. Learn more about [our supported living services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We coordinate openly with families and loved ones, never around them. We support, we don't steer. We can start the assessment as soon as the Regional Center authorizes it. Learn about [our supported living services](/#services).
 
-Whenever you're ready for an SLS assessment, fill out the Request services form on bismliving.com and we'll reply within one business day. You can also talk directly with your Regional Center service coordinator about adding SLS to your IPP.
+If you are ready for an SLS assessment, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to your IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

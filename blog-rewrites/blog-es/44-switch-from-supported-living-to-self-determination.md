@@ -3,10 +3,10 @@ number: 44
 slug: "switch-from-supported-living-to-self-determination"
 lang: es
 title: "Cómo pasar de la vida con apoyo al Programa de Autodeterminación sin interrupciones en el apoyo"
-description: "Cómo pasar de la vida con apoyo al Programa de Autodeterminación paso a paso: cuándo terminan los SLS, cómo se arma el presupuesto y cómo seguir con la misma agencia."
+description: "Pasar de la vida con apoyo al Programa de Autodeterminación paso a paso: cuándo terminan los SLS, cómo se fija el presupuesto y seguir con la misma agencia."
 keyword: "pasar de vida con apoyo a autodeterminación"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "44-switch-from-supported-living-to-self-determination.md"
 internalLinks:
@@ -29,94 +29,94 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Si su hijo o hija adulto ya recibe Servicios de Vida con Apoyo (SLS), pensar en cambiarse al Programa de Autodeterminación (SDP) puede sentirse como dar un gran salto. En realidad, es una transición planificada que gira en torno a una fecha clave. La orientación del estado fija la regla con claridad: los servicios tradicionales del Centro Regional terminan el día anterior a la fecha de inicio en el programa, y los servicios del plan de gastos comienzan justamente en esa fecha de inicio.
+Al pasar de los Servicios de Vida con Apoyo (SLS) al Programa de Autodeterminación (SDP), marque dos fechas en el calendario. Según la orientación del estado, los servicios tradicionales del Centro Regional terminan el día anterior al inicio del programa. Los servicios de su plan de gastos comienzan el día en que entra al programa.
 
-Así que el objetivo es muy claro: dejar todo listo con tiempo para que el último día de SLS y el primer día del nuevo plan queden pegados, sin que falte un solo día de acompañamiento. Esta guía le muestra cómo lograrlo paso a paso. Si todavía está evaluando qué es el programa y en qué se diferencia de los SLS, consulte primero [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
+Así que la meta es fácil de decir: tener todo listo para que el último día de SLS y el primer día del nuevo plan queden uno inmediatamente después del otro. Esta guía explica cómo lograrlo. Para saber qué es el programa y en qué se diferencia de los SLS, consulte [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
-## Nada se detiene mientras usted se informa
+## Nada se detiene cuando usted empieza a informarse
 
-Tomar la orientación no corta ni detiene los servicios de nadie. Las diapositivas de la orientación del estado aclaran que el período de transición comienza cuando se completa toda la orientación y dura hasta la fecha oficial de inicio, y que durante ese período de transición su ser querido seguirá recibiendo los servicios tal como figuran en su Plan del Programa Individual (IPP) actual. Su agencia de SLS sigue trabajando con normalidad mientras usted prepara todo.
+Tomar la orientación no termina los servicios de nadie. Las diapositivas de la orientación del estado dicen que el período de transición empieza después de la orientación completa y dura hasta la fecha oficial de inicio, y que durante este período de transición usted seguirá recibiendo los servicios como se indican en su Plan del Programa Individual (IPP) actual. La agencia de SLS sigue trabajando como siempre durante ese tiempo.
 
 ## El cambio, paso a paso
 
-1. **Complete las dos partes de la orientación.** Desde el 1 de abril de 2026, el State Council on Developmental Disabilities (Consejo Estatal sobre Discapacidades del Desarrollo, SCDD) es el único proveedor aprobado. La Parte A va antes de la Parte B, y cada sesión dura dos horas. El SCDD indica que los certificados suelen enviarse en un plazo de dos semanas y requieren el número de Identificador único de cliente (UCI) de la persona.
-2. **Envíe ambos certificados al coordinador de servicios.** Al recibirlos, el Centro Regional debe entregarle una copia del IPP más reciente, información sobre los apoyos de transición y los pasos para iniciar el cálculo del presupuesto.
-3. **Aproveche los apoyos de transición si le sirven.** Los cubre el Centro Regional. Pueden incluir un plan basado en la planificación centrada en la persona (el Centro Regional puede pagar hasta $1,000, y más según cada caso), hasta 40 horas de asesoría para completar la inscripción (más según cada caso) y ayuda inicial de un proveedor de Servicios de Gestión Financiera (FMS), la organización que pagará a los proveedores con el presupuesto, para dejar todo organizado.
-4. **Calcule el presupuesto junto con el equipo del IPP.** En la siguiente sección explicamos cómo se arma.
-5. **Elija un FMS y un modelo de FMS.** Las diapositivas del estado recomiendan verificar que el FMS atienda a su Centro Regional, ofrezca el modelo que usted busca y pueda administrar los servicios de su borrador de plan. El Centro Regional paga el costo completo del FMS aparte, sin descontarlo del presupuesto de la persona.
-6. **Redacte el plan de gastos.** El apoyo parecido a la vida con apoyo aparece en el programa con el nombre de [Community Living Supports](/es/blog/self-determination-community-living-supports) (apoyos para la vida en la comunidad).
-7. **Consiga la certificación del plan.** No se puede empezar a trabajar con un borrador; primero el Centro Regional tiene que certificarlo.
-8. **Acuerden la fecha de inicio.** La persona, el Centro Regional y el FMS eligen esa fecha en conjunto.
+1. **Termine las dos partes de la orientación.** Desde el 1 de abril de 2026, el State Council on Developmental Disabilities (Consejo Estatal sobre Discapacidades del Desarrollo, SCDD) es el único proveedor aprobado. La Parte A va antes de la Parte B, y cada una dura dos horas. El SCDD dice que los certificados por lo general se envían dentro de dos semanas y que para ellos se necesita el número de Identificador único de cliente (UCI) de la persona.
+2. **Envíele los dos certificados al coordinador de servicios.** Entonces el Centro Regional tiene que darle una copia del IPP más reciente, información sobre los apoyos de transición y los pasos para empezar el presupuesto.
+3. **Use los apoyos de transición si le sirven.** El Centro Regional los paga. Pueden incluir un plan centrado en la persona (el Centro Regional puede pagar hasta $1,000, y más según cada caso), hasta 40 horas de asesoría para inscribirse (más según cada caso) y la ayuda de un proveedor de Servicios de Gestión Financiera (FMS), la empresa que pagará a los proveedores con el presupuesto, para dejar todo preparado.
+4. **Defina el presupuesto con el equipo del IPP.** Vea la siguiente sección.
+5. **Elija un FMS y un modelo de FMS.** Las diapositivas del estado dicen que hay que verificar que el FMS atienda a su Centro Regional, que ofrezca el modelo que usted quiere y que pueda manejar los servicios de su plan en borrador. El Centro Regional paga el costo completo del FMS, fuera del presupuesto de la persona.
+6. **Escriba el plan de gastos.** Para una ayuda del tipo de la vida con apoyo, el servicio se llama [Community Living Supports](/es/blog/self-determination-community-living-supports) (apoyos para la vida en la comunidad).
+7. **Logre que se certifique el plan.** No se puede empezar a usar un plan en borrador. Primero el Centro Regional tiene que certificarlo.
+8. **Acuerden la fecha de inicio.** La persona, el Centro Regional y el FMS la acuerdan juntos.
 
-## Cómo se arma el presupuesto cuando ya hay SLS
+## Cómo se calcula el presupuesto cuando la persona ya tiene SLS
 
-Para un cliente que ya recibe servicios, el presupuesto inicial parte de los últimos 12 meses de servicios autorizados por el Centro Regional. En el caso de alguien con SLS, eso incluye sus horas autorizadas de vida con apoyo. A partir de ahí, el Centro Regional:
+Para un cliente actual, el presupuesto inicial parte de los últimos 12 meses de servicios que autorizó el Centro Regional. Para alguien con SLS, eso incluye sus horas autorizadas de vida con apoyo. Luego el Centro Regional:
 
-- **suma** los servicios necesarios que el equipo del IPP ya identificó pero que aún no estaban autorizados
-- **resta** los servicios que paga fuera del programa, además de los gastos de una sola vez
+- **suma** los servicios necesarios que el equipo del IPP identificó y que todavía no estaban autorizados
+- **resta** los servicios que paga fuera del programa, y los gastos de una sola vez
 
-La directiva estatal deja claro que el presupuesto debe basarse en lo que el Centro Regional habría financiado en servicios tradicionales. Entrar al programa, por sí solo, no agrega fondos adicionales.
+La directiva del estado dice que el presupuesto tiene que basarse en lo que el Centro Regional habría pagado en servicios tradicionales. Inscribirse en el programa no agrega dinero por sí solo.
 
-El presupuesto sí puede ajustarse, pero únicamente si el equipo del IPP determina que cambiaron las necesidades, las circunstancias o los recursos de la persona, y que ese cambio habría ocurrido igual dentro o fuera del programa. Un cambio reciente en la situación de vivienda es uno de los ejemplos que señala el estado.
+El presupuesto se puede ajustar, pero solo si el equipo del IPP determina que cambiaron las necesidades, las circunstancias o los recursos, y si se trata de un cambio que habría ocurrido de todos modos, dentro o fuera del programa. Un cambio reciente en la situación de vivienda es uno de los ejemplos que da el estado.
 
-De aquí sale un consejo muy práctico: si las necesidades de apoyo de su ser querido han crecido, plantéelo en el IPP *ahora*, antes de que se calcule el presupuesto; vea [cómo actualizar el plan de SLS](/es/blog/updating-your-sls-plan-as-needs-change). El Centro Regional es quien calcula y certifica el presupuesto final.
+De esto se desprende un punto práctico. Si las necesidades de apoyo de la persona han aumentado, plantéelo ahora en el IPP, antes de que se fije el presupuesto; consulte [cómo actualizar el plan de SLS](/es/blog/updating-your-sls-plan-as-needs-change). El Centro Regional calcula y certifica el presupuesto.
 
 ## Seguir con la misma agencia
 
-Un proveedor vendorizado por un Centro Regional, incluida una agencia de SLS, puede participar también como proveedor dentro del programa. Que su agencia actual siga acompañando a su ser querido tras el cambio depende de la decisión de la agencia, así que conviene preguntar con tiempo:
+Un proveedor vendorizado de un Centro Regional, incluida una agencia de SLS, puede ser proveedor en el programa. Que su agencia actual atienda a la persona después del cambio es decisión de la agencia, así que pregunte con tiempo:
 
 - ¿Atienden a personas del Programa de Autodeterminación?
 - ¿Con qué modelos de FMS trabajan?
-- ¿Sus tarifas y horarios seguirán siendo los mismos?
+- ¿Su tarifa y sus horas serán las mismas?
 
-En cuanto a las tarifas, la guía de facturación del estado indica que una agencia vendorizada que continúa dando su servicio de la misma manera que en los servicios tradicionales puede facturar con una tarifa por hora, por día u otra. Si cobra una tarifa o unidad distinta a la tradicional, debe seguir las reglas de facturación más detalladas que rigen para los proveedores del programa. En cualquiera de los dos casos, la persona y la agencia acuerdan el tipo, el costo y la frecuencia del servicio, y el FMS verifica la tarifa antes de pagar.
+Sobre las tarifas, la guía de facturación del estado dice que una agencia vendorizada que sigue dando su servicio de la misma manera que en los servicios tradicionales puede facturar con una tarifa por hora, por día u otra. Si cobra una tarifa o una unidad distinta de su tarifa tradicional, tiene que seguir las reglas de facturación más detalladas para los proveedores del programa. En cualquier caso, la persona y la agencia acuerdan el tipo, el costo y la frecuencia del servicio, y el FMS revisa la tarifa antes de pagar.
 
-Cuando estén todos de acuerdo, coordinen las fechas juntos para que el último día de la agencia como proveedor tradicional y su primer día bajo el plan de gastos queden uno inmediatamente después del otro.
+Luego fijen las fechas juntos, para que el último día de la agencia como proveedor vendorizado en los servicios tradicionales y su primer día con el plan de gastos queden uno inmediatamente después del otro.
 
 ## ¿Y si quiere contratar directamente al mismo personal?
 
-El personal de una agencia trabaja para esa agencia. En el modelo «responsable del pago de facturas» (bill payer), el empleador sigue siendo la empresa y la persona no puede contratar trabajadores por su cuenta. Para contratar directamente a su personal, se usa el modelo de co-empleador (co-employer) o el de empleador único (sole employer); nuestra guía sobre [contratar una agencia o a sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers) los compara en detalle.
+Los trabajadores de una agencia son empleados de la agencia. En el modelo «responsable del pago de facturas» (bill payer), el empleador es el negocio y la persona no puede contratar empleados. Para emplear directamente a trabajadores, la persona usa el modelo de co-empleador (co-employer) o el de empleador único (sole employer); la guía sobre [contratar una agencia o a sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers) los compara.
 
-Todo trabajador contratado directamente para dar cuidado personal debe pasar una verificación de antecedentes del estado y obtener autorización antes de empezar a trabajar. Lo mismo aplica al personal de cuidado personal de una agencia que no sea proveedor vendorizado de un Centro Regional (una agencia vendorizada sigue sus propios requisitos). Respecto a los familiares que reciben pago, las fuentes del estado no coinciden del todo: la página web estatal dice que los familiares que dan cuidado personal necesitan verificación de antecedentes, mientras que la directiva estatal de 2023 excluye a los familiares pagados que viven en el mismo hogar que la persona. Pregúntele a su FMS qué regla aplica en su caso. Como el estado advierte que una verificación puede tardar de 1 a 90 días, empiece con bastante anticipación si planea seguir este camino. Pregúntele también a la agencia si su personal tiene libertad para trabajar directamente con usted; esa respuesta solo puede dársela la agencia.
+Los trabajadores que la persona emplea directamente para darle cuidado personal tienen que pasar una verificación de antecedentes del estado y recibir la autorización antes de empezar a trabajar. Lo mismo se aplica al personal que da cuidado personal en una agencia que no es proveedor vendorizado de un Centro Regional; una agencia que es proveedor vendorizado de un Centro Regional sigue sus propios requisitos. Sobre los familiares a los que se les paga, las fuentes del estado no coinciden: la página web del estado dice que los familiares que dan cuidado personal necesitan una verificación, mientras que la directiva del estado de 2023 deja fuera a los familiares que reciben pago y viven en el mismo hogar que la persona. Pregúntele a su FMS cuál aplica. El estado dice que una verificación puede tardar de 1 a 90 días. Empiece con tiempo si este es su plan. Pregúntele también a la agencia si su personal tiene libertad para trabajar directamente para usted; esa es una pregunta para la agencia.
 
 ## Lo que no cambia
 
-- Su ser querido conserva su IPP y sus derechos de apelación.
-- El coordinador de servicios sigue formando parte del equipo.
-- Si la persona no vive con su familia, la exención estatal sigue requiriendo una visita de seguimiento cara a cara cada trimestre.
-- La renta, la comida y los servicios públicos siguen corriendo por cuenta de la persona; Community Living Supports no paga alojamiento ni comida.
+- La persona conserva su IPP y sus derechos de apelación.
+- El coordinador de servicios sigue participando.
+- Si la persona no vive con su familia, la exención del estado sigue pidiendo un seguimiento cara a cara cada trimestre.
+- La renta, la comida y los servicios públicos siguen siendo gastos propios de la persona. Community Living Supports no paga el alojamiento ni la comida.
 
-Si su hijo o hija adulto también está planeando mudarse, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home). Si necesita apoyo continuo, vea [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
+Si su hijo adulto o su hija adulta también planea mudarse, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home). Para necesidades de apoyo altas, consulte [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
 
-## ¿Cuánto tiempo toma el cambio?
+## ¿Cuánto tarda el cambio?
 
-Por ahora no existe un plazo único para todo el estado. La ley exige que, a más tardar el 1 de marzo de 2027, el estado defina procedimientos estándar, incluidos los plazos, para la inscripción, los presupuestos, los planes de gastos y el FMS. Mientras tanto, el orden de los pasos y los tiempos varían de un Centro Regional a otro, así que pregúntele a su coordinador de servicios cómo se manejan en el suyo.
+Todavía no hay una respuesta para todo el estado. La ley exige que, a más tardar el 1 de marzo de 2027, el estado fije procedimientos estándar, incluidos los plazos, para la inscripción, los presupuestos, los planes de gastos y el FMS. Hasta entonces, los pasos y los tiempos pueden variar según el Centro Regional. Pregúntele a su coordinador de servicios cuáles son los pasos y los tiempos en su Centro Regional.
 
-## Si el programa no resulta lo que esperaba
+## Si el programa no funciona
 
-Nadie queda atrapado en el programa. Una persona puede salir del SDP en cualquier momento con solo avisarle a su coordinador de servicios. Al hacerlo, el Centro Regional debe redactar un nuevo IPP y asegurar que no haya interrupciones en el apoyo durante el regreso. Según la exención, mientras se finaliza el nuevo IPP y la persona elige proveedores vendorizados por el Centro Regional, el coordinador de servicios identifica los servicios esenciales para la salud y el bienestar de la persona.
+Una persona puede salir del programa en cualquier momento avisándole al coordinador de servicios. Entonces el Centro Regional tiene que escribir un nuevo IPP y asegurarse de que no haya una interrupción de los servicios durante el regreso. Según la exención, mientras tanto el coordinador de servicios identifica los servicios que son esenciales para la salud y el bienestar de la persona, hasta que el nuevo IPP sea definitivo y la persona elija proveedores vendorizados por el Centro Regional.
 
-Conviene tener presentes dos puntos antes de tomar esa decisión:
+Dos puntos que conviene saber antes de decidir:
 
-- Quien sale por voluntad propia no puede volver a entrar al programa durante al menos 12 meses.
-- En los servicios tradicionales, el Centro Regional solo puede pagar los SLS a una agencia de SLS vendorizada, y es posible que un proveedor usado dentro del SDP no esté vendorizado. Nuestra guía sobre [cómo cambiar de agencia de vida con apoyo](/es/blog/how-to-switch-sls-providers) explica cómo elegir una agencia.
+- Quien sale por decisión propia no puede volver al programa durante al menos 12 meses.
+- En los servicios tradicionales, el Centro Regional paga los SLS solo a una agencia de SLS vendorizada. Puede que un proveedor usado dentro del programa no lo sea. Nuestra guía sobre [cómo cambiar de agencia de vida con apoyo](/es/blog/how-to-switch-sls-providers) explica cómo elegir una agencia.
 
-Si necesita una reunión del IPP para organizar el regreso, solicítela por escrito. El Centro Regional debe realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y seguridad de la persona o para que pueda seguir viviendo en su hogar.
+Si necesita una reunión del IPP para planificar el regreso, pídala por escrito. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
 
 ## Preguntas frecuentes
 
-**¿La vida con apoyo se termina en cuanto terminemos la orientación?** No. Los servicios de su IPP actual continúan durante todo el período de transición, hasta la fecha acordada de inicio en el programa.
+**¿La vida con apoyo se termina en cuanto terminemos la orientación?** No. Los servicios del IPP actual continúan durante el período de transición, hasta la fecha de inicio en el programa que se acordó.
 
-**¿Nuestra agencia de SLS puede seguir trabajando con nosotros en el programa?** Sí, siempre que la agencia acepte. Los proveedores vendorizados de los Centros Regionales pueden participar como proveedores del programa. Pregúnteles con tiempo sobre su tarifa, los modelos de FMS con los que trabajan y cuál sería su primer día bajo el plan de gastos.
+**¿Nuestra agencia de SLS puede seguir trabajando con nosotros en el programa?** Puede, si la agencia acepta. Los proveedores vendorizados de los Centros Regionales pueden ser proveedores en el programa. Pregunte por la tarifa de la agencia, los modelos de FMS con los que trabaja y cuál sería su primer día con el plan de gastos.
 
-**¿Quién nos puede ayudar si nos quedamos atascados?** Empiece hablando con su coordinador de servicios. La Office of the Developmental Services Ombudsperson (Oficina del Defensor del Pueblo del Departamento de Servicios de Desarrollo o DDS, una oficina neutral que orienta pero no representa a la familia) también atiende a participantes del programa: 1-877-658-9731 (de 10 a.m. a 3 p.m., de lunes a viernes, excepto días feriados). Consulte también [ayuda gratuita de defensa en el Condado de Los Ángeles](/es/blog/free-advocacy-help-los-angeles-county).
+**¿Quién nos puede ayudar si nos quedamos atascados?** Empiece con su coordinador de servicios. La Office of the Developmental Services Ombudsperson (Oficina del Defensor del Pueblo del Departamento de Servicios de Desarrollo o DDS, una oficina neutral que orienta pero no representa a la familia) también atiende a los participantes del programa: 1-877-658-9731 (de 10 a.m. a 3 p.m., de lunes a viernes, excepto días feriados). Consulte también [ayuda gratuita de defensa en el Condado de Los Ángeles](/es/blog/free-advocacy-help-los-angeles-county).
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Acompañamos a adultos en todo el Condado de Los Ángeles y también acompañamos a personas dentro del Programa de Autodeterminación, así que con gusto conversamos con usted sobre ambos caminos.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación, así que podemos hablar con usted sobre los dos caminos.
 
-Podemos comenzar a planificar a su lado incluso antes de que se aprueben oficialmente su presupuesto y su plan de gastos, y los servicios financiados por el programa arrancan en la fecha de inicio de su ser querido. Para los servicios tradicionales, estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman); si a su familia la atiende otro Centro Regional, ese Centro Regional debe aceptar trabajar con nosotros, y nosotros lo confirmamos directamente con su coordinador de servicios. Podemos iniciar la evaluación en cuanto el Centro Regional la autorice. Nuestro personal habla inglés, español y vietnamita.
+Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Los servicios pagados por medio del programa comienzan en la fecha de inicio de la persona. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Nuestro personal habla inglés, español y vietnamita.
 
-Cuando quiera conversar sobre el siguiente paso, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

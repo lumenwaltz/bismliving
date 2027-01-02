@@ -2,10 +2,10 @@
 number: 42
 slug: "moving-from-group-home-to-supported-living"
 title: "Moving From a Group Home to Supported Living: A Step-by-Step Guide for California Families"
-description: "Planning a move from a group home to supported living in California? Follow six clear steps covering SLS requests, SSI changes, housing, and a smooth handover."
+description: "Moving from a group home to supported living in California: asking for SLS, the SSI change, finding a home and leaving the licensed home, step by step."
 keyword: "moving from group home to supported living"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/supported-living-vs-group-home"
@@ -23,85 +23,85 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Maybe your adult child has been living in a group home for years—things went fine, and now they're ready for more say over their own days. Or maybe the group home never quite felt like the right fit. Either way, families arrive at the same practical question: how do you move from a licensed home run by an operator into a place of their own, with support coming directly to them?
+Someone who wants to leave a group home may still want help with meals, medication or getting around. Before picking a moving date, ask which parts of their routine they want to keep and who could help in the new place.
 
-This guide walks through the transition step by step. If you're still weighing which setting makes the most sense for your family, start with [how supported living and group homes compare](/blog/supported-living-vs-group-home).
+This guide walks through the move itself. If you are still weighing the two options, start with [how supported living and group homes compare](/blog/supported-living-vs-group-home).
 
 ## Step 1: Start with what your loved one wants
 
-Supported Living Services (SLS) is built around the adult's own voice and choices. California law states that the person's preference guides where and with whom they live, and the state's SLS rules explicitly list choosing where and with whom to live—as well as choosing and changing SLS agencies and staff—among the person's rights.
+Supported Living Services (SLS) is built around the person's choices. State law says the person's preference guides where and with whom they live, and the state's SLS rules list choosing where and with whom to live, and choosing and changing SLS agencies and staff, among the person's rights.
 
-The law also directs the planning team to give highest preference to services that help adults live as independently as possible in the community. Just as important, no one can be turned away from supported living because of the type or severity of their disability. Support can be provided as often and for as long as it is needed whenever that is the goal in the person's plan.
+The law also says the planning team gives highest preference to services that let adults live as independently as possible in the community. And no one can be kept out of supported living just because of the type or severity of their disability. Support can be available as often and for as long as it is needed, when that is the goal in the person's plan.
 
-To qualify for SLS, your loved one must be at least 18 and prefer SLS and a home that is not where a parent or conservator lives. Put simply, SLS is designed for adults living in a home they own or rent and control as their own.
+To be eligible for SLS, the person must be at least 18 and prefer SLS and a home that is not where a parent or conservator lives. In plain terms, SLS is for adults who live in a home they own or rent and control as their own.
 
 ## Step 2: Ask for an IPP meeting to add SLS
 
-Every transition begins inside the Individual Program Plan (IPP). You can request an IPP meeting at any time—the Regional Center must hold it within 30 days of your request, or within 7 days if the situation is urgent for your loved one's health and safety or to keep them in their home.
+The change starts in the Individual Program Plan (IPP). You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
 
-Disability Rights California recommends three straightforward steps: let the IPP team know your loved one wants SLS, ask for an IPP meeting, and ask for a decision-maker who knows SLS to attend. Some Regional Centers ask families to complete an SLS orientation first. Our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services) walks through how that process unfolds.
+Disability Rights California suggests three steps: tell the IPP team the person wants SLS, ask for an IPP meeting, and ask for a decision-maker who knows about SLS to be there. Some Regional Centers ask families to go to an SLS orientation first. Our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services) covers the process in detail.
 
-You don't have to sit idle while the move is being planned. Disability Rights California notes that an adult can receive Independent Living Services (ILS) "in a licensed facility while you prepare to move out." Practicing skills like budgeting, cooking, and riding the bus ahead of time carries straight into their new front door.
+The time before the move can be put to use. Disability Rights California says a person can get Independent Living Services (ILS) "in a licensed facility while you prepare to move out." Skills like budgeting, cooking and using the bus carry straight into a home of one's own.
 
 ## Step 3: Choose an agency and get the SLS assessment
 
-Once SLS is added to the IPP, your loved one chooses an SLS agency. Ask your Regional Center for a list of agencies and take time to interview a few until one feels like the right match. From there, the Regional Center arranges the SLS assessment, which the chosen agency usually conducts. Once the SLS plan is approved, that agency can help search for a home, match roommates if your loved one wants to share, and hire support staff.
+Once SLS is in the IPP, the person chooses an SLS agency. You can ask the Regional Center for names of agencies and interview them. The Regional Center should then arrange the SLS assessment, which the chosen agency usually does. If the SLS plan is approved, the agency can help find a home, find roommates if wanted, and hire support staff.
 
 ## Step 4: Plan the money before choosing a home
 
-Finances are where moving out of a group home looks most different from moving out of a family home. In a licensed care home, most of your loved one's SSI goes straight to the facility. In their own place, they handle the monthly bills themselves.
+This is where a move out of a group home differs most from a move out of the family home. In a licensed home, the person's SSI mostly goes to the home. In their own home, the person pays the bills.
 
-Here are the 2026 monthly figures published by the California Department of Social Services for one adult:
+The California Department of Social Services publishes the 2026 figures for one adult:
 
 | Where the person lives | SSI and state supplement per month (2026) |
 |---|---|
 | Licensed care home ("non-medical out-of-home care") | $1,626.07 |
 | Their own household | $1,233.94 |
 
-In a licensed home, the state's 2026 figures set $1,444.07 as the amount payable to the home for basic services (room and board, care, and supervision), leaving the person at least $182.00 for personal needs. In their own household, the person pays rent, food, and utilities—typically from SSI or other income. One-time move-in expenses like a security deposit and furniture are the person's responsibility (though some families choose to pitch in). The Regional Center can cover those costs only in limited circumstances, with its executive director's approval.
+In a licensed home, the state's 2026 figures set $1,444.07 as the amount payable to the home for basic services (room and board, care and supervision), and the person must be given at least $182.00 for personal needs. In their own household, the person pays rent, food and utilities, usually with SSI or other income. Move-in costs, like a security deposit and furniture, are the person's own costs (some families choose to help). The Regional Center can pay them only in limited cases, with its executive director's approval.
 
-Three more financial details belong on your checklist early:
+Three more points to plan for:
 
-- **Tell Social Security.** Federal SSI rules require reporting any change in address and in who lives in the household. Report the move right away—it counts as late if Social Security doesn't hear within 10 days after the end of the month of the move, and late reporting can trigger a penalty deducted from benefits. Either the person or their representative payee makes the report. Because SSI rates can adjust from year to year, confirm current figures before signing a lease.
-- **IHSS becomes possible.** In-Home Supportive Services (IHSS) isn't available inside a licensed community care facility, but it can be once your loved one moves into their own home and meets the eligibility rules. If they have Medi-Cal, the SLS agency must help them apply for IHSS within five days of moving in.
-- **The cost limit.** Under state rules, the yearly cost of a person's supported living plan generally cannot exceed what the Regional Center would spend if the person lived in a suitable licensed home. For someone who isn't currently living in a licensed home, a plan also satisfies the rule when its cost falls within the range of what the Regional Center spends on supported living for other adults with comparable needs. Cost is never the only factor, though—the person's needs and preferences must be weighed as well. The state was due to issue a new definition of "cost-effective" by August 2026; ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
+- **Tell Social Security.** Federal SSI rules say a person must report a change in the address where they live and in who lives in their household. Report as soon as it happens: a report is late if it isn't made within 10 days after the end of the month of the move, and Social Security can take a penalty from benefits for a late report. The person reports, or their representative payee if they have one. SSI amounts can change from year to year, so check current figures before signing a lease.
+- **IHSS becomes possible.** In-Home Supportive Services (IHSS) is not available in a licensed community care facility. In the person's own home, it can be, for people who qualify. If the person has Medi-Cal, the SLS agency must help them apply for IHSS within five days of moving in.
+- **The cost limit.** State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
-For an adult already living in a group home, Lanterman Regional Center's written standard, for example, compares the cost of supported living with the services "that are being provided if the client is living in a licensed residential facility of an appropriate level."
+For someone already living in a group home, Lanterman Regional Center's written standard, for example, compares the cost of supported living with the services "that are being provided if the client is living in a licensed residential facility of an appropriate level."
 
 ## Step 5: Find the home
 
-Under California's rules, SLS includes help picking out and moving into a home, finding housemates, and getting household furnishings. A roommate is never required, though sharing rent and utilities can make a tight budget stretch further. Read [how roommate matching works](/blog/roommates-supported-living) if your loved one is open to sharing.
+Under state rules, SLS covers help selecting and moving into a home, finding housemates and getting household furnishings. A roommate is never required, but sharing a home can help with costs. Read [how roommate matching works](/blog/roommates-supported-living).
 
-Some of this preparation can be funded before moving day. Lanterman's written standard, for instance, allows paying an agency or person for up to three months before the move "to secure an appropriate residence and arrange support services." Ask your service coordinator what your Regional Center allows.
+Some of this work can be paid for before the move. Lanterman's written standard, for example, says it may pay an agency or person for up to three months before the move "to secure an appropriate residence and arrange support services." Ask what your Regional Center does.
 
-Keep housing and support clearly separate. An SLS agency shouldn't act as your loved one's landlord or hold a financial stake in their home—that separation guarantees the person can switch agencies later without risking their housing. State rules allow an exception only if the agency puts the explanation in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, don't allow exceptions at all.
+Keep the home and the support separate. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
-For a deeper look at budgets, Section 8, and what to check during home tours, see our guide to [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles).
+Our guide to [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles) covers budgets, Section 8 and a checklist for touring a home.
 
 ## Step 6: Plan the handover from the group home
 
-A smooth move leaves zero gap in support. Before anyone hands in notice, settle three details:
+A good move has no gap in support. A few things to settle:
 
-- **Read the admission agreement.** State licensing rules require the group home's written admission agreement to spell out refund rules and the terms for ending the agreement. Ask the home in writing how much advance notice it expects and how the final month's payment will be handled.
-- **Line up the dates.** The IPP must include an approximate start date for each service, and you should leave every IPP meeting with a written list of agreed services and their projected start dates, if known. Coordinate the SLS start date, the new lease, and the final day at the group home before anyone gives notice.
-- **Make a moving list.** Pull together personal belongings, medications and prescriptions, upcoming doctor visits, and a list of every benefit agency and bank account that needs the new address.
+- **Read the admission agreement.** State licensing rules say the home's written admission agreement must spell out refund conditions and the conditions under which the agreement may be ended. Ask the home, in writing, how much notice it wants and how the last month's payment will be handled.
+- **Match the dates.** The IPP must give an approximate start date for each service, and at the end of each IPP meeting you should get a list of the agreed services with the projected start date, if known. Line up the SLS start date, the lease and the last day at the group home before anyone gives notice.
+- **Make a moving list.** Belongings, medications and prescriptions, upcoming medical appointments, and the new address for every benefit and bank account.
 
-Those opening weeks in a brand-new place come with their own learning curve—our guide to [the first 90 days after moving out](/blog/first-90-days-after-moving-out) helps you know what to expect.
+The first weeks in a new home bring their own adjustments. See [the first 90 days after moving out](/blog/first-90-days-after-moving-out).
 
 ## Frequently asked questions
 
-**Can someone who needs a lot of support move from a group home to supported living?** Yes. No one can be kept out of supported living just because of the type or severity of their disability. How many hours are approved depends on your loved one's assessed needs and the Regional Center's review of the plan.
+**Can someone who needs a lot of support move from a group home to supported living?** Yes. No one can be kept out of supported living just because of the type or severity of their disability. How many hours are approved depends on the person's assessed needs and the Regional Center's review of the plan.
 
-**Will SSI change after the move?** Plan on it. In California, the SSI payment depends on where a person lives. In 2026, the monthly amount is lower for someone in their own household than in a licensed care home, though they are no longer paying the care home for room, board, and care. Report the new address to Social Security within 10 days after the end of the month of the move.
+**Will SSI change after the move?** Expect it to. In California the SSI amount depends on where the person lives. In 2026 it is lower for someone in their own household than for someone in a licensed care home, but the person in their own home no longer pays the home for room, board and care. Report the new address to Social Security within 10 days after the end of the month of the move.
 
-**Can the SLS agency start working before the move?** Yes. Once the SLS plan is approved, the agency can help search for a home, and some Regional Centers fund that pre-move work—Lanterman's standard allows up to three months. Ask your service coordinator what your Regional Center permits.
+**Can the SLS agency start working before the move?** It can. The agency can help find a home once the SLS plan is approved, and some Regional Centers pay for this work before the move. Lanterman's standard allows up to three months. Ask your service coordinator what your Regional Center allows.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we will check on that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-"Moving from group living toward greater autonomy" is one of the exact situations we highlight on our homepage under who we serve. We can begin the assessment as soon as the Regional Center authorizes it, provide support up to 24 hours a day in your loved one's own home when the plan calls for it, and help with roommate matching for adults who want to share. Our staff speak English, Spanish, and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
+"Moving from group living toward greater autonomy" is one of the situations we list on our homepage under who we serve. We can start the assessment as soon as the Regional Center authorizes it. We offer support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home, and roommate matching for people who want to share. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-Ready to talk through the move? Fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

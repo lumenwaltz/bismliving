@@ -2,10 +2,10 @@
 number: 39
 slug: "free-advocacy-help-los-angeles-county"
 title: "Free Disability Advocacy Help in Los Angeles: Where Families of Adults Can Turn"
-description: "Need free disability advocacy in Los Angeles for an adult with developmental disabilities? Contact OCRA, Disability Rights California, SCDD, court self-help, and more."
+description: "Free disability advocacy in Los Angeles for adults with developmental disabilities: OCRA, Disability Rights California, SCDD, court self-help and more."
 keyword: "free disability advocacy Los Angeles"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/supported-living-services-los-angeles-county"
@@ -21,23 +21,23 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-When a Regional Center says no, cuts your loved one's hours, or goes quiet when you need answers, it's easy to assume a private attorney is your only way forward. In Los Angeles County, it isn't. Several offices offer free advocacy and legal help for adults with developmental disabilities and their families, while others exist to walk you through your rights and options. Each office handles different pieces of the puzzle, and none of them can take every case—so knowing who to call first saves you time and stress.
+If your Regional Center cuts hours, denies a request or stops returning calls, there are places in Los Angeles County you can call for free help. Some offices can take a case. Others can explain your rights and help you decide what to do next. No office can take every case.
 
-We pulled every phone number and address below directly from each office's official website in December 2026. Give them a quick call before stopping by in person.
+We copied the phone numbers and addresses from each office's own website in December 2026. Call before you visit.
 
 ## Start with your Regional Center's name
 
-Before you pick up the phone, confirm which Regional Center serves your family. OCRA, listed right below, assigns a separate local office and phone number to each center. If you aren't sure which of the seven Los Angeles County centers covers your address, try the state's Regional Center Lookup on dds.ca.gov, or check our guide to [LA County's 7 Regional Centers](/blog/supported-living-services-los-angeles-county).
+OCRA, below, has a local office number for each Regional Center. If you are not sure which of the seven centers serves your address, use the state's Regional Center Lookup on dds.ca.gov, or see our guide to [LA County's 7 Regional Centers](/blog/supported-living-services-los-angeles-county).
 
-By law, your Regional Center has to share contact information for the State Council and Disability Rights California at intake, and every Notice of Action must tell you where to reach free advocacy help.
+By law, the Regional Center must give you contact details for the State Council and Disability Rights California at intake, and every Notice of Action must say where to find advocacy help.
 
 ## Office of Clients' Rights Advocacy (OCRA)
 
-**What it does.** OCRA is part of Disability Rights California and is often the best first call for Regional Center issues. It provides free legal information, advice, and representation to Regional Center clients, including standing beside them in meetings and hearings. Either the client or a family member can ask OCRA to advocate for the client's rights, and anyone can call with a question about what those rights are. Areas OCRA covers include Regional Center services, In-Home Supportive Services (IHSS), Medi-Cal, SSI, and alternatives to conservatorship.
+**What it does.** OCRA is part of Disability Rights California. It gives free legal information, advice and representation to Regional Center clients, and it can represent them in meetings and hearings. Clients or family members can ask OCRA to advocate for the client's rights, and anyone can ask OCRA a question about a client's rights. Issues it lists include Regional Center services, In-Home Supportive Services (IHSS), Medi-Cal, SSI and alternatives to conservatorship.
 
-**What it does not promise.** OCRA can't take on full representation for every caller. It decides how to help based on the merits of the case, how well the person can advocate for themselves, its own caseload and resources, and what other help is available. Sometimes that means answering your questions or steering you to another resource rather than opening a full case.
+**What it does not promise.** OCRA decides how it can help by looking at the merits of the case, the person's ability to advocate for themselves, its own resources and other help available. It may answer your questions or point you to another resource rather than take the case.
 
-**How to reach it.** Call the statewide line at 1-800-390-7032 (TTY 877-669-6023), or call the local office tied to your Regional Center directly:
+**How to reach it.** Call the statewide line, 1-800-390-7032 (TTY 877-669-6023), or the office for your Regional Center:
 
 | Regional Center | OCRA office address | Phone |
 |---|---|---|
@@ -49,72 +49,70 @@ By law, your Regional Center has to share contact information for the State Coun
 | South Central LA | 8255 Firestone Blvd., Suite 408, Downey, CA 90241 | (323) 292-9907 |
 | Westside | 777 Aviation Blvd., Suite #105, El Segundo, CA 90245 | (310) 846-4949 |
 
-If you're dealing with a denial or a cut to hours, our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) walks through the exact deadlines you need to watch.
+If you are facing a denial or a cut, our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) explains the deadlines.
 
 ## Disability Rights California
 
-**What it does.** Disability Rights California (DRC) is the federally designated agency tasked with protecting and advocating for the rights of Californians with disabilities. Depending on the situation, DRC may represent a caller directly or provide plain-language information, referrals, and self-advocacy tools.
+**What it does.** Disability Rights California (DRC) is the agency designated under federal law to protect and advocate for the rights of Californians with disabilities. It may represent some callers, and may give others information, referrals or self-advocacy materials.
 
-**What it does not do.** Like OCRA, DRC can't represent everyone who reaches out. It also draws clear lines around matters it cannot handle—including obtaining a guardianship or conservatorship, drafting wills and trusts (including special needs trusts), and Social Security eligibility or eligibility appeals.
+**What it does not do.** DRC says it cannot represent everyone who contacts it. It also lists matters it cannot help with, including obtaining a guardianship or conservatorship, wills and trusts (including special needs trusts), and Social Security eligibility and eligibility appeals.
 
-**How to reach it.** Call 1-800-776-5746 (TTY 1-800-719-5798) on Monday, Tuesday, Thursday, and Friday, 9:00AM-3:00PM. Keep in mind that the intake line is closed on Wednesdays.
+**How to reach it.** Call 1-800-776-5746 (TTY 1-800-719-5798), Monday, Tuesday, Thursday and Friday, 9:00AM-3:00PM. The intake line is closed on Wednesdays.
 
 ## State Council on Developmental Disabilities: Los Angeles Regional Office
 
-**What it does.** The State Council on Developmental Disabilities (SCDD) is an independent state agency. Its services are free—in 2025 alone, it gave 11,832 people direct problem-solving help. SCDD also leads the required orientation for [the Self-Determination Program](/blog/self-determination-program-vs-supported-living).
+**What it does.** The State Council on Developmental Disabilities (SCDD) is an independent state agency. It says its services are free and that in 2025 it gave 11,832 people direct problem-solving help. It also runs the required orientation for [the Self-Determination Program](/blog/self-determination-program-vs-supported-living).
 
-**How to reach it.** Los Angeles Regional Office, 411 N. Central Avenue, Suite 620, Glendale, CA 91203. Phone: (818) 543-4631. Email: losangeles@scdd.ca.gov.
+**How to reach it.** Los Angeles Regional Office, 411 N. Central Avenue, Suite 620, Glendale, CA 91203. Phone (818) 543-4631. Email losangeles@scdd.ca.gov.
 
 ## Office of the Developmental Services Ombudsperson
 
-**What it does.** Opened in October 2025, this state office sits inside the Department of Developmental Services but operates independently. When you reach out, it can clarify your rights, walk through service options, offer neutral guidance, and connect you with other resources. It helps people using traditional Regional Center services as well as those in the Self-Determination Program.
+**What it does.** This state office opened in October 2025. It sits inside the Department of Developmental Services but works independently. When you ask, it explains rights, shares information about service options, offers neutral guidance and points you to other resources. It serves people in traditional Regional Center services and in the Self-Determination Program.
 
-**What to know.** The office steps in only when you ask, and its role is strictly neutral—it won't take sides or represent you.
+**What to know.** It gets involved only if you ask, and its guidance is neutral.
 
-**How to reach it.** Call toll free at 1-877-658-9731, 10AM-3PM, Monday-Friday, except holidays (available in English and Spanish, and you can request an interpreter). Email: Ombudsperson@dds.ca.gov.
+**How to reach it.** Toll free 1-877-658-9731, 10AM-3PM, Monday-Friday, except holidays (English and Spanish; you can ask for an interpreter). Email Ombudsperson@dds.ca.gov.
 
 ## Court self-help centers
 
-When your questions center on a limited conservatorship, the court system has free resources of its own. California's court self-help centers provide legal information and practical tools for people working without a lawyer, and the statewide California Courts Self-Help Guide (selfhelp.courts.ca.gov) walks step by step through limited conservatorship forms.
+If your questions are about a limited conservatorship, the court system has its own help. California's court self-help centers give legal information and resources to people without a lawyer. The statewide California Courts Self-Help Guide (selfhelp.courts.ca.gov) walks through the forms for a limited conservatorship.
 
-Across the county, the Los Angeles Superior Court operates Self-Help Centers at courthouses including Pasadena, Van Nuys, Torrance, and the Stanley Mosk courthouse in Los Angeles. According to its location sheet (revised October 2025), in-person help focuses on restraining orders, family law, eviction answers, and CARE petitions. For other matters, call the Self-Help Call Center at 213-830-0845, Monday - Friday 8:00 am to 4:30 pm, and ask what support is available for your situation.
+The Los Angeles Superior Court runs Self-Help Centers at courthouses across the county, including Pasadena, Van Nuys, Torrance and the Stanley Mosk courthouse in Los Angeles. Its location sheet (revised October 2025) lists in-person help with restraining orders, family law, eviction answers and CARE petitions. For anything else, call the Self-Help Call Center at 213-830-0845, Monday - Friday 8:00 am to 4:30 pm, and ask what help exists for your case.
 
-You can also read our guide to [conservatorship and supported decision-making](/blog/turning-18-conservatorship-supported-decision-making) as you weigh your options.
+See also our guide to [conservatorship and supported decision-making](/blog/turning-18-conservatorship-supported-decision-making).
 
 ## Bet Tzedek Legal Services
 
-**What it does.** Bet Tzedek is a nonprofit law firm offering free legal services throughout Los Angeles County. Its Self-Help Conservatorship Clinic provides legal information for certain conservatorship matters, and in limited situations Bet Tzedek takes on direct representation for families in conservatorship cases.
+**What it does.** Bet Tzedek is a nonprofit law firm that provides free legal services across Los Angeles County. Its Self-Help Conservatorship Clinic gives legal information for some conservatorship matters, and in limited situations it represents families in conservatorship cases.
 
-**What it does not do.** The clinic itself provides information rather than formal legal advice or courtroom representation. Bet Tzedek also lists areas it doesn't take on, including special education and creating living trusts.
+**What it does not do.** The clinic gives information, not legal advice or court representation. Bet Tzedek lists matters it cannot take, including special education and creating living trusts.
 
-**How to reach it.** 3250 Wilshire Blvd., 13th Floor, Los Angeles, CA 90010. Phone: 323-939-0506.
+**How to reach it.** 3250 Wilshire Blvd., 13th Floor, Los Angeles, CA 90010. Phone 323-939-0506.
 
 ## What about Family Resource Centers?
 
-Every Regional Center partners with a Family Resource Center, often staffed by parents who know this world firsthand. While the state's Early Start page focuses on families of babies and toddlers, the Department of Developmental Services' guide to Regional Center services notes that these centers offer support and resources to individuals and families, including help understanding Regional Centers and the appeal process. It's worth calling yours to ask whether they work with families of adults. For Lanterman families, that hub is the Koch-Young Resource Center, which offers information, referrals, and a HelpLine ((213) 383-1300, ext. 5600). Just keep in mind that it is part of the Regional Center rather than an independent advocacy office.
+Each Regional Center works with a Family Resource Center, often staffed by parents. The state's Early Start page describes them for families of babies and toddlers, but the Department of Developmental Services' guide to Regional Center services says they give support and resources to individuals and families, including information about Regional Centers and the appeal process. Ask yours whether it helps families of adults. Lanterman's is its Koch-Young Resource Center, which offers information, referrals and a HelpLine ((213) 383-1300, ext. 5600). It is part of the Regional Center, not an independent advocacy office.
 
 ## Which office for which problem?
 
-If you're staring at this list wondering where to dial first, here's a quick way to match your situation to the right desk:
+- **A Regional Center denial, cut or IPP dispute:** OCRA for your Regional Center, or DRC.
+- **Not sure of your rights, or want a neutral explanation:** the Ombudsperson or SCDD.
+- **Limited conservatorship paperwork:** the court self-help call center or Bet Tzedek's clinic.
 
-- **A Regional Center denial, cut, or IPP dispute:** Start with the OCRA office for your Regional Center, or call DRC.
-- **Not sure of your rights, or want a neutral explanation:** Reach out to the Ombudsperson or SCDD.
-- **Limited conservatorship paperwork:** Call the court self-help call center or Bet Tzedek's clinic.
-
-Before you call, pull out your loved one's most recent IPP and any written notice you received so you have dates and details in front of you. Our guide to [bringing an advocate to your IPP meeting](/blog/bringing-an-advocate-to-your-ipp-meeting) also walks through how to include a trusted supporter at the table.
+Have the person's recent IPP and any notice ready when you call. Our guide to [bringing an advocate to your IPP meeting](/blog/bringing-an-advocate-to-your-ipp-meeting) explains how to involve a supporter.
 
 ## Frequently asked questions
 
-**Is there free legal help for Regional Center problems in Los Angeles?** Yes. OCRA provides free legal information, advice, and representation to Regional Center clients, with a dedicated local office number for each of Los Angeles County's seven Regional Centers.
+**Is there free legal help for Regional Center problems in Los Angeles?** Yes. OCRA gives free legal information, advice and representation to Regional Center clients, with a local office number for each of the seven Los Angeles County Regional Centers.
 
-**Can Disability Rights California help me get a conservatorship?** No—DRC lists guardianship and conservatorship among the matters it cannot help with. Instead, reach out to the court's self-help centers or Bet Tzedek's clinic.
+**Can Disability Rights California help me get a conservatorship?** No: DRC lists this among the matters it cannot help with. Try the court's self-help centers or Bet Tzedek's clinic.
 
-**Is the Ombudsperson the same as an advocate?** No, they play different roles. The Ombudsperson gives neutral guidance and explains how rights and services work; OCRA can actively advocate for a client and represent them in meetings and hearings.
+**Is the Ombudsperson the same as an advocate?** They do different jobs. The Ombudsperson offers neutral guidance and explains rights; OCRA can advocate for a client and represent them in meetings and hearings.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we will check on that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-Ready to start a conversation? Fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

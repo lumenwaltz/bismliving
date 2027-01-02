@@ -3,10 +3,10 @@ number: 8
 slug: "sls-assessment-what-to-expect"
 lang: es
 title: "La evaluación de SLS: qué esperar, paso a paso"
-description: "¿Se pregunta qué pasa durante una evaluación de SLS? Conozca quién la hace, el cuestionario estatal, cómo se planifican las horas de apoyo y cómo acompañar a su familia."
+description: "¿Qué pasa en una evaluación de SLS? Quién la hace, el cuestionario estandarizado, cómo se planifican las horas de apoyo y cómo puede ayudar su familia."
 keyword: "evaluación de SLS"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "08-sls-assessment-what-to-expect.md"
 internalLinks:
@@ -23,99 +23,99 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Su familia ya le pidió al Centro Regional los Servicios de Vida con Apoyo (SLS), y ahora le comentan que el siguiente paso es una «evaluación de SLS». Escuchar la palabra *evaluación* suele poner nerviosos a muchos padres. ¿Se trata de un examen que su ser querido tiene que aprobar?
+¿Hay que pasar un examen para recibir Servicios de Vida con Apoyo (SLS)? No. Durante la evaluación, la agencia se toma el tiempo de conocerle y le pregunta qué ayuda necesitaría en su propio hogar.
 
-La respuesta corta es no. Una evaluación de SLS no es una prueba para pasar o reprobar: es un proceso cercano para conocer a la persona y definir con claridad qué apoyo necesita para vivir con tranquilidad en su propia casa (una vivienda que compra o alquila y controla como suya). En esta guía le explicamos quién la realiza, qué ocurre en cada etapa, cómo se calculan las horas de apoyo y cómo puede contribuir su familia para que todo fluya bien.
+Conviene contar cómo es un día cualquiera, incluso las cosas que hoy otra persona hace por usted.
 
 ## Dónde encaja la evaluación de SLS en el proceso
 
-Por lo general, el camino para iniciar los SLS sigue siete pasos:
+Obtener SLS por lo general sigue un camino como este:
 
-1. Comunicarle a su coordinador de servicios del Centro Regional que desean explorar los SLS.
-2. Asistir a una orientación sobre SLS si su Centro Regional la solicita (algunos centros la piden antes de la reunión del Plan del Programa Individual, o IPP).
-3. Solicitar una reunión del IPP para hablar del tema.
-4. Elegir una agencia de SLS que les inspire confianza.
-5. Esperar a que el Centro Regional organice y pague una evaluación de SLS, que casi siempre realiza esa misma agencia.
-6. Permitir que la agencia redacte un plan de servicios a la medida.
-7. Revisar y aprobar el plan en conjunto con el equipo del IPP, lo que puede requerir una segunda reunión del IPP.
+1. Dígale a su coordinador de servicios del Centro Regional que quiere SLS.
+2. Asista a una orientación sobre SLS si su Centro Regional la exige. Algunos Centros Regionales le piden hacerlo antes de la reunión del Plan del Programa Individual (IPP).
+3. Pida una reunión del IPP para hablar del tema.
+4. Elija una agencia de SLS.
+5. El Centro Regional organiza y paga una evaluación de SLS, que por lo general hace esa agencia.
+6. La agencia escribe un plan de servicios.
+7. El equipo del IPP revisa y aprueba el plan. Es posible que para esto se necesite otra reunión del IPP.
 
-Así, la evaluación se ubica justo entre su solicitud y el inicio de los servicios. Si desea ver todo el recorrido, consulte [el proceso completo de SLS](/es/blog/how-to-get-supported-living-services). Y si aún no ha tenido la reunión del IPP, le conviene comenzar por nuestra guía para [prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils).
+Así que la evaluación llega después de la solicitud y antes de que comiencen los servicios. Para ver el panorama completo, consulte [el proceso completo de SLS](/es/blog/how-to-get-supported-living-services). Si todavía no ha tenido la reunión del IPP, empiece con nuestra guía para [prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils).
 
-## ¿Quién realiza la evaluación de SLS?
+## ¿Quién hace la evaluación de SLS?
 
-Por lo general, la evaluación la realiza la agencia de SLS que usted elija, y el Centro Regional cubre el costo. Algunos Centros Regionales asignan a otra persona para hacerla, así que vale la pena confirmarlo con su coordinador de servicios. Antes de decidir, usted puede entrevistar a varias agencias, pedirle una lista a su coordinador o proponer una agencia que ya conozca.
+Por lo general, la evaluación la hace la agencia de SLS que usted elija, y el Centro Regional la paga. Algunos Centros Regionales hacen que la realice otra persona, así que pregúntele a su coordinador de servicios. Puede entrevistar a varias agencias antes de elegir una, pedirle a su coordinador de servicios una lista o nombrar una agencia que ya conozca.
 
-Como suele ser la misma agencia que después acompañará a su ser querido en el día a día, aproveche esta etapa para ver si realmente hay buena sintonía. Fíjese en cómo el personal escucha a su ser querido y en el trato abierto y respetuoso que ofrece a su familia.
+Como la misma agencia puede luego brindar los servicios, la evaluación también es una oportunidad para que ambas partes vean si son una buena combinación. Fíjese en cómo el personal de la agencia escucha a la persona y trata a su familia.
 
-## Qué ocurre durante una evaluación de SLS
+## Qué pasa durante una evaluación de SLS
 
-Cada agencia trabaja a su manera, pero una buena evaluación casi siempre abarca tres grandes aspectos.
+Cada agencia trabaja de forma un poco distinta, pero una evaluación por lo general cubre áreas como estas.
 
-### Conocer de verdad a la persona
+### Conocer a la persona
 
-El equipo de la agencia dedica tiempo a conversar y compartir con su ser querido, y puede reunirse con él o ella más de una vez. Busca conocer:
+La agencia pasa tiempo con la persona, y puede reunirse con ella más de una vez. Quiere saber:
 
-- Qué desea la persona para su vida y para su propia casa
-- Sus fortalezas, intereses y rutinas cotidianas
-- Qué hace por sí misma, en qué necesita acompañamiento y cuál es su forma de comunicarse
-- Sus necesidades de salud, medicamentos y citas médicas
-- Cualquier conducta o situación de seguridad que requiera un plan claro
-- Quiénes ya forman parte de su vida, como familiares, amigos y vecinos
+- Lo que la persona quiere para su vida y su hogar
+- Sus fortalezas, intereses y rutinas
+- Lo que puede hacer sola, con qué necesita ayuda y cómo se comunica
+- Las necesidades de salud, los medicamentos y las citas
+- Cualquier conducta o preocupación de seguridad que necesite un plan
+- Quién ya forma parte de su vida, como familiares, amigos y vecinos
 
-Una evaluación basada en la planificación centrada en la persona pone en primer lugar las metas del adulto. La historia y la experiencia que aporta la familia son valiosísimas, pero el plan final debe reflejar la vida que la persona desea construir.
+Una evaluación centrada en la persona pone primero las metas del propio adulto. Las familias comparten información útil sobre su historia, pero el plan debe reflejar lo que la persona quiere.
 
 ### El cuestionario estandarizado de SLS
 
-Junto con la evaluación de la agencia, el equipo del IPP completa un breve cuestionario estatal sobre los apoyos de la persona. Entre otras cosas, revisa si los apoyos médicos, de seguridad y de emergencia previstos son suficientes, y si los Servicios de Apoyo en el Hogar (IHSS) y el respaldo de familiares y amigos se están aprovechando al máximo posible. Pregunte a su coordinador de servicios o a la agencia cómo se maneja este paso en su Centro Regional.
+El equipo del IPP también llena un breve cuestionario del estado sobre los apoyos de la persona, y lo usa junto con la evaluación de la agencia. Por ejemplo, pregunta si los apoyos médicos, de seguridad y de emergencia planificados son suficientes, y si los Servicios de Apoyo en el Hogar (IHSS) y la ayuda de la familia y los amigos se están aprovechando lo más posible. Pregúntele a su coordinador de servicios o a la agencia cómo funciona esto en su Centro Regional.
 
-### Armar el plan de apoyo
+### Cómo se arma el plan de apoyo
 
-Con toda esa información, la agencia elabora un plan de servicios detallado que normalmente incluye:
+Con lo que aprende, la agencia escribe un plan de servicios. Por lo general cubre:
 
-- **Horas de apoyo.** Cuántas horas de acompañamiento hacen falta, en qué momentos del día y para qué actividades.
-- **IHSS.** Por lo general, el Centro Regional pide que toda persona que pueda calificar para los Servicios de Apoyo en el Hogar (IHSS) presente su solicitud, y no financia SLS para sustituir los IHSS. Por eso muchos planes combinan horas de IHSS con horas de SLS. Puede leer más sobre [cómo funcionan juntos los IHSS y los SLS](/es/blog/ihss-and-supported-living-services).
-- **Apoyos naturales.** El acompañamiento que la familia, los amigos o los vecinos ya brindan y desean seguir ofreciendo.
-- **Planes de respaldo y emergencia.** Quién cubre un turno si un trabajador se enferma, a quién llamar durante la noche y cómo actuar ante un incendio, un terremoto o una emergencia médica.
-- **Metas en el hogar y en la comunidad.** Buscar vivienda, elegir compañeros de vivienda si la persona lo desea, moverse por la ciudad y cultivar amistades y vida social.
+- **Horas de apoyo.** Cuántas horas de ayuda, en qué momentos del día y para qué tareas.
+- **IHSS.** Por lo general, el Centro Regional exige que las personas que podrían calificar para los Servicios de Apoyo en el Hogar (IHSS) presenten la solicitud, y no pagará SLS para reemplazar los IHSS. Muchos planes combinan horas de IHSS con horas de SLS. Conozca más sobre [cómo funcionan juntos los IHSS y los SLS](/es/blog/ihss-and-supported-living-services).
+- **Apoyos naturales.** La ayuda que la familia, los amigos o los vecinos ya dan y quieren seguir dando.
+- **Planes de respaldo y de emergencia.** Quién cubre si un miembro del personal se enferma, a quién llamar de noche y qué hacer en caso de incendio, terremoto o emergencia médica.
+- **Metas en el hogar y en la comunidad.** Encontrar vivienda, elegir compañeros de vivienda si se desea, moverse de un lugar a otro y formar una vida social.
 
-Cuando una persona tiene necesidades más intensas, el plan puede incluir acompañamiento nocturno o personal las 24 horas. La ley señala que el apoyo debe estar disponible con la frecuencia y durante el tiempo que se necesite; las horas finalmente aprobadas dependen de las necesidades identificadas en la evaluación y de la revisión del plan por parte del Centro Regional. Puede ver más detalles en nuestra guía sobre [la vida con apoyo las 24 horas](/es/blog/24-hour-supported-living).
+Para las personas con necesidades altas, el plan puede incluir apoyo durante la noche o personal las 24 horas. La ley dice que el apoyo debe estar disponible con la frecuencia y por el tiempo que se necesite. La cantidad de horas aprobadas depende de las necesidades de la persona según la evaluación y de la revisión del plan por parte del Centro Regional. Vea nuestra guía sobre [la vida con apoyo las 24 horas](/es/blog/24-hour-supported-living).
 
-## ¿Cuánto tiempo toma una evaluación de SLS?
+## ¿Cuánto tarda una evaluación de SLS?
 
-El plazo varía según la agencia, el Centro Regional y qué tan detalladas sean las necesidades de la persona. Al entrevistar agencias, pregúnteles cuánto suelen tardar en completar su evaluación. Tenga presente que todo el proceso de SLS, desde la primera solicitud hasta el comienzo de los servicios, suele llevar varios meses.
+Varía según la agencia, el Centro Regional y qué tan complejas sean las necesidades de la persona. Pregúntele a cada agencia con la que hable cuánto suele tardar su evaluación. Todo el proceso de SLS, desde la primera solicitud hasta que comienzan los servicios, con frecuencia tarda varios meses.
 
-Usted puede ayudar a mantener un buen ritmo respondiendo pronto a las preguntas de la agencia, compartiendo los documentos con anticipación y manteniéndose en comunicación con su coordinador de servicios.
+Usted puede ayudar a que las cosas avancen respondiendo rápido a las preguntas de la agencia, compartiendo documentos con anticipación y manteniéndose en contacto con su coordinador de servicios.
 
-## Cómo puede ayudar la familia a que la evaluación salga bien
+## Cómo pueden ayudar las familias a que la evaluación salga bien
 
-Nadie conoce a su ser querido como usted, y su mirada hace una gran diferencia. Estas cinco recomendaciones suelen ayudar mucho:
+Usted conoce bien a su ser querido, y lo que usted aporta importa. Estas son algunas formas de ayudar:
 
-- **Anote cómo es un día típico.** Describa con detalle las mañanas, las comidas, las tardes, las noches y los fines de semana, indicando en qué momentos hace falta apoyo.
-- **Reúna los documentos con tiempo.** Tenga a mano el IPP vigente, resúmenes médicos, listas de medicamentos, planes de conducta y evaluaciones recientes.
-- **Hable con sinceridad sobre las necesidades.** Es muy natural querer mostrar a su ser querido en su mejor momento, y conviene hacerlo; sin embargo, un plan basado en necesidades reales tiene muchas más probabilidades de funcionar bien en la práctica.
-- **Deje espacio para la voz de su ser querido.** Permita que responda por sí mismo, acompañándolo solo cuando necesite apoyo para expresarse.
-- **Defina con claridad su propio papel.** Cuéntele a la agencia qué tipo de respaldo desea seguir brindando y qué tareas ya no puede asumir.
+- **Escriba cómo es un día típico.** Describa las mañanas, las comidas, las tardes, las noches y los fines de semana, y dónde se necesita ayuda.
+- **Reúna los documentos.** El IPP actual, la información médica, las listas de medicamentos, los planes de conducta y las evaluaciones recientes.
+- **Hable con honestidad sobre las necesidades.** Es natural querer mostrar a la persona en su mejor momento. Un plan basado en las necesidades reales tiene más probabilidades de funcionar.
+- **Deje espacio para la voz de la persona.** Deje que responda por sí misma, con apoyo si lo necesita.
+- **Explique su propio papel.** Dígale a la agencia qué apoyo piensa seguir dando y qué ya no puede hacer.
 
 ## Qué pasa después de la evaluación de SLS
 
-Cuando la agencia termina el plan de servicios, el equipo del IPP se reúne para revisarlo, lo que en muchos casos implica una nueva reunión del IPP. Si todos están de acuerdo, el plan se incorpora al IPP y se ponen en marcha los pasos concretos: vivienda, personal y mudanza.
+Una vez que la agencia termina el plan de servicios, el equipo del IPP lo revisa, lo que puede requerir otra reunión del IPP. Si el equipo está de acuerdo, el plan se agrega al IPP y se pueden organizar los servicios. Después se puede avanzar con la planificación de la vivienda, el personal y la mudanza.
 
-Si el Centro Regional no coincide con alguna parte del plan o propone menos horas, tiene que contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito con los motivos y sus derechos de apelación. Si recibe ese aviso, actúe sin demora: dispone de 60 días desde el día en que lo recibió para apelar. Y si el Centro Regional plantea reducir o suspender un servicio que ya recibe y usted quiere que continúe durante la apelación, esta debe enviarse o recibirse dentro de los 30 días posteriores a la recepción del aviso y a más tardar en la fecha en que el cambio entre en vigor. Si necesita orientación gratuita, puede comunicarse con la Office of Clients' Rights Advocacy (Oficina de Defensa de los Derechos de los Clientes, OCRA), parte de Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad).
+Si el Centro Regional no está de acuerdo con una parte del plan o quiere menos horas, tiene que contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito que explique las razones y sus derechos de apelación. Actúe rápido. Usted tiene 60 días para apelar, a partir del día en que recibió el aviso. Si el Centro Regional va a reducir o terminar un servicio que usted ya recibe y usted quiere que continúe durante la apelación, su apelación tiene que enviarse o recibirse dentro de los 30 días después de recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor. Hay ayuda gratuita de la Office of Clients' Rights Advocacy (Oficina de Defensa de los Derechos de los Clientes, OCRA), que forma parte de Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad).
 
 ## Preguntas frecuentes
 
-**¿La evaluación de SLS es una prueba que mi hijo o hija tiene que aprobar?** No. Es simplemente una forma de comprender sus necesidades y diseñar un plan de apoyo a su medida. «Estar listo» no es un examen que el Centro Regional fije por su cuenta, y nunca deben negarse los SLS solo por el tipo o el grado de discapacidad.
+**¿La evaluación de SLS es una prueba que mi hijo o hija tiene que aprobar?** No. Es una forma de entender las necesidades y planificar el apoyo. «Estar listo» no es una prueba que el Centro Regional fije por su cuenta, y no se deben negar los SLS solo por el tipo o el nivel de discapacidad.
 
-**¿Quién paga la evaluación de SLS?** La cubre el Centro Regional, y normalmente la lleva a cabo la agencia de SLS que usted elija.
+**¿Quién paga la evaluación de SLS?** La paga el Centro Regional. Por lo general la hace la agencia que usted elija.
 
-**¿Podemos cambiar de agencia después de la evaluación?** Sí. Usted siempre conserva el derecho de elegir y cambiar a su proveedor de SLS.
+**¿Podemos cambiar de agencia después de la evaluación?** Sí. Usted puede elegir y cambiar a su proveedor de SLS.
 
-**¿La evaluación de SLS decide cuántas horas recibimos?** La agencia recomienda las horas en su plan, y el equipo del IPP toma la decisión en conjunto.
+**¿La evaluación de SLS decide cuántas horas recibimos?** La agencia recomienda horas en su plan, y el equipo del IPP decide en conjunto.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por el Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS), y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si a su familia la atiende otro Centro Regional, basta con que ese centro acepte utilizar nuestros servicios, y con gusto lo confirmamos junto con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, seguida de capacitación continua. Coordinamos siempre de manera abierta con las familias y los seres queridos, nunca a sus espaldas. Acompañamos, no dirigimos. Podemos iniciar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [nuestros servicios de vida con apoyo](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Apoyamos — no dirigimos. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca [nuestros servicios de vida con apoyo](/es/#services).
 
-Cuando se sienta listo para comenzar una evaluación de SLS, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar directamente con su coordinador de servicios del Centro Regional sobre agregar los SLS a su IPP.
+Si quiere comenzar una evaluación de SLS, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS a su IPP.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

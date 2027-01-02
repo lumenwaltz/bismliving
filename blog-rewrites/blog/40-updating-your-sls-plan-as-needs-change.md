@@ -2,10 +2,10 @@
 number: 40
 slug: "updating-your-sls-plan-as-needs-change"
 title: "How to Change Supported Living Hours When Needs Change: Updating Your SLS Plan"
-description: "Need to adjust supported living hours? Learn when SLS plans are reviewed, how to request more or fewer hours, what evidence helps, and how to handle a cut."
+description: "How to change supported living hours: when SLS plans are reviewed, asking for more or fewer hours, evidence that helps and what to do about a cut."
 keyword: "change supported living hours"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/sls-assessment-what-to-expect"
@@ -21,76 +21,74 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Life doesn't stand still, and a support plan that worked smoothly last year might not fit what your loved one needs today. A new job, a shift in health, a parent who can no longer help as often, or simply a rough few months can all change how much hands-on support is needed at home. Other times the change is a welcome one—your adult child builds new skills and needs fewer hours than before.
+A new job might mean you need help getting ready earlier in the morning. Learning to take the bus on your own might free up time you used to spend practicing the route. In either case, it's worth looking at your support plan again.
 
-Supported Living Services (SLS) are designed with that flexibility in mind. Under California's rules, supports are supposed to grow or shift right along with the person's needs, without forcing them to pack up and move. Here is how SLS plans are reviewed, how to ask for an update, and what to do if the Regional Center suggests cutting hours.
+Supported Living Services (SLS) are built for this: California's rules say supports should change as a person's needs change, without the person having to move. Here is how plans are reviewed and changed.
 
 ## When is an SLS plan reviewed?
 
-Several built-in check-ins happen on a schedule, though you never have to wait for one of them to speak up:
+There are several regular check-ins, and you do not have to wait for any of them.
 
-- **The IPP.** The Individual Program Plan (IPP) must be reviewed whenever needs change, and at least once every three years. According to DDS, adults on the Medicaid HCBS Waiver must have an IPP meeting every year.
-- **The SLS authorization.** Timelines vary by Regional Center. Lanterman Regional Center's written SLS standard authorizes SLS for up to 12 months at a time, with the planning team reviewing it for renewal. North Los Angeles County Regional Center's family guide notes that SLS services are reviewed quarterly and adjusted to fit the person's needs.
-- **Regional Center visits.** Your Regional Center must meet face to face with every adult receiving SLS at least once every three months—in their home, unless the person declines.
-- **The agency.** An SLS agency's written service design generally includes ongoing monitoring so that meaningful shifts in a person's needs make their way into the SLS section of the IPP.
+- **The IPP.** The Individual Program Plan (IPP) must be reviewed as needed when needs change, and at least once every three years. DDS says people on the Medicaid HCBS Waiver must have an IPP meeting every year.
+- **The SLS authorization.** This varies by Regional Center. Lanterman Regional Center's written SLS standard says SLS is authorized for up to 12 months at a time and reviewed by the planning team for renewal. North Los Angeles County Regional Center's family guide says SLS services are reviewed quarterly and changed to meet a person's needs.
+- **Regional Center visits.** The Regional Center must meet each person who gets SLS face to face at least every three months, in their home unless the person says no.
+- **The agency.** An SLS agency's written service design generally has to include ongoing monitoring, so that big changes in the person's needs show up in the SLS part of the IPP.
 
 ## How to ask for more (or fewer) hours
 
-You don't have to wait for an annual meeting—you can request an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if the situation is urgent for your loved one's health and safety or to keep them in their home.
+You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
 
-A few practical steps help the request move smoothly:
+Some general tips:
 
-1. **Put it in writing.** Email your service coordinator, state clearly that you're asking for an IPP meeting to update SLS hours, and spell out whether the need is urgent.
-2. **Explain what changed.** Sum up the shift in a few plain sentences: what happened, when it started, and what kind of help is needed now.
-3. **Loop in the agency.** Give your SLS agency a heads-up so they can share what their staff have been seeing day to day.
-4. **Bring a supporter.** Having a family member, friend, or advocate beside you makes it much easier to stay organized and make sure every concern gets heard. See [bringing an advocate to your IPP meeting](/blog/bringing-an-advocate-to-your-ipp-meeting).
+1. **Ask in writing.** Email the service coordinator, say you are asking for an IPP meeting to change SLS hours, and say whether it is urgent.
+2. **Say what changed.** Describe the change in a few sentences: what happened, when, and what help is now needed.
+3. **Tell the agency.** Let the SLS agency know, so it can share what its staff have seen.
+4. **Bring a supporter.** A family member, friend or advocate can help you keep track. See [bringing an advocate to your IPP meeting](/blog/bringing-an-advocate-to-your-ipp-meeting).
 
-If your loved one is ready to step down to fewer hours, the exact same process applies.
+Asking for fewer hours works the same way.
 
 ## What evidence helps
 
-The IPP process is meant to draw on real-world input from the person, their family, friends, advocates, and providers—so what you see at home truly counts. A few concrete pieces of information carry real weight:
+The planning process is meant to take in information from the person, family, friends, advocates and providers, so your observations count. Useful things to bring:
 
-- **A simple log.** Keep two to four weeks of brief daily notes capturing what happened and where support was needed, paying close attention to nights, mornings, and any new routines or tasks.
-- **The agency's view.** Ask the SLS agency for a short written summary of the changes its staff have observed.
-- **Health information.** Gather letters from doctors or therapists documenting a new diagnosis, injury, or medication change.
+- **A simple log.** Two to four weeks of notes on what happened each day and where help was needed, especially nights, mornings and new tasks.
+- **The agency's view.** Ask the SLS agency for a short written summary of the changes its staff have noticed.
+- **Health information.** Letters from doctors or therapists about a new diagnosis, injury or medication change.
 
-Whenever an SLS plan is reviewed or updated, the planning team also completes the state's standard SLS questionnaire alongside the agency's assessment to evaluate whether the supports are necessary and sufficient. For a closer look at how that works, see [the SLS assessment](/blog/sls-assessment-what-to-expect).
+At each review or change of an SLS plan, the planning team also fills out the state's standard SLS questionnaire, used together with the agency's assessment to judge whether the supports are necessary and sufficient. See [the SLS assessment](/blog/sls-assessment-what-to-expect).
 
 ## Who decides?
 
-Changes to services are decided by agreement between the Regional Center's representative and the person (or their conservator or authorized representative) during the IPP meeting.
+Services are added or changed by agreement between the Regional Center's representative and the person (or their conservator or authorized representative) at the IPP meeting.
 
-The team also has to verify that natural supports from family and friends, as well as other public programs, are being used as fully as possible. If your loved one may qualify for IHSS, the Regional Center will usually expect an application—be sure to hang onto proof that you applied. Our guide to [how IHSS and SLS work together](/blog/ihss-and-supported-living-services) walks through how those programs fit side by side.
+The team must also confirm that help from family, friends and other public programs is being used as fully as possible. If the person may qualify for IHSS, the Regional Center will usually expect an application. Keep proof that you applied. Our guide to [how IHSS and SLS work together](/blog/ihss-and-supported-living-services) explains more.
 
-Cost is part of the conversation, too. Under state rules, the yearly cost of a person's supported living plan generally cannot exceed what the Regional Center would spend if the person lived in a suitable licensed home. For someone who isn't currently living in a licensed home, a plan also satisfies the rule when its cost falls within the range of what the Regional Center spends on supported living for other adults with comparable needs. Still, cost is never the only factor—your loved one's actual needs and preferences must be weighed as well. The state was due to issue a new definition of "cost-effective" by August 2026; ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
+Cost is part of the picture. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 ## Hospital stays and time away
 
-California's supported living rules don't spell out what happens to SLS hours when a person is hospitalized or away from home, and we didn't find a state directive answering that question. Federal Medicaid rules also limit which services can be paid while someone is a hospital inpatient. Because of that gray area, ask your service coordinator and your SLS agency ahead of time how your Regional Center handles stays away from home. And if your loved one comes back needing more support than before, remember you can ask for an urgent 7-day IPP meeting.
+State supported living rules do not say what happens to SLS hours while a person is in the hospital or away from home, and we did not find a state directive on it. Federal Medicaid rules also limit which services can be paid while someone is a hospital inpatient. Ask your service coordinator and the agency in advance how your Regional Center handles it. If the person comes home needing more help, remember the 7-day IPP meeting for urgent needs.
 
 ## If the Regional Center proposes a cut
 
-Hearing that hours might be reduced can catch any family off guard. Knowing the ground rules protects your loved one's services while you sort things out:
+- **Expect a written notice.** The Regional Center must send a Notice of Action at least 30 days before it cuts, changes or ends a service in the IPP, with the date the change takes effect. If the change is needed for the person's health and safety, the notice can come up to 10 days after the change instead. When a cut follows an SLS review, it must also tell you the reason. If you are told about a cut by phone or in a meeting, ask for the Notice of Action. If one does not arrive within a week or so, do not wait: you can still send an appeal request without it, and the state's appeal request form has a place for appeals without a notice.
+- **Be careful what you sign.** If you sign an IPP or a list of services that includes the cut, that can count as agreeing, and then the Regional Center does not have to send a Notice of Action. If you disagree with part of it, you can say so on the plan, and the parts you agree with can still start. If the Regional Center sends you a letter saying you agreed to a change and you did not, tell the Regional Center in writing right away. It must then send you a Notice of Action.
+- **Act quickly.** You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
 
-- **Expect a written notice.** The Regional Center must send a written Notice of Action at least 30 days before cutting, changing, or ending a service in the IPP, clearly stating the date the change takes effect. (If the change is needed for the person's health and safety, the notice can arrive up to 10 days after the change instead.) When a cut follows an SLS review, the notice must also explain the reason. If you hear about a cut only by phone or in a meeting, ask for the Notice of Action in writing. If one doesn't arrive within a week or so, don't wait around—you can still submit an appeal request without it, and the state's appeal form has a section specifically for appeals without a notice.
-- **Pause before you sign.** Signing an IPP or a list of services that includes a reduction can count as agreeing to the cut, which removes the Regional Center's obligation to send a Notice of Action. If you disagree with part of a plan, write that right on the document so the parts you do agree with can still move forward. And if the Regional Center sends you a letter claiming you agreed to a change when you didn't, tell them in writing right away—they must then send you a Notice of Action.
-- **Watch the clock.** You have 60 days from the day you received the notice to file an appeal. If the Regional Center is cutting or ending a service your loved one already receives and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
-
-Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) walks step by step through appealing a cut or denial. You can also reach the Office of Clients' Rights Advocacy (OCRA) for free legal information, advice, and representation at 1-800-390-7032, or look up your local office in our guide to [free advocacy help in Los Angeles County](/blog/free-advocacy-help-los-angeles-county).
+Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) explains the appeal steps. The Office of Clients' Rights Advocacy (OCRA) gives free legal information, advice and representation to Regional Center clients (1-800-390-7032). See [free advocacy help in Los Angeles County](/blog/free-advocacy-help-los-angeles-county) for local offices.
 
 ## Frequently asked questions
 
-**Can I ask for more SLS hours before the next scheduled review?** Yes. You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days, or within 7 days if it's urgent for health and safety or to keep the person in their home.
+**Can I ask for more SLS hours before the next scheduled review?** Yes. You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days, or within 7 days if it is urgent for health and safety or to keep the person in their home.
 
-**Does my loved one have to move if their needs increase?** No—supported living is built so that support can adjust alongside a person's needs without forcing them to move, for as long as SLS remains their preferred choice. The exact number of approved hours is decided at the IPP meeting.
+**Does my loved one have to move if their needs increase?** Supported living is designed so that support can change with a person's needs without them having to move, for as long as SLS remains their preferred choice. How many hours are approved is decided at the IPP meeting.
 
-**Can the Regional Center cut hours without telling us?** For a cut to services already in the IPP, the Regional Center generally must send a written Notice of Action at least 30 days before the change takes effect, unless you agreed to it in writing. If the change is needed for the person's health and safety, the notice can arrive up to 10 days after the change instead.
+**Can the Regional Center cut hours without telling us?** For a cut to services in the IPP, the Regional Center must generally send a written Notice of Action at least 30 days before the change, unless you agreed to it in writing. If the change is needed for the person's health and safety, the notice can come up to 10 days after the change instead.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County, including up to 24 hours a day when a person's plan calls for it. We are vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we will check on that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, with support up to 24 hours a day when the person's plan calls for it. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-Want to talk through updating your loved one's support? Fill out the Request services form on bismliving.com and we'll reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -4,10 +4,10 @@ slug: "apply-for-regional-center-services-as-an-adult"
 lang: vi
 title: "Người lớn xin dịch vụ của Trung tâm khu vực như thế nào?"
 h1: "Cách xin dịch vụ của Trung tâm khu vực khi đã là người lớn, và chứng minh khuyết tật có từ trước 18 tuổi"
-description: "Người lớn vẫn có thể nộp đơn xin dịch vụ Trung tâm khu vực sau 18 tuổi, ngay cả khi chẩn đoán trễ. Xem cách tìm hồ sơ cũ, xử lý khi mất giấy tờ và số liên lạc tại Los Angeles."
+description: "Quý vị có thể nộp đơn với Trung tâm khu vực sau 18 tuổi, dù được chẩn đoán trễ. Tìm hồ sơ cũ ở đâu, làm gì nếu hồ sơ không còn, và gọi cho ai ở Los Angeles."
 keyword: "xin dịch vụ Trung tâm khu vực khi đã là người lớn"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "69-apply-for-regional-center-services-as-an-adult.md"
 internalLinks:
@@ -60,32 +60,34 @@ image:
 datePublished: 2026-12-31
 ---
 
-Được. Một người lớn vẫn có thể nộp đơn xin dịch vụ của Trung tâm khu vực ở California ở bất kỳ độ tuổi nào. Khuyết tật cần phải đã xuất hiện từ trước 18 tuổi, nhưng bản thân việc chẩn đoán có thể diễn ra về sau. Quý vị hãy gọi điện thoại, gửi email hoặc điền mẫu đơn trực tuyến của Trung tâm khu vực phụ trách địa chỉ nơi ở và xin làm thủ tục tiếp nhận (intake). Khâu khó nhất thường là tìm bằng chứng từ thời thơ ấu, vì vậy quý vị nên bắt đầu tìm lại giấy tờ cũ ngay từ bây giờ.
+Người lớn ở tuổi nào cũng có thể nộp đơn xin dịch vụ của Trung tâm khu vực tại California. Khuyết tật phải xuất hiện trước 18 tuổi, nhưng có thể mãi về sau mới được chẩn đoán.
 
-Tình trạng đó cũng phải thuộc nhóm được luật tiểu bang chấp nhận: khuyết tật trí tuệ, bại não, động kinh, tự kỷ, hoặc một tình trạng liên quan mật thiết đến khuyết tật trí tuệ hay cần cách điều trị tương tự. Đồng thời, tình trạng đó phải được dự đoán sẽ kéo dài lâu dài và gây hạn chế nghiêm trọng ở ít nhất ba trong bảy lĩnh vực của đời sống hằng ngày. Quý vị có thể xem đầy đủ từng điều kiện trong bài [ai hội đủ điều kiện nhận Dịch Vụ Sống Có Hỗ Trợ](/vi/blog/who-qualifies-for-supported-living-services).
+Để xin làm thủ tục tiếp nhận (intake), quý vị có thể gọi, gửi email hoặc điền mẫu đơn của trung tâm phụ trách nơi mình ở. Trong lúc chờ, hãy bắt đầu tìm lại hồ sơ từ thời nhỏ.
 
-Bài viết này dành cho những người lớn chưa từng là khách hàng của Trung tâm khu vực, cũng như cho cha mẹ và người thân đang đồng hành cùng họ trong bước đầu tiên này.
+Khuyết tật đó cũng phải thuộc một trong các loại được chấp nhận: khuyết tật trí tuệ, bại não, động kinh, tự kỷ, hoặc một tình trạng liên quan mật thiết đến khuyết tật trí tuệ hoặc cần cách điều trị tương tự. Tình trạng đó phải được dự đoán sẽ tiếp tục kéo dài, và gây hạn chế nghiêm trọng trong ít nhất ba trong số bảy lĩnh vực của đời sống hằng ngày. Toàn bộ các điều kiện nằm trong bài [ai hội đủ điều kiện nhận Dịch Vụ Sống Có Hỗ Trợ](/vi/blog/who-qualifies-for-supported-living-services).
+
+Bài hướng dẫn này dành cho những người lớn chưa từng là khách hàng của Trung tâm khu vực, và cho người thân đang giúp họ.
 
 ## Nộp đơn trước, thu thập hồ sơ sau
 
-Quý vị đừng chờ có đủ một bộ hồ sơ hoàn hảo mới dám gọi. Thời hạn pháp lý đầu tiên bắt đầu tính từ ngay ngày quý vị gửi yêu cầu. Thời hạn tiếp theo tính từ lúc làm thủ tục tiếp nhận, và quá trình đánh giá chỉ có thể tiến hành sau khi có giấy cho phép tiết lộ thông tin (release of information) đã ký, nên xin ký và gửi lại càng sớm càng tốt.
+Xin đừng chờ đến khi có một bộ hồ sơ hoàn hảo. Thời hạn đầu tiên tính từ ngày quý vị yêu cầu. Thời hạn kế tiếp tính từ lúc tiếp nhận, và việc đánh giá tùy thuộc vào một giấy cho phép tiết lộ thông tin (release of information) đã ký, nên hãy ký giấy này sớm.
 
-- **Trong vòng 15 ngày làm việc kể từ ngày quý vị yêu cầu,** Trung tâm khu vực phải thực hiện thủ tục tiếp nhận. Đến hạn này, trung tâm sẽ báo cho quý vị biết người đó hội đủ điều kiện ngay, sẽ được chuyển sang bước đánh giá, hay câu trả lời là không.
-- **Trong vòng 120 ngày sau khi tiếp nhận,** mọi cuộc đánh giá cần thiết phải hoàn tất. Thời hạn này rút xuống còn 60 ngày nếu việc chờ đợi có thể đe dọa sức khỏe hoặc sự an toàn, làm chậm trễ nghiêm trọng sự phát triển của người đó, hoặc nếu họ sắp phải chuyển sang một nơi ở gò bó, ít tự do hơn. Nếu gia đình đang ở vào hoàn cảnh đó, hãy nói rõ ngay lúc tiếp nhận.
+- **Trong vòng 15 ngày làm việc kể từ khi quý vị yêu cầu,** trung tâm phải làm thủ tục tiếp nhận. Đến lúc đó, trung tâm cho quý vị biết người đó hội đủ điều kiện, hoặc trung tâm sẽ làm đánh giá, hoặc câu trả lời là không.
+- **Trong vòng 120 ngày sau khi tiếp nhận,** việc đánh giá, nếu có, phải hoàn tất. Thời hạn là 60 ngày nếu việc chờ đợi sẽ đe dọa sức khỏe hoặc sự an toàn của người đó, hoặc làm chậm trễ nghiêm trọng sự phát triển của họ, hoặc nếu người đó sắp phải chuyển đến một nơi ở gò bó, ít tự do hơn. Xin nói rõ điều này khi làm thủ tục tiếp nhận.
 
-[Bài hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2025/02/Guide_to_Californias_Regional_Center_Services_System.pdf) khẳng định rằng quý vị không cần có giấy chẩn đoán sẵn mới được nộp đơn, và cuộc đánh giá hoàn toàn miễn phí. Bất kỳ ai cũng có thể gửi yêu cầu giới thiệu, kể cả chính người lớn đó.
+[Bài hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2025/02/Guide_to_Californias_Regional_Center_Services_System.pdf) nói rằng không cần có chẩn đoán mới được yêu cầu. Việc đánh giá không mất tiền. Bất cứ ai cũng có thể giới thiệu, kể cả chính người lớn đó.
 
 **Quý vị có thể nói gì qua điện thoại:**
 
 «Tôi xin làm thủ tục tiếp nhận (intake) cho một người lớn, (số tuổi) tuổi, chưa từng là khách hàng của Trung tâm khu vực. Khuyết tật đã bắt đầu từ thời thơ ấu. Xin ghi nhận hôm nay, (ngày), là ngày chúng tôi yêu cầu. Quý vị cần gì từ chúng tôi, và ai sẽ gọi lại cho chúng tôi?»
 
-Hãy ghi lại tên người vừa nói chuyện với quý vị, rồi gửi thêm một email ngắn nhắc lại yêu cầu trên để giữ bằng chứng ngày giờ rõ ràng.
+Hãy ghi lại tên của người đã nói chuyện với quý vị. Sau đó gửi một email ngắn nhắc lại yêu cầu này.
 
-Xin lưu ý là người lớn tự ký giấy đồng ý cho việc đánh giá của mình. Chỉ khi tòa án đã chỉ định người bảo hộ thì người bảo hộ mới ký thay.
+Người lớn tự ký giấy đồng ý cho việc đánh giá của mình. Nếu tòa án đã chỉ định một người bảo hộ, người bảo hộ sẽ ký.
 
 ## Gọi cho ai ở Quận Los Angeles
 
-Dưới đây là thông tin tiếp nhận dành cho người từ 3 tuổi trở lên, bao gồm cả người lớn. Chúng tôi đã kiểm tra trang web của từng trung tâm vào ngày 24 tháng 12 năm 2026. Trước khi gọi, quý vị nên kiểm tra cho chắc [Trung tâm khu vực nào phục vụ địa chỉ của quý vị](/vi/blog/which-regional-center-serves-my-address-los-angeles).
+Đây là những cách xin tiếp nhận dành cho người từ 3 tuổi trở lên, kể cả người lớn. Chúng tôi đã kiểm tra trang web của từng trung tâm vào ngày 24 tháng 12 năm 2026. Trước hết, hãy xem cho chắc [Trung tâm khu vực nào phục vụ địa chỉ của quý vị](/vi/blog/which-regional-center-serves-my-address-los-angeles).
 
 | Trung tâm khu vực | Cách xin tiếp nhận |
 |---|---|
@@ -97,23 +99,23 @@ Dưới đây là thông tin tiếp nhận dành cho người từ 3 tuổi tr�
 | South Central Los Angeles | [Mẫu đơn trên mạng](https://intake.sclarc.org/AppForm.aspx), lantermanintake@sclarc.org hoặc (213) 744-7000, số nội bộ 3227 |
 | [Eastern Los Angeles](https://www.elarc.org/People-We-Serve/Apply-for-Services/Intake-Assessment-for-Ages-3-and-Above) | (626) 299-4770, 299-4759 hoặc 299-4634 |
 
-Nếu có số nào thay đổi, quý vị hãy dùng số tổng đài chính trong [danh sách các trung tâm của tiểu bang](https://www.dds.ca.gov/rc/listings/). Xin lưu ý bỏ qua các số «Early Start» (Bắt Đầu Sớm) trên trang đó vì chúng dành riêng cho trẻ sơ sinh và trẻ nhỏ.
+Nếu một số điện thoại đã thay đổi, hãy dùng số chính trong [danh sách các trung tâm của tiểu bang](https://www.dds.ca.gov/rc/listings/). Các số «Early Start» (Bắt Đầu Sớm) ở đó dành cho trẻ sơ sinh và trẻ mới biết đi.
 
 ## Hồ sơ của trường: hãy xin sớm, vì một số hồ sơ sẽ bị hủy
 
-Hồ sơ học đường thường là bằng chứng rõ ràng nhất cho thấy khuyết tật đã bắt đầu từ nhỏ, nhưng nhiều gia đình không biết rằng một phần hồ sơ học sinh có thời hạn lưu giữ nhất định.
+Hồ sơ của trường thường là bằng chứng tốt nhất cho thấy khuyết tật đã bắt đầu từ thời thơ ấu. Nhiều gia đình không biết rằng một phần hồ sơ đó chỉ được giữ đến một thời hạn.
 
-**Phần được giữ mãi mãi.** Mọi trường học ở California đều phải lưu hồ sơ cơ bản của từng học sinh: ngày nhập học và rời trường, các môn đã học, điểm số hoặc tín chỉ và ngày tốt nghiệp.
+**Được giữ mãi mãi.** Các trường ở California phải giữ một hồ sơ cơ bản cho mỗi học sinh: ngày vào trường và ngày rời trường, các môn học, điểm hoặc tín chỉ, và ngày tốt nghiệp.
 
-**Phần không được giữ mãi mãi.** Giấy tờ giáo dục đặc biệt, như báo cáo đánh giá và quyết định hội đủ điều kiện, lại thuộc diện khác. [Quy định của tiểu bang](https://www.law.cornell.edu/regulations/california/5-CCR-437) cho phép học khu đánh dấu các giấy tờ này chờ hủy sau khi học sinh rời trường và tiêu hủy vào năm học thứ ba kể từ lúc đánh dấu. Một số học khu giữ lâu hơn: [cẩm nang năm 2018 dành cho phụ huynh](https://media.edlio.net/47280ab3/16e595c1/5a4c277b/7e6ebcc4748c44f58ad019f21f3e998d?_=Parents+Guide+September+2018+English.pdf) của Học Khu Thống Nhất Los Angeles (Los Angeles Unified) cho biết họ lưu hồ sơ giáo dục đặc biệt trong năm năm sau khi học sinh hoàn tất chương trình, rồi mới hủy.
+**Không được giữ mãi mãi.** Giấy tờ về giáo dục đặc biệt, như báo cáo kiểm tra và quyết định về điều kiện hội đủ, thuộc một nhóm khác. [Quy định của tiểu bang](https://www.law.cornell.edu/regulations/california/5-CCR-437) cho phép học khu đánh dấu các giấy tờ này là sẽ hủy một khi học sinh rời trường, và hủy trong năm học thứ ba sau khi đánh dấu. Học khu có thể giữ lâu hơn. [Cẩm nang năm 2018 dành cho phụ huynh](https://media.edlio.net/47280ab3/16e595c1/5a4c277b/7e6ebcc4748c44f58ad019f21f3e998d?_=Parents+Guide+September+2018+English.pdf) của Học Khu Thống Nhất Los Angeles (Los Angeles Unified) cho biết học khu giữ hồ sơ giáo dục đặc biệt trong năm năm sau khi học sinh học xong, rồi hủy.
 
-Do đó, nếu con trai quý vị mới rời trường cách đây ba năm, hãy gửi đơn xin ngay trong tuần này. Còn nếu đã hai mươi năm trôi qua, quý vị cũng cứ hỏi thử một tiếng rồi hãy lục tìm lại giấy tờ cũ trong nhà.
+Vậy nếu con trai quý vị rời trường ba năm trước, hãy xin ngay tuần này. Nếu đã rời trường hai mươi năm trước, xin cứ hỏi, rồi tìm thêm ở nhà.
 
-**Cách xin hồ sơ.** Từ 18 tuổi trở lên, quyền xin hồ sơ thuộc về chính người cựu học sinh, nên hãy để con em quý vị ký tên trên đơn yêu cầu. Nhà trường phải cho tiếp cận hồ sơ trong vòng năm ngày làm việc. Họ được phép thu phí sao chụp nhưng không được thu tiền công tìm hồ sơ, và cựu học sinh được cấp miễn phí tối đa hai bản học bạ. Riêng tại Học Khu Thống Nhất Los Angeles, hồ sơ giáo dục đặc biệt do một văn phòng riêng lưu giữ gọi là Custodian of Records (văn phòng lưu giữ hồ sơ).
+**Cách xin.** Từ 18 tuổi, quyền đối với hồ sơ thuộc về chính người học sinh cũ, nên hãy để người đó ký giấy yêu cầu. Trường phải cho xem hồ sơ trong vòng năm ngày làm việc kể từ khi có yêu cầu. Trường có thể tính tiền sao chụp, nhưng không được tính tiền tìm hồ sơ, và học sinh cũ được cấp miễn phí tối đa hai bản học bạ. Tại Học Khu Thống Nhất Los Angeles, hồ sơ giáo dục đặc biệt do một văn phòng riêng giữ, gọi là Custodian of Records (văn phòng lưu giữ hồ sơ).
 
 ## Danh sách bằng chứng cần tìm
 
-Quý vị không nhất thiết phải có đủ mọi dòng trong bảng này. Điều quan trọng là gom đủ thông tin cho hai phần: những dấu hiệu xuất hiện trước 18 tuổi và mức độ ảnh hưởng đến đời sống hằng ngày hiện nay.
+Quý vị không cần có đủ mọi dòng. Hãy tìm hai điều: những dấu hiệu từ trước 18 tuổi, và đời sống hằng ngày hiện nay bị ảnh hưởng ra sao.
 
 | Cần tìm gì | Ai đang giữ | Có thể cho thấy điều gì |
 |---|---|---|
@@ -125,48 +127,48 @@ Quý vị không nhất thiết phải có đủ mọi dòng trong bảng này. 
 | ☐ Sổ ghi chép thời sơ sinh, phim quay, thư của thầy cô | Gia đình | Những điều không ai ghi vào hồ sơ |
 | ☐ Một bản thẩm định tâm lý gần đây | Người làm thẩm định | Khả năng suy nghĩ và kỹ năng sinh hoạt hằng ngày hiện nay |
 
-Người lớn tự đứng tên xin hồ sơ y tế của mình. Bác sĩ và bệnh viện phải gửi bản sao trong vòng 15 ngày kể từ khi nhận yêu cầu và có thể tính lệ phí sao chụp. Quý vị nên hỏi sớm vì bệnh viện chỉ bắt buộc lưu hồ sơ trẻ em đến khoảng 19 tuổi, hoặc bảy năm nếu khoảng thời gian đó dài hơn. Còn với hồ sơ cũ tại Trung tâm khu vực, trung tâm phải mở cho người đó xem trong vòng ba ngày làm việc kể từ lúc nhận yêu cầu.
+Người lớn tự xin hồ sơ y tế của mình. Bác sĩ và bệnh viện phải gửi bản sao trong vòng 15 ngày kể từ khi có yêu cầu, và có thể tính lệ phí. Hãy xin sớm: bệnh viện chỉ phải giữ hồ sơ của trẻ em đến khoảng 19 tuổi, hoặc trong bảy năm nếu thời gian đó dài hơn. Trung tâm khu vực phải cho người đó xem hồ sơ của mình trong vòng ba ngày làm việc kể từ khi nhận được yêu cầu.
 
-Danh sách trên được tổng hợp dựa theo [danh sách hồ sơ của Disability Rights California (Quyền của Người Khuyết Tật California, DRC)](https://rula.disabilityrightsca.org/supplements/supplement-d-list-of-records-regional-centers-may-ask-for-when-you-apply-for-services/).
+Danh sách này dựa trên [danh sách hồ sơ của Disability Rights California (Quyền của Người Khuyết Tật California, DRC)](https://rula.disabilityrightsca.org/supplements/supplement-d-list-of-records-regional-centers-may-ask-for-when-you-apply-for-services/).
 
 ## Khi hồ sơ không còn, hoặc chưa từng có
 
-Không ít người lớn lên ở nước ngoài hoặc ngày nhỏ chưa từng được kiểm tra chính thức. Thiếu giấy tờ cũ đúng là khiến mọi việc vất vả hơn, nhưng không có nghĩa là hết hy vọng.
+Có người lớn lên ở một nước khác, hoặc chưa từng được kiểm tra. Thiếu giấy tờ làm cho việc này khó hơn, nhưng không có nghĩa là đơn phải dừng lại.
 
-**Ghi lại những ký ức thật cụ thể.** Theo [quy định của tiểu bang](https://www.law.cornell.edu/regulations/california/17-CCR-54001), nhóm đánh giá của Trung tâm khu vực phải hỏi ý kiến chính người nộp đơn, cha mẹ, thầy cô và những ai sẵn lòng chia sẻ, khi có sự đồng ý. Quý vị hãy đưa ra những chi tiết rõ ràng thay vì nói chung chung. Câu «lúc nào cháu cũng chậm hơn trẻ cùng tuổi» chưa nói lên nhiều. Nhưng câu «lúc 12 tuổi, cháu không thể một mình băng qua con đường trước nhà, và đứa em họ 8 tuổi phải dắt cháu đi học» lại cho thấy bức tranh rất rõ. Hãy nhờ cô dì, hàng xóm lâu năm hoặc thầy cô cũ viết lại điều họ nhớ, ghi rõ độ tuổi và ký tên.
+**Ghi lại những gì mọi người đã thấy.** Theo [quy định của tiểu bang](https://www.law.cornell.edu/regulations/california/17-CCR-54001), nhóm của trung tâm phải hỏi ý kiến chính người đó, cha mẹ, thầy cô và những người khác sẵn lòng tham gia, khi có sự đồng ý. Hãy cho họ biết điều gì đó thật cụ thể. «Lúc nào cháu cũng chậm hơn trẻ cùng tuổi» không nói lên được nhiều. «Lúc 12 tuổi, cháu không thể một mình băng qua con đường trước nhà, và đứa em họ 8 tuổi phải dắt cháu đi học» nói lên rất nhiều. Hãy nhờ một người cô, một người hàng xóm hoặc một thầy cô cũ viết lại những gì họ nhớ, có ghi độ tuổi, và ký tên.
 
-**Trao đổi với chuyên viên thẩm định tư về thời thơ ấu.** Nếu gia đình bỏ tiền làm một cuộc thẩm định tư, hãy hỏi trước xem bản báo cáo có thể ghi nhận thêm tiến trình phát triển thời thơ ấu song song với điểm kiểm tra hiện tại hay không.
+**Hỏi người làm thẩm định về thời thơ ấu.** Nếu quý vị trả tiền cho một cuộc thẩm định tư, hãy hỏi xem bản báo cáo có thể nói cả về sự phát triển lúc nhỏ, bên cạnh điểm kiểm tra hiện nay, hay không.
 
-**Vì sao lời kể về tuổi thơ lại có sức nặng?** [Bài hướng dẫn của Trường Luật Stanford (Stanford Law School)](https://law.stanford.edu/wp-content/uploads/2026/09/Fifth-Category-Advocacy-Guide.pdf) dẫn lại hai quyết định sau phiên điều trần. Một phụ nữ 28 tuổi được công nhận hội đủ điều kiện nhờ hồ sơ học đường, kết luận của Cơ Quan An Sinh Xã Hội xác định khuyết tật bắt đầu từ năm 17 tuổi và lời kể của người cha về sinh hoạt hằng ngày. Ngược lại, một người đàn ông 49 tuổi bị từ chối: ông có rất nhiều hồ sơ y tế ở tuổi trưởng thành nhưng hoàn toàn không có hồ sơ học đường, không có đánh giá thời nhỏ và cũng không có nhân chứng nào kể về khó khăn thời thơ ấu. Đây chỉ là hai trường hợp cụ thể chứ không phải lời tiên đoán, nhưng đủ thấy thông tin từ tuổi nhỏ quan trọng đến mức nào.
+**Nên biết vì sao điều này quan trọng.** [Bài hướng dẫn của Trường Luật Stanford (Stanford Law School)](https://law.stanford.edu/wp-content/uploads/2026/09/Fifth-Category-Advocacy-Guide.pdf) kể lại hai quyết định sau phiên điều trần. Một phụ nữ 28 tuổi được xác định là hội đủ điều kiện nhờ có hồ sơ của trường, một kết luận của Cơ Quan An Sinh Xã Hội rằng khuyết tật của cô bắt đầu lúc 17 tuổi, và lời kể của cha cô về đời sống hằng ngày. Một người đàn ông 49 tuổi bị từ chối. Ông có nhiều hồ sơ y tế khi đã là người lớn, nhưng không có hồ sơ của trường hay bản thẩm định nào từ thời thơ ấu, và cũng không có lời chứng nào khác về những khó khăn thời thơ ấu. Đây là hai trường hợp, không phải lời dự đoán.
 
 ## Khi được chẩn đoán tự kỷ trễ
 
-[Trang câu hỏi về tự kỷ của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2025/03/AutismFrequentlyAskedQuestions_20250304.pdf) nêu rõ rằng người được chẩn đoán khi đã trưởng thành vẫn có quyền nộp đơn. Tuy nhiên, riêng tờ giấy chẩn đoán thì chưa đủ để quyết định; Trung tâm khu vực còn phải xem tình trạng đó có gây hạn chế đáng kể cho đời sống hằng ngày hay không. Khi trao đổi, xin quý vị kể cả những ngày vất vả nhất chứ đừng chỉ nói lúc êm ả, và đừng quên nhắc đến những phần việc thầm lặng mà gia đình đang gánh phía sau: ai là người gọi điện lo giấy tờ, ai để mắt tới bếp núc, ai nhớ đóng tiền thuê nhà đúng hạn.
+[Trang câu hỏi về tự kỷ của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2025/03/AutismFrequentlyAskedQuestions_20250304.pdf) nói rõ rằng một người được chẩn đoán khi đã là người lớn có thể nộp đơn. Chỉ riêng chẩn đoán thì không quyết định được. Trung tâm còn phải xác định rằng tình trạng đó hạn chế đời sống hằng ngày một cách đáng kể. Xin kể cả một ngày khó khăn, đừng chỉ nói về những ngày tốt, và kể cả những việc giúp đỡ mà người ngoài không thấy: ai gọi điện thoại lo mọi việc, ai kiểm tra bếp, ai trả tiền thuê nhà đúng hạn.
 
 ## Nếu câu trả lời là không
 
-Trung tâm khu vực bắt buộc phải gửi quyết định từ chối bằng văn bản. Quý vị có 60 ngày kể từ ngày nhận thông báo để nộp đơn kháng cáo; quá trình này có thể gồm cuộc họp không chính thức, buổi hòa giải và phiên điều trần.
+Trung tâm khu vực phải đưa cho quý vị quyết định bằng văn bản. Quý vị có 60 ngày kể từ ngày quý vị nhận được thông báo để kháng cáo. Việc kháng cáo có thể gồm một cuộc họp không chính thức, buổi hòa giải và phiên điều trần.
 
-Disability Rights California [khuyên quý vị nên gọi cho họ](https://rula.disabilityrightsca.org/rula-book/chapter-2-eligibility-for-regional-center-services/what-can-i-do-if-the-regional-center-says-i-am-not-eligible/) và nhờ một nhà tâm lý học hoặc bác sĩ tâm thần đủ chuyên môn thực hiện đánh giá độc lập. Quý vị cũng nên hỏi thẳng xem Trung tâm khu vực thấy thiếu đúng phần nào: loại khuyết tật, bằng chứng bắt đầu trước 18 tuổi, hay mức độ ảnh hưởng đến sinh hoạt hằng ngày. Câu trả lời đó sẽ giúp gia đình biết chính xác cần bổ sung gì tiếp theo. Danh sách [trợ giúp bênh vực miễn phí tại Quận Los Angeles](/vi/blog/free-advocacy-help-los-angeles-county) của chúng tôi có sẵn các số điện thoại cần thiết.
+Disability Rights California [khuyên quý vị nên gọi cho họ](https://rula.disabilityrightsca.org/rula-book/chapter-2-eligibility-for-regional-center-services/what-can-i-do-if-the-regional-center-says-i-am-not-eligible/), và nên nhờ một nhà tâm lý học hoặc bác sĩ tâm thần có đủ trình độ làm thẩm định. Cũng nên hỏi trung tâm cho rằng còn thiếu phần nào: tình trạng khuyết tật, độ tuổi bắt đầu, hay ảnh hưởng đến đời sống hằng ngày. Câu trả lời cho quý vị biết cần tìm gì tiếp theo. Danh sách [trợ giúp bênh vực miễn phí tại Quận Los Angeles](/vi/blog/free-advocacy-help-los-angeles-county) của chúng tôi có các số điện thoại.
 
-Ngoài ra, câu trả lời «không» cũng chẳng phải là dấu chấm hết. Tiểu bang khẳng định một người vẫn có thể nộp đơn lại về sau, chẳng hạn khi có thêm chẩn đoán mới hoặc khi khả năng tự lo của họ thay đổi.
+Câu trả lời «không» cũng không phải là mãi mãi. Tiểu bang cho biết một người có thể nộp đơn lại, chẳng hạn sau khi có chẩn đoán mới hoặc khi khả năng của người đó thay đổi.
 
 ## Câu hỏi thường gặp
 
-**Con trai tôi đã trưởng thành nhưng không muốn nộp đơn. Tôi có thể nộp đơn cho con tôi không?** Bất cứ ai cũng có thể gửi yêu cầu giới thiệu, kể cả cha mẹ. Tuy nhiên, người trưởng thành phải tự ký giấy đồng ý cho việc đánh giá, trừ khi có người bảo hộ do tòa án chỉ định ký thay. Nhiều gia đình thấy dễ mở lời hơn khi nói về những việc thiết thực con mình muốn được hỗ trợ thêm, thay vì nhắc ngay đến một tên gọi chẩn đoán.
+**Con trai tôi đã trưởng thành nhưng không muốn nộp đơn. Tôi có thể nộp đơn cho con tôi không?** Bất cứ ai cũng có thể giới thiệu. Nhưng người lớn tự ký giấy đồng ý cho việc đánh giá của mình, trừ khi có người bảo hộ ký. Trước hết nên nói chuyện về những việc con quý vị muốn được giúp, thay vì về tên của một chẩn đoán.
 
-**Chẩn đoán về sức khỏe tâm thần hoặc về học tập có làm một người bị loại không?** Tự bản thân chẩn đoán đó thì không làm ai bị loại. Chỉ riêng một trong hai chẩn đoán này chưa đủ để hội đủ điều kiện nhận dịch vụ Trung tâm khu vực, nhưng một người hoàn toàn có thể vừa có chẩn đoán đó vừa có một khuyết tật phát triển hội đủ điều kiện.
+**Chẩn đoán về sức khỏe tâm thần hoặc về học tập có làm một người bị loại không?** Tự nó thì không. Chỉ riêng một trong hai chẩn đoán đó thì không đủ để hội đủ điều kiện. Một người có thể vừa có một trong những chẩn đoán này, vừa có một khuyết tật phát triển hội đủ điều kiện.
 
-**Chúng tôi đã bị từ chối mười năm trước. Hồ sơ cũ có ích không?** Rất có ích. Quý vị hãy xin lại bản sao từ Trung tâm khu vực cũ trước khi nộp đơn lại. Bộ hồ sơ đó có thể vẫn còn giữ các kết quả đánh giá thời thơ ấu mà gia đình đã thất lạc, đồng thời cho thấy lần trước còn thiếu khâu nào.
+**Chúng tôi đã bị từ chối mười năm trước. Hồ sơ cũ có ích không?** Có. Hãy xin trung tâm đó một bản sao trước khi quý vị nộp đơn lại. Hồ sơ đó có thể có những kết quả kiểm tra thời thơ ấu mà quý vị không còn giữ, và cho thấy lần trước còn thiếu điều gì.
 
-**Có sự giúp đỡ nào trong lúc chúng tôi chờ không?** Có. Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) của quận và Sở Phục Hồi Chức Năng (Department of Rehabilitation, DOR) của tiểu bang đều có quy trình nộp đơn riêng và không đòi hỏi người nộp phải là khách hàng của Trung tâm khu vực. Xin lưu ý rằng từ ngày 31 tháng 8 năm 2026, Sở Phục Hồi Chức Năng có danh sách chờ cho người nộp đơn mới, nên quý vị hãy hỏi trước để biết thời gian chờ đợi.
+**Có sự giúp đỡ nào trong lúc chúng tôi chờ không?** Có. Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) qua quận và Sở Phục Hồi Chức Năng (Department of Rehabilitation, DOR) của tiểu bang có đơn xin riêng. Người đó không cần phải là khách hàng của Trung tâm khu vực mới được xin. Từ ngày 31 tháng 8 năm 2026, Sở Phục Hồi Chức Năng có danh sách chờ cho người nộp đơn mới, nên hãy hỏi trước xem sẽ phải chờ ra sao.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Chúng tôi muốn nói rõ ngay từ đầu để gia đình yên tâm: Bism không thể đứng ra nộp đơn thay quý vị và cũng không thể tác động vào quyết định ai hội đủ điều kiện. Công việc hỗ trợ của chúng tôi chỉ bắt đầu sau khi con em quý vị đã trở thành khách hàng của Trung tâm khu vực và dịch vụ được ghi vào kế hoạch. Trước bước đó, bộ phận tiếp nhận của Trung tâm khu vực và một chuyên viên bênh vực miễn phí là những nơi quý vị nên liên lạc trước tiên.
+Bism không thể nộp đơn thay quý vị hay tác động đến việc ai được xác định là hội đủ điều kiện. Dịch vụ của chúng tôi bắt đầu sau khi một người đã là khách hàng của Trung tâm khu vực và sự hỗ trợ đó có trong kế hoạch của họ. Trước lúc đó, nhóm tiếp nhận của trung tâm và một người bênh vực miễn phí là những người quý vị nên tìm đến.
 
-Một khi con em quý vị được xác định hội đủ điều kiện, bản kế hoạch đầu tiên phải được hoàn tất trong vòng 60 ngày sau khi cuộc đánh giá kết thúc. Đó chính là thời điểm thích hợp để hỏi về [dịch vụ sinh hoạt độc lập](/vi/blog/how-to-get-independent-living-services) hoặc Dịch Vụ Sống Có Hỗ Trợ (SLS). Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận cho Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), đồng hành cùng người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ; nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý sử dụng dịch vụ của chúng tôi và chúng tôi sẽ cùng điều phối viên dịch vụ kiểm tra giúp quý vị. Đội ngũ của chúng tôi có nhân viên nói tiếng Việt, tiếng Anh và tiếng Tây Ban Nha. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Một khi người đó được xác định là hội đủ điều kiện, kế hoạch đầu tiên phải hoàn tất trong vòng 60 ngày sau khi việc đánh giá kết thúc. Đó là lúc nên hỏi về [dịch vụ sinh hoạt độc lập](/vi/blog/how-to-get-independent-living-services) hoặc sống có hỗ trợ. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), và phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Khi gia đình sẵn sàng trao đổi về các bước tiếp theo, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

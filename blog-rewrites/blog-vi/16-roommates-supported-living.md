@@ -3,10 +3,10 @@ number: 16
 slug: "roommates-supported-living"
 lang: vi
 title: "Người ở chung khi sống có hỗ trợ: cách ghép người và cách giữ cho lâu dài"
-description: "Gia đình đang cân nhắc người ở chung khi sống có hỗ trợ? Tìm hiểu cách ghép người ở chung trong dịch vụ SLS, những câu nên hỏi và cách giữ nếp nhà chung luôn êm ấm."
+description: "Đang nghĩ đến người ở chung khi sống có hỗ trợ? Cách ghép người ở chung trong dịch vụ SLS, những câu nên hỏi, và cách giữ cho căn nhà chung luôn êm ấm."
 keyword: "người ở chung khi sống có hỗ trợ"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "16-roommates-supported-living.md"
 internalLinks:
@@ -23,102 +23,102 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Nhiều gia đình bắt đầu nghĩ đến chuyện tìm người ở chung khi sống có hỗ trợ từ một lý do rất thực tế: giá thuê nhà ở Los Angeles khá cao. Một số gia đình khác lại mong con em quý vị có thêm tình bạn, có người cùng ăn bữa cơm chiều cho vui cửa vui nhà. Và dĩ nhiên, có nhiều người lớn lại thích một không gian yên tĩnh cho riêng mình, điều đó cũng hoàn toàn bình thường.
+Quý vị không bắt buộc phải ở chung với người khác mới được nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Ở Los Angeles, chia tiền thuê nhà cũng đỡ tốn kém. Nhưng trước khi dọn vào ở chung, hai bên nên bàn cả chuyện sinh hoạt. Buổi tối, mỗi người cần yên tĩnh từ mấy giờ? Bạn bè có hay ghé chơi không?
 
-Nếu quý vị hoặc con em quý vị chuẩn bị bắt đầu Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), bài viết này sẽ giải đáp liệu có bắt buộc phải ở chung không, những điểm thuận lợi và bất tiện, quy trình ghép người ở chung diễn ra thế nào, nên hỏi gì trước khi dọn vào, và cần làm sao nếu việc ở chung không còn suôn sẻ. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 ## Sống có hỗ trợ có bắt buộc phải có người ở chung không?
 
-Không. Theo quy định về dịch vụ SLS của California, chính người lớn đó là người chọn nơi mình sống và người mình sống chung. Dịch vụ SLS không bao giờ bắt buộc phải có người ở chung. Vì quyền chọn chỗ ở và người ở chung thuộc về cá nhân, việc có người ở chung không được phép đặt thành điều kiện để nhận dịch vụ SLS.
+Không. Theo quy định về dịch vụ SLS của California, người lớn đó chọn nơi mình ở và người mình ở chung. Không bắt buộc phải có người ở chung mới được nhận dịch vụ SLS. Vì người đó có quyền chọn nơi ở và người ở chung, việc có người ở chung không nên bị đặt thành điều kiện để được nhận dịch vụ SLS.
 
-Ở chung nhà chỉ là một lựa chọn, và quyết định đó thuộc về con em quý vị, không phải của cơ quan dịch vụ hay của Trung tâm khu vực (Regional Center). Khi lập kế hoạch riêng cho từng người, mọi thứ đều xoay quanh nhu cầu và mong muốn của người lớn đó, với gia đình luôn đồng hành sát cánh.
+Ở chung nhà là một lựa chọn, và đó là lựa chọn của người đó, không phải của cơ quan hay của Trung tâm khu vực (Regional Center). Khi soạn kế hoạch riêng cho từng người, kế hoạch được xây dựng xoay quanh nhu cầu và mong muốn của người lớn đó, với gia đình là người đồng hành.
 
-## Điểm thuận lợi và bất tiện khi có người ở chung
+## Điểm lợi và điểm bất lợi của việc có người ở chung
 
-**Những cái lợi đáng cân nhắc:**
+**Những cái lợi có thể có:**
 
-- **Nhẹ gánh chi phí sinh hoạt.** Chia đôi tiền thuê nhà và tiền điện, nước, ga giúp ích rất nhiều khi người đó sống bằng tiền Thu nhập An sinh Bổ sung (SSI) hoặc nguồn thu nhập khiêm tốn. Bài hướng dẫn của chúng tôi về [ai trả tiền cho sống có hỗ trợ](/vi/blog/who-pays-for-supported-living) giải thích rõ vì sao chi phí nhà ở được tách riêng khỏi tiền dịch vụ.
-- **Có bạn trò chuyện.** Một người ở chung hợp tính có thể cùng ăn tối hay cùng đón xe buýt mỗi ngày.
-- **Nhiều lựa chọn nhà ở hơn.** Gộp hai nguồn thu nhập có thể giúp thuê được những căn hộ tốt hơn mà một người khó xoay xở nổi. Xin xem thêm bài [tìm nhà ở cho sống có hỗ trợ tại Los Angeles](/vi/blog/supported-living-housing-los-angeles).
+- **Chi phí sinh hoạt thấp hơn.** Chia tiền thuê nhà và tiền điện, nước, ga rất quan trọng khi sống bằng tiền Thu nhập An sinh Bổ sung (SSI) hoặc một khoản thu nhập nhỏ. Bài hướng dẫn của chúng tôi về [ai trả tiền cho sống có hỗ trợ](/vi/blog/who-pays-for-supported-living) giải thích vì sao chi phí nhà ở được tách riêng khỏi dịch vụ.
+- **Có bạn.** Một người ở chung hợp ý có thể là người cùng ăn tối hay cùng đi xe buýt.
+- **Nhiều lựa chọn nhà ở hơn.** Hai khoản thu nhập có thể mở ra những căn hộ mà một người không đủ sức thuê một mình. Xin xem [tìm nhà ở cho sống có hỗ trợ tại Los Angeles](/vi/blog/supported-living-housing-los-angeles) để biết thêm.
 
-**Những điểm bất tiện có thể gặp:**
+**Những điểm bất lợi có thể có:**
 
-- **Ít riêng tư hơn.** Dùng chung nhà bếp và phòng tắm đòi hỏi cả hai đều biết nhường nhịn, kiên nhẫn.
-- **Nếp sinh hoạt khác nhau.** Người này có thể quen dậy sớm, còn người kia lại hay thức khuya.
-- **Dễ phát sinh va chạm.** Tiếng ồn, chuyện ngăn nắp sạch sẽ, khách đến chơi và đồ ăn dùng chung là những chuyện dễ gây căng thẳng nhất.
-- **Ràng buộc hợp đồng thuê nhà.** Nếu cả hai cùng đứng tên trên hợp đồng, chuyện một người dọn đi có thể ảnh hưởng trực tiếp tới người ở lại.
+- **Ít riêng tư hơn.** Dùng chung nhà bếp và phòng tắm cần sự kiên nhẫn.
+- **Nếp sinh hoạt khác nhau.** Một người có thể dậy sớm, người kia lại thức khuya.
+- **Bất hòa.** Tiếng ồn, chuyện sạch sẽ, khách đến chơi và đồ ăn chung là những chuyện hay gây va chạm.
+- **Ràng buộc trong hợp đồng thuê nhà.** Nếu cả hai cùng đứng tên trên hợp đồng thuê nhà, một người dọn đi có thể ảnh hưởng đến người kia.
 
-## Việc ghép người ở chung trong sống có hỗ trợ diễn ra ra sao?
+## Việc ghép người ở chung khi sống có hỗ trợ diễn ra ra sao
 
-Hỗ trợ tìm người ở chung phù hợp là một trong những việc thiết thực mà dịch vụ SLS có thể làm. Quá trình ghép người không thể làm vội, mà cần đi chậm rãi, kỹ lưỡng theo đúng mong muốn của từng người. Chi tiết có thể khác nhau đôi chút giữa các cơ quan, nhưng thường đi qua năm bước:
+Tìm người ở chung phù hợp là một trong những việc mà dịch vụ SLS có thể giúp. Ghép người là một quá trình chậm rãi, cẩn thận, xoay quanh mong muốn của từng người. Chi tiết tùy theo từng cơ quan, nhưng thường diễn ra như sau:
 
-1. **Tìm hiểu kỹ về chính người đó.** Cơ quan SLS tìm hiểu nếp sinh hoạt hằng ngày, sở thích, nhu cầu giác quan, cách giao tiếp của con em quý vị và những điều con tuyệt đối không thoải mái.
-2. **Tìm những người có thể hợp ý.** Cơ quan có thể biết những người khác họ đang hỗ trợ cũng đang mong có người ở chung. Đôi khi chính gia đình cũng quen sẵn một người hợp, chẳng hạn một người bạn từ chương trình ban ngày hoặc từ trường học.
-3. **Gặp gỡ làm quen vài lần.** Những buổi gặp ngắn, thoải mái như uống ly cà phê, đi dạo hay ăn một bữa cơm thường giúp hai bên dễ mở lòng. Nhiều người cần gặp nhau vài lần mới cảm nhận rõ mình có hợp hay không.
-4. **Bàn rõ mọi chi tiết trước.** Tiền nhà chia sao, ai ở phòng nào, việc nhà phân công thế nào, giờ giữ yên lặng và chuyện khách đến chơi đều được trao đổi thẳng thắn trước khi bất kỳ ai đặt bút ký hợp đồng.
-5. **Cùng nhau quyết định.** Cả hai người lớn đều cần thật sự đồng ý, không ai bị thúc ép hay gượng gạo.
+1. **Bắt đầu từ chính người đó.** Cơ quan SLS tìm hiểu nếp sinh hoạt, sở thích, nhu cầu giác quan, cách giao tiếp của người lớn đó, và những điều người đó tuyệt đối không chấp nhận.
+2. **Tìm những người có thể hợp.** Cơ quan có thể biết những người khác mà họ đang hỗ trợ cũng muốn có người ở chung. Đôi khi gia đình cũng tự tìm được người hợp, chẳng hạn một người bạn ở chương trình ban ngày hoặc ở trường.
+3. **Gặp nhau vài lần.** Những buổi gặp ngắn, nhẹ nhàng thường có hiệu quả: uống cà phê, đi dạo, ăn một bữa. Có người cần gặp nhiều lần mới biết mình cảm thấy thế nào.
+4. **Bàn kỹ các chi tiết.** Việc chia tiền thuê nhà, phòng ngủ, việc nhà, giờ giữ yên lặng và khách đến chơi được bàn trước khi bất kỳ ai ký hợp đồng thuê nhà.
+5. **Cùng nhau quyết định.** Cả hai người lớn nên đồng ý. Không ai nên cảm thấy bị ép.
 
-Bism có hỗ trợ tìm người ở chung phù hợp trong dịch vụ SLS của mình.
+Bism có giúp tìm người ở chung phù hợp trong dịch vụ SLS của mình.
 
-### Mỗi người vẫn giữ kế hoạch SLS riêng của mình
+### Mỗi người giữ kế hoạch SLS riêng của mình
 
-Điểm này thường làm nhiều gia đình yên tâm hơn hẳn. Ngay cả khi hai người sống chung dưới một mái nhà, mỗi người vẫn có Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) riêng và kế hoạch hỗ trợ SLS riêng, với số giờ hỗ trợ tính theo nhu cầu đã được đánh giá của từng cá nhân. Hai người cùng nhận dịch vụ SLS và ở chung nhà thường sẽ dùng chung một cơ quan SLS, và các việc chung như nấu ăn hay giặt giũ có thể được chia vào giờ hỗ trợ của cả hai. Dù một người cần nhiều sự trợ giúp hơn, điều đó cũng không làm giảm tiếng nói hay quyền tự quyết của người kia trong cuộc sống của chính họ.
+Phần này làm một số gia đình bất ngờ. Ngay cả khi hai người ở chung một nhà, mỗi người vẫn có Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) riêng và kế hoạch hỗ trợ SLS riêng. Số giờ hỗ trợ dựa trên nhu cầu đã được đánh giá của chính mỗi người. Hai người cùng nhận dịch vụ SLS và sống chung với nhau thường sẽ có cùng một cơ quan SLS, và những việc chung như nấu ăn và giặt giũ có thể được chia vào giờ hỗ trợ của cả hai. Nếu một người cần giúp nhiều hơn, điều đó không làm giảm tiếng nói của người kia đối với cuộc sống của chính mình.
 
-Ngôi nhà vẫn thuộc về chính những người sống ở đó: ngôi nhà họ sở hữu hoặc thuê và tự làm chủ. Cơ quan SLS không nên là chủ nhà của người được hỗ trợ hay có quyền lợi tài chính trong ngôi nhà đó, để người đó có thể đổi cơ quan bất cứ lúc nào mà không sợ mất nhà. Quy định của tiểu bang chỉ cho phép ngoại lệ nếu cơ quan giải thích bằng văn bản với Trung tâm khu vực và chứng minh điều đó tốt hơn cho người được hỗ trợ, đồng thời người đó hiểu và đồng ý. Một số Trung tâm khu vực, chẳng hạn như Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center), hoàn toàn không cho phép điều này.
+Ngôi nhà thuộc về những người sống ở đó: ngôi nhà họ sở hữu hoặc thuê và tự làm chủ. Cơ quan SLS không nên là chủ nhà của người được hỗ trợ, hoặc có quyền lợi tài chính trong ngôi nhà của người đó. Nhờ vậy, người đó có thể đổi cơ quan mà không bị mất nhà. Quy định của tiểu bang chỉ cho phép ngoại lệ nếu cơ quan giải thích bằng văn bản với Trung tâm khu vực và cho thấy điều đó tốt hơn cho người được hỗ trợ, và người đó hiểu và đồng ý. Một số Trung tâm khu vực, chẳng hạn như Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center), hoàn toàn không cho phép điều này.
 
-## Những câu hỏi giúp xem hai người có hợp nhau không
+## Những câu hỏi để biết có hợp nhau không trước khi dọn vào
 
-Quý vị có thể dùng những câu hỏi dưới đây để mở đầu cuộc trò chuyện. Hãy để con em quý vị trả lời theo cách riêng của mình, có người hỗ trợ nếu cần:
+Hãy dùng những câu hỏi này làm điểm khởi đầu. Để người lớn đó trả lời bằng lời của chính mình, có người giúp nếu cần.
 
-- Một ngày thật vui và thoải mái ở nhà với con sẽ như thế nào?
-- Thường ngày thức dậy và đi ngủ vào mấy giờ?
-- Cảm thấy thế nào về tiếng ồn và âm lượng TV?
-- Muốn các khu vực dùng chung sạch sẽ, gọn gàng đến mức nào?
+- Một ngày tốt đẹp ở nhà là như thế nào?
+- Thường thức dậy và đi ngủ lúc mấy giờ?
+- Thấy sao về tiếng ồn và âm lượng TV?
+- Muốn những chỗ dùng chung sạch sẽ đến mức nào?
 - Thích có khách đến chơi thường xuyên cỡ nào?
-- Có nuôi thú cưng, hay bị dị ứng món gì không?
-- Khi xảy ra bất đồng thì muốn giải quyết theo cách nào?
+- Có nuôi thú cưng, hoặc bị dị ứng gì không?
+- Khi có bất đồng thì muốn giải quyết ra sao?
 
-Bên cạnh đó, đừng quên hỏi những câu rất thực tế: muốn ở khu phố nào, cần gần trạm xe công cộng hay gần nhà gia đình bao xa, và mỗi tháng mỗi người có thể chi trả bao nhiêu tiền nhà.
+Cũng hãy hỏi những câu thực tế: khu phố nào, cách trạm xe công cộng hoặc nhà gia đình bao xa, và mỗi người trả được bao nhiêu mỗi tháng.
 
-## Giữ cho việc ở chung lâu dài: thỏa thuận chung nhà và thói quen tốt
+## Giữ cho lâu dài: thỏa thuận chung nhà và thói quen tốt
 
-Một bản thỏa thuận chung nhà viết rõ ràng trên giấy sẽ giúp tránh được rất nhiều hiểu lầm về sau. Dùng câu chữ giản dị, hình ảnh minh họa hay một danh sách ngắn gọn đều rất hiệu quả. Bản thỏa thuận có thể ghi rõ:
+Một bản thỏa thuận chung nhà bằng văn bản có thể tránh được nhiều căng thẳng. Lời lẽ đơn giản, hình ảnh hoặc một danh sách đơn giản đều được. Bản thỏa thuận có thể gồm:
 
-- Cách chia tiền thuê nhà và các hóa đơn, cùng ngày hạn thanh toán
-- Bảng phân chia việc nhà rõ ràng
-- Khung giờ giữ yên lặng
+- Cách chia tiền thuê nhà và các hóa đơn, và hạn trả
+- Một bảng phân chia việc nhà
+- Giờ giữ yên lặng
 - Quy định về khách đến chơi và khách ngủ lại qua đêm
-- Những món dùng chung (đồ ăn, chén bát, tài khoản xem phim trực tuyến) và những món để riêng
-- Cách nêu lên vấn đề khi có chuyện không vui, và ai sẽ là người giúp trao đổi
+- Những gì dùng chung (đồ ăn, chén bát, tài khoản xem phim trên mạng) và những gì không
+- Cách nêu ra một vấn đề, và ai có thể giúp
 
-Hãy cùng nhau xem lại bản thỏa thuận này vài tháng một lần. Nhân viên hỗ trợ có thể giúp mỗi người ở chung bày tỏ suy nghĩ của mình, nhưng quyền quyết định vẫn là của hai người ở chung.
+Hãy xem lại bản thỏa thuận vài tháng một lần. Nhân viên có thể giúp mỗi người ở chung lên tiếng, nhưng những người ở chung cùng nhau quyết định.
 
-## Nếu việc ở chung không còn ổn thì sao?
+## Nếu việc ở chung không ổn thì sao?
 
-Dù đã chọn lọc và ghép người rất kỹ, đôi khi sống chung một thời gian mới thấy không hợp. Đó hoàn toàn không phải là thất bại. Gia đình và con em quý vị có thể thử từng bước sau:
+Dù đã ghép người cẩn thận, đôi khi một cặp vẫn không hợp. Đó không phải là thất bại. Những bước nên thử:
 
-1. **Nêu vấn đề từ sớm.** Những chuyện nhỏ nhặt rất dễ thành bực bội lớn nếu ai cũng giữ trong lòng.
-2. **Tổ chức buổi họp nhà.** Có nhân viên hỗ trợ bên cạnh, mỗi người chia sẻ điều gì khiến mình thấy khó chịu và mình đang cần gì.
-3. **Chỉnh sửa bản thỏa thuận.** Đổi lại bảng việc nhà hoặc thống nhất lại giờ giữ yên lặng nhiều khi đã giúp bầu không khí nhẹ nhàng hơn hẳn.
-4. **Nhờ nhóm lập kế hoạch cùng vào cuộc.** Trao đổi với điều phối viên dịch vụ nếu cần thay đổi lớn hơn. Quý vị có thể yêu cầu họp IPP bất cứ lúc nào: Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ khi nhận yêu cầu, hoặc trong vòng 7 ngày nếu tình huống khẩn cấp liên quan đến sức khỏe và sự an toàn của người đó, hay để giúp người đó giữ được chỗ ở của mình.
-5. **Lên kế hoạch dọn đi nếu cần thiết.** Nếu một trong hai người quyết định dọn ra riêng, cả nhóm có thể cùng sắp xếp bước chuyển tiếp êm đẹp, bao gồm chuyện hợp đồng thuê nhà và chi phí.
+1. **Nói ra vấn đề từ sớm.** Chuyện nhỏ sẽ lớn dần khi không ai nhắc đến.
+2. **Họp nhà.** Với sự hỗ trợ của nhân viên, mỗi người chia sẻ điều gì khó khăn và mình cần gì.
+3. **Điều chỉnh bản thỏa thuận.** Một bảng việc nhà mới hoặc quy định mới về giờ giữ yên lặng có thể giúp ích.
+4. **Mời nhóm lập kế hoạch tham gia.** Hãy trao đổi với điều phối viên dịch vụ nếu cần thay đổi lớn hơn. Quý vị có thể yêu cầu họp IPP bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ khi quý vị yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe và sự an toàn của người đó, hoặc để người đó được tiếp tục ở trong nhà của mình.
+5. **Lên kế hoạch dọn đi nếu cần.** Nếu có người quyết định dọn đi, nhóm có thể lên kế hoạch cho việc chuyển tiếp, kể cả chuyện hợp đồng thuê nhà và chi phí sẽ ra sao.
 
-Nếu quý vị băn khoăn về cách làm việc của cơ quan dịch vụ, xin nhớ rằng quý vị luôn có quyền đổi nhà cung cấp dịch vụ SLS. Vì Trung tâm khu vực thường dùng cùng một cơ quan SLS cho hai người ở chung nhà, quý vị hãy trao đổi với điều phối viên dịch vụ xem việc chuyển đổi sẽ sắp xếp thế nào cho cả hai người. Bài viết về [những câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency) sẽ giúp quý vị so sánh dễ dàng hơn.
+Nếu quý vị có điều lo ngại về vai trò của cơ quan, xin nhớ rằng quý vị có thể đổi nhà cung cấp dịch vụ SLS. Vì Trung tâm khu vực thường dùng cùng một cơ quan SLS cho những người ở chung nhà, hãy trao đổi với điều phối viên dịch vụ xem việc thay đổi sẽ diễn ra thế nào cho cả hai người ở chung. Bài viết của chúng tôi về [những câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency) có thể giúp quý vị so sánh các lựa chọn.
 
 ## Câu hỏi thường gặp
 
-**Có bắt buộc phải có người ở chung mới được nhận Dịch Vụ Sống Có Hỗ Trợ không?** Không. Dịch vụ SLS không bao giờ bắt buộc phải có người ở chung. Chính người lớn đó chọn sống một mình hay sống chung với người khác.
+**Có bắt buộc phải có người ở chung mới được nhận Dịch Vụ Sống Có Hỗ Trợ không?** Không. Dịch vụ SLS không bắt buộc phải có người ở chung. Người lớn đó tự chọn sống một mình hay sống với người khác.
 
-**Con tôi có thể sống chung với một người bạn khi sống có hỗ trợ không?** Thường là được, miễn là cả hai người lớn đều mong muốn sống chung. Mỗi người vẫn giữ kế hoạch riêng của mình, và nếu cả hai cùng nhận dịch vụ SLS, họ thường sẽ dùng cùng một cơ quan SLS.
+**Con tôi có thể sống chung với một người bạn khi sống có hỗ trợ không?** Thường là được, nếu cả hai người lớn đều muốn sống chung. Mỗi người giữ kế hoạch riêng của mình. Nếu cả hai cùng nhận dịch vụ SLS, họ thường sẽ có cùng một cơ quan SLS.
 
-**Những người ở chung có dùng chung nhân viên hỗ trợ không?** Đôi khi có. Khi cả hai người ở chung đều nhận dịch vụ SLS, nhóm lập kế hoạch có thể thống nhất rằng một số công việc chung như nấu ăn, giặt giũ và đi chợ sẽ được làm chung, và số giờ cho các việc đó được chia vào giờ hỗ trợ của cả hai. Những giờ hỗ trợ và mục tiêu còn lại của mỗi người vẫn dựa trên buổi đánh giá và kế hoạch riêng của họ. Quý vị hãy hỏi cơ quan SLS xem lịch hỗ trợ cụ thể sẽ được sắp xếp thế nào.
+**Những người ở chung có dùng chung nhân viên hỗ trợ không?** Đôi khi có. Khi cả hai người ở chung đều nhận dịch vụ SLS, nhóm lập kế hoạch có thể quyết định một số việc, như nấu ăn, giặt giũ và đi chợ, được làm chung, và số giờ cho những việc đó được chia cho cả hai. Những giờ hỗ trợ và mục tiêu khác của mỗi người dựa trên buổi đánh giá và kế hoạch riêng của người đó. Hãy hỏi cơ quan SLS của quý vị xem việc sắp lịch sẽ diễn ra thế nào.
 
-**Chuyện gì xảy ra với hợp đồng thuê nhà nếu một người ở chung dọn đi?** Điều này tùy thuộc vào các điều khoản ghi trong hợp đồng thuê nhà. Gia đình nhớ đọc thật kỹ trước khi ký và bàn sẵn phương án phòng khi một người dọn đi. Nếu gia đình mới bắt đầu chuẩn bị cho bước ra riêng, xin xem thêm bài [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home).
+**Chuyện gì xảy ra với hợp đồng thuê nhà nếu một người ở chung dọn đi?** Điều đó tùy vào hợp đồng thuê nhà. Hãy đọc kỹ trước khi ký, và tính trước chuyện gì sẽ xảy ra nếu một người dọn đi. Nếu quý vị chỉ mới bắt đầu, xin xem [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home).
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu gia đình quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó cần đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi đặt tại Glendale, việc hỗ trợ tìm người ở chung phù hợp là một phần trong [dịch vụ sống có hỗ trợ của chúng tôi](/vi/#services), và đội ngũ nhân viên của chúng tôi nói tiếng Việt, tiếng Anh và tiếng Tây Ban Nha.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Văn phòng của chúng tôi ở Glendale. Việc tìm người ở chung phù hợp là một phần trong [dịch vụ sống có hỗ trợ của chúng tôi](/vi/#services). Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Quý vị muốn trò chuyện thêm về sống có hỗ trợ hay việc tìm người ở chung phù hợp? Xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS vào IPP của quý vị.
+Để trò chuyện về sống có hỗ trợ hoặc việc tìm người ở chung phù hợp, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS vào IPP của quý vị.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

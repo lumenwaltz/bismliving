@@ -4,10 +4,10 @@ slug: "how-to-choose-fms-self-determination-california"
 lang: vi
 title: "Cách chọn FMS cho Chương Trình Tự Quyết ở California"
 h1: "Chọn Dịch Vụ Quản Lý Tài Chính (FMS): 15 câu hỏi cho cuộc gọi đầu tiên"
-description: "Cách chọn FMS cho Chương Trình Tự Quyết của California: 15 câu hỏi cho cuộc gọi đầu tiên và những câu trả lời mà tiêu chuẩn năm 2026 của tiểu bang đòi hỏi."
+description: "Cách chọn FMS cho Chương Trình Tự Quyết của California: 15 câu hỏi cho cuộc gọi đầu tiên, và câu trả lời mà tiêu chuẩn năm 2026 của tiểu bang đòi hỏi."
 keyword: "cách chọn FMS cho Chương Trình Tự Quyết"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "76-how-to-choose-fms-self-determination-california.md"
 internalLinks:
@@ -51,29 +51,31 @@ sources:
 datePublished: 2026-12-31
 ---
 
-Việc chọn Dịch Vụ Quản Lý Tài Chính (FMS) sẽ nhẹ nhàng hơn nhiều nếu quý vị đi theo hai bước đơn giản: trước hết chọn mô hình FMS phù hợp với gia đình, sau đó gọi cho ít nhất hai công ty phục vụ Trung tâm khu vực của quý vị và hỏi mỗi nơi cùng một bộ câu hỏi. Công ty hợp với gia đình nhất là nơi hiện đang nhận người mới, có thể chi trả cho mọi khoản trong bản kế hoạch nháp của quý vị, có lịch trả tiền rõ ràng để quý vị theo dõi, và luôn có người nghe máy khi quý vị cần. Quý vị cũng cứ yên tâm là mình không bị trói buộc lâu dài—nếu sau này thấy chưa ưng ý, quý vị vẫn có thể đổi sang công ty khác.
+Chọn mô hình FMS trước, rồi gọi cho ít nhất hai công ty làm việc với Trung tâm khu vực của quý vị. Hãy hỏi mỗi nơi cùng những câu sau.
 
-FMS là viết tắt của financial management service, tức Dịch Vụ Quản Lý Tài Chính. Đây là đơn vị dùng ngân sách trong Chương Trình Tự Quyết (Self-Determination Program, SDP) để trả tiền cho các nhà cung cấp dịch vụ và nhân viên, và [mọi người tham gia chương trình đều phải có một FMS](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). Rất đáng để quý vị cân nhắc kỹ bước này. Trong một [cuộc thăm dò năm 2025 của Trung tâm Khu vực Harbor (Harbor Regional Center)](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf), chỉ có 56 phần trăm người tham gia hài lòng khi làm việc với FMS của họ—mức điểm thấp nhất trong cả danh sách. Dù cuộc thăm dò đó chỉ có 52 người trả lời và đều thuộc cùng một trung tâm, kết quả này phần nào phản ánh trải nghiệm mà nhiều gia đình hay chia sẻ.
+Công ty có đang nhận khách mới không? Có chi trả được tất cả các khoản trong bản dự thảo kế hoạch của tôi không? Tôi có thể xem lịch trả tiền không? Nếu ngân phiếu có vấn đề thì tôi liên lạc với ai?
+
+Sau này quý vị vẫn có thể đổi công ty.
+
+FMS là viết tắt của financial management service, tức là Dịch Vụ Quản Lý Tài Chính. Đây là công ty dùng ngân sách để trả tiền cho các nhà cung cấp trong Chương Trình Tự Quyết (Self-Determination Program, SDP), và [mọi người trong chương trình đều phải có một FMS](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). Trong một [cuộc thăm dò năm 2025 của Trung tâm Khu vực Harbor (Harbor Regional Center)](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf), chỉ có 56 phần trăm số người hài lòng khi làm việc với FMS của mình, là điểm thấp nhất trong các mục được hỏi. Cuộc thăm dò đó chỉ có 52 người trả lời, tất cả thuộc cùng một trung tâm.
 
 ## Trước khi nhấc điện thoại
 
-Dành vài phút chuẩn bị trước sẽ giúp cuộc gọi đầu tiên của quý vị đỡ lúng túng hơn nhiều.
+**Xác định mô hình quý vị sẽ dùng.** Ba mô hình khác nhau ở chỗ ai là chủ thuê của người làm.
 
-**Xác định rõ mô hình gia đình sẽ dùng.** Ba mô hình FMS khác nhau ở điểm quan trọng nhất: ai là chủ thuê của người làm.
+- **Người trả hóa đơn (bill payer):** quý vị chỉ mua dịch vụ từ các cơ quan và doanh nghiệp. Quý vị không thể tự thuê nhân viên.
+- **Đồng chủ thuê (co-employer):** quý vị thuê người làm và cùng chia vai trò chủ thuê với FMS.
+- **Chủ thuê duy nhất (sole employer):** quý vị thuê người làm và chính quý vị là chủ thuê.
 
-- **Người trả hóa đơn (bill payer):** quý vị chỉ mua dịch vụ từ các cơ quan và doanh nghiệp, không tự thuê nhân viên riêng.
-- **Đồng chủ thuê (co-employer):** quý vị tự thuê người làm và chia sẻ vai trò chủ thuê với FMS.
-- **Chủ thuê duy nhất (sole employer):** quý vị tự thuê người làm và tự đảm nhận toàn bộ vai trò chủ thuê.
+Nếu quý vị chưa chắc, trước hết hãy đọc bài về việc [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers).
 
-Nếu quý vị vẫn đang phân vân chưa biết cách nào hợp với nhà mình, hãy đọc trước bài [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers).
+**Chuẩn bị sẵn một bản kế hoạch nháp.** Chỉ cần một danh sách sơ lược về dịch vụ, số giờ và nhà cung cấp là đủ. Không có bản nháp này, không công ty nào có thể cho quý vị biết họ có trả được cho những gì quý vị muốn hay không. [Ví dụ về một kế hoạch chi tiêu](/vi/blog/self-determination-spending-plan-example-adult) của chúng tôi cho thấy các phần cần có.
 
-**Có sẵn một bản kế hoạch nháp.** Bản nháp không cần phải hoàn chỉnh; chỉ cần liệt kê sơ lược các dịch vụ, số giờ và nhà cung cấp dự kiến là đủ. Không có tờ nháp này, chẳng công ty nào trả lời chắc chắn được họ có thể chi trả cho những gì quý vị muốn hay không. [Ví dụ về một kế hoạch chi tiêu](/vi/blog/self-determination-spending-plan-example-adult) của chúng tôi sẽ giúp quý vị hình dung rõ từng phần.
+**Lấy đúng danh sách.** [Danh sách liên lạc các FMS](https://www.dds.ca.gov/initiatives/sdp/financial-management-service-contact-list/) của tiểu bang được xếp theo từng Trung tâm khu vực. Danh sách cho biết mỗi công ty có những mô hình nào và nói những ngôn ngữ nào. Nếu quý vị muốn một công ty không có tên ở trung tâm của mình, hãy hỏi điều phối viên dịch vụ.
 
-**Lấy đúng danh sách liên lạc.** [Danh sách liên lạc các FMS](https://www.dds.ca.gov/initiatives/sdp/financial-management-service-contact-list/) của tiểu bang được sắp xếp theo từng Trung tâm khu vực, ghi rõ mỗi công ty có những mô hình nào và hỗ trợ ngôn ngữ nào. Nếu quý vị nghe giới thiệu một công ty tốt nhưng không thấy tên trong mục của trung tâm mình, hãy hỏi điều phối viên dịch vụ xem gia đình có thể dùng công ty đó không.
+## 15 câu hỏi
 
-## 15 câu hỏi cho cuộc gọi đầu tiên
-
-Vào tháng 10 năm 2026, tiểu bang đã ban hành [các tiêu chuẩn mà mọi FMS phải đáp ứng](https://www.dds.ca.gov/wp-content/uploads/2026/10/Attachment-A.pdf). Trong bảng dưới đây, những câu trả lời có ghi «Tiêu chuẩn của tiểu bang» lấy trực tiếp từ văn bản đó; những mục còn lại là kinh nghiệm thực tế mà chúng tôi gợi ý cho các gia đình.
+Vào tháng 10 năm 2026, tiểu bang đã công bố [các tiêu chuẩn mà mọi FMS phải đáp ứng](https://www.dds.ca.gov/wp-content/uploads/2026/10/Attachment-A.pdf). Những câu trả lời có ghi «Tiêu chuẩn của tiểu bang» lấy từ văn bản đó. Những câu còn lại là gợi ý của chúng tôi.
 
 | | Hãy hỏi câu này | Câu trả lời quý vị muốn nghe |
 |---|---|---|
@@ -93,69 +95,67 @@ Vào tháng 10 năm 2026, tiểu bang đã ban hành [các tiêu chuẩn mà m�
 | 14 | Quý công ty, hoặc một doanh nghiệp do quý công ty làm chủ, có bán dịch vụ nào khác mà chúng tôi có thể sẽ mua không? | Không. Tiêu chuẩn của tiểu bang |
 | 15 | Chúng tôi khiếu nại bằng cách nào, và nếu muốn đổi sang nơi khác thì làm sao? | Một quy trình khiếu nại bằng văn bản, kéo dài không quá 60 ngày, và việc chuyển sang một FMS mới trong vòng 60 ngày kể từ khi quý vị yêu cầu (cả hai đều tính cả thứ Bảy, Chủ Nhật và ngày lễ). Tiêu chuẩn của tiểu bang |
 
-Quý vị nhớ ghi lại tên người mình đã nói chuyện và ngày gọi. Riêng các câu 6, 10, 11 và 15, hãy xin họ gửi câu trả lời qua email để gia đình giữ làm bằng chứng.
+Hãy ghi lại quý vị đã nói chuyện với ai và vào ngày nào. Hãy xin câu trả lời cho các câu 6, 10, 11 và 15 qua email.
 
-## Với gia đình quý vị, câu trả lời nào đáng để ý nhất?
+## Với quý vị, câu trả lời nào quan trọng nhất?
 
-Câu hỏi nào cũng hữu ích, nhưng tùy kế hoạch của con em quý vị mà có vài câu sẽ quan trọng hơn cả.
+Điều đó tùy vào bản kế hoạch.
 
-**Chủ yếu dùng cơ quan và các lớp học.** Hãy xem kỹ nhất câu 5 và câu 10. Một phòng học vẽ nhỏ trong khu phố nếu phải chờ cả tháng mới nhận được tiền rất dễ ngại nhận lịch cho lần sau.
+**Phần lớn là cơ quan và lớp học.** Hãy xem thật kỹ câu 5 và câu 10. Một phòng học vẽ nhỏ phải chờ cả tháng mới được trả tiền có thể sẽ không nhận quý vị lần sau.
 
-**Tự thuê nhân viên hỗ trợ riêng.** Hãy chú ý câu 6, câu 11 và câu 13. Tìm được người làm tốt vốn đã khó; nếu bị trả lương trễ, họ có thể nghỉ việc.
+**Nhân viên do quý vị tự thuê.** Hãy xem câu 6, 11 và 13. Một người làm bị trả lương trễ có thể nghỉ việc.
 
-**Cha mẹ nói tiếng Anh chưa rành.** Hãy bắt đầu từ câu 9 và xin được trao đổi bằng tiếng Việt ngay trong cuộc gọi đầu tiên. Cách họ sắp xếp thông dịch sẽ cho quý vị thấy rất rõ mức độ chu đáo của họ.
+**Phụ huynh nói được ít tiếng Anh.** Hãy bắt đầu với câu 9, và xin được nói chuyện bằng ngôn ngữ của quý vị ngay từ cuộc gọi đầu tiên.
 
-**Gia đình mới bước vào chương trình lần đầu.** Hãy đặt nặng câu 8 và câu 12—người trả lời nhanh nhẹn và bản kê hằng tháng dễ đọc sẽ giúp quý vị đỡ lo lắng suốt cả năm.
+**Gia đình chưa từng làm những việc này.** Hãy coi trọng câu 8 và câu 12 nhất.
 
-## Chi phí của chủ thuê có thể chênh lệch đến mức nào?
+## Chi phí của chủ thuê có thể khác nhau đến mức nào?
 
-Chênh lệch nhiều hơn đa số gia đình vẫn nghĩ. Khoản này chỉ áp dụng khi quý vị tự thuê người làm, vì thuế lương, bảo hiểm bồi thường cho người lao động (workers' compensation) và ngày nghỉ bệnh đều được trích từ ngân sách, cộng thêm vào tiền lương giờ.
+Nhiều hơn phần lớn các gia đình nghĩ. Điều này chỉ quan trọng nếu quý vị tự thuê người làm. Thuế lương, bảo hiểm bồi thường cho người lao động (workers' compensation) và ngày nghỉ bệnh được lấy từ ngân sách, cộng thêm vào tiền lương.
 
-Tiểu bang có đăng [tỷ lệ phần trăm đã được chấp thuận của từng công ty](https://www.dds.ca.gov/wp-content/uploads/2026/12/SummaryOfApprovedFMSEmployerBurden_20261218.pdf). Theo danh sách đề ngày 18 tháng 12 năm 2026, các công ty theo mô hình đồng chủ thuê có tỷ lệ dao động từ khoảng 17 đến 25 phần trăm (chỉ tính những công ty đã điền đầy đủ mọi cột). Chúng tôi đã kiểm tra các số liệu này vào tháng 12 năm 2026.
+Tiểu bang đăng [tỷ lệ phần trăm đã được chấp thuận của từng công ty](https://www.dds.ca.gov/wp-content/uploads/2026/12/SummaryOfApprovedFMSEmployerBurden_20261218.pdf). Trong danh sách đề ngày 18 tháng 12 năm 2026, các công ty theo mô hình đồng chủ thuê có tỷ lệ từ khoảng 17 đến 25 phần trăm. Con số này chỉ tính những công ty đã điền đủ mọi cột. Chúng tôi đã kiểm tra các con số này vào tháng 12 năm 2026.
 
-Để dễ hình dung khoản chênh lệch đó ra tiền thật như thế nào, mời quý vị xem một ví dụ với tiền lương và số giờ tự đặt ra:
+Dưới đây là ý nghĩa của khoảng cách đó, với tiền lương và số giờ do chúng tôi tự đặt ra:
 
 | Ví dụ tự đặt ra: tiền lương $24 mỗi giờ, 20 giờ mỗi tuần | Với 17.23 phần trăm | Với 24.86 phần trăm |
 |---|---|---|
 | Chi phí của chủ thuê cho mỗi giờ | $4.14 | $5.97 |
 | Chi phí đầy đủ cho mỗi giờ | $28.14 | $29.97 |
 
-Tính trong 52 tuần, khoảng chênh lệch lên tới khoảng $1,900. Tuy vậy, tỷ lệ thấp hơn không hẳn lúc nào cũng tốt hơn—quý vị nên cân nhắc song song với chất lượng phục vụ thực tế. Cũng nhớ để ý chữ «TBD» (chưa được định) trong danh sách: ký hiệu này cho biết chi phí bảo hiểm bồi thường cho người lao động chưa được cộng vào tổng số đó, nên hãy hỏi rõ con số ấy.
+Trong 52 tuần, khoảng chênh lệch là chừng $1,900. Con số thấp hơn không phải lúc nào cũng có lợi hơn, vì vậy hãy so sánh cùng với dịch vụ quý vị nhận được. Cũng xin để ý chữ «TBD» (chưa được định) trong danh sách. Chữ này có nghĩa là chi phí bảo hiểm bồi thường cho người lao động chưa nằm trong tổng số đó, vì vậy hãy hỏi con số đó.
 
-Thông thường, một công ty có thể thay đổi tỷ lệ này mỗi năm một lần, và khi con số tăng lên, ngân sách của con em quý vị không tự động tăng theo. Để nhìn toàn cảnh hơn, xin xem bài [so sánh mức giá của cơ quan và chi phí tự thuê người](/vi/blog/self-determination-agency-rate-vs-hiring-cost).
+Thông thường, một công ty có thể thay đổi con số của mình mỗi năm một lần. Khi con số này tăng, điều đó tự nó không làm ngân sách lớn hơn. Để so sánh đầy đủ, xin xem [so sánh mức giá của cơ quan và chi phí tự thuê người](/vi/blog/self-determination-agency-rate-vs-hiring-cost).
 
-## Đợt xem xét của tiểu bang ảnh hưởng gì đến lựa chọn của quý vị?
+## Đợt xem xét của tiểu bang có nghĩa gì đối với lựa chọn của quý vị?
 
-Hiện tại mọi FMS đều đang được kiểm tra lại theo các tiêu chuẩn mới. [Bản báo cáo tình hình ngày 4 tháng 12 năm 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SDP_FMS_VendorSubmissionStatus.pdf) của tiểu bang liệt kê 37 công ty: trong đó 32 công ty đã nộp hồ sơ và 5 công ty chưa nộp. Có 6 công ty đang trong quá trình xem xét, và chưa có công ty nào được ghi là hoàn tất.
+Mọi FMS đều đang được kiểm tra theo các tiêu chuẩn mới. [Bản báo cáo tình hình ngày 4 tháng 12 năm 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SDP_FMS_VendorSubmissionStatus.pdf) của tiểu bang liệt kê 37 công ty. Trong số đó, 32 công ty đã gửi hồ sơ và 5 công ty chưa gửi. Sáu công ty đang được xem xét, và chưa có công ty nào được ghi là đã xong.
 
-Hồ sơ được duyệt theo từng đợt ít nhất sáu công ty, mỗi đợt tối đa 45 ngày (tính cả thứ Bảy, Chủ Nhật và ngày lễ). Vì vậy, thấy ghi «chưa bắt đầu» bên cạnh tên một công ty không có nghĩa là công ty đó có vấn đề.
+Hồ sơ được xem xét theo từng nhóm ít nhất sáu công ty, mỗi nhóm tối đa 45 ngày (tính cả thứ Bảy, Chủ Nhật và ngày lễ). Vì vậy, chữ «chưa bắt đầu» không nói lên điều gì xấu về một công ty.
 
-Ngược lại, «chưa gửi hồ sơ» mới là dấu hiệu cảnh báo rõ ràng. Hạn chót nộp hồ sơ là ngày 28 tháng 11 năm 2026. Trung tâm Khu vực San Diego (San Diego Regional Center), đơn vị phụ trách đợt xem xét này, coi bất kỳ công ty nào trễ hạn đó là không đáp ứng tiêu chuẩn. Công ty sẽ có 30 ngày kể từ ngày nhận thông báo bằng văn bản để khắc phục, nếu không có thể mất sự chấp thuận làm nhà cung cấp dịch vụ. Nếu gia đình quý vị đang dùng một công ty nằm trong diện này, Trung tâm khu vực phải gửi thư thông báo và hỗ trợ quý vị chuyển sang công ty khác nếu quý vị muốn đổi.
+«Chưa gửi hồ sơ» mới là dấu hiệu cảnh báo thật sự. Hạn chót để gửi hồ sơ là ngày 28 tháng 11 năm 2026. Trung tâm Khu vực San Diego (San Diego Regional Center), nơi phụ trách đợt xem xét, coi công ty nào trễ hạn đó là không đáp ứng các tiêu chuẩn. Công ty có 30 ngày kể từ thông báo bằng văn bản để sửa chữa thiếu sót, và sau đó có thể mất sự chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị đang dùng một công ty như vậy, Trung tâm khu vực của quý vị phải gửi thư cho quý vị và giúp quý vị tìm công ty khác nếu quý vị muốn đổi.
 
-Vì bảng tình hình này thay đổi theo tiến độ duyệt hồ sơ, hãy mở xem bản mới nhất ngay vào ngày quý vị đưa ra quyết định.
+Hãy xem bản mới nhất vào đúng ngày quý vị quyết định, vì bản này thay đổi.
 
-## Sau khi quý vị đã chọn xong FMS
+## Sau khi quý vị đã chọn
 
-Khi đã chọn được công ty ưng ý, ba bước sau sẽ giúp gia đình khởi đầu suôn sẻ hơn:
+1. **Đọc thỏa thuận dịch vụ (service agreement) trước khi ký.** Trong đó nên có ngày trả lương, việc kiểm tra lý lịch, các bổn phận của quý vị và cách mỗi bên có thể chấm dứt thỏa thuận. Quý vị phải nhận được một bản có chữ ký trước khi dịch vụ bắt đầu.
+2. **Hỏi về sự giúp đỡ lúc khởi đầu.** Trong ba tháng kể từ ngày ghi danh, Trung tâm khu vực có thể trả tiền cho FMS để [giúp thêm trong giai đoạn bắt đầu](https://www.dds.ca.gov/wp-content/uploads/2023/12/Self-Determination_Program_FMS_Transition_Supports.pdf). Sự giúp đỡ này gồm các bước thuê người, kiểm tra lý lịch và cách đọc bản kê hằng tháng.
+3. **Hỏi khi nào phải nộp giấy tờ.** Ví dụ, Trung tâm Khu vực Harbor cho biết giấy tờ phải đến FMS 15 ngày trước ngày bắt đầu. Các trung tâm khác có thể khác.
 
-1. **Đọc kỹ thỏa thuận dịch vụ (service agreement) trước khi ký.** Bản thỏa thuận nên nêu rõ ngày trả lương, quy trình kiểm tra lý lịch, trách nhiệm của quý vị và cách mỗi bên chấm dứt hợp đồng. Quý vị phải nhận được một bản đã ký đầy đủ trước khi dịch vụ bắt đầu.
-2. **Hỏi về sự hỗ trợ trong giai đoạn khởi đầu.** Trong ba tháng đầu kể từ ngày ghi danh, Trung tâm khu vực có thể chi trả để FMS [giúp thêm trong giai đoạn bắt đầu](https://www.dds.ca.gov/wp-content/uploads/2023/12/Self-Determination_Program_FMS_Transition_Supports.pdf), bao gồm các bước thuê nhân viên, kiểm tra lý lịch và hướng dẫn cách đọc bản kê hằng tháng.
-3. **Hỏi rõ hạn nộp giấy tờ.** Chẳng hạn, Trung tâm Khu vực Harbor yêu cầu giấy tờ phải đến tay FMS 15 ngày trước ngày bắt đầu, còn các Trung tâm khu vực khác có thể có lịch riêng.
-
-Chọn FMS chỉ là một chặng trong hành trình tham gia SDP. Để nắm rõ toàn bộ quá trình, xin xem thêm bài [các bước ghi danh tại Los Angeles](/vi/blog/how-to-enroll-self-determination-program-los-angeles).
+FMS là một phần của việc tham gia chương trình. Về những phần còn lại, xin xem [các bước ghi danh tại Los Angeles](/vi/blog/how-to-enroll-self-determination-program-los-angeles).
 
 ## Câu hỏi thường gặp
 
-**FMS có thể từ chối một khoản trong kế hoạch của chúng tôi không?** Bên chứng nhận (tức chính thức đồng ý) kế hoạch là Trung tâm khu vực, không phải FMS. Dù vậy, trước khi xuất tiền, FMS phải kiểm tra bốn điểm: dịch vụ có nằm trong kế hoạch đã được chứng nhận không, nhà cung cấp có đủ điều kiện không, mức giá có hợp lý không, và ngân sách còn đủ tiền không. Nếu FMS từ chối, hãy hỏi rõ khoản đó chưa đạt ở điểm nào.
+**FMS có thể từ chối một khoản trong kế hoạch của chúng tôi không?** Nơi chứng nhận (tức là chính thức đồng ý) kế hoạch là Trung tâm khu vực, không phải FMS. Nhưng FMS phải kiểm tra từng khoản trước khi trả tiền. Dịch vụ phải có trong kế hoạch đã được chứng nhận, nhà cung cấp phải đủ điều kiện, mức giá phải hợp lý và phải còn tiền. Nếu FMS nói không, hãy hỏi khoản đó không đạt ở điểm nào.
 
-**FMS có thể ngưng phục vụ gia đình chúng tôi không?** Có, nhưng thông thường họ phải báo trước ít nhất 60 ngày (tính cả thứ Bảy, Chủ Nhật và ngày lễ). Thời gian báo trước chỉ ngắn hơn nếu nhóm lập kế hoạch nhận thấy có nguy cơ về sức khỏe và an toàn, hoặc khi công ty mất sự chấp thuận làm nhà cung cấp dịch vụ.
+**FMS có thể ngưng phục vụ chúng tôi không?** Có, nhưng thông thường FMS phải báo trước ít nhất 60 ngày (tính cả thứ Bảy, Chủ Nhật và ngày lễ). Thời gian báo trước có thể ngắn hơn nếu nhóm lập kế hoạch thấy có nguy cơ về sức khỏe và an toàn, hoặc nếu công ty mất sự chấp thuận làm nhà cung cấp dịch vụ.
 
-**Điều phối viên dịch vụ có thể chọn FMS thay cho chúng tôi không?** Không—quyền lựa chọn luôn thuộc về người tham gia chương trình. Điều phối viên dịch vụ có thể đưa danh sách công ty và giải thích từng mô hình, còn quyết định sau cùng vẫn là của gia đình quý vị.
+**Điều phối viên dịch vụ có thể chọn FMS thay cho chúng tôi không?** Quyền chọn thuộc về người tham gia chương trình. Điều phối viên có thể giúp quý vị tìm các công ty và giải thích các mô hình.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Chúng tôi muốn nói rõ ngay từ đầu để quý vị dễ sắp xếp: Bism Supported Living là cơ quan cung cấp dịch vụ hỗ trợ, không phải FMS. Chúng tôi không trả lương cho nhân viên riêng của quý vị hay quản lý ngân sách, và bài viết này cũng không đề nghị một công ty FMS cụ thể nào. Khi chọn FMS, quý vị hãy tham khảo danh sách của tiểu bang, trao đổi với điều phối viên dịch vụ và hỏi thăm kinh nghiệm từ các gia đình khác.
+Bism Supported Living là một cơ quan hỗ trợ, không phải là FMS. Chúng tôi không thể trả lương cho người làm của quý vị hay quản lý ngân sách của quý vị, và bài viết này không đề nghị công ty nào. Để chọn FMS, hãy dùng danh sách của tiểu bang, hỏi điều phối viên dịch vụ của quý vị và hỏi các gia đình khác.
 
-Phần chúng tôi có thể sát cánh cùng gia đình chính là công việc hỗ trợ hằng ngày. Chúng tôi đồng hành cùng những người lớn tham gia Chương Trình Tự Quyết khắp Quận Los Angeles và sẵn sàng cùng quý vị lên kế hoạch từ sớm, ngay cả trước khi ngân sách và kế hoạch chi tiêu được phê duyệt. Nếu quý vị muốn tính sẵn số giờ hỗ trợ từ cơ quan vào bản kế hoạch nháp trước khi gọi cho FMS, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Phần của chúng tôi là sự hỗ trợ. Chúng tôi đồng hành cùng những người tham gia Chương Trình Tự Quyết khắp Quận Los Angeles, và chúng tôi có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Nếu quý vị muốn ghi số giờ của một cơ quan vào bản nháp trước khi gọi cho một FMS, xin gửi mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

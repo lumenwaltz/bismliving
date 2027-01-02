@@ -2,10 +2,10 @@
 number: 43
 slug: "find-supported-living-agencies-regional-center"
 title: "How to Find Supported Living Agencies Through Your Regional Center (and Compare Them)"
-description: "Where to find your Regional Center's list of supported living agencies in Los Angeles County, how to make sense of it, and how to narrow it down to the right fit."
+description: "Where to find the list of supported living agencies for your Regional Center in Los Angeles County, how to read it, and how to narrow it to a choice."
 keyword: "list of supported living agencies"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/which-regional-center-serves-my-address-los-angeles"
@@ -23,19 +23,19 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Getting Supported Living Services (SLS) written into your loved one's Individual Program Plan (IPP) is a huge milestone. Right away, though, the next big question pops up: *Who is actually going to provide the support?* Many families start by typing "list of supported living agencies" into a search bar, only to discover there isn't one master directory. Each Regional Center publishes its own list, and no two look quite the same.
+Once Supported Living Services (SLS) are in your Individual Program Plan (IPP), where do you find an agency? Start with your Regional Center's list.
 
-This guide shows you where to find each Los Angeles County Regional Center's list, how to read what's on it, and how to narrow a long spreadsheet down to an agency that feels right for your family.
+Each center in Los Angeles County publishes its own list. Below you'll find where to look and how to narrow down whom to call.
 
 ## Start with the right Regional Center
 
-The list that matters most comes from the Regional Center that serves your loved one. If you aren't sure which one covers your neighborhood, check [which Regional Center serves your address](/blog/which-regional-center-serves-my-address-los-angeles).
+The list that matters is the one from the Regional Center that serves your loved one. If you are not sure which one that is, see [which Regional Center serves your address](/blog/which-regional-center-serves-my-address-los-angeles).
 
-California law requires every Regional Center to post the names, service types, and contact details of its vendors on its website. The Department of Developmental Services (DDS) is also required to link to each Regional Center's posted information from its own transparency page. While DDS maintains a statewide Provider Directory, DDS notes that families "do not have direct access" to it; Regional Centers use that database internally to help identify service options.
+State law requires every Regional Center to post on its website the names, types of service and contact information of its vendors. The Department of Developmental Services (DDS) must link to each Regional Center's posted information from its own transparency page. DDS also keeps a statewide Provider Directory, but DDS says families "do not have direct access" to it: Regional Centers use it to help identify service options.
 
-## Where each Los Angeles County list lives
+## Where each Los Angeles County list is
 
-When we checked in December 2026, here is where each local list was posted:
+When we checked in December 2026:
 
 | Regional Center | Where the list is | What it shows |
 |---|---|---|
@@ -45,61 +45,61 @@ When we checked in December 2026, here is where each local list was posted:
 | Harbor | Its Service Provider List, dated September 9, 2025 | Rows by service code; SLS rows read "896 Supported Living Service" |
 | San Gabriel/Pomona | The "Service Provider Search" link, which opens a list dated November 17, 2026 | A "Supported Living" section with phone and email |
 
-When we checked, we couldn't read the lists for Eastern Los Angeles Regional Center or South Central Los Angeles Regional Center. If your loved one is served by either one, ask your service coordinator to send you the current list of SLS agencies.
+We could not read Eastern Los Angeles Regional Center's or South Central Los Angeles Regional Center's lists when we checked. If your loved one is served by either, ask the service coordinator for the current list of SLS agencies.
 
 ## How to read the list
 
-**Look for the right service.** Regional Centers group vendors by the kind of support they provide, and several lists include the state's service codes. Supported Living Services is code 896, while Independent Living Services (ILS) is code 520.
+**Look for the right service.** Regional Centers group vendors by type of service, and some lists show the state's service code. Supported Living Services is code 896 and Independent Living Services (ILS) is code 520.
 
-**Check the date.** Vendor lists go stale quickly. Westside's directory notes that its list "will vary as new providers are added" and encourages families to reach out to their service coordinator for the latest information.
+**Check the date.** Lists change. Westside's directory says its list "will vary as new providers are added" and tells families to contact their service coordinator for updated information.
 
-**Being on the list isn't a recommendation.** "Vendored" simply means a Regional Center has approved an agency to offer that service. San Gabriel/Pomona's provider page explicitly points out that being vendored "does not guarantee that individuals will be referred to or placed with a vendored provider." Lanterman's page adds that when more than one provider could meet a person's needs, "your service coordinator can help you make an informed choice."
+**A name on the list is not a recommendation.** Being vendored means a Regional Center has approved an agency to provide a service. San Gabriel/Pomona's provider page points out that being vendored "does not guarantee that individuals will be referred to or placed with a vendored provider." Lanterman's page says that when more than one provider may meet a person's needs, "your service coordinator can help you make an informed choice."
 
-**You don't have to rely on the list alone.** Disability Rights California notes that you can ask the Regional Center for names of SLS agencies, suggest an SLS provider you already know, or—with your permission—have the Regional Center share information about your loved one with several agencies to see which ones are available and interested.
+**The list is not the only way.** Disability Rights California says you can ask the Regional Center for names of SLS agencies, recommend an SLS provider you already know, or, with your permission, have the Regional Center send information about your loved one to several agencies to see which are able and interested.
 
 ## What if the agency you like is on another Regional Center's list?
 
-That can still work. DDS's guide to the Regional Center system explains that if a service isn't available in your area, "you may need to use a service provider from a different regional center or area," and your service coordinator can help you arrange it. In general, you can work with an agency vendored by another Regional Center as long as your Regional Center agrees.
+That can still work. DDS's guide to the Regional Center system says that if there is not a service in your area, "you may need to use a service provider from a different regional center or area," and your service coordinator can help. In general, an agency vendored by a different Regional Center can be used if your Regional Center agrees.
 
-One wrinkle to keep in mind comes from a state law that took effect on July 13, 2026. It states: "Service providers shall give preference to providing services to individuals served by the service provider's initially vendorizing regional center." That same law gives the state until March 1, 2028 to issue guidance to Regional Centers on related issues, including how provider directories are structured. We walk through what that means for families in [using an agency vendored by a different Regional Center](/blog/provider-vendored-by-another-regional-center).
+A state law that took effect on July 13, 2026 adds a wrinkle. It says: "Service providers shall give preference to providing services to individuals served by the service provider's initially vendorizing regional center." The same law gives the state until March 1, 2028 to issue guidance to Regional Centers on related questions, including how provider directories are structured. We explain what this means in [using an agency vendored by a different Regional Center](/blog/provider-vendored-by-another-regional-center).
 
-## Narrowing a long list down to a short one
+## From a long list to a short one
 
-Facing a list of dozens of agencies can feel overwhelming, and the good news is you don't have to interview all of them. One quick phone call or email can rule a lot of options in or out. North Los Angeles County Regional Center's orientation packet suggests asking each agency three practical questions right away:
+You don't need to interview everyone. A first phone call or email can rule many agencies in or out. North Los Angeles County Regional Center's packet suggests asking each agency:
 
-- **How soon can you start the assessment and ongoing support?** NLACRC warns that "some agencies have a waiting list and might not be able to accept someone new for quite a while."
-- **Can you support my loved one within the funding they're likely to receive?** NLACRC recommends asking whether the agency supports other people at that funding level "and what support looks like."
-- **How much say will we have?** NLACRC points out that "some agencies are more structured and have less variety and choice in the way they support people," which works well for some adults and doesn't fit others at all.
+- **How soon can you begin the assessment and the ongoing service?** NLACRC warns that "some agencies have a waiting list and might not be able to accept someone new for quite a while."
+- **Can you support my loved one within the funding they are likely to get?** NLACRC suggests asking whether the agency supports other people for that amount "and what support looks like."
+- **How much say will we have?** NLACRC notes that "some agencies are more structured and have less variety and choice in the way they support people," which suits some people and not others.
 
-For families in Los Angeles County, we'd add two more questions to that first call:
+We would add two more for families in Los Angeles County:
 
-- **Which Regional Center vendored you, and do you work with people from ours?** That's worth clarifying early because of the preference rule mentioned above.
-- **Do you cover the neighborhood where my loved one wants to live?**
+- **Which Regional Center vendored you, and do you serve people from ours?** This matters more now because of the preference rule above.
+- **Do you serve the neighborhood where my loved one wants to live?**
 
-Once you've narrowed things down to the two or three agencies whose answers feel solid, sit down for a real interview. Our guide to [15 questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) walks through staffing, backup coverage, safety, and communication, and our checklist of [red flags to watch for](/blog/red-flags-supported-living-provider) highlights warning signs like an agency that wants to double as your loved one's landlord.
+Then interview the two or three that answer well. Our list of [15 questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) covers staff, backup, safety and communication, and our guide to [red flags to watch for](/blog/red-flags-supported-living-provider) covers warning signs such as an agency that wants to be the person's landlord.
 
-## Letting your service coordinator know your choice
+## Tell your service coordinator your choice
 
-When you've picked an agency, put your choice in writing to your service coordinator. NLACRC's SLS packet, for instance, advises families to check with the agency on how long its assessment will take, then contact the service coordinator "to inform her or him of my supported living service provider choice, and to request funding for the assessment." From there, the Regional Center arranges the SLS assessment, which is usually carried out by the agency you selected.
+Once you have chosen, tell your service coordinator in writing. NLACRC's SLS packet, for example, asks families to find out from the agency how long its assessment will take, then contact the service coordinator "to inform her or him of my supported living service provider choice, and to request funding for the assessment." The Regional Center should then arrange the SLS assessment, which the agency you chose usually does.
 
-When your family and the Regional Center choose a provider, state law says they look at the agency's ability to deliver quality services, its track record helping people reach their IPP goals, cost, and the person's own choice of provider.
+When the Regional Center and your family select a provider, state law says they consider the provider's ability to deliver quality services, its success in reaching IPP goals, cost, and the person's own choice of provider.
 
-Keep in mind that nothing here locks you in forever. Your loved one always has the right to choose—and change—SLS agencies and staff. If a match doesn't work out, our guide on [how to switch SLS providers](/blog/how-to-switch-sls-providers) walks through the steps.
+The choice is not permanent. The person can choose and change SLS agencies and staff. If it does not work out, see [how to switch SLS providers](/blog/how-to-switch-sls-providers).
 
 ## Frequently asked questions
 
-**Is there one statewide list of supported living agencies?** We didn't find a single statewide list that families can search themselves. Each Regional Center posts its own list, and DDS links to each Regional Center's posted information. DDS's statewide Provider Directory is used by Regional Centers, not directly by families.
+**Is there one statewide list of supported living agencies?** We did not find one that families can search. Each Regional Center posts its own list, and DDS links to each Regional Center's posted information. DDS's statewide Provider Directory is used by Regional Centers, not families.
 
-**Does being on the Regional Center's list mean the agency is recommended?** No. It just means the agency is vendored. Take time to compare agencies yourself, and lean on your service coordinator for help along the way.
+**Does being on the Regional Center's list mean the agency is recommended?** No. It means the agency is vendored. Compare agencies yourself, and ask your service coordinator for help.
 
-**Can we choose an agency that is not on our Regional Center's list?** Possibly. An agency vendored by another Regional Center can work with your loved one if your Regional Center agrees. Because a 2026 law also directs providers to give preference to people served by the Regional Center that first vendored them, ask the agency directly whether they're taking clients from your Regional Center.
+**Can we choose an agency that is not on our Regional Center's list?** Possibly. An agency vendored by a different Regional Center can be used if your Regional Center agrees. A 2026 law also tells providers to give preference to people served by the Regional Center that first vendored them, so ask the agency directly.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. We support adults across Los Angeles County and welcome inquiries from clients of any California Regional Center. We're vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we're happy to check on that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism serves adults across Los Angeles County and welcomes inquiries from clients of any California Regional Center. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-If Bism makes your short list, ask us the exact same tough questions you ask every other agency. We can begin the assessment as soon as the Regional Center authorizes it. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support, and trauma-informed care, followed by ongoing training. Our team speaks English, Spanish, and Vietnamese. You can read more about [Bism's SLS and ILS services](/#services).
+If we are on your short list, ask us the same questions you ask everyone else. We can start the assessment as soon as the Regional Center authorizes it. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-Ready to talk? Fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -3,10 +3,10 @@ number: 27
 slug: "how-long-to-start-supported-living-services"
 lang: vi
 title: "Mất bao lâu để có Dịch Vụ Sống Có Hỗ Trợ? Thời gian của từng giai đoạn"
-description: "Mất bao lâu để bắt đầu Dịch Vụ Sống Có Hỗ Trợ? Từng giai đoạn, những thời hạn theo luật, việc gia đình có thể làm song song và cách xử lý khi hồ sơ bị chậm."
+description: "Mất bao lâu để có Dịch Vụ Sống Có Hỗ Trợ? Từng giai đoạn, các thời hạn theo luật, những việc làm song song và phải làm gì khi mọi việc bị chậm."
 keyword: "mất bao lâu để có dịch vụ sống có hỗ trợ"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "27-how-long-to-start-supported-living-services.md"
 internalLinks:
@@ -23,9 +23,11 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-«Việc này sẽ mất bao lâu?» gần như luôn là câu hỏi đầu tiên mà các gia đình đặt ra khi tìm hiểu về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết quá trình này có thể mất đến sáu tháng, tính từ lúc mới xin dịch vụ SLS cho đến ngày con em quý vị dọn vào nhà riêng. Còn Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) cho các gia đình biết việc hoàn tất kế hoạch hỗ trợ có thể mất từ ba tháng đến một năm.
+Xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) mất bao lâu? Còn tùy quý vị muốn biết bao lâu thì xong kế hoạch hay bao lâu thì dọn vào nhà.
 
-Một lý do lớn khiến khoảng thời gian này chênh lệch như vậy là vì luật tiểu bang đặt thời hạn rõ ràng cho một số giai đoạn, còn những giai đoạn khác thì không. Bài viết này chỉ ra bước nào có hạn định theo luật và bước nào không. Để xem trọn vẹn quy trình từ đầu đến cuối, xin đọc [hướng dẫn từng bước để có dịch vụ SLS](/vi/blog/how-to-get-supported-living-services) của chúng tôi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
+Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết có thể mất đến sáu tháng, tính từ lúc mới xin dịch vụ SLS đến lúc dọn vào nhà. Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) cho các gia đình biết có thể mất từ ba tháng đến một năm để hoàn tất kế hoạch hỗ trợ của người đó.
+
+Một lý do là luật tiểu bang đặt thời hạn cho một số giai đoạn, còn những giai đoạn khác thì không có. Bài hướng dẫn này cho thấy giai đoạn nào có, giai đoạn nào không. Về chính các bước, xin xem [hướng dẫn từng bước để có dịch vụ SLS](/vi/blog/how-to-get-supported-living-services) của chúng tôi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 ## Các giai đoạn tóm tắt
 
@@ -42,70 +44,66 @@ Một lý do lớn khiến khoảng thời gian này chênh lệch như vậy l�
 | Tìm nhà | Không tìm thấy thời hạn |
 | Sắp xếp nhân viên và dọn vào nhà | Không tìm thấy thời hạn |
 
-«Không tìm thấy thời hạn» có nghĩa là không có hạn chót nào được ghi trong các luật và quy định của tiểu bang mà chúng tôi đã xem qua. Dù vậy, Trung tâm khu vực hoặc cơ quan cung cấp dịch vụ vẫn có thể có mốc thời gian riêng của họ, nên quý vị cứ hỏi thẳng cho rõ.
+«Không tìm thấy thời hạn» nghĩa là không có thời hạn nào trong các luật và quy định của tiểu bang mà chúng tôi đã đọc. Trung tâm khu vực hoặc cơ quan của quý vị có thể có mục tiêu thời gian riêng, nên xin quý vị hỏi.
 
 ## Vào hệ thống Trung tâm khu vực
 
-Nếu con em quý vị chưa phải là khách hàng của Trung tâm khu vực, thời gian bắt đầu tính từ ngày quý vị gửi yêu cầu đầu tiên. Trong vòng 15 ngày làm việc kể từ khi quý vị yêu cầu, Trung tâm khu vực phải hoàn tất bước tiếp nhận và báo cho gia đình biết bước kế tiếp: người thân của quý vị hội đủ điều kiện, trung tâm sẽ làm đánh giá, hoặc câu trả lời là không (không hội đủ điều kiện, hoặc không làm đánh giá). Nếu câu trả lời là không, Trung tâm khu vực phải gửi thông báo bằng văn bản cho quý vị, và thời hạn kháng cáo bắt đầu tính từ thời điểm đó.
+Nếu người thân của quý vị chưa là khách hàng của Trung tâm khu vực, thời gian bắt đầu tính từ lần đầu quý vị yêu cầu. Trong vòng 15 ngày làm việc kể từ khi quý vị yêu cầu, Trung tâm khu vực phải tiếp nhận và cho quý vị biết bước tiếp theo: người thân của quý vị hội đủ điều kiện, trung tâm sẽ làm đánh giá, hoặc câu trả lời là không (không hội đủ điều kiện, hoặc không làm đánh giá). Nếu câu trả lời là không, Trung tâm khu vực phải gửi cho quý vị thông báo bằng văn bản, và thời hạn kháng cáo bắt đầu tính từ lúc đó.
 
-Nếu cần đánh giá, việc đánh giá phải hoàn tất trong vòng 120 ngày sau khi tiếp nhận (khoảng bốn tháng). Thời hạn này rút xuống còn 60 ngày nếu việc chờ đợi sẽ đe dọa sức khỏe hoặc sự an toàn của người đó, khiến sự phát triển của họ chậm thêm, hoặc đẩy họ vào nguy cơ trước mắt phải chuyển đến một nơi ở gò bó, ít tự do hơn. Nếu gia đình rơi vào bất kỳ trường hợp nào kể trên, quý vị hãy nói rõ ngay lúc tiếp nhận. Một khi người đó được xác định hội đủ điều kiện, Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) đầu tiên phải được hoàn tất trong vòng 60 ngày sau khi việc đánh giá kết thúc.
+Nếu cần đánh giá, việc đánh giá phải được làm xong trong vòng 120 ngày sau khi tiếp nhận (khoảng bốn tháng). Việc đánh giá phải được làm xong trong vòng 60 ngày nếu việc chờ đợi sẽ đe dọa sức khỏe hoặc sự an toàn của người đó, sẽ làm sự phát triển của họ bị chậm thêm, hoặc sẽ khiến họ có nguy cơ trước mắt phải chuyển đến một nơi ở gò bó, ít tự do hơn. Nếu có bất kỳ trường hợp nào như vậy, xin nói rõ khi tiếp nhận. Một khi người đó được xác định là hội đủ điều kiện, Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) đầu tiên phải được hoàn tất trong vòng 60 ngày sau khi việc đánh giá kết thúc.
 
-Một số trung tâm tự đặt mục tiêu nhanh hơn mức tối thiểu của tiểu bang. Chẳng hạn, trang web của Lanterman cho biết chuyên viên tiếp nhận sẽ gọi lại trong vòng 24 giờ, và quyết định về điều kiện hội đủ được đưa ra trong vòng 120 ngày kể từ lần liên lạc đầu tiên.
+Một số trung tâm đặt mục tiêu thời gian riêng. Ví dụ, trang web của Lanterman cho biết một chuyên viên tiếp nhận sẽ gọi lại trong vòng 24 giờ, và điều kiện hội đủ được quyết định trong vòng 120 ngày kể từ lần liên lạc đầu tiên.
 
 ## Xin dịch vụ SLS
 
-Với người đã là khách hàng, bước đầu tiên để xin dịch vụ SLS là một cuộc họp IPP. Quý vị có thể yêu cầu họp IPP bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ ngày quý vị yêu cầu, hoặc trong vòng 7 ngày nếu tình huống khẩn cấp liên quan đến sức khỏe, sự an toàn của người đó hoặc để họ tiếp tục ở được trong nhà của mình.
+Với người đã là khách hàng, bước đầu tiên để có dịch vụ SLS là một cuộc họp IPP. Quý vị có thể yêu cầu họp IPP bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ khi quý vị yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe và sự an toàn của người đó, hoặc để người đó được tiếp tục ở trong nhà của mình.
 
-Một số Trung tâm khu vực đề nghị gia đình tham dự buổi định hướng SLS trước. NLACRC bắt buộc bước này, tổ chức mỗi tháng một lần, và khi chúng tôi kiểm tra vào tháng 12 năm 2026 thì buổi định hướng đang được mở trực tuyến. Dù vậy, Disability Rights California lưu ý rằng buổi định hướng «không nên làm trì hoãn cuộc họp IPP của quý vị quá lâu».
+Một số Trung tâm khu vực yêu cầu gia đình dự buổi định hướng SLS trước. NLACRC bắt buộc phải dự, tổ chức mỗi tháng một lần, và khi chúng tôi kiểm tra vào tháng 12 năm 2026, buổi định hướng này được tổ chức trực tuyến. Disability Rights California cho biết buổi định hướng «không nên làm trì hoãn cuộc họp IPP của quý vị quá lâu».
 
 ## Chọn cơ quan và buổi đánh giá SLS
 
-Chúng tôi không tìm thấy thời hạn theo luật cho hai giai đoạn này. Tập tài liệu của NLACRC nói rất thẳng rằng «một số cơ quan có danh sách chờ và có thể không nhận được người mới trong một thời gian khá lâu», và khuyên gia đình hỏi từng cơ quan xem họ có thể bắt đầu đánh giá sớm nhất là khi nào. Câu hỏi đó nằm ngay trong danh sách [những câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency) của chúng tôi.
+Chúng tôi không tìm thấy thời hạn nào theo luật cho hai giai đoạn này. Tập tài liệu của NLACRC lưu ý rằng «một số cơ quan có danh sách chờ và có thể không nhận được người mới trong một thời gian khá lâu», và khuyên các gia đình hỏi từng cơ quan xem họ có thể bắt đầu đánh giá sớm nhất là khi nào. Danh sách [những câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency) của chúng tôi có câu hỏi đó.
 
-Sau khi quý vị chọn được nhà cung cấp dịch vụ, Trung tâm khu vực nên sắp xếp buổi đánh giá SLS, thường do chính cơ quan đó thực hiện. Disability Rights California lưu ý rằng bước này «có thể mất thời gian, vì quý vị và người đánh giá phải làm quen với nhau». Quý vị có thể đọc thêm về [điều cần biết về buổi đánh giá dịch vụ SLS](/vi/blog/sls-assessment-what-to-expect) để chuẩn bị trước.
+Khi quý vị đã chọn, Trung tâm khu vực nên sắp xếp buổi đánh giá SLS, thường do chính cơ quan đó thực hiện. Disability Rights California lưu ý rằng việc này «có thể mất thời gian, vì quý vị và người đánh giá phải làm quen với nhau». Đọc thêm về [điều cần biết về buổi đánh giá dịch vụ SLS](/vi/blog/sls-assessment-what-to-expect).
 
-Khi kế hoạch của cơ quan đã sẵn sàng, có thể sẽ có thêm một cuộc họp IPP để thông qua. Nếu quý vị chưa đồng ý với một phần nào đó, quý vị có thể ghi rõ ngay trên kế hoạch, và những phần hai bên đã đồng ý vẫn có thể khởi động trước. Nếu cả nhóm chưa thống nhất được tại buổi họp, một cuộc họp khác phải được tổ chức trong vòng 15 ngày, hoặc trễ hơn nếu quý vị xin thêm thời gian. Nếu quý vị không đồng ý với toàn bộ hay một phần kế hoạch, quý vị sẽ nhận được thông báo bằng văn bản về quyền kháng cáo của mình.
+Khi kế hoạch của cơ quan đã sẵn sàng, có thể sẽ có thêm một cuộc họp IPP để chấp thuận kế hoạch. Nếu quý vị không đồng ý với một phần của kế hoạch, quý vị có thể ghi rõ điều đó trên kế hoạch, và những phần quý vị đồng ý vẫn có thể bắt đầu. Nếu nhóm không thống nhất được tại cuộc họp, một cuộc họp khác phải được tổ chức trong vòng 15 ngày, hoặc muộn hơn nếu quý vị xin thêm thời gian. Nếu quý vị không đồng ý với kế hoạch, toàn bộ hay một phần, quý vị sẽ được gửi một thông báo bằng văn bản về quyền kháng cáo của quý vị.
 
 ## Tìm nhà và sắp xếp nhân viên
 
-Khi kế hoạch đã được chấp thuận, cơ quan có thể bắt tay giúp tìm nhà, tìm người ở chung nếu con em quý vị muốn, và sắp xếp nhân viên hỗ trợ. Việc giúp chọn nhà và dọn vào ở vốn nằm trong phạm vi dịch vụ SLS. Một số Trung tâm khu vực còn có thể chi trả cho phần chuẩn bị này trước ngày dọn vào. Ví dụ, tiêu chuẩn bằng văn bản của Lanterman cho biết trung tâm có thể trả tiền cho một cơ quan hoặc một người trong tối đa ba tháng trước khi dọn nhà để tìm chỗ ở và sắp xếp sự hỗ trợ. Chính sách của San Gabriel/Pomona cho phép tài trợ công việc này trong tối đa 60 ngày trước ngày dọn vào. Quý vị nhớ hỏi điều phối viên dịch vụ xem Trung tâm khu vực của mình áp dụng ra sao.
+Khi kế hoạch đã được chấp thuận, cơ quan có thể giúp tìm nhà, tìm người ở chung nếu muốn, và tìm nhân viên hỗ trợ. Giúp chọn nhà và dọn vào nhà là một phần của dịch vụ SLS. Trung tâm khu vực có thể trả tiền cho một phần công việc này trước khi dọn nhà. Ví dụ, tiêu chuẩn bằng văn bản của Lanterman cho biết trung tâm có thể trả tiền cho một cơ quan hoặc một người trong tối đa ba tháng trước khi dọn nhà, để tìm nhà và sắp xếp sự hỗ trợ. Chính sách của San Gabriel/Pomona cho biết trung tâm có thể tài trợ công việc này trong tối đa 60 ngày trước ngày dọn vào. Xin hỏi xem Trung tâm khu vực của quý vị làm thế nào.
 
-Nếu con em quý vị có Medi-Cal, cơ quan SLS phải giúp nộp đơn xin Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) trong vòng năm ngày kể từ ngày dọn vào.
+Nếu người đó có Medi-Cal, cơ quan SLS phải giúp họ nộp đơn xin Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) trong vòng năm ngày kể từ khi dọn vào.
 
 ## Những việc quý vị có thể làm song song
 
-Gia đình không cần phải ngồi đợi xong hẳn bước này mới bắt đầu bước kia:
+Một số bước không phải chờ bước trước xong:
 
-- **Bắt đầu trước 18 tuổi.** Disability Rights California cho biết người trẻ sắp tròn 18 tuổi có thể xin đánh giá SLS tại một cuộc họp IPP, để sẵn sàng dọn ra ngay khi hội đủ điều kiện.
-- **Phỏng vấn các cơ quan trong lúc chờ** buổi định hướng hoặc cuộc họp IPP, ở những nơi Trung tâm khu vực cho phép.
-- **Lo xong chuyện Medi-Cal sớm.** IHSS đòi hỏi phải có quyết định hội đủ điều kiện Medi-Cal, nên kiểm tra sớm sẽ đỡ kẹt giấy tờ về sau.
-- **Chuẩn bị ngân sách và tìm hiểu nhà ở** ngay trong thời gian đánh giá, thay vì đợi đánh giá xong xuôi mới bắt đầu.
+- **Bắt đầu trước 18 tuổi.** Disability Rights California cho biết một người sắp đủ 18 tuổi có thể xin đánh giá SLS tại một cuộc họp IPP, để dọn ra ở ngay khi hội đủ điều kiện.
+- **Phỏng vấn các cơ quan trong lúc chờ** buổi định hướng hoặc cuộc họp IPP, ở nơi Trung tâm khu vực của quý vị cho phép.
+- **Lo xong chuyện Medi-Cal.** IHSS đòi hỏi phải có quyết định về điều kiện hội đủ Medi-Cal, nên xin kiểm tra việc này sớm.
+- **Lo ngân sách và việc tìm nhà** ngay trong lúc đánh giá, thay vì đợi đánh giá xong.
 
 ## Phải làm gì khi một giai đoạn bị chậm
 
-Nếu nhiều tuần trôi qua mà hồ sơ vẫn đứng yên, quý vị có thể chủ động làm bốn việc sau:
+1. **Xem lại IPP.** Luật quy định kế hoạch phải ghi ngày bắt đầu dự kiến cho từng dịch vụ và thời gian cho các bước cần làm để bắt đầu dịch vụ đó. Vào cuối mỗi cuộc họp IPP, quý vị cũng nên nhận được một danh sách bằng văn bản về các dịch vụ đã thống nhất, cùng ngày bắt đầu dự kiến, nếu đã biết.
+2. **Viết thư cho điều phối viên dịch vụ của quý vị.** Hỏi xem điều gì đang làm chậm, ai phụ trách bước tiếp theo, và đến khi nào.
+3. **Yêu cầu họp IPP** nếu các ngày ghi trong kế hoạch đã qua. Disability Rights California đề nghị yêu cầu một người có quyền quyết định và hiểu về dịch vụ SLS đến dự.
+4. **Tìm sự giúp đỡ từ bên ngoài.** Văn Phòng Thanh Tra DDS (Office of the Developmental Services Ombudsperson), nơi trung lập giúp các gia đình gỡ vướng mắc về dịch vụ (1-877-658-9731, Ombudsperson@dds.ca.gov). Văn Phòng Bênh Vực Quyền Lợi Khách Hàng (Office of Clients' Rights Advocacy, OCRA) giúp đỡ pháp lý miễn phí cho khách hàng của Trung tâm khu vực (1-800-390-7032).
 
-1. **Xem lại IPP.** Luật quy định kế hoạch phải ghi rõ ngày bắt đầu dự kiến cho từng dịch vụ cùng mốc thời gian của các bước chuẩn bị. Vào cuối mỗi cuộc họp IPP, quý vị cũng nên cầm về một danh sách bằng văn bản ghi các dịch vụ đã thống nhất kèm ngày bắt đầu dự kiến, nếu đã biết.
-2. **Viết thư cho điều phối viên dịch vụ của quý vị.** Giữ giọng văn nhẹ nhàng nhưng rõ ràng: hỏi xem chỗ nào đang vướng, ai phụ trách bước tiếp theo và dự kiến khi nào có tin mới.
-3. **Yêu cầu họp IPP** nếu các ngày ghi trong kế hoạch đã qua. Disability Rights California gợi ý quý vị nên yêu cầu có một người đủ thẩm quyền quyết định và am hiểu về dịch vụ SLS cùng dự họp.
-4. **Tìm sự giúp đỡ từ bên ngoài.** Văn Phòng Thanh Tra DDS (Office of the Developmental Services Ombudsperson), nơi trung lập giúp các gia đình gỡ vướng mắc về dịch vụ (1-877-658-9731, Ombudsperson@dds.ca.gov). Văn Phòng Bênh Vực Quyền Lợi Khách Hàng (Office of Clients' Rights Advocacy, OCRA) cũng hỗ trợ pháp lý miễn phí cho khách hàng của Trung tâm khu vực (1-800-390-7032).
-
-Nếu Trung tâm khu vực từ chối dịch vụ SLS hoặc chỉ chấp thuận ít hơn mức quý vị xin, quý vị có 60 ngày kể từ ngày nhận thông báo để kháng cáo. Còn nếu Trung tâm khu vực đang cắt giảm hoặc chấm dứt một dịch vụ gia đình đang dùng và quý vị muốn dịch vụ đó tiếp tục trong lúc chờ kháng cáo, yêu cầu kháng cáo phải được gửi đi hoặc được nhận trong vòng 30 ngày kể từ ngày nhận thông báo, và không trễ hơn ngày thay đổi có hiệu lực. Xin đọc thêm bài [phải làm gì nếu dịch vụ SLS bị từ chối](/vi/blog/sls-denied-regional-center).
+Nếu Trung tâm khu vực từ chối dịch vụ SLS hoặc chỉ cho ít hơn mức quý vị xin, quý vị có 60 ngày kể từ ngày quý vị nhận được thông báo để kháng cáo. Nếu Trung tâm khu vực đang cắt giảm hoặc chấm dứt một dịch vụ quý vị đang có, và quý vị muốn dịch vụ đó tiếp tục trong thời gian kháng cáo, thì yêu cầu kháng cáo của quý vị phải được gửi đi hoặc được nhận trong vòng 30 ngày kể từ ngày quý vị nhận được thông báo, và không muộn hơn ngày thay đổi có hiệu lực. Xin xem [phải làm gì nếu dịch vụ SLS bị từ chối](/vi/blog/sls-denied-regional-center).
 
 ## Câu hỏi thường gặp
 
-**Có thời hạn nào theo luật để dịch vụ SLS bắt đầu không?** Không có một thời hạn chung cho toàn bộ quy trình. Luật đặt thời hạn rõ ràng cho bước tiếp nhận, đánh giá điều kiện và các cuộc họp IPP, đồng thời yêu cầu IPP phải ghi ngày bắt đầu dự kiến. Chúng tôi không tìm thấy thời hạn theo luật cho buổi đánh giá của cơ quan, việc tìm nhà hay sắp xếp nhân viên.
+**Có thời hạn nào theo luật để dịch vụ SLS bắt đầu không?** Không có một thời hạn chung cho toàn bộ quá trình. Luật đặt thời hạn cho việc tiếp nhận, việc đánh giá và các cuộc họp IPP, và IPP phải ghi ngày bắt đầu dự kiến. Chúng tôi không tìm thấy thời hạn nào cho buổi đánh giá của cơ quan, việc tìm nhà hay việc sắp xếp nhân viên.
 
-**Chúng tôi có cần có nhà trước khi bắt đầu thủ tục xin dịch vụ SLS không?** Không cần. Quý vị có thể bắt đầu trước khi có nhà, và cơ quan sẽ đồng hành tìm chỗ ở phù hợp sau khi kế hoạch được chấp thuận.
+**Chúng tôi có cần có nhà trước khi bắt đầu thủ tục xin dịch vụ SLS không?** Không. Quý vị có thể bắt đầu trước khi có nhà, và cơ quan có thể giúp tìm nhà khi kế hoạch đã được chấp thuận.
 
-**Chúng tôi có thể đổi cơ quan nếu việc đánh giá kéo dài quá lâu không?** Có. Quý vị luôn có quyền chọn và đổi nhà cung cấp dịch vụ SLS; chỉ cần trao đổi với điều phối viên dịch vụ để chuyển sang nơi khác.
+**Chúng tôi có thể đổi cơ quan nếu việc đánh giá kéo dài quá lâu không?** Có. Quý vị có thể chọn và đổi nhà cung cấp dịch vụ SLS của mình. Xin trao đổi với điều phối viên dịch vụ về việc thay đổi.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào
+## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, mang đến sự hỗ trợ thêm qua Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khắp Quận Los Angeles. Gia đình vẫn là trung tâm; chúng tôi chỉ đồng hành cùng quý vị khi quý vị cần. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu gia đình quý vị thuộc một Trung tâm khu vực khác, trung tâm đó chỉ cần đồng ý sử dụng dịch vụ của chúng tôi, và chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Chúng tôi có thể bắt đầu buổi đánh giá ngay khi Trung tâm khu vực chấp thuận, với đội ngũ nhân viên nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Quý vị có thể tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
-
-Khi quý vị sẵn sàng bắt đầu, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

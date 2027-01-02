@@ -4,8 +4,8 @@ slug: "self-determination-program-vs-supported-living"
 title: "Self-Determination Program vs. Supported Living: What's the Difference?"
 description: "Self-Determination Program vs. supported living in California: budgets, choosing providers, the FMS and facilitator roles, and how to enroll."
 keyword: "self-determination program vs supported living"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/what-are-supported-living-services-california"
@@ -21,75 +21,77 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-When your adult son or daughter wants to live in a place of their own, you'll often hear two paths mentioned at the Regional Center: traditional supported living through a vendored agency, and the Self-Determination Program (SDP). Both can pay for everyday help at home. Where they differ is who holds the budget, who picks and pays the workers, and how much day-to-day managing falls on the family. Here's a straightforward look at how each one works, without pushing you toward either choice.
+Who hires the people who come to your home? Who makes sure they get paid?
+
+You can get help at home through a supported living agency vendored by the Regional Center or through the Self-Determination Program (SDP). The two options differ in who manages the budget, chooses staff and handles payroll.
 
 ## Two ways to get Regional Center services
 
-**Traditional supported living.** Supported Living Services (SLS) help an adult live in a home they own or rent and control as their own—not a parent's or conservator's home. The Regional Center buys SLS only from a vendored SLS agency under a written contract. Your loved one's hours and supports are agreed on at the IPP meeting and written into the Individual Program Plan (IPP). If you want the full overview first, see [what supported living services are](/blog/what-are-supported-living-services-california).
+**Traditional supported living.** Supported Living Services (SLS) help an adult live in a home they own or rent and control as their own, not a parent's or conservator's home. The Regional Center buys SLS only from a vendored SLS agency, under a written contract. The hours and supports are written into the Individual Program Plan (IPP) and agreed at the IPP meeting. For the basics, see [what supported living services are](/blog/what-are-supported-living-services-california).
 
-**The Self-Determination Program.** SDP gives your loved one and your family an individual budget and wider flexibility to decide which services and supports to buy to carry out the IPP. It's been open to all eligible Regional Center clients since July 1, 2021. Participation is completely voluntary: a Regional Center cannot tie other services to whether someone joins, and a person can step out of the program at any time.
+**The Self-Determination Program.** SDP gives the person and family an individual budget and more control over which services and supports to buy to carry out the IPP. It has been open to all eligible Regional Center clients since July 1, 2021. It is voluntary: a Regional Center cannot make other services depend on joining or not, and a person can leave at any time.
 
-To enroll, a person must have a developmental disability, be receiving Regional Center services, and not live in a licensed long-term health care facility.
+To join, the person must have a developmental disability, be receiving Regional Center services, and not live in a licensed long-term health care facility.
 
 ## How the budget works
 
-With traditional services, the IPP spells out the type and amount of each service, and the Regional Center pays the vendored agency directly.
+In traditional services, the IPP lists the type and amount of each service.
 
-With SDP, the person receives an **individual budget**—the pool of Regional Center funds available to purchase what the IPP calls for. For someone already receiving services, the starting budget is generally based on the past 12 months of Regional Center–authorized services, minus certain items like one-time costs. The budget can be adjusted when needs or circumstances change, with the reason recorded in the IPP, and the team reviews each year whether an update is needed.
+In SDP, the person gets an **individual budget**: the Regional Center money available to buy what the IPP needs. For a current client, the starting budget is generally based on the last 12 months of services the Regional Center authorized, less some items such as one-time costs. It can be adjusted when circumstances or needs change, and the reason is written in the IPP. The team checks each year whether the budget needs to change.
 
-Next, the person puts together a **spending plan** showing what they will purchase and what each piece costs. The spending plan can't exceed the budget, is attached to the IPP, and must be certified by the Regional Center. Participants also agree to use SDP only when other public programs can't meet the need, and to apply for Medi-Cal if they qualify.
+The person then writes a **spending plan** listing what they will buy and what each item costs. It cannot go over the budget, is attached to the IPP and is certified by the Regional Center. Participants also agree to use SDP only when other public programs cannot meet the need, and to apply for Medi-Cal if eligible.
 
 ## Choosing providers
 
-**Traditional SLS.** You pick a vendored SLS agency, and you're always free to switch agencies or staff down the road. An agency generally needs a written service design approved by the Regional Center, and the Regional Center must visit your loved one face to face at least every three months, at home unless the person says no. Our [questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) can help you compare agencies side by side.
+**Traditional SLS.** You choose a vendored SLS agency and can change agencies and staff later. An agency generally needs a written service design approved by the Regional Center, and the Regional Center must meet the person face to face at least every three months, at home unless the person says no. Our [questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) can help you compare.
 
-**SDP.** Only the financial management services provider has to be vendored by the Regional Center. Other providers still need whatever state license or certification applies and must not appear on the federal debarment list, but they don't need to be vendored—which lets a person hire someone they already trust directly. Workers employed directly to provide personal care must pass a state background check and receive clearance before starting work. The same holds true for personal-care staff at an agency that isn't a Regional Center vendor; an agency that is a Regional Center vendor follows its own background-check rules. For paid family members, state guidance isn't completely aligned: the state's web page says family members who give personal care need a background check, while its 2023 directive leaves out paid family members living in the same home as the person. Ask your financial management services provider which rule applies in your situation. The state notes that a background check can take anywhere from 1 to 90 days.
+**SDP.** Only the financial management services provider has to be vendored. Other providers need any license or certification the state requires and must not be on the federal debarment list, but do not have to be vendored, so a person can hire someone they trust directly. Workers the person employs directly to give personal care must pass a state background check and get clearance before working. So must personal-care staff of an agency that is not a Regional Center vendor; an agency that is a Regional Center vendor follows its own requirements. On paid family members, the state's sources differ: its web page says family members who give personal care need a check, while its 2023 directive leaves out paid family members who live in the same home as the person. Ask your financial management services provider which applies. The state says a check can take from 1 to 90 days.
 
 ## The two SDP roles: FMS and independent facilitator
 
-**Financial management services (FMS).** Every SDP participant chooses and works with an FMS provider. The FMS pays bills out of the individual budget. Depending on which FMS model you pick, it can also handle employer paperwork such as tax withholding and help verify that workers meet program requirements, including background checks. Each month, it sends a statement showing what's been spent and what's left. The Regional Center covers the full cost of the FMS, and DDS lists approved FMS providers for every Regional Center on its website.
+**Financial management services (FMS).** Every participant must use an FMS provider of their own choosing. The FMS pays bills from the budget. Depending on the FMS model you choose, it can also handle employer paperwork such as tax withholding, and it helps check that workers meet the requirements, including background checks. It sends a monthly statement of what was spent and what is left. The Regional Center pays the full cost of the FMS. DDS lists the FMS providers at each Regional Center on its website.
 
-**Independent facilitator (IF).** This role is optional. A facilitator is chosen and directed by the person and cannot also serve as one of their service providers. They can help with budget choices, tracking down services, and planning, and they can speak up for the person during the IPP process. Because a facilitator is paid out of the person's own budget—and the budget isn't increased to cover that fee—some families choose to go without one and ask their service coordinator to handle those tasks instead.
+**Independent facilitator (IF).** This role is optional. A facilitator is chosen and directed by the person and cannot also be one of their service providers. They can help with budget decisions, finding services and planning, and can speak up for the person in the IPP process. A facilitator is paid from the person's own budget, which is not increased to cover it. A person without one can ask their service coordinator to do these tasks.
 
 ## Can you get supported-living-type help inside SDP?
 
-Yes—it just goes by a different name. California's SDP waiver includes **Community Living Supports**, which covers tailored help in any community living arrangement, including home and personal care, daily skills, community life, and leisure. In the waiver's cost estimates, "Supported Living Services" is listed as part of Community Living Supports. Just like traditional SLS, these funds don't cover room and board, so the person still pays rent, food, and utilities—typically through SSI or other income. See [who pays for supported living](/blog/who-pays-for-supported-living) for a closer look.
+Yes, under a different name. The state's SDP waiver describes **Community Living Supports**: tailored help for a person in any community living arrangement, including home and personal care, skills, community life and leisure. In the waiver's cost estimates, "Supported Living Services" is listed as part of Community Living Supports. These payments do not include room and board, so the person pays rent, food and utilities, usually with SSI or other income. See [who pays for supported living](/blog/who-pays-for-supported-living).
 
-If you already have an agency in mind, simply ask whether they work with SDP participants.
+If you have an agency in mind, ask whether it serves SDP participants.
 
 ## How to enroll in SDP
 
-1. **Let your service coordinator know you're interested.** Both DDS and Lanterman Regional Center direct interested families to start with their Regional Center.
-2. **Complete the orientation.** Since April 1, 2026, the State Council on Developmental Disabilities (SCDD) is the only approved provider. It's held online in two two-hour sessions (Part A comes first) and offered every month in English and Spanish; other languages, including Vietnamese, can be requested on SCDD's page. Sign up at scdd.ca.gov/sdp-orientation. If you finished an orientation before April 1, 2026, it still counts.
-3. **Share both certificates with your service coordinator.** From there, your service coordinator must walk you through next steps, including transition supports and how the budget process kicks off.
-4. **Make use of transition supports.** North Los Angeles County Regional Center describes temporary transition supports between orientation and enrollment—often including a person-centered plan—so your loved one doesn't lose services while you put everything in place.
-5. **Set the budget, draft the spending plan, and pick an FMS** (plus an independent facilitator, if you want one). Both the budget and spending plan get attached to the IPP.
+1. **Tell your service coordinator you are interested.** DDS and Lanterman Regional Center both point interested families to the Regional Center for how to get started.
+2. **Take the orientation.** Since April 1, 2026, the State Council on Developmental Disabilities (SCDD) is the only approved provider. It is online, in two parts of two hours each (Part A first), offered every month in English and Spanish; other languages, including Vietnamese, can be requested on SCDD's page. Sign up at scdd.ca.gov/sdp-orientation. An orientation finished before April 1, 2026 still counts.
+3. **Give both certificates to your service coordinator.** The service coordinator must then explain next steps, including transition supports and how the budget process starts.
+4. **Use transition supports.** North Los Angeles County Regional Center describes temporary transition supports between the orientation and enrollment, often including a person-centered plan, so you do not lose services while you set things up.
+5. **Set the budget, write the spending plan, choose an FMS** (and a facilitator if you want one). The budget and spending plan are attached to the IPP.
 
-Exact steps and wait times still differ from one Regional Center to another; state law requires statewide standard procedures, with timelines, by March 1, 2027.
+Steps and timing still vary by Regional Center; state law requires statewide standard procedures, with timelines, by March 1, 2027.
 
 ## Who each option tends to suit
 
-There's no single right answer for every family. Here are the main trade-offs worth weighing:
+There is no right answer for everyone. Some general points to weigh:
 
-- **SDP** puts more decisions in your hands. Families often pick it when they want to hire people they already know or work with providers who aren't vendored. The flip side is more hands-on responsibility: building the spending plan, directing workers, and keeping an eye on the monthly budget.
-- **Traditional SLS** hands hiring, training, and supervising staff over to a vendored agency within the supports agreed on in the IPP. Rather than hiring workers directly, you choose among vendored agencies—a good fit if you or your loved one would rather not take on the role of employer.
+- **SDP** gives more control. A person might choose it to hire people they already know or use providers who are not vendored. The person or family also takes on more work: the spending plan, directing workers and following the monthly budget.
+- **Traditional SLS** leaves hiring, training and supervising staff to a vendored agency, within the supports written in the IPP, and the person chooses among vendored agencies rather than hiring workers directly. A person might choose it if they would rather not act as an employer.
 
-If a person tries SDP and decides to leave, the Regional Center must write a new IPP with no gap in services, though someone who leaves by choice cannot rejoin for at least 12 months. Bring your questions to your next IPP meeting—our guide to [preparing for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils) can help you get organized.
+If a person leaves SDP, the Regional Center must write a new IPP with no gap in services, but someone who leaves by choice cannot rejoin for at least 12 months. Bring your questions to the next IPP meeting (see [preparing for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils)).
 
 ## Frequently asked questions
 
-**Is the Self-Determination Program better than supported living?** Neither is automatically better for everyone. SDP offers more flexibility and asks more of the person and family; traditional SLS leaves hiring and staffing to a vendored agency.
+**Is the Self-Determination Program better than supported living?** Neither is better for everyone. SDP gives more control and asks more of the person and family; traditional SLS leaves staffing to a vendored agency.
 
-**Do I keep my IPP and appeal rights in SDP?** Yes. People in SDP keep the exact same IPP and appeal rights as every other Regional Center client.
+**Do I keep my IPP and appeal rights in SDP?** Yes. SDP participants keep the same IPP and appeal rights as other Regional Center clients.
 
-**Who can help me with questions about SDP?** Start with your service coordinator. You can also reach the state's Office of the Developmental Services Ombudsperson, which serves SDP participants too, at 1-877-658-9731 (10AM-3PM, Monday-Friday, except holidays). For local options, see [free advocacy help in Los Angeles County](/blog/free-advocacy-help-los-angeles-county).
+**Who can help me with questions about SDP?** Start with your service coordinator. The state's Office of the Developmental Services Ombudsperson serves SDP participants too: 1-877-658-9731 (10AM-3PM, Monday-Friday, except holidays). See also [free advocacy help in Los Angeles County](/blog/free-advocacy-help-los-angeles-county).
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, that center simply needs to agree to use our services, and we'll gladly check on that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-For people in the Self-Determination Program: Bism now also works with program participants across Los Angeles County. What we provide: Supported Living Services (SLS); Independent Living Services (ILS); personal assistance; respite services; community integration supports; transportation assistance; employment and education support; social and recreational activities; daily living skills training; money management and budgeting; and housing navigation and assistance. We can start planning with you even before the Regional Center certifies (signs off on) the budget and spending plan. If you're already in the program, just let us know which financial management service (FMS) you use.
+For people in the Self-Determination Program: Bism now also works with program participants across Los Angeles County. What we provide: Supported Living Services (SLS); Independent Living Services (ILS); personal assistance; respite services; community integration supports; transportation assistance; employment and education support; social and recreational activities; daily living skills training; money management and budgeting; and housing navigation and assistance. We can start planning with you before the Regional Center certifies (signs off on) the budget and spending plan. If you are in the program, please tell us which financial management service (FMS) you use.
 
-To get started, fill out the Request services form on bismliving.com and we'll reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

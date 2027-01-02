@@ -6,8 +6,8 @@ title: "Sống có hỗ trợ khác nhà chăm sóc người cao niên thế nà
 h1: "Sống có hỗ trợ, nhà ở có dịch vụ kèm theo hay nhà chăm sóc người cao niên: phân biệt ba loại ở California"
 description: "Ba tên gọi nghe giống nhau nhưng rất khác nhau. So sánh mỗi loại dành cho ai, ai đứng tên thuê nhà, ai trả tiền, và nên gọi cho ai trước ở Quận LA."
 keyword: "sống có hỗ trợ khác nhà chăm sóc người cao niên"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "73-supported-living-vs-supportive-housing-assisted-living.md"
 internalLinks:
@@ -60,11 +60,17 @@ image:
 datePublished: 2026-12-31
 ---
 
-Ba tên gọi này nghe na ná nhau, nhưng cách vận hành lại hoàn toàn khác. Sống có hỗ trợ (supported living) là sự hỗ trợ đến tận nhà cho một người lớn khuyết tật phát triển, ngay trong ngôi nhà mà người đó thuê hoặc sở hữu. Nhà ở có dịch vụ kèm theo (supportive housing) là căn hộ giá thấp có liên kết với dịch vụ, thường dành cho những người từng trải qua cảnh vô gia cư. Nhà chăm sóc người cao niên (assisted living) là cơ sở chăm sóc có giấy phép, chủ yếu dành cho người từ 60 tuổi trở lên. Tại California, loại đầu tiên do Trung tâm khu vực thu xếp.
+Ba tên tiếng Anh này rất dễ lẫn. Để phân biệt, quý vị xem người đó sống ở đâu và ai hỗ trợ họ.
 
-Chuyện nhầm lẫn giữa ba tên gọi này rất dễ xảy ra, và mỗi lần nhầm lại tốn không ít công sức. Nhiều gia đình gọi tới các nhà chăm sóc người cao niên để hỏi cho con mình mới 27 tuổi, hoặc ghi tên vào một danh sách nhà ở vốn không dành cho hoàn cảnh của mình. Nếu con em quý vị đã có hồ sơ tại Trung tâm khu vực, bảng so sánh này sẽ giúp quý vị bớt được nhiều cuộc gọi không cần thiết.
+Sống có hỗ trợ (supported living) là sự giúp đỡ đến tận nhà cho một người lớn khuyết tật phát triển, trong ngôi nhà người đó sở hữu hoặc thuê.
 
-## Đặt ba loại cạnh nhau để dễ nhìn
+Nhà ở có dịch vụ kèm theo (supportive housing) là căn hộ giá thấp có liên kết với các dịch vụ, thường dành cho người đã từng vô gia cư.
+
+Nhà chăm sóc người cao niên (assisted living) là cơ sở chăm sóc có giấy phép, chủ yếu dành cho người từ 60 tuổi trở lên.
+
+Ở California, Trung tâm khu vực thu xếp dịch vụ sống có hỗ trợ.
+
+## Ba loại đặt cạnh nhau
 
 | | Sống có hỗ trợ (supported living) | Nhà ở có dịch vụ kèm theo (supportive housing) | Nhà chăm sóc người cao niên (assisted living) |
 |---|---|---|---|
@@ -75,68 +81,68 @@ Chuyện nhầm lẫn giữa ba tên gọi này rất dễ xảy ra, và mỗi l
 | Giấy phép chăm sóc của tiểu bang | Ngôi nhà không có giấy phép | Căn hộ không có giấy phép | Có |
 | Gọi cho ai trước | Điều phối viên dịch vụ của người đó | 2-1-1, hoặc điều phối viên dịch vụ nếu là căn hộ dành riêng | Chính nơi đó, sau khi đã kiểm tra giấy phép |
 
-## Sống có hỗ trợ (supported living): nhân viên đến với người đó, người đó không phải dọn đi
+## Sống có hỗ trợ (supported living): sự giúp đỡ đến với người đó, người đó không phải dọn đi
 
-Tiểu bang mô tả Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) là sự hỗ trợ giúp người lớn giữ cuộc sống ổn định [trong ngôi nhà người đó sở hữu hoặc thuê](https://www.dds.ca.gov/individuals-and-families/independent-living-skills-supported-living-services/), lâu bao nhiêu tùy nhu cầu. Người đó tự chọn chỗ ở, đứng tên trên hợp đồng thuê nhà và quyết định ai sẽ vào nhà đồng hành cùng mình. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
+Tiểu bang mô tả Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) là sự giúp đỡ để giữ một cuộc sống ổn định [trong ngôi nhà người đó sở hữu hoặc thuê](https://www.dds.ca.gov/individuals-and-families/independent-living-skills-supported-living-services/), lâu bao nhiêu tùy theo nhu cầu. Người đó chọn nhà, đứng tên trên hợp đồng thuê nhà và chọn người đến giúp. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
-Không ai nên bị từ chối dịch vụ sống có hỗ trợ chỉ vì mức độ khuyết tật nặng. Tuy vậy, Trung tâm khu vực vẫn là nơi quyết định số giờ được chấp thuận, và sẽ cân nhắc cả chi phí lẫn nhu cầu thực tế.
+Một người không nên bị từ chối dịch vụ sống có hỗ trợ chỉ vì mức độ khuyết tật nặng của họ. Trung tâm khu vực vẫn là nơi quyết định chấp thuận bao nhiêu giờ, và trung tâm cân nhắc cả chi phí lẫn nhu cầu.
 
-Điểm cần nhớ là dịch vụ này không bao gồm bản thân căn hộ. Một cơ quan có thể phụ giúp tìm nhà, nhưng người đó vẫn tự đứng ra thuê và trả tiền nhà. Nếu quý vị mới bắt đầu tìm hiểu mô hình này, xin xem thêm bài [dịch vụ sống có hỗ trợ là gì](/vi/blog/what-are-supported-living-services-california).
+Dịch vụ này không bao gồm chính căn hộ. Một cơ quan có thể giúp tìm nhà, nhưng người đó là người thuê và trả tiền thuê. Nếu quý vị chưa từng nghe về loại này, hãy bắt đầu với bài [dịch vụ sống có hỗ trợ là gì](/vi/blog/what-are-supported-living-services-california).
 
-## Nhà ở có dịch vụ kèm theo (supportive housing): căn hộ đi cùng đầu mối dịch vụ
+## Nhà ở có dịch vụ kèm theo (supportive housing): căn hộ có liên kết với các dịch vụ
 
-Luật tiểu bang định nghĩa loại nhà này là nhà ở lâu dài không giới hạn thời gian lưu trú, có liên kết với các dịch vụ giúp người thuê giữ được chỗ ở. Một số tài liệu gọi là «nhà ở hỗ trợ». Đây vẫn là nhà thuê bình thường, nên người thuê phải tuân thủ hợp đồng. Các dịch vụ có thể đặt ngay trong tòa nhà hoặc ở nơi khác. Theo luật, đối tượng phục vụ gồm người có thu nhập thấp và có khuyết tật, người vô gia cư, cùng người hội đủ điều kiện nhận dịch vụ của Trung tâm khu vực.
+Luật tiểu bang mô tả loại này là nhà ở không giới hạn thời gian ở, có liên kết với những dịch vụ giúp người đó giữ được chỗ ở. Một số tài liệu gọi là «nhà ở hỗ trợ». Đây vẫn là nhà thuê, nên người thuê phải giữ đúng hợp đồng thuê nhà. Các dịch vụ có thể ở ngay trong tòa nhà hoặc ở nơi khác. Luật liệt kê những người mà loại nhà này phục vụ, trong đó có người có thu nhập thấp và có khuyết tật, người vô gia cư, và người hội đủ điều kiện nhận dịch vụ của Trung tâm khu vực.
 
-Trên thực tế hằng ngày, «liên kết với các dịch vụ» thường có nghĩa là tòa nhà có một nhân viên quản lý hồ sơ (case manager) ngồi tại văn phòng để giúp xử lý giấy tờ phúc lợi hay hòa giải chuyện với hàng xóm. Quý vị đừng mặc định rằng sẽ có người giúp tắm rửa, nấu bữa tối hay túc trực qua đêm. Hãy hỏi thẳng ban quản lý tòa nhà xem nhân viên của họ làm cụ thể những việc gì và có mặt trong khung giờ nào.
+Trong cuộc sống hằng ngày, «liên kết với các dịch vụ» có thể nghĩa là có một nhân viên quản lý hồ sơ (case manager) có văn phòng trong tòa nhà. Người này có thể giúp về một lá thư phúc lợi hoặc một chuyện rắc rối với hàng xóm. Xin đừng cho rằng sẽ có người giúp tắm rửa, nấu bữa tối hoặc ở lại qua đêm. Hãy hỏi ban quản lý tòa nhà xem nhân viên của họ làm đúng những việc gì và có mặt vào lúc nào.
 
-Có hai ngả để tiếp cận loại nhà ở này, và nhiều gia đình rất dễ nhầm lẫn giữa hai ngả đó.
+Có hai đường để vào loại nhà này, và hai đường này dễ bị nhầm với nhau.
 
-**Ngả qua các dịch vụ dành cho người vô gia cư.** Quận LA kết nối người vô gia cư với nhà ở và dịch vụ thông qua [Hệ Thống Tiếp Nhận Phối Hợp (Coordinated Entry System)](https://www.lahsa.org/ces/home/accessingces). Quý vị có thể gọi 2-1-1 bất cứ lúc nào, ngày hay đêm, để bắt đầu. Nhớ nói rõ người đó đang ở thành phố nào, vì [Glendale, Pasadena và Long Beach](https://homeless.lacounty.gov/our-partners/) có hệ thống dịch vụ vô gia cư riêng. Đây là cánh cửa phù hợp nhất nếu người đó hiện không có chỗ ở; còn nếu sắp bị đuổi nhà trong vòng chưa tới 30 ngày, hãy hỏi ngay về hỗ trợ ngăn ngừa mất nhà trong cùng cuộc gọi đó.
+**Đường qua các dịch vụ dành cho người vô gia cư.** Quận LA giúp người vô gia cư tìm nhà ở và dịch vụ phù hợp qua [Hệ Thống Tiếp Nhận Phối Hợp (Coordinated Entry System)](https://www.lahsa.org/ces/home/accessingces). Gọi 2-1-1 là một cách để bắt đầu, ngày hay đêm đều được. Hãy nói người đó đang ở thành phố nào, vì [Glendale, Pasadena và Long Beach](https://homeless.lacounty.gov/our-partners/) mỗi nơi có dịch vụ riêng cho người vô gia cư. Đây là đường đúng nếu người đó không có nhà ở. Nếu còn chưa đến 30 ngày nữa là bị đuổi nhà, hãy hỏi về sự giúp đỡ để không bị mất nhà ngay trong cuộc gọi đó.
 
-**Ngả qua Trung tâm khu vực.** Một số khu căn hộ mới dành riêng một số căn cho người khuyết tật phát triển. Lexington Gardens ở West Hollywood kết hợp cả hai ngả trong cùng một tòa nhà: [bản quy định chọn người thuê (tenant selection plan)](https://www.eahhousing.org/content/lexington-gardens-rsp) dành riêng 12 căn hộ cho người từng vô gia cư và 12 căn khác cho khách hàng do Trung tâm Khu vực Frank D. Lanterman (Frank D. Lanterman Regional Center) giới thiệu. Người thuê trong 12 căn hộ dành cho khách hàng Lanterman trả tiền thuê bằng 30% thu nhập của họ. Quý vị có thể xem thêm nhiều tòa nhà khác trong bài [căn hộ dành riêng cho khách hàng của Trung tâm khu vực](/vi/blog/regional-center-set-aside-apartments-los-angeles).
+**Đường qua Trung tâm khu vực.** Một số tòa nhà mới giữ lại vài căn hộ cho người khuyết tật phát triển. Lexington Gardens ở West Hollywood có cả hai loại trong cùng một tòa nhà. [Bản quy định chọn người thuê (tenant selection plan)](https://www.eahhousing.org/content/lexington-gardens-rsp) của tòa nhà dành riêng 12 căn hộ cho người đã từng vô gia cư và 12 căn hộ khác cho người do Trung tâm Khu vực Frank D. Lanterman (Frank D. Lanterman Regional Center) giới thiệu. Người thuê 12 căn hộ dành cho người do Lanterman giới thiệu trả tiền thuê nhà bằng 30% thu nhập của mình. Chúng tôi liệt kê thêm các tòa nhà khác trong bài [căn hộ dành riêng cho khách hàng của Trung tâm khu vực](/vi/blog/regional-center-set-aside-apartments-los-angeles).
 
-## Nhà chăm sóc người cao niên (assisted living): cơ sở có giấy phép và lo việc chăm sóc
+## Nhà chăm sóc người cao niên (assisted living): cơ sở có giấy phép và lo luôn việc chăm sóc
 
-«Assisted living» là tên gọi quen miệng hằng ngày. Trên giấy phép tiểu bang thường ghi là Cơ Sở Chăm Sóc Lưu Trú Cho Người Cao Tuổi (residential care facility for the elderly, RCFE), và tiểu bang cho biết những nơi này [thường được gọi là «assisted living» hoặc nhà ăn ở có chăm sóc (board and care home)](https://cdss.ca.gov/inforesources/senior-care-licensing/resources-for-residents-and-families). Tiền phòng ở đây đi kèm bữa ăn, dọn dẹp và sự giúp đỡ tắm rửa hoặc uống thuốc.
+«Assisted living» là tên gọi thường ngày. Trên giấy phép thường ghi là Cơ Sở Chăm Sóc Lưu Trú Cho Người Cao Tuổi (residential care facility for the elderly, RCFE), và tiểu bang cho biết những nơi này [thường được gọi là «assisted living» hoặc nhà ăn ở có chăm sóc (board and care home)](https://cdss.ca.gov/inforesources/senior-care-licensing/resources-for-residents-and-families). Chỗ ở đi kèm với bữa ăn, dọn dẹp, và sự giúp đỡ khi tắm rửa hoặc dùng thuốc.
 
-Tuổi tác thường là tiêu chuẩn đầu tiên, vì mô hình này dành cho người từ 60 tuổi trở lên. Sở Dịch Vụ Phát Triển (DDS) cho biết một người trẻ tuổi hơn vẫn [có thể sống ở đó nếu nhu cầu của người này phù hợp](https://www.dds.ca.gov/newsletter/service-spotlight-what-is-a-residential-care-facility-for-the-elderly-rcfe/) với các cư dân khác. Trang thông tin đó cũng ghi rằng Trung tâm khu vực có thể sử dụng mô hình này để đáp ứng mục tiêu của một người, và các cơ sở này không bắt buộc phải có nhân viên y tế.
+Tuổi là điều kiện đầu tiên. Những nhà này dành cho người từ 60 tuổi trở lên. Sở Dịch Vụ Phát Triển (DDS) của tiểu bang cho biết một người trẻ tuổi hơn [có thể sống ở đó nếu nhu cầu của người này phù hợp](https://www.dds.ca.gov/newsletter/service-spotlight-what-is-a-residential-care-facility-for-the-elderly-rcfe/) với những người khác trong nhà. Cũng trang đó cho biết một Trung tâm khu vực có thể dùng loại nhà này để đáp ứng mục tiêu của một người, và những nhà này không bắt buộc phải có nhân viên y tế.
 
-Còn với người lớn từ 18 đến hết 59 tuổi, loại cơ sở có giấy phép tương ứng là Cơ Sở Lưu Trú Cho Người Lớn (adult residential facility), mà đa số gia đình gọi là nhà tập thể. Để phân biệt rõ hơn, xin đọc bài [sống có hỗ trợ và nhà tập thể khác nhau thế nào](/vi/blog/supported-living-vs-group-home).
+Đối với người lớn từ 18 đến hết 59 tuổi, loại nhà có giấy phép là Cơ Sở Lưu Trú Cho Người Lớn (adult residential facility), mà phần lớn gia đình gọi là nhà tập thể. Đó là một sự so sánh khác, và chúng tôi viết về điều này trong bài [sống có hỗ trợ và nhà tập thể khác nhau thế nào](/vi/blog/supported-living-vs-group-home).
 
-Trước khi nhấc máy gọi bất kỳ cơ sở nào, quý vị nên lưu ý hai lời nhắc của [Sở Người Cao Niên California (California Department of Aging)](https://www.aging.ca.gov/Care_Options/Assisted_Living_Facilities/): các dịch vụ môi giới giới thiệu có thể chỉ đưa quý vị tới những cơ sở trả phí cho họ, và quý vị hoàn toàn có thể tự tra cứu giấy phép cùng biên bản kiểm tra gần nhất của tiểu bang ngay qua đường dẫn trên trang web của sở này.
+Có hai điều nên cẩn thận, theo [Sở Người Cao Niên California (California Department of Aging)](https://www.aging.ca.gov/Care_Options/Assisted_Living_Facilities/), mà quý vị nên biết trước khi gọi cho bất cứ ai. Các công ty giới thiệu có thể chỉ gửi quý vị đến những nhà trả tiền cho họ. Và quý vị có thể tự tra giấy phép của một nhà và lần kiểm tra gần nhất của tiểu bang, qua một đường dẫn trên trang web của sở này.
 
-Phần lớn cư dân tự đóng phí hằng tháng. [Chương Trình Miễn Trừ Trợ Giúp Đời Sống (Assisted Living Waiver, ALW)](https://canhr.org/assisted-living-waiver-alw/) của Medi-Cal có thể chi trả phần chăm sóc, còn cư dân vẫn tự trả tiền nhà và tiền ăn (room and board). Theo CANHR, một tổ chức bênh vực theo dõi sát chương trình này, ALW dành cho người từ 21 tuổi trở lên có Medi-Cal toàn phần không có khoản chia sẻ sở phí (share of cost, tức số tiền phải tự đóng mỗi tháng trước khi Medi-Cal bắt đầu chi trả) và cần mức chăm sóc tương đương viện dưỡng lão. Tổ chức này cũng cho biết danh sách chờ hiện rất dài. Để ghi tên vào danh sách chờ, quý vị hãy hỏi xin mẫu đơn từ một trong các cơ quan điều phối chăm sóc của chương trình. Nếu con em quý vị đã có dịch vụ Trung tâm khu vực, nhớ trao đổi với điều phối viên dịch vụ xem hai chương trình ảnh hưởng đến nhau ra sao trước khi đăng ký.
+Phần lớn người ở tự trả khoản phí hằng tháng. [Chương Trình Miễn Trừ Trợ Giúp Đời Sống (Assisted Living Waiver, ALW)](https://canhr.org/assisted-living-waiver-alw/) của Medi-Cal có thể trả phần chăm sóc, còn người ở vẫn trả tiền nhà và tiền ăn (room and board). CANHR, một tổ chức bênh vực theo dõi chương trình này, cho biết chương trình dành cho người từ 21 tuổi trở lên có Medi-Cal toàn phần, không có khoản chia sẻ sở phí (share of cost, tức là số tiền người đó phải trả mỗi tháng trước khi Medi-Cal bắt đầu trả), và cần mức chăm sóc như ở viện dưỡng lão. Tổ chức này cũng cho biết có danh sách chờ, và thời gian chờ rất lâu. Để ghi tên vào danh sách, hãy hỏi một trong những cơ quan điều phối chăm sóc của chương trình để xin mẫu đơn yêu cầu vào danh sách chờ. Nếu người đó đang nhận dịch vụ của Trung tâm khu vực, hãy hỏi điều phối viên dịch vụ xem hai chương trình ảnh hưởng đến nhau thế nào trước khi ghi tên.
 
-## Mô hình nào phù hợp với gia đình quý vị?
+## Loại nào phù hợp?
 
-Thay vì nhìn vào tên gọi trên tờ giới thiệu, hãy bắt đầu từ hoàn cảnh thật của người cần hỗ trợ:
+Hãy bắt đầu từ con người, không phải từ cái tên trên tờ quảng cáo.
 
-- **Có hồ sơ Trung tâm khu vực và muốn có nhà riêng.** Hãy hỏi về dịch vụ sống có hỗ trợ. Quý vị có thể yêu cầu họp Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) bất cứ lúc nào; Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ ngày yêu cầu, hoặc trong vòng 7 ngày nếu khẩn cấp cho sức khỏe, sự an toàn hoặc để giúp người đó giữ được chỗ ở hiện tại.
-- **Có hồ sơ Trung tâm khu vực nhưng chưa tìm được chỗ ở vừa túi tiền.** Hãy hỏi cùng lúc về căn hộ dành riêng và dịch vụ sống có hỗ trợ trong một buổi trao đổi.
-- **Đang vô gia cư hoặc sắp mất chỗ ở.** Hãy gọi 2-1-1 ngay hôm nay, sau đó báo tiếp với điều phối viên dịch vụ.
-- **Từ 60 tuổi trở lên và muốn có bữa ăn, chăm sóc hằng ngày và bạn bè trong cùng một tòa nhà.** Nhà chăm sóc người cao niên có thể rất hợp, nhưng dịch vụ sống có hỗ trợ vẫn luôn là một lựa chọn vì quy định tiểu bang chỉ đặt tuổi tối thiểu là 18 chứ không giới hạn tuổi tối đa.
-- **Có khuyết tật nhưng chưa có hồ sơ Trung tâm khu vực.** Dịch vụ sống có hỗ trợ qua Trung tâm khu vực chỉ dành cho người hội đủ điều kiện. Nếu khuyết tật khởi phát trước 18 tuổi, hãy liên hệ Trung tâm khu vực tại nơi cư trú để hỏi thủ tục đánh giá.
+- **Người đó có hồ sơ ở Trung tâm khu vực và muốn có chỗ ở riêng.** Nên hỏi về dịch vụ sống có hỗ trợ. Quý vị có thể yêu cầu họp về Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ khi quý vị yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe và sự an toàn của người đó, hoặc để người đó được tiếp tục ở trong nhà của mình.
+- **Người đó có hồ sơ ở Trung tâm khu vực nhưng không có chỗ ở nào vừa túi tiền.** Hãy hỏi về căn hộ dành riêng và dịch vụ sống có hỗ trợ trong cùng một lần nói chuyện.
+- **Người đó đang vô gia cư, hoặc sắp mất nhà.** Hãy gọi 2-1-1 ngay hôm nay, rồi gọi điều phối viên dịch vụ.
+- **Người đó từ 60 tuổi trở lên và muốn có bữa ăn, sự chăm sóc và bạn bè trong cùng một tòa nhà.** Nhà chăm sóc người cao niên có thể hợp với người đó. Dịch vụ sống có hỗ trợ vẫn mở cho người đó, vì quy định của tiểu bang đặt tuổi tối thiểu là 18 và không đặt tuổi tối đa.
+- **Người đó có khuyết tật nhưng không có hồ sơ ở Trung tâm khu vực.** Người đó không thể nhận dịch vụ sống có hỗ trợ qua Trung tâm khu vực, trừ khi hội đủ điều kiện. Nếu khuyết tật bắt đầu trước 18 tuổi, hãy hỏi Trung tâm khu vực phục vụ nơi người đó ở về việc đánh giá.
 
-## Có kết hợp các loại này với nhau được không?
+## Có thể kết hợp các loại này không?
 
-Nhà ở có dịch vụ kèm theo và sống có hỗ trợ thì kết hợp được. Vì người thuê căn hộ trong tòa nhà có dịch vụ kèm theo tự đứng tên trên hợp đồng thuê, một cơ quan SLS vẫn có thể đến nhà hỗ trợ nếu Trung tâm khu vực chấp thuận số giờ. Gia đình chỉ cần ghi rõ phần việc nào do nhân viên quản lý hồ sơ của tòa nhà phụ trách, phần việc nào do cơ quan SLS lo, để không bên nào tưởng bên kia đã xử lý những giấy tờ quan trọng như thông báo tiền nhà.
+Nhà ở có dịch vụ kèm theo và sống có hỗ trợ thì có thể. Người thuê một căn hộ trong tòa nhà có dịch vụ kèm theo có hợp đồng thuê nhà của riêng mình, nên một cơ quan SLS có thể đến giúp, nếu Trung tâm khu vực chấp thuận số giờ. Hãy viết ra nhân viên quản lý hồ sơ của tòa nhà làm việc gì và cơ quan làm việc gì, để không ai tưởng rằng bên kia đã lo tờ thông báo về tiền thuê nhà.
 
-Ngược lại, sống có hỗ trợ và nhà chăm sóc người cao niên thường không đi chung. Dịch vụ SLS được thiết kế cho ngôi nhà mà người đó tự thuê hoặc sở hữu và tự làm chủ, còn cơ sở chăm sóc có giấy phép có đội ngũ nhân viên và nội quy riêng. Dọn vào cơ sở đó thường đồng nghĩa với việc các giờ sống có hỗ trợ sẽ ngưng, nên quý vị nhớ bàn kỹ với điều phối viên dịch vụ trước khi trả lại hợp đồng thuê nhà.
+Sống có hỗ trợ và nhà chăm sóc người cao niên nhìn chung không đi chung với nhau. Dịch vụ SLS được lập ra cho ngôi nhà mà người đó thuê hoặc sở hữu và tự làm chủ. Một cơ sở chăm sóc có giấy phép có nhân viên riêng và nội quy riêng. Dọn vào đó thường có nghĩa là các giờ sống có hỗ trợ sẽ ngưng, vì vậy hãy bàn kỹ với điều phối viên dịch vụ trước khi trả lại nhà đang thuê.
 
 ## Câu hỏi thường gặp
 
-**Má tôi 70 tuổi và có khuyết tật phát triển. Má tôi có phải dọn vào nhà chăm sóc người cao niên không?** Không, nếu chỉ vì tuổi tác. Nếu nhu cầu hỗ trợ của má quý vị tăng lên, hãy đề nghị điều phối viên dịch vụ xem lại kế hoạch và số giờ hiện tại trước khi ai đó bàn tới chuyện dọn đi. Trung tâm khu vực cần chấp thuận mọi giờ tăng thêm và sẽ cân nhắc cả yếu tố chi phí.
+**Má tôi 70 tuổi và có khuyết tật phát triển. Má tôi có phải dọn vào nhà chăm sóc người cao niên không?** Không, nếu chỉ vì tuổi tác. Nếu nhu cầu của má quý vị đã tăng, hãy yêu cầu điều phối viên dịch vụ của bà xem lại kế hoạch và số giờ của bà trước khi có ai bàn đến chuyện dọn đi. Trung tâm khu vực phải đồng ý với mọi giờ thêm, và chi phí là một trong những điều trung tâm cân nhắc.
 
-**Một tin cho thuê nhà ghi «supported housing». Đó là loại nào?** Thông thường đó là nhà ở có dịch vụ kèm theo (supportive housing), nhưng nhiều nơi dùng từ không thật chuẩn xác. Hai câu hỏi ngắn sẽ giúp làm rõ ngay: «Con tôi có tự ký hợp đồng thuê nhà của mình không?» và «Ai gửi nhân viên đến, và họ làm những việc gì trong căn hộ?»
+**Một tin cho thuê nhà ghi «supported housing». Đó là loại nào?** Thường là nhà ở có dịch vụ kèm theo (supportive housing), nhưng nhiều người dùng các từ này không chặt chẽ. Hãy hỏi hai câu: «Con tôi có tự ký hợp đồng thuê nhà của mình không?» và «Ai gửi nhân viên đến, và họ làm gì trong căn hộ?»
 
-**Tôi gọi cho ai nếu một nhà chăm sóc người cao niên chăm sóc không tốt?** Văn Phòng Thanh Tra Chăm Sóc Dài Hạn (Long-Term Care Ombudsman) của tiểu bang phụ trách điều tra các trường hợp lạm dụng và bỏ bê trong những cơ sở này. Đường dây 1-800-231-4024 có người trực 24 giờ mỗi ngày. Nếu xảy ra tình huống khẩn cấp, hãy gọi 911 trước.
+**Tôi gọi cho ai nếu một nhà chăm sóc người cao niên chăm sóc không tốt?** Văn Phòng Thanh Tra Chăm Sóc Dài Hạn (Long-Term Care Ombudsman) của tiểu bang là nơi xem xét các trường hợp lạm dụng và bỏ bê trong những nhà này. Đường dây 1-800-231-4024 có người trả lời 24 giờ mỗi ngày. Trong trường hợp khẩn cấp, hãy gọi 911 trước.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) — cột đầu tiên trong bảng — và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), giúp rèn luyện các kỹ năng sinh hoạt hằng ngày. Chúng tôi không điều hành nhà chăm sóc người cao niên hay tòa nhà ở có dịch vụ kèm theo, nên nếu gia đình đang cần một trong hai mô hình đó, các đầu mối gọi trước ở trên sẽ giúp quý vị đi đúng hướng nhanh hơn.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS), tức là cột đầu tiên của bảng, và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), tức là huấn luyện các kỹ năng sinh hoạt hằng ngày. Chúng tôi không có nhà chăm sóc người cao niên hay tòa nhà ở có dịch vụ kèm theo trong danh sách dịch vụ của mình. Nếu người đó muốn một trong hai loại này, những nơi nên gọi trước ở trên sẽ giúp quý vị được nhiều hơn chúng tôi.
 
-Nếu sống có hỗ trợ phù hợp với mong muốn của gia đình, Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ; nếu gia đình quý vị thuộc một Trung tâm khu vực khác, trung tâm đó chỉ cần đồng ý sử dụng dịch vụ của chúng tôi và chúng tôi sẽ phối hợp kiểm tra với điều phối viên dịch vụ của quý vị. Để hiểu rõ hơn về chi phí, xin đọc bài [ai trả tiền cho sống có hỗ trợ](/vi/blog/who-pays-for-supported-living).
+Nếu quý vị thấy sống có hỗ trợ là phù hợp, Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Về chuyện tiền bạc, xin đọc bài [ai trả tiền cho sống có hỗ trợ](/vi/blog/who-pays-for-supported-living).
 
-Để bắt đầu, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

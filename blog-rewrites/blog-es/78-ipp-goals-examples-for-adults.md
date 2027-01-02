@@ -4,10 +4,10 @@ slug: "ipp-goals-examples-for-adults"
 lang: es
 title: "Metas del IPP para adultos: ejemplos para la reunión"
 h1: "30 metas del IPP para adultos, con espacios para las propias palabras de la persona"
-description: "Treinta metas del IPP para adultos con discapacidades del desarrollo, organizadas por área de vida, con espacios para llenar, un primer paso y apoyos de los que hablar."
+description: "Treinta metas del IPP para adultos con discapacidades del desarrollo, por área de vida, con espacios para llenar, un primer paso y apoyos de los que hablar."
 keyword: "ejemplos de metas del IPP para adultos"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "78-ipp-goals-examples-for-adults.md"
 internalLinks:
@@ -39,19 +39,21 @@ sources:
 datePublished: 2026-12-31
 ---
 
-Sentarse a redactar las metas del Plan del Programa Individual (IPP) puede sentirse demasiado formal, cuando en realidad se trata de la vida cotidiana de una persona real. Una buena meta del IPP para un adulto nombra algo que realmente desea en su propia vida, señala un primer paso concreto con fecha y deja claro quién va a acompañar o ayudar para lograrlo. «Para marzo, voy a comer con mi hermana todos los domingos, y mi hermano me va a llevar» es una meta. «Recibirá 40 horas de apoyo» es un servicio, y siempre funciona mejor escribir primero la meta.
+«Para marzo, voy a comer con mi hermana todos los domingos, y mi hermano me va a llevar».
 
-Esta guía está pensada para adultos que son clientes de un Centro Regional y para las familias o personas de confianza que los acompañan a prepararse. IPP son las siglas en inglés de Individual Program Plan. La [ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) establece que las metas del plan deben partir de las necesidades, las preferencias y las decisiones de vida de la persona, con plazos concretos y una forma sencilla de ver el progreso.
+Esa meta del Plan del Programa Individual (IPP) le dice al equipo qué le importa a usted, cuándo empezará y quién le ayudará. Escriba eso primero. Una frase como «40 horas de apoyo» corresponde a la lista de servicios.
+
+Esta página es para adultos que son clientes de un Centro Regional y para las personas que los ayudan. IPP son las siglas en inglés de Individual Program Plan. La [ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) dice que sus metas tienen que basarse en las necesidades, las preferencias y las decisiones de vida de la persona. Los pasos necesitan un plazo y una manera de ver el progreso.
 
 ## Cómo usar la lista
 
-El formulario estandarizado del estado, al que todos los planes deben pasar a más tardar a fines de 2027, organiza la vida en 12 áreas. La [página del estado sobre el IPP](https://www.dds.ca.gov/rc/ipp/) señala que un plan necesita por lo menos una de esas áreas y que un Centro Regional no debería fijar un número mínimo o máximo. Conviene recordar un detalle práctico: cada servicio que paga el Centro Regional debe estar vinculado con su área de vida correspondiente dentro del plan. Antes de dejar un área en blanco, confirme que ningún servicio actual dependa de ella.
+El formulario del plan del estado, al que todos los planes deben pasar a más tardar a fines de 2027, divide la vida en 12 áreas. La [página del estado sobre el IPP](https://www.dds.ca.gov/rc/ipp/) dice que un plan necesita por lo menos una de ellas, y que un Centro Regional no debería fijar un número. Pero cada servicio que paga el Centro Regional necesita que su área de vida esté en el plan. Antes de dejar fuera un área, compruebe que ningún servicio actual dependa de ella.
 
-1. Lea algunos de estos deseos en voz alta junto con su hijo o hija adulto, y sáltese los que no le despierten interés.
-2. Llene los espacios con sus propias palabras y ajuste el primer paso para que encaje en su rutina real.
-3. Lleve la lista anotada a la reunión. Piense en la última columna como sugerencias de apoyos sobre los que puede preguntar, no como una promesa de que todo se aprobará.
+1. Lea algunos de los deseos en voz alta con su hijo adulto o su hija adulta. Sáltese los que no le despierten interés.
+2. Llene los espacios con sus palabras, y cambie el primer paso para que se ajuste.
+3. Lleve la página a la reunión. La última columna es un apoyo por el que puede preguntar, no una promesa de que se aprobará.
 
-En todos estos ejemplos, quien habla en primera persona («quiero…») es el adulto. Un plan puede redactarse así siempre que la persona lo pida.
+Quien habla en primera persona («quiero…») es el adulto. Un plan se puede escribir así si la persona lo pide.
 
 ## 30 metas para llenar
 
@@ -79,7 +81,7 @@ En el formulario: Relaciones (6 a 9); Crecimiento personal/emocional (10).
 | 9. Quiero saber quién me va a ayudar cuando mi (mamá o papá) no pueda. | Para el verano, mi familia y yo lo vamos a poner por escrito. | Coordinador de servicios; hermanos y hermanas |
 | 10. Quiero recordar a (persona que murió) con (lo que quiero hacer). | El (fecha), voy a hacer una visita o un álbum de fotos. | Familia; un consejero para el duelo |
 
-Para la meta 9, puede empezar con nuestro formulario para [un plan escrito para ese día](/es/blog/caregiver-succession-plan-regional-center).
+Para la meta 9, use nuestro formulario para [un plan escrito para ese día](/es/blog/caregiver-succession-plan-regional-center).
 
 ### Trabajo, aprendizaje y dinero
 
@@ -129,22 +131,22 @@ En el formulario: Opciones/Defensa (26 a 28); Consideraciones de seguridad (29, 
 | 29. Quiero estar en casa sin nadie más durante (cuánto tiempo) y sentir que estoy a salvo. | Para abril, voy a probar 30 minutos, con una llamada al final. | Capacitación en habilidades; teléfono o dispositivo para la puerta |
 | 30. Quiero saber qué hacer si alguien me hace daño o me presiona. | Para marzo, voy a nombrar a dos personas a las que se lo contaría. | Clase de seguridad; coordinador de servicios |
 
-Asegúrese de que todo el equipo de planificación esté de acuerdo sobre las metas 24 y 29 antes de ponerlas en práctica. Un punto adicional sobre la meta 29: si su ser querido recibe supervisión protectora (protective supervision) de los Servicios de Apoyo en el Hogar (IHSS), pensada para personas que necesitan a alguien presente las 24 horas del día, pregunte con cuidado cómo redactar esa meta antes de escribirla en el plan.
+Póngase de acuerdo con todo el equipo sobre las metas 24 y 29 antes de que alguien intente ponerlas en práctica. Si la persona recibe supervisión protectora (protective supervision) de los Servicios de Apoyo en el Hogar (IHSS), que es para personas que necesitan a alguien presente las 24 horas del día, pregunte cómo se debe redactar la meta 29.
 
-Si busca ideas enfocadas en cocinar, pagar cuentas o aprender rutas de autobús, consulte nuestros [20 ejemplos de metas de ILS](/es/blog/independent-living-skills-goals-examples), ya redactados para la capacitación en habilidades.
+Para la cocina, las cuentas y las rutas de autobús, use nuestros [20 ejemplos de metas de ILS](/es/blog/independent-living-skills-goals-examples), ya redactados para la capacitación en habilidades.
 
 ## Convierta una solicitud de servicio en una meta
 
-Cuando usted llega a una reunión pidiendo más horas de apoyo, el equipo necesita entender qué necesidad real hay detrás de esa solicitud. Una pregunta muy útil es: **¿qué sería diferente en una semana normal?** Veamos dos ejemplos inventados (a cada uno todavía habrá que añadirle una fecha y quién acompañará el proceso):
+Si piensa pedir más horas, el equipo necesita saber para qué son. Pregunte: **¿qué sería diferente en una semana normal?** Estos son dos ejemplos inventados. A cada uno todavía le faltan una fecha y una persona que ayude.
 
 - «Más horas» se convierte en «Quiero salir por la noche dos veces al mes, y volver a casa cuando yo quiera».
 - «Vida con apoyo» se convierte en «Quiero tener mi propio lugar, con mi propia llave, cerca de mi trabajo, y con ayuda a la hora del desayuno y a la hora de dormir».
 
-Si el deseo es mudarse a un hogar propio, lea primero las [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living).
+Si el deseo es mudarse, lea primero las [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living).
 
 ## Una meta, de principio a fin en el formulario
 
-Cada área de vida del formulario estatal plantea las mismas cinco preguntas, tomadas de la [guía del estado para los Centros Regionales](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf). «Lo que le importa a la persona» (important to) refleja lo que le da alegría y sentido a su vida; «Lo que es importante para el bienestar de la persona» (important for) recoge lo que cuida su salud y su seguridad. Veamos cómo se llena con Marco, de 34 años, un ejemplo inventado basado en la meta 25:
+Cada área de vida del formulario tiene las mismas cinco preguntas. Vienen de la [guía del estado para los Centros Regionales](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf). «Lo que le importa a la persona» (important to) es lo que más valora la persona. «Lo que es importante para el bienestar de la persona» (important for) es lo que protege su salud y su seguridad. Marco, de 34 años, es inventado. Está usando la meta 25.
 
 | Pregunta del formulario | Respuesta de Marco (inventada) |
 |---|---|
@@ -154,24 +156,24 @@ Cada área de vida del formulario estatal plantea las mismas cinco preguntas, to
 | ¿Qué es importante para mi bienestar? | Tomar mi medicina para las convulsiones a las 9. Llegar a casa de forma segura. |
 | ¿Qué se debe hacer? | Si el equipo está de acuerdo, mi agencia pasa cuatro horas a los viernes por la noche, a partir de marzo. Mi primo compra los boletos. Yo pongo una alarma a las 9:00. Revisamos cómo va en junio. |
 
-Fíjese en cómo la última fila deja bien claro quién se encarga de cada parte y exactamente cuándo comienza.
+La última línea dice quién hace cada parte y cuándo empieza.
 
 ## Si la persona no usa el habla
 
-Aunque un adulto no se comunique con palabras habladas, la meta sigue siendo completamente suya. Dedique un mes a observar hacia qué se acerca y qué rechaza, y luego escriba con claridad lo que vio: «Ana sonríe y se queda más tiempo cuando hay agua. Para junio, irá a la piscina todos los sábados con su hermano». (Ana es inventada). Use la primera persona («quiero», «voy a») solo si quienes mejor la conocen tienen certeza de que refleja su voz; de lo contrario, escriba su nombre, como aquí, y explique en el plan cómo saben lo que disfruta.
+La meta sigue siendo suya. Observe durante un mes hacia qué se acerca y qué rechaza. Después escriba lo que vio: «Ana sonríe y se queda más tiempo cuando hay agua. Para junio, irá a la piscina todos los sábados con su hermano». (Ana es inventada). Use la primera persona («quiero», «voy a») solo si quienes mejor la conocen no tienen dudas. Si no, escriba su nombre, como aquí. Diga en el plan cómo lo saben.
 
 ## Preguntas frecuentes
 
-**¿Y si queremos algo que la persona no quiere?** Si se trata de la salud o la seguridad, ese punto va en la sección sobre lo que es importante para su bienestar (important for). Aun así, procure que la meta siga partiendo de lo que a su ser querido realmente le interesa. A una madre o a un padre le puede preocupar el peso mientras que al adulto le encanta bailar: bailar dos veces por semana responde a las dos cosas a la vez.
+**¿Y si queremos algo que la persona no quiere?** Si se trata de la salud o la seguridad, escríbalo en la pregunta sobre lo que es importante para su bienestar (important for). En cualquier caso, deje que la meta siga siendo de la persona. A una madre o a un padre le puede importar el peso, y a la persona, bailar. Bailar dos veces por semana puede servir para las dos cosas.
 
-**¿Cómo sabemos si una meta está funcionando?** El [folleto del estado «Your Plan» (Su Plan)](https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf) recomienda hacer una revisión aproximadamente cada seis meses. Pregúntense si se cumplió el primer paso y si su ser querido todavía quiere esa meta. Los gustos cambian, y siempre se puede dejar una meta que ya no entusiasma; solo asegúrese antes de que ningún servicio actual dependa de esa área de vida.
+**¿Cómo sabemos si una meta está funcionando?** El [folleto del estado «Your Plan» (Su Plan)](https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf) sugiere una revisión más o menos cada seis meses. Pregunten si se cumplió el primer paso, y si la persona todavía lo quiere. La persona puede dejar una meta que ya no le importa. Antes, compruebe que ningún servicio actual dependa de esa área de vida.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-Muchas metas valiosas del IPP no necesitan una agencia, sino apenas un primo, una clase local o un programa del condado.
+Muchas de estas metas no necesitan una agencia, solo un primo, una clase o el condado.
 
-Cuando hace falta acompañamiento en el hogar, Bism Supported Living es un proveedor vendorizado por el Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS) a adultos en todo el Condado de Los Ángeles. Cada Profesional de Apoyo Directo (DSP) completa formación inicial en planificación centrada en la persona, y nuestro equipo habla inglés, español y vietnamita. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese centro tiene que aceptar usar nuestros servicios; con gusto lo confirmaremos junto con su coordinador de servicios.
+Para el apoyo en el hogar, Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS) a adultos en todo el Condado de Los Ángeles. Nuestro personal de apoyo directo completa una formación inicial en planificación centrada en la persona, y hablamos inglés, español y vietnamita. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-¿Se está preparando para su próxima reunión? Lea [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) y qué decir en ella. Cuando desee conversar sobre el apoyo en el hogar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Vea [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) y qué decir en ella. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

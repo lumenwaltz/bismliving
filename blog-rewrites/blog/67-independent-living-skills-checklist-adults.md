@@ -3,10 +3,10 @@ number: 67
 slug: "independent-living-skills-checklist-adults"
 title: "Independent Living Skills Checklist for Adults With IDD"
 h1: "Independent Living Skills Checklist for Adults With Developmental Disabilities"
-description: "Walk through 40 everyday skills for an adult with a developmental disability, then see which California service each answer points to: ILS, IHSS, or SLS."
+description: "Check 40 everyday skills for an adult with a developmental disability, then see which California service each answer points to: ILS, IHSS or SLS."
 keyword: "independent living skills checklist for adults with disabilities"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 sources:
   - title: "Title 17, section 56742: Program Curriculum and Components"
@@ -56,25 +56,27 @@ image:
 datePublished: 2026-12-31
 ---
 
-When families start thinking about more independence for an adult child, it's easy to get stuck on a huge question: *What kind of help do we even ask for?* This independent living skills checklist breaks daily life down into 40 everyday tasks across eight groups, from making dinner to handling an emergency. For each task, mark one of three columns—does it alone, needs teaching, or needs someone there. "Needs teaching" points toward skills training, while "needs someone there" points toward ongoing hands-on support.
+Can you make dinner on your own? Would a few practice sessions help, or would you like someone there each time?
 
-We built this for adults with developmental disabilities in California and the family members or supporters who know them best. Feel free to print it out or copy the tables onto paper. Think of it as a practical family worksheet: it isn't a state form, it doesn't produce a pass-or-fail score, and it doesn't take the place of a Regional Center assessment.
+Use those questions as you work through the 40 everyday tasks in this checklist. The eight groups cover everything from cooking to handling an emergency.
+
+It is for an adult with a developmental disability in California and the people who know them well. You can print this page or copy the tables. We wrote it as a family worksheet. It is not a state form, it has no score, and it does not replace a Regional Center assessment.
 
 ## How to mark the checklist
 
-Invite your loved one to answer first in whatever way works best for them—speaking, pointing, using pictures, or typing on a device. Then add your own observations. If the two of you see a task differently, write down both answers rather than picking one.
+Let the adult answer first, in their own way: talking, pointing, pictures or a device. Then add what you see. If your answers differ, keep both.
 
-- **Alone** means the task gets done without another person stepping in. Using a phone alarm, a picture checklist, or labeled drawers still counts as doing it alone.
-- **Needs teaching** means they can already handle part of it—or finish it with a reminder—and could grow more confident with regular practice.
-- **Needs someone there** means that without another person present, the task wouldn't happen or wouldn't be safe.
+- **Alone** means it gets done without another person. A phone alarm, a picture list or a labeled drawer still counts as alone.
+- **Needs teaching** means they can do part of it, or do it with a reminder, and could learn more with practice.
+- **Needs someone there** means that without a person present it would not happen, or would not be safe.
 
-Base your marks on what actually happened over the past month, not what happened once on an unusually good day. If your adult child has never had a real chance to try something, jot "not tried" next to that row. Plenty of adults have simply never been handed the stove or a debit card yet—and that says nothing about what they're capable of learning.
+Mark what happened in the last month, not what happened once on a good day. If your adult child has never had the chance to try, write "not tried" beside the task. If someone else has always done the cooking, you may need to try making a meal together to see which steps need practice.
 
-And if a row isn't relevant to your loved one's life, skip right over it.
+Skip any line that does not matter to the person.
 
 ## The checklist: 40 skills in eight groups
 
-These eight groups follow the [13 skill areas that state rules list](https://www.law.cornell.edu/regulations/california/17-CCR-56742) for California independent living programs, covering everything from cooking and shopping to public transit, self-advocacy, and home safety. The 40 specific everyday tasks underneath are our own.
+The groups follow the [13 skill areas that state rules list](https://www.law.cornell.edu/regulations/california/17-CCR-56742) for independent living programs. Those run from cooking and shopping to public transportation, self-advocacy and home safety. The 40 tasks under them are ours.
 
 ### 1. Food and cooking
 
@@ -156,9 +158,9 @@ These eight groups follow the [13 skill areas that state rules list](https://www
 | Spends two hours alone at home safely | ☐ | ☐ | ☐ |
 | Knows whom to call when a plan falls apart | ☐ | ☐ | ☐ |
 
-## What your answers point to
+## What the answers suggest
 
-Step back and look at the pattern inside each group instead of tallying a single score. One mark under safety and emergencies can carry much more weight than five marks in the kitchen.
+Look at the pattern in each group rather than adding up a total. One mark in the safety group can matter more than five in the kitchen.
 
 | Your marks | What it suggests | What to ask about |
 |---|---|---|
@@ -168,23 +170,23 @@ Step back and look at the pattern inside each group instead of tallying a single
 | Mostly "needs someone there", in a home of their own or planning one | Ongoing support, not only lessons | Supported Living Services (SLS) |
 | Many "not tried" | You do not know yet | Safe chances to try at home, then mark it again |
 
-One important safety reminder: don't test medication, using the stove, or staying home alone by leaving your loved one on their own to see what happens. Talk those through with the planning team first.
+Do not test medicine, the stove or time alone by leaving the person on their own. Agree on those with the planning team first.
 
-**ILS** is hands-on coaching and training. California law says Regional Centers must provide ILS to adults in line with their plan, whether they live on their own or with family. (Between ages 18 and 22, a student still in special education usually has to look to the school district first.) ILS isn't just for brand-new skills—it can also help someone hold onto skills they already have. See [what ILS teaches](/blog/independent-living-skills-training) for real-life examples.
+**ILS** is training. State law says Regional Centers must provide ILS to adults in line with their plan, whether they live on their own or with family. (From 18 to 22, a student still in special education usually has to look to the school first.) It can also help someone keep a skill they already have. See [what ILS teaches](/blog/independent-living-skills-training) for examples.
 
-**IHSS** is a county program that provides [in-home help to eligible disabled people](https://www.cdss.ca.gov/inforesources/ihss), and it requires a Medi-Cal eligibility determination. A county social worker visits your home to see which tasks your loved one can manage safely. Remember that our worksheet isn't an IHSS form, and checking "alone" here might still rely on a phone alarm or picture list. Before that county visit, jot down what help is needed on a hard day, how often it comes up, and what would happen without it.
+**IHSS** is a county program that gives [in-home help to eligible disabled people](https://www.cdss.ca.gov/inforesources/ihss). It needs a Medi-Cal eligibility determination. A county social worker visits and looks at which tasks the person can do safely. This checklist is not an IHSS form, and "alone" here can still mean with an alarm or a picture list. For that visit, write down the help needed on a hard day, how often, and what happens without it.
 
-**Personal assistance** means a paid worker steps in to do a task or help your loved one complete it. According to the state's [list of service descriptions](https://www.dds.ca.gov/wp-content/uploads/2026/02/ServiceCodeDescriptions_January2026.pdf), personal assistance can be provided right in the family home. Because it's used when other public programs aren't available, IHSS almost always comes up first.
+**Personal assistance** means a worker does a task for the person or helps them do it. The state's [list of service descriptions](https://www.dds.ca.gov/wp-content/uploads/2026/02/ServiceCodeDescriptions_January2026.pdf) says it can be used in the family home. It is for when other public help is not available, which is why IHSS usually comes up first.
 
-**SLS** brings [support into the person's own home](https://www.law.cornell.edu/regulations/california/17-CCR-58614), for as many hours and as long as it's needed. It cannot be delivered in a parent's or conservator's home. To see how these two programs fit together once someone moves out, read [how IHSS works alongside supported living](/blog/ihss-and-supported-living-services).
+**SLS** brings [support into the person's own home](https://www.law.cornell.edu/regulations/california/17-CCR-58614), as often and for as long as it is needed. It cannot be provided in a parent's or conservator's home. For the way the two programs fit together, read [how IHSS works alongside supported living](/blog/ihss-and-supported-living-services).
 
-In real life, most adults end up with a mix. Someone might want coaching on taking the bus while needing a person right beside them for medications. Both can sit side by side in the same plan, and the planning team helps sort out the right combination.
+Most people end up with a mix. Someone may need teaching on the bus and a person beside them for medicine. Those can be two services in one plan, and the planning team decides which ones fit.
 
-## Turning your checklist into a Regional Center request
+## From checklist to Regional Center
 
-Ask your loved one to circle up to three tasks they most want to work on. Let their priorities lead, even if you would have picked three different ones—those choices become the heart of a real goal. Our [20 sample ILS goals](/blog/independent-living-skills-goals-examples) can help you put them into clear IPP wording.
+Circle up to three tasks that the adult most wants to change. Pick the ones they care about, even if you would have chosen others. Those become the start of a goal. Our [20 sample ILS goals](/blog/independent-living-skills-goals-examples) show how to word one.
 
-Next, send a brief note to your service coordinator:
+Then send the service coordinator a short note:
 
 > Hello (coordinator's name),
 >
@@ -194,24 +196,24 @@ Next, send a brief note to your service coordinator:
 >
 > Thank you, (your name and phone number)
 
-Your Regional Center will run its own formal assessment. State law says assessments should be handled by qualified people and take place in natural settings whenever possible, drawing on input from the person, their family, and friends. That means it's completely reasonable to ask that cooking be assessed in their own kitchen and bus travel on an actual bus. To see what happens next, walk through [how to get ILS, step by step](/blog/how-to-get-independent-living-services).
+The Regional Center does its own assessment. State law says assessments should be done by qualified people, and in natural settings whenever possible. It also says information should come from the person, the family and friends. So it is fair to ask that cooking be looked at in the person's own kitchen and a bus trip on a real bus. For the rest of the process, see [how to get ILS, step by step](/blog/how-to-get-independent-living-services).
 
 ## Frequently asked questions
 
-**Does my adult child have to pass a skills checklist before moving out?** No. Nobody should be denied SLS because of the type or level of their disability. Plenty of everyday skills are learned *after* moving out, once reliable support is in place. Our article on [signs that someone is ready for supported living](/blog/ready-for-supported-living) digs deeper into that question.
+**Does my adult child have to pass a skills checklist before moving out?** No. A person should not be denied SLS just because of the type or level of their disability. Skills can be learned after the move, with support in place. Our article on [signs that someone is ready for supported living](/blog/ready-for-supported-living) looks at that question.
 
-**How often should we fill it in again?** Since this is a family worksheet, there's no strict schedule—revisiting it before each planning meeting is a great rhythm. Once ILS is underway, doing it twice a year works especially well, because [state rules require the agency](https://www.law.cornell.edu/regulations/california/17-CCR-56720) to review progress at least twice a year, giving you a clear way to compare notes.
+**How often should we fill it in again?** There is no rule for a family worksheet. Before each planning meeting is a good habit. If ILS has started, twice a year makes sense, because [state rules require the agency](https://www.law.cornell.edu/regulations/california/17-CCR-56720) to review progress at least twice a year. You can compare notes.
 
-**What if the school or day program marks things differently?** That's actually really helpful information. People often pull off a skill in one setting and struggle with it in another. Note where the task happened, what made it work, and who was there, then bring both versions to the planning meeting.
+**What if the school or day program marks things differently?** That is useful to know. People often do a task in one place and not in another. Write down where it was done, what helped and who was there, and bring both versions to the meeting.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of both SLS and ILS. Our ILS coaches work on the real-world skills that build everyday independence—budgeting, cooking, transportation, and self-advocacy. Because we offer both SLS and ILS under one roof, your family doesn't have to start over with a brand-new agency as your loved one's needs evolve.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Bism provides both SLS and ILS, so you do not have to start over with a new agency if needs change.
 
-If most of your marks land under "needs someone there" and your adult child lives at home with you, your best starting points are the county IHSS office and your service coordinator—SLS isn't available in a parent's home.
+If most of your marks are "needs someone there" and your adult child lives with you, start with the county IHSS office and your service coordinator. SLS is not the service for a parent's home.
 
-We support adults across Los Angeles County and are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves your family, it has to agree to use our services, and we're glad to check on that with your service coordinator. Our staff speak English, Spanish, and Vietnamese.
+Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese.
 
-Once you and your loved one have circled your top three tasks, share them with us through the Request services form on bismliving.com—we'll get back to you within one business day.
+Once you have circled your three tasks, use the Request services form on bismliving.com and tell us what they are. We will reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

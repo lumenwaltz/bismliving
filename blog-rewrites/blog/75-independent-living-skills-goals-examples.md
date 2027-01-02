@@ -5,8 +5,8 @@ title: "Independent Living Skills Goals: Examples for Adults"
 h1: "Independent Living Skills Goals: 20 Examples for Adults in California"
 description: "20 independent living skills goals for adults with developmental disabilities in California: the weak version, a better one, and how to measure it."
 keyword: "independent living skills goals examples"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 sources:
   - title: "Individual Program Plan Guide for Regional Centers (updated February 2025)"
@@ -44,25 +44,27 @@ linkFrom:
 datePublished: 2026-12-31
 ---
 
-A strong independent living skills goal spells out four simple things: what your loved one will do, how often, with how much help, and by when. "Learn to cook" sounds nice on paper, but it's far too vague to measure. "By June 30, I will cook two dinners a week, with staff in the next room" is clear enough that anyone—the adult, the family, the agency, and the Regional Center—can tell right away whether it's happening.
+"By June 30, I will cook two dinners a week, with staff in the next room."
 
-The 20 examples below are built for adults in California who already receive Independent Living Services (ILS) through a Regional Center, or who are getting ready to ask for it. ILS focuses on practical everyday skills at home and out in the community; you can read more about [what ILS teaches](/blog/independent-living-skills-training). Most goal banks online are written for school IEPs, packed with test scores and trial counts. Adults deserve goals that actually look like a real week.
+That gives you a way to check your progress. When you write your own goal, include what you want to do, how often, how much help you'll need and when you'd like to be doing it.
 
-## What happens once a goal lands in the plan?
+The 20 examples below are for adults who get Independent Living Services (ILS) from a California Regional Center, or are about to ask for it. ILS is training in everyday skills, at home and around town; here is [what ILS teaches](/blog/independent-living-skills-training). Most goal lists online are written for school plans, with scores and trials. Adults need goals that fit a normal week.
 
-Once a goal is written into the Individual Program Plan (IPP), it effectively becomes the ILS agency's work order. California regulations lay out exactly what the agency has to do next:
+## What happens to a goal once it is in the plan
 
-- Within 30 days of receiving the IPP, the agency must write down how it will support each goal it's responsible for.
-- At least twice a year, it has to review progress and send the Regional Center a written progress report.
-- That report has to spell out [what is getting in the way](https://www.law.cornell.edu/regulations/california/17-CCR-56720) and what the agency plans to do about it.
+The goal goes into the Individual Program Plan (IPP). From then on it is the ILS agency's work order, and state rules say what the agency does with it:
 
-Vague goals lead to vague progress reports—and the wording can matter down the road. For instance, Lanterman Regional Center's [ILS standard](https://lanterman.org/wp-content/uploads/2025/03/ILS-Services.pdf) (approved by the state in March 2025) states that ongoing ILS funding depends on progress toward the goals; if there isn't reasonable progress, the team explores other services. That's why it helps to keep the first milestone genuinely reachable while still naming the bigger dream right above it.
+- Within 30 days of receiving the plan, the agency must put in writing how it will help with each goal it is responsible for.
+- At least twice a year it must review progress and send the Regional Center a written report.
+- That report must name [what is getting in the way](https://www.law.cornell.edu/regulations/california/17-CCR-56720) and how the agency will deal with it.
 
-## Twenty ILS goals: weak vs. workable
+A vague goal gives everyone a vague report. The wording can also affect what comes next. Lanterman Regional Center's [ILS standard](https://lanterman.org/wp-content/uploads/2025/03/ILS-Services.pdf) (approved by the state in March 2025), for example, says continued service will be based on progress toward the goals. If there is not reasonable progress, the team looks at other services. So make the first step small enough to reach, and write the bigger dream above it.
 
-Every stronger version below covers *what*, *how often*, *how much support*, and *by when*. All dates, dollar figures, and counts are made up—swap in whatever fits your loved one's real life. Each goal is written in the first person ("I"), because the goal belongs to the adult.
+## Twenty ILS goals: weak and better
 
-One quick safety note: get the full planning team on the same page before trying any goal involving medication, the stove, or going out solo. And if your loved one receives protective supervision through In-Home Supportive Services (IHSS)—which is for people who need someone there 24 hours a day—ask the team carefully how any independence goal should be phrased.
+Each better version says what, how often, with how much help and by when. The dates, dollar amounts and counts are made up, so put in the person's own. "I" is the adult, because the goal is theirs.
+
+Agree with the whole team before anyone tries a goal about medicine, the stove or being out alone. If the person gets protective supervision from In-Home Supportive Services (IHSS), which is for people who need someone there 24 hours a day, ask how the goal should be worded.
 
 ### Food and cooking
 
@@ -109,50 +111,50 @@ One quick safety note: get the full planning team on the same page before trying
 | 19. Be safe at home. | By April 30, every time the smoke alarm sounds, I will reach our meeting spot within three minutes, with no one telling me to go. | A timed drill each month, three in a row |
 | 20. Stay independent. | For the next six months, I will keep doing my own laundry every week, with one staff check-in a month. | Weeks missed; two in a row means we talk |
 
-Look closely at number 20—it's written differently on purpose. ILS isn't only for brand-new skills; it can also help an adult *keep* a skill they've already built. If your adult child handles a routine smoothly only because someone checks in regularly, put that right in the goal so the check-in doesn't look unnecessary at the next annual review.
+Number 20 is different on purpose. ILS can help a person keep a skill as well as learn one. If your adult child does something well only because someone checks in, say so in the goal. Otherwise the check-in may look unnecessary at the next review.
 
-## Draft your own goal in one sentence
+## Write your own in one sentence
 
-Use this simple fill-in-the-blank template:
+Fill in the blanks:
 
 > By (date), I will (do what), (where), (how often), with (how much help). We will know because (what we will count or see).
 
-Before filling it in, settle two details first:
+Two things to settle before you fill it in.
 
-**Where things stand today.** Start with one plain, honest baseline line—for example, "Now, I make cereal and sandwiches. Mom does the stove." Without a starting point, nobody can tell six months later how far your loved one has come. If you haven't taken stock of everyday skills yet, [our 40-item skills checklist](/blog/independent-living-skills-checklist-adults) is a fast place to start.
+**Where things stand today.** Write one honest line first: "Now, I make cereal and sandwiches. Mom does the stove." Without it, nobody can say in six months whether anything changed. If you have not looked at each skill yet, [our 40-item skills checklist](/blog/independent-living-skills-checklist-adults) is a quick way to do it.
 
-**How help fades, and when.** The task can stay the same while the support steps back bit by bit: staff right beside me, then in the next room, then a quick phone check-in afterward.
+**How much help fades, and when.** The help can shrink while the task stays the same: staff beside me, then in the next room, then a phone call afterward.
 
-Once you have a draft, hold it up to California's own checklist. The state's [guide for writing the plan](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf) asks whether an outcome is specific, measurable, realistic, and time-bound—and just as important, whether it actually matters to the person and whether they led the conversation.
+Then hold the sentence against the state's own test. Its [guide for writing the plan](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf) asks whether an outcome is specific, measurable and realistic, and has a time limit. It also asks whether it matters to the person, and whether the person drove the conversation.
 
-Want to see how goals like these look inside a complete document? Take a peek at the state's [sample plan for "Monica"](https://www.dds.ca.gov/wp-content/uploads/2024/04/Monicas_Sample_IPP_Document_04252024.pdf), who meets weekly with her ILS staff to review her budget.
+To see goals like these inside a whole plan, look at the state's [sample plan for "Monica"](https://www.dds.ca.gov/wp-content/uploads/2024/04/Monicas_Sample_IPP_Document_04252024.pdf). She meets with ILS staff every week to go over her budget.
 
-## Five goals worth pushing back on
+## Goals to send back
 
-You never have to sign off on awkward wording. Send these kinds of draft goals back for a rewrite:
+You can ask for different wording before anyone signs. These are worth questioning:
 
-- **A service disguised as a goal.** "Will receive 20 hours of ILS a month" describes what the agency delivers, not what your loved one will be able to do.
-- **A percentage nobody can picture.** "Will budget with 80% accuracy" leaves everyone scratching their heads. Count real-life moments instead—dinners cooked, bus rides taken, or bills paid on time.
-- **Someone else's wish list.** If your adult child couldn't care less about making their bed, six months of bed-making lessons will frustrate everybody. Start with what *they* genuinely want to change.
-- **A goal about stopping a habit.** "Will not spend too much" doesn't give staff anything concrete to teach. "Will check my balance before I buy" does.
-- **A goal the household won't actually allow.** If no one is comfortable letting the adult touch the stove yet, a cooking goal is stuck from day one. Agree on safe practice time first.
+- **A service written as a goal.** "Will receive 20 hours of ILS a month" says what the agency does. It says nothing about what the person will be able to do.
+- **A percentage nobody can picture.** "Will budget with 80% accuracy" leaves everyone guessing. Count dinners, bus trips or paid bills instead.
+- **Somebody else's wish.** If the adult does not care about making the bed, six months of bed-making lessons will go badly. Ask what they want to change.
+- **A goal about stopping something.** "Will not spend too much" gives staff nothing to teach. "Will check my balance before I buy" does.
+- **A goal the home does not allow.** If the person is not allowed to use the stove, a cooking goal cannot move. Agree on the practice time first.
 
-This page zooms in specifically on ILS. For employment, health, social life, and housing, see [goals for the rest of the plan](/blog/ipp-goals-examples-for-adults)—and if you're getting ready to walk into the room, check out [how to prepare for the IPP meeting](/blog/ipp-meeting-ask-for-sls-ils).
+This page covers ILS only. For work, health, friendships and where to live, see [goals for the rest of the plan](/blog/ipp-goals-examples-for-adults). For the meeting itself, read [how to prepare for the IPP meeting](/blog/ipp-meeting-ask-for-sls-ils).
 
 ## Frequently asked questions
 
-**What if the goal is not met by the date?** Treat it as useful feedback, not failure. The agency's progress report is required to explain what got in the way, so ask to see that section. From there, the team can adjust the timeline, break the skill into a smaller step, or try a new teaching approach. Remember, you can ask for an IPP meeting at any time—the Regional Center must hold it within 30 days of your request, or within 7 days if it's urgent for the person's health and safety or to keep them in their home.
+**What if the goal is not met by the date?** Treat it as information. The agency's report has to say what got in the way, so ask for that part. The team can then change the date, make the step smaller or teach it another way. You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
 
-**What does an ILS goal look like for someone who needs a lot of help?** It can focus on one meaningful piece of a bigger routine. "I will choose dinner from two photos every night this month" is a real cooking goal—and so is "By June 30, I will hand the driver my card and take my seat on every bus trip, with staff behind me."
+**What does an ILS goal look like for someone who needs a lot of help?** It can be one step of a bigger task. "I will choose dinner from two photos every night this month" is a real cooking goal. So is "By June 30, I will hand the driver my card and take my seat on every bus trip, with staff behind me."
 
-**Who keeps the record?** Decide that right when you write the goal. Often, a check mark on the kitchen calendar, a quick photo, or a store receipt is plenty—and the adult can track it themselves. Ask the agency what its staff log after every visit, and how both of you can see those notes.
+**Who keeps the record?** Agree on that when you write the goal. A mark on a kitchen calendar, a photo or a receipt is often enough, and the adult can keep it themselves. Ask the agency what its staff write down after each visit, and how you will both see it.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of both SLS and ILS. Our ILS team works one-on-one with adults on the practical skills that build independence: budgeting, cooking, transportation, and self-advocacy. We support adults across Los Angeles County, and our staff speak English, Spanish, and Vietnamese.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Bism supports adults across Los Angeles County, and our staff speak English, Spanish and Vietnamese.
 
-We're vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it simply has to agree to use our services, and we'll check on that with your service coordinator. And if your adult child already works with an ILS agency they love, you don't need us to sharpen the goals—take this page straight to them.
+We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If your adult child already has an ILS agency they like, you do not need us to improve the goals. Take this page to that agency.
 
-If you're looking for an agency, pick one goal from the tables above, tweak it to fit your loved one, and paste it into the Request services form on bismliving.com. We'll reply within one business day.
+If you are looking for an agency, pick one goal from the tables and change it to fit. Then use the Request services form on bismliving.com and paste it in. We will reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

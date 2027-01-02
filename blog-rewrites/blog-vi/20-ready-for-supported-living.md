@@ -3,10 +3,10 @@ number: 20
 slug: "ready-for-supported-living"
 lang: vi
 title: "Người thân của quý vị đã sẵn sàng sống có hỗ trợ chưa? Dấu hiệu, hiểu lầm và những bước đầu tiên"
-description: "Quý vị đang băn khoăn con em mình đã sẵn sàng sống có hỗ trợ chưa? Xem các hiểu lầm thường gặp, dấu hiệu thực tế, câu nên hỏi và những bước đầu đơn giản."
+description: "Con em quý vị đã sẵn sàng sống có hỗ trợ chưa? Tìm hiểu những hiểu lầm thường gặp, dấu hiệu thật sự, câu nên hỏi và vài bước đầu tiên đơn giản."
 keyword: "sẵn sàng sống có hỗ trợ"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "20-ready-for-supported-living.md"
 internalLinks:
@@ -23,94 +23,94 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-«Con trai tôi đã thật sự sẵn sàng chưa?» «Con gái tôi có tự xoay xở khi ra ở riêng được không?» Nếu những câu hỏi này cứ quanh quẩn trong lòng quý vị, quý vị không hề đơn độc. Rất nhiều cha mẹ có con em trưởng thành bị khuyết tật phát triển đều băn khoăn không biết người thân của mình đã sẵn sàng sống có hỗ trợ hay chưa, và chính nhiều người lớn khuyết tật cũng tự đặt câu hỏi đó cho bản thân mình.
+«Ngày nào tôi cũng cần người phụ giúp thì có ra ở riêng được không?»
 
-Điều đáng mừng là: sẵn sàng nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) không có nghĩa là phải làm mọi thứ thật hoàn hảo hay phải tự lo một mình. Bài viết này gỡ bỏ những hiểu lầm hay gặp, nêu ra những dấu hiệu thực tế cho thấy con em quý vị có thể đã sẵn sàng, gợi ý vài câu chuyện nên hỏi con, và liệt kê những bước nhỏ dễ làm mà gia đình có thể bắt đầu ngay bây giờ.
+Được. Với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), quý vị có thể thu xếp trước những lúc cần người phụ. Hãy nghĩ đến một buổi sáng bình thường. Việc nào quý vị muốn tự làm? Lúc nào quý vị muốn có người bên cạnh?
 
 ## «Sẵn sàng» thật sự có nghĩa là gì trong sống có hỗ trợ
 
-Dịch vụ SLS giúp người lớn từ 18 tuổi trở lên sống trong ngôi nhà mà chính họ sở hữu hoặc thuê và tự làm chủ, với sự hỗ trợ thêm được sắp xếp vừa vặn theo nhu cầu từng ngày. Sự hỗ trợ đó có thể bao gồm sinh hoạt hằng ngày, nấu nướng, dọn dẹp, quản lý tiền bạc, đi khám bệnh và tham gia sinh hoạt cộng đồng, đồng thời có thể điều chỉnh linh hoạt khi nhu cầu thay đổi. Để hiểu trọn vẹn hơn, xin đọc bài [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california).
+Dịch vụ SLS giúp người lớn từ 18 tuổi trở lên sống trong ngôi nhà người đó sở hữu hoặc thuê và tự làm chủ, với sự hỗ trợ phù hợp với nhu cầu của họ. Sự hỗ trợ có thể gồm giúp sinh hoạt hằng ngày, nấu ăn, dọn dẹp, tiền bạc, các buổi hẹn khám bệnh và đời sống cộng đồng. Dịch vụ được lập ra để linh hoạt và để thay đổi khi nhu cầu thay đổi. Để xem tổng quát đầy đủ, xin đọc bài [Dịch Vụ Sống Có Hỗ Trợ là gì](/vi/blog/what-are-supported-living-services-california).
 
-Vì dịch vụ được thiết kế xoay quanh từng cá nhân, nên «sẵn sàng» chưa bao giờ đồng nghĩa với «không cần ai giúp». Sẵn sàng nghĩa là con em quý vị mong muốn có một mái ấm riêng, và gia đình cùng nhóm lập kế hoạch có thể dựng nên một kế hoạch thực tế để biến mong muốn đó thành sự thật.
+Vì sự hỗ trợ được xây dựng xoay quanh người đó, «sẵn sàng» không có nghĩa là «không cần ai giúp». Nó có nghĩa là người đó muốn có một ngôi nhà của riêng mình và nhóm có thể lập một kế hoạch để thực hiện điều đó.
 
-Một điểm cũng rất quan trọng: «sự sẵn sàng» không phải là bài kiểm tra do Trung tâm khu vực tự ý chấm đậu hay rớt. Mong muốn của con em quý vị và ý kiến của cả nhóm lập kế hoạch đều đóng vai trò trọng yếu.
+Cũng quan trọng: «sự sẵn sàng» không phải là một bài kiểm tra mà Trung tâm khu vực tự đặt ra. Mong muốn của người đó và cả nhóm lập kế hoạch đều quan trọng.
 
 ## Những hiểu lầm thường gặp về việc sẵn sàng sống có hỗ trợ
 
 ### Hiểu lầm 1: «Chỉ người lớn có khả năng tự lập cao mới được nhận dịch vụ SLS.»
 
-Điều này không đúng. Theo các nguyên tắc về dịch vụ SLS của California, không ai bị từ chối dịch vụ SLS chỉ vì loại hay mức độ khuyết tật của mình. Nhiều người có nhu cầu hỗ trợ cao vẫn sống tự lập và an toàn nhờ sống có hỗ trợ, có người có nhân viên hỗ trợ ở bên suốt ngày đêm. Luật quy định sự hỗ trợ phải có sẵn thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu thực tế. Số giờ được duyệt sẽ căn cứ trên kết quả đánh giá nhu cầu của người đó và việc Trung tâm khu vực xem xét kế hoạch.
+Không đúng. Theo các nguyên tắc về dịch vụ SLS của California, không nên từ chối dịch vụ SLS của một người chỉ vì loại hoặc mức độ khuyết tật của họ. Những người có nhu cầu hỗ trợ cao vẫn có thể sống có hỗ trợ. Có người có nhân viên ở bên suốt ngày đêm. Luật ghi rằng sự hỗ trợ nên có sẵn thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu. Số giờ được chấp thuận tùy theo nhu cầu đã được đánh giá của người đó và việc Trung tâm khu vực xem xét kế hoạch.
 
-### Hiểu lầm 2: «Phải biết nấu ăn, dọn dẹp và quản lý tiền bạc rành rồi mới dọn đi được.»
+### Hiểu lầm 2: «Họ phải biết nấu ăn, dọn dẹp và quản lý tiền bạc trước đã.»
 
-Không ai phải giỏi hết mọi việc nhà trước khi nhận chìa khóa nhà riêng. Phụ giúp việc hằng ngày và kèm cặp dần từng kỹ năng vốn là một phần chính của dịch vụ SLS. Nhiều kỹ năng sẽ vững vàng dần sau khi dọn ra ở riêng, nhờ sự đồng hành đều đặn của nhân viên hỗ trợ.
+Không ai cần phải thành thạo những kỹ năng này trước khi dọn đi. Giúp những việc hằng ngày là một phần công việc của dịch vụ SLS. Kỹ năng có thể tiến bộ dần sau khi dọn đi, với sự hỗ trợ của nhân viên.
 
-### Hiểu lầm 3: «Bắt buộc phải có người ở chung.»
+### Hiểu lầm 3: «Họ bắt buộc phải có người ở chung.»
 
-Không hề bắt buộc phải ở ghép. Chính người lớn đó tự quyết định mình muốn sống một mình hay chia sẻ ngôi nhà với người ở chung.
+Không bắt buộc phải có người ở chung. Người lớn đó tự chọn sống một mình hay ở chung nhà với người khác.
 
 ### Hiểu lầm 4: «Gia đình chúng tôi không kham nổi chi phí.»
 
-Các dịch vụ của Trung tâm khu vực, bao gồm dịch vụ SLS, nhìn chung hoàn toàn miễn phí với khách hàng của Trung tâm khu vực và gia đình. Chi phí sinh hoạt nhà ở như tiền thuê nhà, tiền ăn và tiền điện, nước, ga là phần riêng, thường được trang trải bằng thu nhập của chính người đó, chẳng hạn tiền Thu nhập An sinh Bổ sung (Supplemental Security Income, SSI). Các khoản ban đầu khi dọn vào như tiền đặt cọc và sắm đồ đạc cũng là chi phí riêng của người đó (một số gia đình vẫn chọn phụ giúp thêm). Trung tâm khu vực chỉ có thể chi trả các khoản này trong vài trường hợp hạn chế và cần có sự chấp thuận của giám đốc điều hành trung tâm, vì vậy gia đình nên tính trước từ sớm.
+Các dịch vụ của Trung tâm khu vực, kể cả dịch vụ SLS, nhìn chung được cung cấp miễn phí cho gia đình. Chi phí nhà ở như tiền thuê nhà, tiền ăn và tiền điện, nước, ga là riêng, và thường được trả từ thu nhập của chính người đó, chẳng hạn như tiền Thu nhập An sinh Bổ sung (Supplemental Security Income, SSI). Chi phí dọn vào nhà, như tiền đặt cọc và đồ đạc, là chi phí riêng của người đó (một số gia đình chọn phụ giúp). Trung tâm khu vực chỉ có thể trả những khoản này trong một số trường hợp hạn chế, khi được giám đốc điều hành của trung tâm chấp thuận. Hãy lên kế hoạch trước.
 
-Người nhận dịch vụ SLS có thể hội đủ điều kiện xin trợ giúp tiền nhà như Phiếu Lựa chọn Nhà ở (Housing Choice Voucher, HCV) Section 8 của HUD (Bộ Gia cư và Phát triển Đô thị Hoa Kỳ), nhưng nhiều danh sách chờ ở địa phương đã đóng hoặc rất dài. Khi chúng tôi kiểm tra vào tháng 12 năm 2026, danh sách chờ Section 8 của Quận Los Angeles và Pasadena đều đang đóng, không nhận hồ sơ mới; trang nhà ở của Glendale và Burbank cũng ghi danh sách của họ đã đóng (riêng Glendale đóng từ năm 2001). Quý vị nên đăng ký nhận thông báo để nộp đơn ngay khi danh sách mở lại, đồng thời hỏi điều phối viên dịch vụ và cơ quan SLS xem hiện tại có danh sách nhà ở nào đang mở không.
+Người nhận dịch vụ SLS có thể hội đủ điều kiện nhận trợ giúp nhà ở, chẳng hạn như Phiếu Lựa chọn Nhà ở (Housing Choice Voucher, HCV) Section 8 của HUD (Bộ Gia cư và Phát triển Đô thị Hoa Kỳ). Nhiều danh sách chờ ở địa phương đã đóng hoặc rất dài. Khi chúng tôi kiểm tra vào tháng 12 năm 2026, danh sách chờ Section 8 của Quận Los Angeles và Pasadena đã đóng, không nhận người đăng ký mới. Trang nhà ở của Glendale và Burbank cũng ghi danh sách của họ đã đóng (của Glendale đã đóng từ năm 2001). Hãy đăng ký nhận thông báo để có thể nộp đơn ngay khi danh sách mở lại, và hỏi điều phối viên dịch vụ cùng cơ quan SLS của quý vị xem hiện nay những danh sách nhà ở nào đang mở.
 
-### Hiểu lầm 5: «Nếu ra ở riêng không ổn thì không quay lại được.»
+### Hiểu lầm 5: «Nếu không ổn, chúng tôi không thể quay lại.»
 
-Mọi kế hoạch đều có thể thay đổi. Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) có thể được cập nhật bất cứ khi nào cần thiết. Quý vị có quyền yêu cầu họp IPP bất cứ lúc nào: Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ lúc nhận yêu cầu, hoặc trong vòng 7 ngày nếu vấn đề đó khẩn cấp cho sức khỏe, sự an toàn của con em quý vị hay để giữ chỗ ở hiện tại. Quý vị cũng luôn có quyền chọn và thay đổi nhà cung cấp dịch vụ SLS.
+Kế hoạch có thể thay đổi. Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) có thể được cập nhật. Quý vị có thể yêu cầu họp IPP bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ khi quý vị yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe và sự an toàn của người đó, hoặc để người đó được tiếp tục ở trong nhà của mình. Quý vị cũng có thể chọn và đổi nhà cung cấp dịch vụ SLS.
 
 ## Dấu hiệu cho thấy người thân của quý vị có thể đã sẵn sàng
 
-Mỗi người có một nhịp sẵn sàng khác nhau. Những dấu hiệu dưới đây nói lên mong muốn và sự chuẩn bị, chứ không đòi hỏi sự hoàn hảo:
+Sự sẵn sàng mỗi người mỗi khác. Những dấu hiệu này nói về mong muốn và sự chuẩn bị, không phải về sự hoàn hảo:
 
-- **Con nhắc tới chuyện muốn có chỗ ở riêng**, hoặc tỏ ra gò bó, bực bội khi sống chung với cha mẹ.
-- **Con muốn có thêm sự riêng tư và quyền tự quyết** về giờ giấc sinh hoạt, bữa ăn hay không gian riêng.
-- **Con vui vẻ, hào hứng khi được tự lập**, như đi chơi cùng bạn bè hay tự đưa ra lựa chọn của mình.
-- **Anh chị em hoặc bạn bè đã dọn ra riêng**, và con cũng mong có bước ngoặt như vậy.
-- **Hoàn cảnh gia đình đang dần thay đổi**, chẳng hạn cha mẹ ngày một lớn tuổi hoặc gặp trở ngại về sức khỏe.
-- **Một kế hoạch đang dần thành hình**: gia đình đã có ý tưởng về khu vực muốn ở, dự trù ngân sách và những ai có thể cùng hỗ trợ.
+- **Họ nói về việc muốn có chỗ ở riêng**, hoặc có vẻ bực bội khi sống ở nhà.
+- **Họ muốn có thêm sự riêng tư hoặc quyền tự quyết** về giờ giấc, chuyện ăn uống hoặc không gian của mình.
+- **Họ hớn hở khi được tự lập**, như đi chơi với bạn bè hoặc tự đưa ra lựa chọn.
+- **Anh chị em hoặc bạn bè đã dọn ra ở riêng**, và họ cũng muốn như vậy.
+- **Hoàn cảnh gia đình đang thay đổi**, chẳng hạn như cha mẹ lớn tuổi hơn hoặc gặp vấn đề sức khỏe.
+- **Một kế hoạch đang dần hình thành**: ý tưởng về nơi sống, một ngân sách, và những ai có thể giúp.
 
-Chỉ cần thấy một hoặc hai dấu hiệu trong số này cũng đã là dịp rất tốt để bắt đầu trò chuyện.
+Chỉ cần một hoặc hai dấu hiệu này cũng có thể là lý do tốt để bắt đầu trò chuyện.
 
 ## Những câu nên hỏi người thân của quý vị
 
-Hãy để con em quý vị trả lời theo cách nói riêng của mình. Quý vị có thể dùng thêm hình ảnh, ví dụ gần gũi hoặc nhờ một người hỗ trợ đáng tin cậy ngồi cùng nếu điều đó giúp con thoải mái hơn.
+Hãy để người lớn đó trả lời bằng lời của chính họ. Dùng hình ảnh, ví dụ hoặc một người hỗ trợ đáng tin cậy nếu điều đó giúp ích.
 
 - Con có muốn một ngày nào đó có chỗ ở riêng không?
-- Con muốn sống ở khu vực nào? Gần gia đình, hay gần chỗ làm và bạn bè?
-- Con thích ở một mình hay ở chung nhà với một người khác?
-- Một ngày vui vẻ trong căn nhà riêng của con sẽ như thế nào?
-- Con thấy tự tin nhất khi tự làm những việc gì?
-- Con muốn có người phụ giúp trong những việc nào?
-- Có điều gì làm con lo lắng khi nghĩ tới chuyện dọn ra ở riêng không?
+- Con muốn sống ở đâu? Gần gia đình? Gần chỗ làm hay gần bạn bè?
+- Con muốn sống một mình hay ở chung với người khác?
+- Một ngày vui vẻ trong nhà riêng của con sẽ như thế nào?
+- Con thấy tự tin khi tự làm những việc gì?
+- Con muốn được giúp những việc gì?
+- Con lo lắng điều gì về việc dọn ra ở riêng?
 
-Quý vị hãy lắng nghe thật chậm rãi mà đừng vội giải quyết ngay. Chính câu trả lời của con là điểm khởi đầu để xây dựng một kế hoạch riêng cho từng người, xoay quanh nhu cầu và mong muốn của chính họ.
+Hãy lắng nghe mà đừng vội tìm cách giải quyết. Câu trả lời của họ là điểm khởi đầu cho một kế hoạch riêng cho từng người, xoay quanh nhu cầu và mong muốn của chính họ.
 
 ## Những bước nhỏ đầu tiên quý vị có thể làm
 
-Gia đình không cần phải quyết định mọi chuyện ngay trong một lần. Quý vị cứ bắt đầu từ một hoặc hai bước nhẹ nhàng sau:
+Quý vị không cần quyết định mọi thứ cùng một lúc. Hãy thử một hoặc hai việc sau:
 
-1. **Trao đổi với điều phối viên dịch vụ.** Hãy cho biết gia đình đang muốn tìm hiểu về dịch vụ SLS. Một số Trung tâm khu vực yêu cầu gia đình tham dự buổi định hướng SLS trước cuộc họp IPP; ví dụ, Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) yêu cầu mọi người tham dự buổi định hướng SLS của trung tâm trước, được tổ chức mỗi tháng một lần (xin xem trang web của NLACRC để biết buổi tới diễn ra trực tuyến hay gặp trực tiếp).
-2. **Thử dịch vụ ILS trước nếu thấy hợp hơn.** Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) rèn các kỹ năng thiết thực như quản lý chi tiêu, đi lại và chăm sóc sức khỏe, và có thể thực hiện ngay tại nhà của cha mẹ. Quý vị có thể đọc thêm bài [huấn luyện kỹ năng sống độc lập](/vi/blog/independent-living-skills-training) và bài so sánh giữa [dịch vụ SLS và dịch vụ ILS](/vi/blog/sls-vs-ils-difference).
-3. **Tập dần những mảnh ghép nhỏ của sự tự lập.** Một chuyến đi xe buýt tự túc, tự lên thực đơn ăn uống cho cả tuần, hoặc tự gọi điện hẹn khám bác sĩ sẽ giúp con thêm tự tin rất nhiều.
-4. **Nhìn kỹ bức tranh tài chính.** Xem lại mức thu nhập hiện có của con em quý vị và tham khảo giá thuê nhà ở khu vực gia đình nhắm tới.
-5. **Gặp gỡ hoặc phỏng vấn vài cơ quan SLS.** Hỏi họ cách tìm hiểu từng khách hàng và cách họ lên lịch hỗ trợ hằng ngày ra sao.
-6. **Vạch ra một lịch trình sơ bộ.** Chuẩn bị dọn ra ở riêng thường mất nhiều tháng. Bài hướng dẫn của chúng tôi về [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home) sẽ giúp gia đình đi từng bước đỡ rối hơn.
+1. **Nói chuyện với điều phối viên dịch vụ.** Cho biết quý vị muốn tìm hiểu về dịch vụ SLS. Một số Trung tâm khu vực yêu cầu gia đình tham dự buổi định hướng về dịch vụ SLS trước cuộc họp IPP. Ví dụ, Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center, NLACRC) yêu cầu mọi người tham dự buổi định hướng về dịch vụ SLS của trung tâm trước. Mỗi tháng trung tâm tổ chức một buổi (xin xem trang web của NLACRC để biết buổi tới là trực tuyến hay gặp trực tiếp).
+2. **Thử dịch vụ ILS trước, nếu phù hợp.** Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) dạy những kỹ năng như chi tiêu, đi lại và chăm lo sức khỏe, và có thể diễn ra trong nhà của cha mẹ. Xem bài về [huấn luyện kỹ năng sống độc lập](/vi/blog/independent-living-skills-training) và bài so sánh [dịch vụ SLS và dịch vụ ILS](/vi/blog/sls-vs-ils-difference) của chúng tôi.
+3. **Tập từng phần nhỏ của sự tự lập.** Một chuyến đi xe buýt một mình, lên thực đơn cho cả tuần, hoặc tự lo một cuộc gọi với bác sĩ có thể giúp tăng sự tự tin.
+4. **Xem xét chuyện tiền bạc.** Xem lại thu nhập của người đó và tiền thuê nhà ở khu vực quý vị có thể tốn bao nhiêu.
+5. **Đến thăm hoặc phỏng vấn các cơ quan SLS.** Hỏi họ tìm hiểu từng người như thế nào và lập kế hoạch hỗ trợ ra sao.
+6. **Lập một lịch trình.** Việc dọn nhà thường cần nhiều tháng chuẩn bị. Bài hướng dẫn của chúng tôi về [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home) có thể giúp ích.
 
 ## Câu hỏi thường gặp
 
-**Làm sao tôi biết con tôi đã sẵn sàng dọn ra ở riêng?** Hãy để ý xem con có mong muốn tự lập và gia đình có thể dựng nên một kế hoạch hỗ trợ vững vàng hay không, chứ đừng chờ con làm mọi kỹ năng thật hoàn hảo. Hãy trò chuyện với con em quý vị và cùng bàn với điều phối viên dịch vụ.
+**Làm sao tôi biết con tôi đã sẵn sàng dọn ra ở riêng?** Hãy để ý xem người đó có quan tâm đến việc tự lập và có kế hoạch hỗ trợ hay không, chứ không phải kỹ năng hoàn hảo. Hãy nói chuyện với người thân của quý vị và với điều phối viên dịch vụ.
 
-**Người có nhu cầu hỗ trợ cao có thể sống có hỗ trợ không?** Có, hoàn toàn có thể. Không nên từ chối dịch vụ SLS chỉ vì mức độ khuyết tật. Luật quy định sự hỗ trợ phải có sẵn thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu, còn số giờ được duyệt tùy thuộc vào kết quả đánh giá nhu cầu của người đó và việc Trung tâm khu vực xem xét kế hoạch.
+**Người có nhu cầu hỗ trợ cao có thể sống có hỗ trợ không?** Có, điều đó là có thể. Không nên từ chối dịch vụ SLS chỉ vì mức độ khuyết tật. Luật ghi rằng sự hỗ trợ nên có sẵn thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu, và số giờ được chấp thuận tùy theo nhu cầu đã được đánh giá của người đó và việc Trung tâm khu vực xem xét kế hoạch.
 
-**Chúng tôi có nên thử dịch vụ ILS trước dịch vụ SLS không?** Một số gia đình chọn dịch vụ ILS như một bước đệm nhẹ nhàng, nhưng điều này không bắt buộc. Nhóm lập kế hoạch sẽ giúp gia đình cân nhắc lựa chọn nào phù hợp nhất lúc này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+**Chúng tôi có nên thử dịch vụ ILS trước dịch vụ SLS không?** Một số gia đình dùng dịch vụ ILS như một bước đệm, nhưng việc này không bắt buộc. Nhóm lập kế hoạch có thể giúp quyết định điều gì phù hợp nhất. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-**Mất bao lâu để bắt đầu sống có hỗ trợ?** Thông thường mất vài tháng. Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết quá trình này có thể kéo dài đến sáu tháng. NLACRC cũng thông báo với các gia đình rằng có thể mất từ ba tháng đến một năm, tính từ lúc bắt đầu cho đến khi hoàn tất kế hoạch hỗ trợ của người đó.
+**Mất bao lâu để bắt đầu sống có hỗ trợ?** Thường mất vài tháng. Disability Rights California (Quyền của Người Khuyết Tật California, DRC) cho biết quá trình này có thể mất đến sáu tháng. NLACRC cho các gia đình biết có thể mất từ ba tháng đến một năm, tính từ lúc bắt đầu quá trình cho đến khi hoàn tất kế hoạch hỗ trợ của người đó.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn khắp Quận Los Angeles. Gia đình vẫn luôn là trung tâm, và chúng tôi mang đến sự hỗ trợ thêm để con em quý vị sống tự lập và an toàn. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ; nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó chỉ cần đồng ý sử dụng dịch vụ của chúng tôi, và chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Dịch Vụ Sống Có Hỗ Trợ (SLS) của chúng tôi mang đến hỗ trợ riêng cho từng người (lên đến 24 giờ mỗi ngày) ngay tại nhà riêng của người được hỗ trợ, với số giờ tùy theo kế hoạch cụ thể. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ sống có hỗ trợ của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Dịch Vụ Sống Có Hỗ Trợ (SLS) của chúng tôi mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ sống có hỗ trợ của Bism](/vi/#services).
 
-Để trò chuyện xem sống có hỗ trợ có phù hợp với gia đình mình hay không, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc đưa dịch vụ SLS hoặc ILS vào IPP của quý vị.
+Để trò chuyện xem sống có hỗ trợ có phù hợp hay không, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP của quý vị.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

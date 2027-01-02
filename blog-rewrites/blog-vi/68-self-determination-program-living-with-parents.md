@@ -4,10 +4,10 @@ slug: "self-determination-program-living-with-parents"
 lang: vi
 title: "Chương Trình Tự Quyết cho người lớn sống cùng cha mẹ"
 h1: "Dùng Chương Trình Tự Quyết khi con em đã trưởng thành còn sống chung nhà với quý vị"
-description: "Tìm hiểu Chương Trình Tự Quyết trả được gì và không trả được gì khi con em đã trưởng thành còn sống cùng cha mẹ ở California, kèm ví dụ một tuần trước và sau."
+description: "Chương Trình Tự Quyết trả được gì khi một người lớn sống cùng cha mẹ ở California, không trả được gì, và một tuần ví dụ trước và sau khi tham gia."
 keyword: "Chương Trình Tự Quyết người lớn sống cùng cha mẹ"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "68-self-determination-program-living-with-parents.md"
 internalLinks:
@@ -49,47 +49,49 @@ sources:
 datePublished: 2026-12-31
 ---
 
-Được. Một người lớn đang sống cùng cha mẹ và đã nhận dịch vụ của Trung tâm khu vực hoàn toàn [có thể tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP)](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf). Ngân sách của chương trình có thể trả cho nhân viên hỗ trợ, thời gian sinh hoạt ngoài cộng đồng, chăm sóc thay thế tạm và một số chuyến đưa đón. Ngược lại, ngân sách không thể trả tiền thuê nhà cho quý vị, mua thực phẩm cho gia đình hay chi trả cho việc sửa sang nhà cửa nói chung.
+Quý vị đã trưởng thành và vẫn sống với cha mẹ? Nếu đang nhận dịch vụ của Trung tâm khu vực, quý vị [có thể tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP)](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf).
 
-Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) theo lối truyền thống lại khác, vì dịch vụ này không cung cấp trong nhà của cha mẹ. Nếu quý vị đang thắc mắc về điểm đó, xin đọc bài [dịch vụ SLS khi sống với cha mẹ](/vi/blog/sls-while-living-with-parents). Còn nếu quý vị muốn nắm phần cơ bản về ngân sách và cách chi trả, xin xem trước bài [chương trình hoạt động như thế nào](/vi/blog/self-determination-program-vs-supported-living). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
+Ngân sách có thể trả cho nhân viên hỗ trợ, sinh hoạt trong cộng đồng, chăm sóc thay thế tạm và một số chuyến đưa đón. Ngân sách không dùng để trả tiền thuê nhà cho cha mẹ, mua thức ăn cho gia đình hay sửa sang nhà cửa nói chung.
+
+Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) theo cách truyền thống thì khác: dịch vụ này không thể được cung cấp trong nhà của cha mẹ. Về câu hỏi đó, xin đọc [dịch vụ SLS khi sống với cha mẹ](/vi/blog/sls-while-living-with-parents). Về những điều cơ bản của ngân sách và ai trả tiền cho ai, xin xem [chương trình hoạt động như thế nào](/vi/blog/self-determination-program-vs-supported-living). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 ## Những dịch vụ nào dùng được trong nhà gia đình?
 
-Chương trình chỉ được chi tiền cho những dịch vụ có mặt trong danh sách do chính phủ liên bang phê duyệt. [Văn bản về chương trình miễn trừ (waiver) của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2026/09/Application_1915cHCBSWaiver_-CA-1166-R02-00_20260701.pdf) định nghĩa cụ thể từng loại, và những chi tiết này rất đáng lưu ý khi con em quý vị vẫn sống chung mái nhà với gia đình.
+Chương trình chỉ có thể mua những dịch vụ có trong danh sách đã được chính phủ liên bang chấp thuận. [Văn bản về chương trình miễn trừ (waiver) của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2026/09/Application_1915cHCBSWaiver_-CA-1166-R02-00_20260701.pdf) định nghĩa từng dịch vụ, và một số định nghĩa rất quan trọng khi người đó sống với quý vị.
 
 | Dịch vụ trong kế hoạch | Có thể diễn ra thế nào tại nhà quý vị | Quy định cần biết |
 |---|---|---|
-| Hỗ Trợ Sinh Sống Trong Cộng Đồng (Community Living Supports) | Một nhân viên hướng dẫn con trai quý vị nấu bữa tối, giặt quần áo hoặc tự lo việc tắm rửa hằng ngày | Dành cho người «ở bất kỳ hình thức sống trong cộng đồng nào», nên không bắt buộc phải thuê căn hộ riêng. Những phần việc mà Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) có thể đài thọ thì phải dùng IHSS trước |
-| Hỗ trợ hòa nhập cộng đồng (Community Integration Supports) | Lớp bơi, xưởng vẽ, tập đi xe buýt, hay dành thời gian sinh hoạt cùng bạn đồng lứa | Những giờ này phải diễn ra bên ngoài, không dùng trong nhà |
-| Chăm sóc thay thế tạm | Có người khác trông nom con em quý vị trong lúc quý vị đi làm về trễ hoặc nghỉ ngơi | Người chăm sóc chính, hoặc vợ hay chồng của người chăm sóc chính, không được làm nhân viên nhận lương cho dịch vụ chăm sóc thay thế tạm. Với các dịch vụ khác, xin xem câu «Chương trình có thể trả lương cho tôi, là cha hoặc mẹ, không?» bên dưới |
-| Đưa Đón Không Phải Y Tế (Non-Medical Transportation) | Đưa đón đi làm, đi sinh hoạt và đến các dịch vụ trong cộng đồng | Trước hết phải xem người thân hoặc người quen có chở miễn phí được không. Dịch vụ đưa đón riêng, chuyên biệt chỉ dành cho người không thể đi phương tiện công cộng một cách an toàn |
-| Huấn luyện cho người chăm sóc không được trả lương | Học phí một khóa học giúp quý vị hỗ trợ con gái mình an toàn hơn | Chỉ trả lệ phí ghi danh và học phí, không bao gồm tiền đi lại, ăn uống hay khách sạn |
-| Hỗ trợ việc làm (Employment Supports) | Giúp tìm được và giữ được công việc | Phải gắn với một mục tiêu nghề nghiệp, và không có sẵn qua Sở Phục Hồi Chức Năng (Department of Rehabilitation, DOR), nơi có danh sách chờ cho người nộp đơn mới từ tháng 8 năm 2026 |
+| Hỗ Trợ Sinh Sống Trong Cộng Đồng (Community Living Supports) | Một nhân viên dạy con trai quý vị nấu bữa tối, giặt quần áo hoặc tự lo việc tắm rửa hằng ngày | Dành cho người «ở bất kỳ hình thức sống trong cộng đồng nào», nên không bắt buộc phải có căn hộ riêng. Những việc mà Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS) có thể đài thọ thì phải dùng IHSS trước |
+| Hỗ trợ hòa nhập cộng đồng (Community Integration Supports) | Lớp bơi, xưởng vẽ, học đi xe buýt, thời gian với bạn bè | Không được dùng những giờ này ở trong nhà |
+| Chăm sóc thay thế tạm | Có người khác trông nom trong lúc quý vị làm việc trễ hoặc nghỉ ngơi | Người chăm sóc chính, hoặc vợ hay chồng của người chăm sóc chính, không thể là người được trả lương để chăm sóc thay thế tạm. Với các dịch vụ khác, xin xem câu «Chương trình có thể trả lương cho tôi, là cha hoặc mẹ, không?» bên dưới |
+| Đưa Đón Không Phải Y Tế (Non-Medical Transportation) | Chở đi làm, đi sinh hoạt và đi đến các dịch vụ trong cộng đồng | Trước hết phải xét đến việc gia đình hoặc bạn bè chở miễn phí. Dịch vụ đưa đón riêng, chuyên biệt dành cho người không thể dùng phương tiện công cộng một cách an toàn |
+| Huấn luyện cho người chăm sóc không được trả lương | Học phí của một khóa học giúp quý vị hỗ trợ con gái mình một cách an toàn | Trả lệ phí ghi danh và học phí, không trả tiền đi lại, bữa ăn hay khách sạn |
+| Hỗ trợ việc làm (Employment Supports) | Giúp tìm được và giữ được việc làm | Phải phù hợp với một mục tiêu về việc làm, và không có sẵn từ Sở Phục Hồi Chức Năng (Department of Rehabilitation, DOR), nơi có danh sách chờ cho người nộp đơn mới từ tháng 8 năm 2026 |
 
-Ngoài ra, mỗi khoản trong kế hoạch đều phải gắn liền với một nhu cầu hoặc mục tiêu trong Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP). «Gia đình chúng tôi cần được nghỉ ngơi» hay «cháu muốn có thêm bạn cùng tuổi» đều là những lý do hết sức chính đáng, nhưng những điều đó cần được ghi rõ thành nhu cầu trong IPP trước khi có thể duyệt chi.
+Mỗi khoản cũng phải đáp ứng một nhu cầu hoặc mục tiêu trong Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP). «Chúng tôi cần được nghỉ ngơi» và «con gái tôi muốn có bạn cùng tuổi» đều là lý do chính đáng để xin giúp đỡ. Những điều đó cần được ghi ra như những nhu cầu thì mới có nơi trả tiền được.
 
-Có một dịch vụ trên danh sách thường sẽ không áp dụng được khi sống chung với cha mẹ: khoản trả cho Người Chăm Sóc Sống Cùng Nhà (Live-In Caregiver) chỉ dành cho người chăm sóc không có quan hệ họ hàng, sống trong ngôi nhà do chính người tham gia thuê, ký hợp đồng thuê hoặc đứng tên sở hữu. Một phòng trống trong nhà của quý vị không thuộc trường hợp đó.
+Có một dịch vụ trong danh sách thường sẽ không phù hợp. Khoản trả cho Người Chăm Sóc Sống Cùng Nhà (Live-In Caregiver) dành cho người chăm sóc không có quan hệ họ hàng, trong ngôi nhà mà người tham gia thuê, thuê theo hợp đồng hoặc sở hữu. Một phòng trống trong nhà quý vị không đúng với mô tả đó.
 
 ## Những gì ngân sách sẽ không trả
 
-Tiểu bang có đăng sẵn [danh sách những gì có thể và không thể được trả tiền](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf). Khi cả nhà sống chung, đây là ba nhóm chi phí gia đình hay hỏi nhất:
+Tiểu bang có đăng [danh sách những gì có thể và không thể được trả tiền](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf). Với một gia đình sống chung nhà, đây là những mục thường gặp:
 
-- **Tiền thuê nhà, thực phẩm và bữa ăn.** Quy định này áp dụng cho cả phần đóng góp của con em quý vị vào sinh hoạt phí chung của gia đình.
-- **Sửa chữa và nâng cấp nhà cửa** không liên quan đến khuyết tật, như lợp lại mái nhà hay mua đồ gia dụng mới. Còn những hạng mục như đường dốc hay thanh vịn lại là chuyện khác.
-- **Giải trí,** chẳng hạn vé xem ca nhạc, ti-vi hay đồ dùng cho sở thích cá nhân.
+- **Tiền thuê nhà, thực phẩm và bữa ăn.** Điều này áp dụng cho cả phần của con em quý vị trong chi phí của gia đình.
+- **Sửa chữa và nâng cấp nhà** không liên quan gì đến khuyết tật, như mái nhà mới hoặc thiết bị gia dụng mới. Đường dốc hoặc thanh vịn có thể là chuyện khác.
+- **Giải trí** như vé xem ca nhạc, ti-vi hoặc vật dụng cho thú tiêu khiển.
 
-Bên cạnh ngân sách SDP, có hai nguồn hỗ trợ hữu ích khác không bị trừ vào ngân sách của con em quý vị. Thứ nhất là Dịch Vụ Hỗ Trợ Tại Nhà (IHSS), một chương trình của quận phải được dùng trước cho các phần việc chăm sóc mà chương trình này đài thọ. Chúng tôi giải thích kỹ cách kết hợp trong bài [IHSS và Chương Trình Tự Quyết chia nhau một tuần như thế nào](/vi/blog/self-determination-program-and-ihss).
+Có hai loại giúp đỡ nằm bên cạnh ngân sách, không nằm trong ngân sách. Dịch Vụ Hỗ Trợ Tại Nhà (IHSS) là một chương trình của quận và phải được dùng trước cho những việc mà chương trình này đài thọ. Chúng tôi giải thích điều này trong bài [IHSS và Chương Trình Tự Quyết chia nhau một tuần như thế nào](/vi/blog/self-determination-program-and-ihss).
 
-Thứ hai là Hỗ Trợ Gia Đình Phối Hợp (Coordinated Family Support, CFS), dịch vụ của Trung tâm khu vực dành riêng cho người lớn sống cùng gia đình. Dịch vụ này có thể giúp tìm nhân viên dự phòng và chuẩn bị kế hoạch cho những năm về sau. Với người tham gia SDP, [tiểu bang cho biết](https://www.dds.ca.gov/wp-content/uploads/2023/11/2023.11.28-Coordinated-Family-Support-Services-in-the-Self-Determination-Program.pdf) Trung tâm khu vực chi trả riêng khoản này bên ngoài ngân sách cá nhân. Khi trao đổi với trung tâm, quý vị nhớ nêu đúng tên dịch vụ.
+Loại kia là Hỗ Trợ Gia Đình Phối Hợp (Coordinated Family Support, CFS), một dịch vụ của Trung tâm khu vực dành cho người lớn sống với gia đình. Dịch vụ này có thể gồm việc tìm nhân viên dự phòng và lên kế hoạch cho những năm sau này. Với người đang ở trong chương trình, [tiểu bang cho biết](https://www.dds.ca.gov/wp-content/uploads/2023/11/2023.11.28-Coordinated-Family-Support-Services-in-the-Self-Determination-Program.pdf) Trung tâm khu vực trả cho dịch vụ này mà không lấy từ ngân sách của người đó. Khi hỏi, hãy nói đúng tên dịch vụ.
 
 ## Một tuần ví dụ, trước và sau
 
-Để dễ thấy sự khác biệt trong đời sống hằng ngày, chúng ta hãy xem một ví dụ minh họa. Luis 27 tuổi, sống chung với cha mẹ và chưa từng ở riêng. Cả Luis, lịch sinh hoạt lẫn số giờ dưới đây đều do chúng tôi đặt ra. Điều quan trọng không phải là ai nhận được bao nhiêu giờ, mà là cách sắp xếp lại cùng một tuần lễ cho hợp với mong muốn của người đó.
+Luis 27 tuổi, sống với cha mẹ và chưa từng sống ở nơi nào khác. Luis và tuần lễ này là ví dụ tự đặt ra, số giờ cũng vậy. Điều cần xem là những gì thay đổi, không phải ai được bao nhiêu giờ.
 
 | Ngày | Trước (tự đặt ra) | Sau (tự đặt ra) |
 |---|---|---|
 | Thứ Hai | Chương trình ban ngày, 5 giờ | Chương trình ban ngày, 5 giờ |
-| Thứ Ba | Chương trình ban ngày, 5 giờ | Ra ngoài cộng đồng với một nhân viên do anh chọn: phòng tập thể dục và thư viện, 4 giờ |
+| Thứ Ba | Chương trình ban ngày, 5 giờ | Ra ngoài cộng đồng với một nhân viên do anh ấy chọn: phòng tập thể dục và thư viện, 4 giờ |
 | Thứ Tư | Chương trình ban ngày, 5 giờ | Chương trình ban ngày, 5 giờ, rồi nấu ăn ở nhà với một nhân viên, 2 giờ |
 | Thứ Năm | Chương trình ban ngày, 5 giờ | Ra ngoài cộng đồng: lớp mỹ thuật và tập đi xe buýt, 4 giờ |
 | Thứ Sáu | Chương trình ban ngày, 5 giờ | Chương trình ban ngày, 5 giờ |
@@ -97,48 +99,48 @@ Thứ hai là Hỗ Trợ Gia Đình Phối Hợp (Coordinated Family Support, CF
 | Chủ Nhật | Với gia đình | Với gia đình |
 | Số giờ được trả tiền | 29 | 29 |
 
-Tổng số giờ được trả tiền vẫn y nguyên, dù tổng chi phí có thể thay đổi vì mỗi dịch vụ có mức giá khác nhau. Điểm thay đổi lớn nhất là người đồng hành cùng Luis là ai và khoảng thời gian đó giúp anh làm được những gì.
+Số giờ được trả tiền không thay đổi, nhưng chi phí có thể thay đổi, vì các mức giá khác nhau. Điều thay đổi là ai ở bên anh ấy và thời gian đó dùng để làm gì.
 
-Tuy nhiên, quý vị để ý kỹ ngày thứ Ba và thứ Năm: mỗi ngày đều ít hơn trước một giờ có người đi cùng. Nghĩa là phải có người nhà ở đó, hoặc bản kế hoạch phải ghi rõ rằng Luis có thể ở một mình an toàn trong một giờ ấy. Khi xem bản nháp lịch sinh hoạt của con em quý vị, xin nhớ kiểm tra kỹ những khoảng trống kiểu này trước khi ký.
+Tuy vậy, thứ Ba và thứ Năm mỗi ngày ít hơn trước một giờ có người trông nom. Phải có người ở nhà, hoặc kế hoạch phải ghi rằng Luis ở một mình trong giờ đó vẫn ổn. Hãy kiểm tra điều này trong bản nháp của quý vị trước khi ký.
 
 ## Nếu hiện nay con em quý vị nhận được rất ít thì sao?
 
-Rất nhiều gia đình tự chăm sóc con em tại nhà từ trước tới nay chỉ dùng vài giờ chăm sóc thay thế tạm, hoặc chưa dùng dịch vụ nào. Vì ngân sách khởi đầu được tính từ các dịch vụ mà Trung tâm khu vực đã chấp thuận trong 12 tháng gần nhất, cộng thêm các nhu cầu mà nhóm IPP đã ghi nhận từ đó đến nay, nên lịch sử dịch vụ ít thường dẫn đến con số ban đầu khá nhỏ nếu IPP chưa được cập nhật trước.
+Nhiều gia đình có con em ở nhà chỉ mới dùng vài giờ chăm sóc thay thế tạm, hoặc chưa dùng gì. Ngân sách ban đầu được lập từ các dịch vụ mà Trung tâm khu vực đã chấp thuận trong 12 tháng gần nhất, cộng thêm những dịch vụ cần thiết mà nhóm IPP đã xác định từ đó đến nay. Nếu trước đây chỉ có ít dịch vụ, con số khởi đầu thường cũng nhỏ, trừ khi IPP được cập nhật trước.
 
-[Chỉ thị tháng 11 năm 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) của tiểu bang có quy định rất rõ cho trường hợp này. Nếu tổng dịch vụ được chấp thuận trong 12 tháng gần nhất dưới $2,000, nhóm lập kế hoạch bắt buộc phải trao đổi về những nhu cầu chưa được đáp ứng. Trước buổi họp, quý vị hãy ghi chép lại một tuần thực tế ở nhà: từng giờ quý vị phụ giúp, những việc quý vị làm hằng ngày và những điều con em quý vị muốn làm nhưng không thể tự xoay xở nếu thiếu người hỗ trợ. Đừng chỉ kể những ngày êm ả, hãy ghi cả một ngày thật vất vả.
+[Chỉ thị tháng 11 năm 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) của tiểu bang có một quy định cho trường hợp này. Nếu trong 12 tháng gần nhất có dưới $2,000 dịch vụ được chấp thuận, nhóm lập kế hoạch phải bàn về những nhu cầu chưa được đáp ứng. Trước cuộc họp đó, hãy ghi lại một tuần bình thường: từng giờ quý vị giúp, quý vị làm gì, và những gì con em quý vị muốn làm nhưng không thể làm nếu không có người hỗ trợ. Xin kể cả một ngày khó khăn, đừng chỉ nói về những ngày tốt.
 
 ## Những gì thay đổi với quý vị là cha mẹ
 
-**Đây là ngân sách của con em quý vị.** Luật cho phép cha mẹ tham gia «khi thích hợp», và nhiều người trưởng thành cũng mong có cha mẹ góp ý. Dù vậy, các lựa chọn vẫn bắt đầu từ chính con em quý vị: muốn làm việc với nhân viên nào, thích lớp học nào, chọn buổi tối nào.
+**Đây là ngân sách của con em quý vị.** Luật cho phép cha mẹ tham gia «khi thích hợp», và nhiều người lớn muốn được giúp như vậy. Các lựa chọn vẫn bắt đầu từ chính người đó: nhân viên nào, lớp học nào, buổi tối nào.
 
-**Nhà quý vị đồng thời là nơi làm việc của nhân viên.** Trước ca làm đầu tiên, gia đình nên thống nhất sẵn những chuyện sinh hoạt thường ngày: khu vực nào trong nhà được sử dụng, chỗ đậu xe hơi, thú nuôi, máy quay an ninh, chuyện ăn uống, và nhân viên có được ở trong nhà lúc quý vị đi vắng hay không.
+**Nhà quý vị trở thành nơi làm việc.** Hãy quyết định những chuyện thường ngày trước ca làm đầu tiên: được vào phòng nào, chỗ đậu xe, thú nuôi, máy quay, thức ăn, và nhân viên có được ở đó khi quý vị đi vắng không.
 
-**Cần có người đứng ra điều phối.** Chính con em quý vị hoặc một người hỗ trợ sẽ tìm nhà cung cấp dịch vụ, sắp lịch và kiểm tra bảng chấm công hoặc hóa đơn. Nếu gia đình trực tiếp thuê người làm, quý vị cũng phải tự tìm người thay thế mỗi khi nhân viên bị bệnh. Còn khi chọn một cơ quan, cơ quan đó sẽ tự tuyển dụng và giám sát nhân viên của họ. Bài [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers) phân tích rõ ưu và nhược điểm của từng lựa chọn.
+**Phải có người đứng ra lo liệu.** Chính người đó hoặc một người giúp sẽ tìm nhà cung cấp, sắp lịch và kiểm tra bảng chấm công hoặc hóa đơn. Nếu quý vị trực tiếp thuê người làm, quý vị cũng phải tìm người thay khi có người bị bệnh. Một cơ quan thì tự thuê và giám sát nhân viên của mình. Bài [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers) so sánh điểm lợi và điểm bất lợi của mỗi cách.
 
-**Hỏi rõ Trung tâm khu vực sẽ đến thăm bao lâu một lần.** Trong văn bản về chương trình miễn trừ hiện có hai quy định khác nhau: một phần yêu cầu gặp mặt trực tiếp mỗi quý đối với người không sống cùng gia đình, trong khi một phần khác nói các Trung tâm khu vực gặp mặt trực tiếp mỗi quý với người tham gia chương trình mà không nêu ngoại lệ. Quý vị nên hỏi điều phối viên dịch vụ xem trung tâm của mình áp dụng theo hướng nào, đồng thời tự ghi lịch rà soát ba tháng một lần. Quý vị luôn có quyền yêu cầu họp IPP bất cứ lúc nào.
+**Hãy hỏi Trung tâm khu vực sẽ đến thăm bao lâu một lần.** Văn bản về chương trình miễn trừ nói hai điều khác nhau. Một phần đòi hỏi phải gặp mặt trực tiếp để kiểm tra mỗi quý đối với những người không sống với gia đình. Một phần khác nói rằng các Trung tâm khu vực gặp mặt trực tiếp mỗi quý với những người trong chương trình, và không nêu ngoại lệ nào. Hãy hỏi điều phối viên dịch vụ xem điều nào áp dụng. Quý vị cũng nên ghi vào lịch để tự kiểm tra ba tháng một lần. Quý vị có thể yêu cầu họp IPP bất cứ lúc nào.
 
 ## Tham gia chương trình có nghĩa là phải dọn ra ở riêng không?
 
-Hoàn toàn không. Không có quy định nào trong Chương Trình Tự Quyết buộc con em quý vị phải rời khỏi nhà cha mẹ. Tuy vậy, khi một người lớn được gia đình chăm sóc tại nhà, nhóm IPP có trách nhiệm bàn về việc ai sẽ tiếp tục lo cho người đó nếu một ngày nào đó cha mẹ không còn chăm sóc được nữa. Cuộc trao đổi này phải diễn ra trễ nhất là vào sinh nhật thứ 22 của người đó và tiếp tục mỗi năm sau đó.
+Không. Không có điều gì trong chương trình đòi hỏi phải có kế hoạch rời nhà. Nhưng khi một người được chăm sóc trong nhà gia đình, nhóm IPP phải trao đổi về việc ai sẽ thay thế nếu quý vị không chăm sóc được nữa. Cuộc trao đổi đó phải diễn ra không muộn hơn sinh nhật thứ 22 của người đó và mỗi năm sau đó.
 
-Xây dựng sẵn một kế hoạch hỗ trợ ngay khi con em còn ở nhà sẽ giúp tương lai nhẹ nhàng hơn rất nhiều. Và nếu về sau con em quý vị muốn dọn ra ở riêng, sự thay đổi về chỗ ở là một trong những ví dụ chính thức của tiểu bang về trường hợp có thể xem xét điều chỉnh ngân sách. Bài [kế hoạch chi tiêu cho việc dọn nhà](/vi/blog/self-determination-spending-plan-own-home) nói kỹ hơn về bước này.
+Một kế hoạch được xây dựng khi còn ở nhà có thể giúp ngày đó dễ dàng hơn. Nếu sau này có việc dọn nhà, thay đổi về nơi ở là một trong chính những ví dụ của tiểu bang về trường hợp ngân sách có thể cần được điều chỉnh. Bài [kế hoạch chi tiêu cho việc dọn nhà](/vi/blog/self-determination-spending-plan-own-home) nói về bước đó.
 
 ## Câu hỏi thường gặp
 
-**Chương trình có thể trả lương cho tôi, là cha hoặc mẹ, không?** Trong Chương Trình Tự Quyết, đôi khi có thể. Chương trình miễn trừ của tiểu bang cho phép người thân của một người lớn được nhận lương nếu họ đủ điều kiện cung cấp dịch vụ đó và dịch vụ nằm trong kế hoạch chi tiêu. Tuy nhiên, [hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_A.pdf) không cho phép trả lương cho người chịu trách nhiệm pháp lý đối với người tham gia — thường là cha mẹ của trẻ dưới 18 tuổi, và đôi khi là vợ hoặc chồng. Người chăm sóc chính cũng không thể làm nhân viên nhận lương cho dịch vụ chăm sóc thay thế tạm. Nếu quý vị vừa giúp con em mình ra quyết định vừa nhận lương, Dịch Vụ Quản Lý Tài Chính (financial management service, FMS) phải báo cáo đó là khả năng có xung đột lợi ích. Các dịch vụ khác của Trung tâm khu vực có quy định riêng về việc trả lương cho cha mẹ, vì vậy hãy hỏi rõ FMS và điều phối viên dịch vụ trước khi làm bất kỳ giờ nào.
+**Chương trình có thể trả lương cho tôi, là cha hoặc mẹ, không?** Trong Chương Trình Tự Quyết, đôi khi được. Chương trình miễn trừ của tiểu bang cho phép người thân của một người lớn được trả lương nếu họ đủ điều kiện để làm dịch vụ đó, và dịch vụ đó phải có trong kế hoạch chi tiêu. [Hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_A.pdf) không cho trả lương cho bất cứ ai chịu trách nhiệm pháp lý về người đó. Nhìn chung, đó là cha mẹ của trẻ dưới 18 tuổi, và đôi khi là vợ hay chồng. Người chăm sóc chính không thể là người được trả lương để chăm sóc thay thế tạm. Nếu quý vị giúp con em mình ra quyết định và cũng được trả lương, Dịch Vụ Quản Lý Tài Chính (financial management service, FMS) phải báo cáo đây là một trường hợp có thể có xung đột lợi ích. Các dịch vụ khác của Trung tâm khu vực có quy định riêng về việc trả lương cho cha mẹ. Hãy hỏi FMS và điều phối viên dịch vụ trước khi quý vị làm bất kỳ giờ nào.
 
-**Chúng tôi có thể giữ chương trình ban ngày mà vẫn tham gia Chương Trình Tự Quyết không?** Có, miễn là chương trình ban ngày đồng ý nhận thanh toán qua Dịch Vụ Quản Lý Tài Chính (FMS) của quý vị, tức đơn vị thay mặt chi trả cho các nhà cung cấp từ ngân sách. Một nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận vẫn có thể cung cấp dịch vụ trong Chương Trình Tự Quyết. Quý vị nhớ hỏi trước chương trình ban ngày trước khi đưa vào kế hoạch.
+**Chúng tôi có thể giữ chương trình ban ngày mà vẫn tham gia Chương Trình Tự Quyết không?** Có, nếu chương trình ban ngày đồng ý được trả tiền qua Dịch Vụ Quản Lý Tài Chính của quý vị, tức là công ty trả tiền cho các nhà cung cấp từ ngân sách. Một nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận có thể làm nhà cung cấp trong Chương Trình Tự Quyết. Hãy hỏi chương trình ban ngày trước khi quý vị soạn kế hoạch.
 
-**Nhân viên có thể giúp con gái chúng tôi ở nhà trong lúc chúng tôi có mặt không?** Có. Phần mô tả Hỗ Trợ Sinh Sống Trong Cộng Đồng trong chương trình miễn trừ không hề đòi hỏi cha mẹ phải đi vắng. Điều Trung tâm khu vực quan tâm là khoảng thời gian đó phục vụ mục tiêu nào trong IPP, nên quý vị hãy gắn rõ với một mục tiêu cụ thể, chẳng hạn học nấu ăn.
+**Nhân viên có thể giúp con gái chúng tôi ở nhà trong lúc chúng tôi có mặt không?** Phần mô tả Hỗ Trợ Sinh Sống Trong Cộng Đồng trong chương trình miễn trừ không có điều gì đòi hỏi cha mẹ phải đi vắng. Câu mà Trung tâm khu vực của quý vị sẽ hỏi là thời gian đó phục vụ mục tiêu nào trong IPP, nên hãy gắn thời gian đó với một mục tiêu, chẳng hạn học nấu ăn.
 
-**Chúng tôi có thể chuyển số giờ sang việc khác nếu có điều gì không ổn không?** Có, miễn là được chấp thuận trước. Luật cho phép người tham gia điều chuyển tiền giữa các dịch vụ trong năm khi Trung tâm khu vực hoặc nhóm IPP đồng ý.
+**Chúng tôi có thể chuyển số giờ sang việc khác nếu có điều gì không ổn không?** Có, khi được chấp thuận. Luật cho phép người tham gia chuyển tiền giữa các dịch vụ trong năm khi Trung tâm khu vực hoặc nhóm IPP đồng ý.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Tại Bism Supported Living, chúng tôi đồng hành cùng người lớn khắp Quận Los Angeles, kể cả những khách hàng tham gia Chương Trình Tự Quyết. Gia đình vẫn là trung tâm; chúng tôi mang đến sự hỗ trợ thêm qua các dịch vụ như huấn luyện kỹ năng sinh hoạt hằng ngày, hỗ trợ hòa nhập cộng đồng, chăm sóc thay thế tạm, hỗ trợ cá nhân và hỗ trợ đi lại. Dịch vụ nào phù hợp với kế hoạch của con em quý vị vẫn luôn do gia đình, nhóm IPP và Trung tâm khu vực quyết định.
+Bism Supported Living phục vụ người lớn khắp Quận Los Angeles, kể cả những người tham gia Chương Trình Tự Quyết. Trong số các dịch vụ chúng tôi cung cấp có huấn luyện kỹ năng sinh hoạt hằng ngày, hỗ trợ hòa nhập cộng đồng, chăm sóc thay thế tạm, hỗ trợ cá nhân và hỗ trợ đi lại. Quý vị hãy cùng nhóm IPP và Trung tâm khu vực bàn xem dịch vụ nào phù hợp với mục tiêu của mình. Nếu muốn, quý vị có thể mời gia đình cùng tham gia.
 
-Chúng tôi cũng muốn nói thẳng khi nào mình có thể chưa phải lựa chọn phù hợp nhất. Nếu con em quý vị đã có sẵn một người quen tin cậy muốn mời làm việc, việc tự thuê trực tiếp người đó có thể hợp hơn là qua một cơ quan. Còn nếu điều quý vị cần nhất hiện giờ là có người đứng ra kết nối, điều phối mọi đầu việc cho gia đình, xin hỏi điều phối viên dịch vụ về Hỗ Trợ Gia Đình Phối Hợp trước.
+Có thể chúng tôi không phải là nơi phù hợp với quý vị. Nếu con em quý vị muốn một người mà họ đã quen biết, trực tiếp thuê người đó có thể hợp với họ hơn là dùng một cơ quan. Nếu điều quý vị cần nhất là có người phối hợp mọi việc xoay quanh gia đình, trước hết hãy hỏi điều phối viên dịch vụ về Hỗ Trợ Gia Đình Phối Hợp.
 
-Nếu quý vị thấy làm việc với một cơ quan là hướng đi phù hợp, hãy ghi ra hai hoặc ba giờ trong tuần mà gia đình khó xoay xở nhất. Xin gửi cho chúng tôi qua mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Đội ngũ của chúng tôi có nhân viên nói tiếng Việt, tiếng Anh và tiếng Tây Ban Nha.
+Nếu quý vị thấy một cơ quan là phù hợp, hãy ghi ra hai hoặc ba giờ trong tuần mà quý vị khó tìm người trông nom nhất. Xin gửi cho chúng tôi bằng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

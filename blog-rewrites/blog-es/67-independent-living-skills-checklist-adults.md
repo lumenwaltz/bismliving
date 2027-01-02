@@ -4,10 +4,10 @@ slug: "independent-living-skills-checklist-adults"
 lang: es
 title: "Lista de habilidades para la vida independiente: adultos"
 h1: "Lista de verificación de habilidades para la vida independiente para adultos con discapacidades del desarrollo"
-description: "Repase 40 habilidades cotidianas de un adulto con una discapacidad del desarrollo y descubra a qué servicio de California apunta cada respuesta: ILS, IHSS o SLS."
+description: "Revise 40 habilidades diarias de un adulto con una discapacidad del desarrollo y vea a qué servicio de California apunta cada respuesta: ILS, IHSS o SLS."
 keyword: "lista de habilidades para la vida independiente"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "67-independent-living-skills-checklist-adults.md"
 sources:
@@ -50,25 +50,27 @@ image:
 datePublished: 2026-12-31
 ---
 
-Cuando una familia empieza a pensar en mayor independencia para su hijo o hija adulto, es muy común quedarse frente a una pregunta enorme: ¿exactamente qué tipo de apoyo debemos pedir? Esta lista de habilidades para la vida independiente divide el día a día en 40 tareas cotidianas organizadas en ocho grupos, desde preparar una comida hasta responder ante una emergencia. En cada fila, marque una de tres columnas: la hace por su cuenta, necesita que le enseñen o necesita a alguien presente. «Necesita que le enseñen» apunta a la capacitación en habilidades, mientras que «necesita a alguien presente» señala un apoyo directo y continuo.
+¿Puede preparar la cena por su cuenta? ¿Le serviría practicar con alguien o necesita que una persona esté presente cada vez que cocina?
 
-La preparamos para adultos con discapacidades del desarrollo en California y para las familias o personas cercanas que mejor los conocen. Siéntase libre de imprimir esta página o copiar las tablas en una libreta. Piense en ella como una hoja de trabajo práctica para conversar en familia: no es un formulario del estado, no arroja una calificación y no sustituye la evaluación del Centro Regional.
+Piense en esas preguntas al repasar las 40 tareas de esta lista. Están divididas en ocho grupos, desde la cocina hasta las emergencias.
 
-## Cómo llenar la lista juntos
+Es para un adulto con una discapacidad del desarrollo en California y para las personas que lo conocen bien. Puede imprimir esta página o copiar las tablas. La escribimos como una hoja de trabajo para la familia. No es un formulario del estado, no da una puntuación y no reemplaza la evaluación de un Centro Regional.
 
-Invite primero a su ser querido a responder a su manera: hablando, señalando, usando imágenes o un dispositivo. Luego agregue lo que usted observa en la rutina diaria. Si las dos respuestas no coinciden, conserve ambas en lugar de descartar una.
+## Cómo marcar la lista
 
-- **Por su cuenta** significa que la tarea se realiza sin que intervenga otra persona. Usar una alarma en el teléfono, una lista con dibujos o fotos o cajones con etiquetas también cuenta como «por su cuenta».
-- **Necesita que le enseñen** significa que ya puede hacer una parte, o completarla con un recordatorio, y podría ganar confianza a su propio ritmo con práctica guiada.
-- **Necesita a alguien presente** significa que, sin otra persona ahí, la tarea no se haría o no sería segura.
+Deje que el adulto responda primero, a su manera: hablando, señalando, con imágenes o con un dispositivo. Después agregue lo que usted ve. Si la respuesta del adulto y la de usted son distintas, conserve las dos.
 
-Marque lo que ocurrió realmente durante el último mes, no lo que salió bien una sola vez en un día especialmente tranquilo. Si su hijo o hija adulto nunca ha tenido la oportunidad real de intentarlo, anote «no ha probado» al lado de esa fila. A muchos adultos simplemente nunca se les ha dejado acercarse a la estufa ni usar una tarjeta bancaria, y eso no dice nada sobre lo que pueden llegar a aprender.
+- **Por su cuenta** significa que la tarea se hace sin otra persona. Una alarma del teléfono, una lista con dibujos o fotos o un cajón con etiqueta también cuentan como «por su cuenta».
+- **Necesita que le enseñen** significa que puede hacer una parte, o hacerla con un recordatorio, y que podría aprender más con la práctica.
+- **Necesita a alguien presente** significa que, sin una persona ahí, la tarea no se haría o no sería segura.
 
-Y si alguna tarea no resulta relevante para la vida de su ser querido, sáltesela sin problema.
+Marque lo que pasó en el último mes, no lo que pasó una sola vez en un buen día. Si su hijo adulto o su hija adulta nunca ha tenido la oportunidad de intentarlo, escriba «no ha probado» junto a la tarea. Si siempre ha cocinado otra persona, preparar una comida juntos puede ayudarles a ver qué pasos conviene practicar.
+
+Sáltese cualquier línea que no le importe a la persona.
 
 ## La lista: 40 habilidades en ocho grupos
 
-Estos ocho grupos siguen las [13 áreas de habilidades que enumeran las reglas del estado](https://www.law.cornell.edu/regulations/california/17-CCR-56742) para los programas de vida independiente en California, abarcando desde cocina y compras hasta transporte público, autodefensa y seguridad en el hogar. Las 40 tareas concretas dentro de cada grupo son nuestras.
+Los grupos siguen las [13 áreas de habilidades que enumeran las reglas del estado](https://www.law.cornell.edu/regulations/california/17-CCR-56742) para los programas de vida independiente. Esas áreas van desde cocinar y hacer compras hasta el transporte público, la autodefensa y la seguridad en el hogar. Las 40 tareas dentro de los grupos son nuestras.
 
 ### 1. Comida y cocina
 
@@ -150,9 +152,9 @@ Estos ocho grupos siguen las [13 áreas de habilidades que enumeran las reglas d
 | Pasa dos horas en casa sin nadie más, de forma segura | ☐ | ☐ | ☐ |
 | Sabe a quién llamar cuando un plan falla | ☐ | ☐ | ☐ |
 
-## Qué sugieren sus respuestas
+## Qué sugieren las respuestas
 
-Observe el patrón en cada grupo en vez de sumar puntos. Una sola marca en el grupo de seguridad y emergencias puede pesar mucho más que cinco marcas en la cocina.
+Fíjese en el patrón de cada grupo en lugar de sumar un total. Una sola marca en el grupo de seguridad puede importar más que cinco en el de la cocina.
 
 | Sus marcas | Qué sugiere | Qué preguntar |
 |---|---|---|
@@ -162,23 +164,23 @@ Observe el patrón en cada grupo en vez de sumar puntos. Una sola marca en el gr
 | Casi todo «necesita a alguien presente», y vive en su propio hogar o planea hacerlo | Apoyo continuo, no solo lecciones | Servicios de Vida con Apoyo (SLS) |
 | Muchos «no ha probado» | Todavía no se sabe | Oportunidades seguras para intentarlo en casa, y después volver a marcar la lista |
 
-Un recordatorio de seguridad importante: nunca deje a la persona sin compañía para probar si puede con sus medicinas, con la estufa o con pasar tiempo a solas en casa. Acuerde primero esas pruebas con el equipo de planificación.
+No deje a la persona sin compañía para probar si puede con las medicinas, con la estufa o con quedarse en casa sin nadie más. Primero póngase de acuerdo sobre esas tareas con el equipo de planificación.
 
-Los **ILS** consisten en capacitación práctica. La ley estatal establece que los Centros Regionales deben ofrecer ILS a los adultos conforme a su plan, ya sea que vivan en su propia casa o con su familia. (Entre los 18 y los 22 años, un estudiante que sigue en educación especial normalmente debe recurrir primero a la escuela). Los ILS no sirven solo para habilidades nuevas: también acompañan a la persona a mantener habilidades que ya domina. Para ver ejemplos concretos, lea [qué enseñan los ILS](/es/blog/independent-living-skills-training).
+Los **ILS** son capacitación. La ley del estado dice que los Centros Regionales tienen que brindar ILS a los adultos de acuerdo con su plan, ya sea que vivan por su cuenta o con su familia. (De los 18 a los 22 años, un estudiante que sigue en educación especial por lo general tiene que recurrir primero a la escuela). Los ILS también pueden ayudar a alguien a conservar una habilidad que ya tiene. Para ver ejemplos, lea [qué enseñan los ILS](/es/blog/independent-living-skills-training).
 
-**IHSS** es un programa del condado que brinda [ayuda en el hogar a personas con discapacidades que reúnen los requisitos](https://www.cdss.ca.gov/inforesources/ihss) y requiere una determinación de elegibilidad para Medi-Cal. Un trabajador social del condado visita el hogar para observar qué tareas puede hacer su ser querido con seguridad. Recuerde que esta hoja no es un formulario de IHSS y que marcar «por su cuenta» aquí puede incluir una alarma o una lista con fotos. Antes de esa visita, anote la ayuda necesaria en un día difícil, con qué frecuencia ocurre y qué pasaría sin ella.
+**IHSS** es un programa del condado que da [ayuda en el hogar a personas con discapacidades que reúnen los requisitos](https://www.cdss.ca.gov/inforesources/ihss). Requiere una determinación de elegibilidad para Medi-Cal. Un trabajador social del condado hace una visita y observa qué tareas puede hacer la persona de forma segura. Esta lista no es un formulario de IHSS, y aquí «por su cuenta» puede incluir una alarma o una lista con dibujos o fotos. Para esa visita, anote la ayuda que se necesita en un día difícil, con qué frecuencia y qué pasa sin ella.
 
-La **asistencia personal** significa que un trabajador realiza una tarea por la persona o le acompaña para completarla. Según la [lista del estado con las descripciones de los servicios](https://www.dds.ca.gov/wp-content/uploads/2026/02/ServiceCodeDescriptions_January2026.pdf), puede utilizarse dentro del hogar familiar cuando no existe otra ayuda pública disponible, motivo por el cual IHSS suele revisarse primero.
+La **asistencia personal** significa que un trabajador hace una tarea por la persona o la ayuda a hacerla. La [lista del estado con las descripciones de los servicios](https://www.dds.ca.gov/wp-content/uploads/2026/02/ServiceCodeDescriptions_January2026.pdf) dice que se puede usar en el hogar familiar. Es para cuando no hay otra ayuda pública disponible, y por eso IHSS suele mencionarse primero.
 
-Los **SLS** llevan [apoyo al propio hogar de la persona](https://www.law.cornell.edu/regulations/california/17-CCR-58614), con la frecuencia y duración que necesite. No pueden brindarse en el hogar de uno de los padres ni de un tutor (conservator). Para ver cómo se complementan ambos programas al vivir de forma independiente, lea [cómo funcionan juntos IHSS y SLS](/es/blog/ihss-and-supported-living-services).
+Los **SLS** llevan [apoyo al propio hogar de la persona](https://www.law.cornell.edu/regulations/california/17-CCR-58614), con la frecuencia y por el tiempo que se necesite. No se pueden brindar en el hogar de uno de los padres ni de un tutor (conservator). Para ver cómo encajan los dos programas, lea [cómo funcionan juntos IHSS y SLS](/es/blog/ihss-and-supported-living-services).
 
-En la práctica, la mayoría de los adultos termina usando una combinación. Alguien puede necesitar capacitación para tomar el autobús y, al mismo tiempo, contar con una persona a su lado para las medicinas. Ambos servicios pueden coexistir en un mismo plan, y el equipo de planificación decide cuál es la mejor mezcla.
+La mayoría de las personas termina con una combinación. Alguien puede necesitar que le enseñen a usar el autobús y, además, tener a una persona a su lado para las medicinas. Esos pueden ser dos servicios en un mismo plan, y el equipo de planificación decide cuáles convienen.
 
-## Cómo llevar la lista al Centro Regional
+## De la lista al Centro Regional
 
-Pídale a su ser querido que encierre en un círculo hasta tres tareas que más quiera trabajar. Deje que sus prioridades marquen el rumbo, incluso si usted hubiera elegido otras tres: esas elecciones son la semilla de una meta real. Nuestros [20 ejemplos de metas de ILS](/es/blog/independent-living-skills-goals-examples) muestran cómo redactarlas claramente para el Plan del Programa Individual (IPP).
+Encierre en un círculo las tareas que el adulto más quiere cambiar, tres como máximo. Elija las que le importan a esa persona, aunque usted hubiera escogido otras. Esas tareas son el comienzo de una meta. Nuestros [20 ejemplos de metas de ILS](/es/blog/independent-living-skills-goals-examples) muestran cómo redactar una.
 
-Luego, envíe un mensaje breve a su coordinador de servicios:
+Después envíele una nota breve al coordinador de servicios:
 
 > Hola, (nombre del coordinador de servicios):
 >
@@ -188,24 +190,24 @@ Luego, envíe un mensaje breve a su coordinador de servicios:
 >
 > Gracias, (su nombre), (número de teléfono).
 
-El Centro Regional realizará su propia evaluación formal. La ley estatal señala que las evaluaciones deben estar a cargo de personal calificado y realizarse en entornos naturales siempre que sea posible, reuniendo información de la propia persona, su familia y sus amistades. Por eso es completamente razonable pedir que observen cómo cocina en su propia cocina o cómo viaja en un autobús de verdad. Para ver qué sigue paso a paso, consulte [cómo obtener ILS](/es/blog/how-to-get-independent-living-services).
+El Centro Regional hace su propia evaluación. La ley del estado dice que las evaluaciones deberían hacerlas personas calificadas, y en entornos naturales siempre que sea posible. También dice que la información debería venir de la persona, la familia y las amistades. Así que es razonable pedir que observen cómo cocina la persona en su propia cocina y cómo viaja en un autobús de verdad. Para el resto del proceso, vea [cómo obtener ILS](/es/blog/how-to-get-independent-living-services), paso a paso.
 
 ## Preguntas frecuentes
 
-**¿Mi hijo o hija adulto tiene que aprobar una lista de habilidades antes de mudarse?** No. A nadie se le deberían negar los SLS por el tipo o el grado de su discapacidad. Muchas habilidades cotidianas se aprenden *después* de la mudanza, ya con el apoyo en marcha. Nuestro artículo sobre las [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) profundiza en esa pregunta.
+**¿Mi hijo adulto o mi hija adulta tiene que aprobar una lista de habilidades antes de mudarse?** No. A una persona no se le deberían negar los SLS solo por el tipo o el nivel de su discapacidad. Las habilidades se pueden aprender después de la mudanza, con el apoyo ya en marcha. Nuestro artículo sobre las [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) trata esa pregunta.
 
-**¿Cada cuánto deberíamos volver a llenarla?** Al ser una hoja de trabajo familiar, no existe una regla fija; repasarla antes de cada reunión de planificación es un muy buen hábito. Una vez que empiezan los ILS, llenarla dos veces al año resulta especialmente útil porque [las reglas del estado exigen que la agencia](https://www.law.cornell.edu/regulations/california/17-CCR-56720) revise el progreso por lo menos dos veces al año, y así pueden comparar notas.
+**¿Cada cuánto deberíamos volver a llenarla?** No hay ninguna regla para una hoja de trabajo familiar. Hacerlo antes de cada reunión de planificación es una buena costumbre. Si los ILS ya empezaron, dos veces al año tiene sentido, porque [las reglas del estado exigen que la agencia](https://www.law.cornell.edu/regulations/california/17-CCR-56720) revise el progreso por lo menos dos veces al año. Así pueden comparar sus notas.
 
-**¿Y si la escuela o el programa diurno marca las cosas de otra manera?** En realidad, esa diferencia aporta información valiosa. Es muy común que una persona logre una tarea en un entorno y necesite apoyo en otro. Anote dónde se hizo, qué ayudó y quién estuvo presente, y lleve ambas versiones a la reunión.
+**¿Y si la escuela o el programa diurno marca las cosas de otra manera?** Es útil saberlo. Muchas veces las personas hacen una tarea en un lugar y no en otro. Anote dónde se hizo, qué ayudó y quién estaba presente, y lleve las dos versiones a la reunión.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para brindar tanto Servicios de Vida con Apoyo (SLS) como Servicios de Vida Independiente (ILS). Nuestros ILS acompañan a los adultos a desarrollar habilidades clave para vivir con mayor autonomía: presupuesto, cocina, transporte y autodefensa. Como ofrecemos ambos servicios, su familia no tiene que empezar de cero con otra agencia si cambian las necesidades con el tiempo.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Bism ofrece tanto SLS como ILS, así que no tiene que empezar de nuevo con otra agencia si las necesidades cambian.
 
-Si la mayoría de sus marcas están en «necesita a alguien presente» y su hijo o hija adulto vive en casa con usted, lo más conveniente es comenzar con la oficina de IHSS del condado y con su coordinador de servicios, ya que los SLS no se brindan en el hogar de los padres.
+Si la mayoría de sus marcas son «necesita a alguien presente» y su hijo adulto o su hija adulta vive con usted, empiece con la oficina de IHSS del condado y con su coordinador de servicios. Los SLS no son el servicio para el hogar de uno de los padres.
 
-Acompañamos a adultos en todo el Condado de Los Ángeles y estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese centro debe aceptar utilizar nuestros servicios, y nosotros lo confirmamos con gusto con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
-Cuando usted y su ser querido hayan encerrado en un círculo sus tres tareas prioritarias, compártalas con nosotros mediante el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Cuando hayan encerrado en un círculo sus tres tareas, use el formulario «Solicitar servicios» en bismliving.com y díganos cuáles son. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

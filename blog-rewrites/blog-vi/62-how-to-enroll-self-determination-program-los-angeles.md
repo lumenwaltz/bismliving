@@ -4,10 +4,10 @@ slug: "how-to-enroll-self-determination-program-los-angeles"
 lang: vi
 title: "Cách ghi danh vào Chương Trình Tự Quyết tại Los Angeles"
 h1: "Cách ghi danh vào Chương Trình Tự Quyết tại Los Angeles, đếm ngược từ ngày bắt đầu"
-description: "Các bước ghi danh vào Chương Trình Tự Quyết tại Quận Los Angeles, ai lo việc gì và lịch trình đếm ngược từ ngày bắt đầu."
+description: "Các bước ghi danh vào Chương Trình Tự Quyết tại Quận Los Angeles, ai làm việc gì, và lịch trình đếm ngược từ ngày bắt đầu."
 keyword: "cách ghi danh Chương Trình Tự Quyết California"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "62-how-to-enroll-self-determination-program-los-angeles.md"
 internalLinks:
@@ -63,25 +63,27 @@ image:
 datePublished: 2026-12-31
 ---
 
-Để gia nhập Chương Trình Tự Quyết (Self-Determination Program, SDP), gia đình quý vị cần đi qua bốn bước chính: hoàn tất buổi định hướng gồm hai phần của tiểu bang, làm việc với Trung tâm khu vực để lập ngân sách và kế hoạch chi tiêu, rồi đăng ký với một công ty lo việc chi trả. Hiện chưa có một lịch trình chung cho tất cả các Trung tâm khu vực, nên nhiều gia đình thường băn khoăn không biết mọi khâu mất bao lâu. Làm mốc tham khảo, [lịch trình của Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center)](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) đặt cuộc họp bàn về ngân sách vào 12 tuần trước ngày bắt đầu.
+Để tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP), quý vị cần dự đủ hai phần định hướng của tiểu bang, cùng Trung tâm khu vực lập ngân sách và kế hoạch chi tiêu, rồi ghi danh với một công ty lo việc chi trả.
 
-Nếu quý vị vẫn đang cân nhắc xem chương trình có hợp với con em quý vị không, xin đọc trước bài [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
+Thời gian mỗi nơi mỗi khác. Theo [Lịch trình của Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center)](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf), buổi họp bàn về ngân sách diễn ra 12 tuần trước ngày bắt đầu.
+
+Quý vị còn đang cân nhắc? Xin bắt đầu với bài [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
 
 ## Trước khi chọn ngày: buổi định hướng
 
-Mọi thứ bắt đầu từ đây—không ai có thể ghi danh vào Chương Trình Tự Quyết nếu chưa hoàn tất buổi định hướng. [Hội Đồng Tiểu Bang Về Khuyết Tật Phát Triển (State Council on Developmental Disabilities, SCDD)](https://scdd.ca.gov/sdp-orientation/) tổ chức buổi định hướng trực tuyến gồm hai phần, mỗi phần hai giờ, học Phần A trước. Khi chúng tôi kiểm tra vào tháng 12 năm 2026, các lớp diễn ra hằng tháng bằng tiếng Anh và tiếng Tây Ban Nha, và quý vị có thể yêu cầu tiếng Việt cùng các ngôn ngữ khác. Xin xem lịch cụ thể trên trang của Hội Đồng Tiểu Bang.
+Không ai có thể ghi danh vào Chương Trình Tự Quyết (Self-Determination Program, SDP) nếu chưa dự buổi định hướng. [Hội Đồng Tiểu Bang Về Khuyết Tật Phát Triển (State Council on Developmental Disabilities, SCDD)](https://scdd.ca.gov/sdp-orientation/) tổ chức buổi định hướng trực tuyến, gồm hai phần, mỗi phần hai giờ. Phần A học trước. Khi chúng tôi kiểm tra vào tháng 12 năm 2026, các buổi học được tổ chức hằng tháng bằng tiếng Anh và tiếng Tây Ban Nha, và quý vị có thể yêu cầu tiếng Việt và các ngôn ngữ khác. Xin xem trang của Hội Đồng Tiểu Bang để biết ngày học.
 
-Quý vị nhớ chuẩn bị sẵn Mã Số Nhận Dạng Khách Hàng (Unique Client Identifier, UCI) của con em quý vị. Hội Đồng Tiểu Bang cần mã số này trước khi cấp giấy chứng nhận, và thường gửi giấy chứng nhận trong vòng hai tuần sau khi xác nhận đầy đủ thông tin.
+Hãy chuẩn bị sẵn Mã Số Nhận Dạng Khách Hàng (Unique Client Identifier, UCI) của người sẽ tham gia chương trình. Hội Đồng Tiểu Bang hỏi mã số này trước khi gửi giấy chứng nhận. Hội Đồng cho biết giấy chứng nhận thường được gửi trong vòng hai tuần sau khi các thông tin đã được xác nhận.
 
-Nếu gia đình đã hoàn tất buổi định hướng cũ trước ngày 1 tháng 4 năm 2026, chứng nhận đó vẫn còn giá trị.
+Buổi định hướng đã hoàn tất trước ngày 1 tháng 4 năm 2026 vẫn được tính.
 
-Nếu con em quý vị chưa có Medi-Cal, hãy hỏi thăm về việc này ngay bây giờ. Người tham gia chương trình đồng ý nộp đơn xin Medi-Cal nếu có khả năng hội đủ điều kiện, và Trung tâm khu vực phải hỗ trợ nếu cần. Dù vậy, người không hội đủ điều kiện nhận Medi-Cal vẫn có thể tham gia chương trình.
+Nếu người đó chưa có Medi-Cal, xin hỏi về việc này ngay bây giờ. Người tham gia chương trình đồng ý nộp đơn xin Medi-Cal nếu có thể hội đủ điều kiện, và Trung tâm khu vực phải giúp nếu cần. Người không hội đủ điều kiện nhận Medi-Cal vẫn có thể tham gia chương trình.
 
-Khi đã có đủ cả hai giấy chứng nhận, quý vị gửi ngay cho điều phối viên dịch vụ. Khi đó, điều phối viên phải gửi lại cho quý vị ba thứ: bản Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) mới nhất, thông tin về sự hỗ trợ trong giai đoạn chuyển tiếp, và các bước để bắt đầu lập ngân sách.
+Hãy gửi cả hai giấy chứng nhận cho điều phối viên dịch vụ. Sau đó điều phối viên phải đưa cho quý vị ba thứ: bản Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP) mới nhất, thông tin về sự giúp đỡ trong thời gian chuyển tiếp, và các bước để bắt đầu lập ngân sách.
 
 ## Lịch trình, đếm ngược từ ngày bắt đầu
 
-Quận Los Angeles có bảy Trung tâm khu vực. Vào tháng 12 năm 2026, chúng tôi xem trang ghi danh của năm trung tâm: North Los Angeles County, Harbor, Westside, Lanterman và San Gabriel/Pomona. Trong năm nơi đó, chỉ North Los Angeles County đưa ra mốc thời gian từng tuần trong một tờ hướng dẫn đăng ngay tháng đó, còn Harbor ghi một thời hạn duy nhất. Để quý vị dễ hình dung tiến độ, cột thứ hai dùng những ngày ví dụ tự đặt ra dựa trên ngày bắt đầu giả định là ngày 1 tháng 6 năm 2027—không trung tâm nào cam kết sẽ xong nhanh như vậy.
+Quận Los Angeles có bảy Trung tâm khu vực. Vào tháng 12 năm 2026, chúng tôi đã đọc trang ghi danh của năm trung tâm: North Los Angeles County, Harbor, Westside, Lanterman và San Gabriel/Pomona. Trong số đó, chỉ có North Los Angeles County đưa ra thời gian theo từng tuần, trong một tờ hướng dẫn đăng vào tháng đó. Harbor đưa ra một thời hạn. Các ngày trong cột thứ hai là ví dụ tự đặt ra, với ngày bắt đầu giả định là ngày 1 tháng 6 năm 2027. Không trung tâm nào hứa sẽ làm nhanh như vậy.
 
 | Đếm ngược | Ngày ví dụ (tự đặt ra) | Việc phải xong | Ai làm | Thời gian này theo nơi nào |
 |---|---|---|---|---|
@@ -97,44 +99,42 @@ Quận Los Angeles có bảy Trung tâm khu vực. Vào tháng 12 năm 2026, ch�
 | Ngày liền trước | Ngày 31 tháng 5 | Ngày cuối cùng của các dịch vụ cũ | Mọi người | Buổi định hướng của tiểu bang |
 | Bắt đầu | Ngày 1 tháng 6 | Kế hoạch chi tiêu bắt đầu | Mọi người | Buổi định hướng của tiểu bang |
 
-Có một chi tiết nhỏ trên tờ hướng dẫn của North Los Angeles County mà quý vị nên hỏi rõ từ đầu: tờ này vừa ghi kế hoạch chi tiêu phải nộp «chậm nhất là ngày 15 của tháng trước đó», vừa ghi «trước 6 tuần». Hai mốc đó thường rơi vào hai ngày khác nhau, nên quý vị hãy hỏi điều phối viên xem họ áp dụng ngày nào.
+Có một chi tiết trong tờ hướng dẫn của North Los Angeles County mà quý vị nên hỏi lại. Tờ này ghi rằng kế hoạch chi tiêu phải nộp «chậm nhất là ngày 15 của tháng trước đó» và cũng ghi «trước 6 tuần». Đó có thể là hai ngày khác nhau, nên hãy hỏi xem ngày nào được áp dụng.
 
-Quý vị cũng nên chừa thêm thời gian dự phòng phòng khi nhóm chưa thống nhất ngay trong buổi họp đầu. Theo luật tiểu bang, nếu nhóm chưa đồng thuận, phải tổ chức một cuộc họp khác trong vòng 15 ngày, trừ khi người tham gia xin ngày trễ hơn hoặc cả nhóm cùng đồng ý. Quy định này áp dụng tại mọi Trung tâm khu vực, nên hãy tính thêm khoảng thời gian này nếu dự đoán sẽ cần bàn kỹ về số giờ hỗ trợ.
+Nếu nhóm không đồng ý với nhau tại cuộc họp, luật tiểu bang ghi rằng phải có một cuộc họp khác trong vòng 15 ngày, trừ khi người đó xin một ngày trễ hơn hoặc nhóm đồng ý với một ngày trễ hơn. Điều này đúng ở mọi Trung tâm khu vực, nên hãy tính thêm thời gian nếu quý vị nghĩ sẽ có bất đồng về số giờ.
 
-Công ty lo việc chi trả có tên chính thức là Dịch Vụ Quản Lý Tài Chính (financial management service, FMS). Mỗi người tham gia đều có một FMS lo khâu thanh toán, và Trung tâm khu vực trả riêng chi phí này.
+Công ty lo việc chi trả có tên là Dịch Vụ Quản Lý Tài Chính (financial management service, FMS). Mỗi người tham gia đều có một FMS, và Trung tâm khu vực trả tiền cho dịch vụ này.
 
 ## Các trung tâm khác tại Los Angeles hướng dẫn những gì
 
-Nhìn chung các bước ở những trung tâm còn lại khá giống nhau, chỉ sắp xếp theo thứ tự hơi khác:
+Các bước gần như giống nhau, nhưng theo thứ tự khác.
 
-- **Harbor:** [trang ghi danh của trung tâm](https://www.harborrc.org/services/self-determination-program-sdp/) đặt việc chọn FMS ở bước thứ ba, trước khi lập ngân sách. Sau đó, nhóm của Harbor xem xét kế hoạch chi tiêu và gửi lại bản đã duyệt.
-- **Westside:** [tờ hướng dẫn một trang của trung tâm](https://westsiderc.org/wp-content/uploads/2026/05/SDP-Enrollment.pdf) xếp việc chọn FMS—và chọn Người Hướng Dẫn Độc Lập (independent facilitator) nếu quý vị muốn—làm bước thứ hai. Tiếp đến là bản kế hoạch riêng cho từng người (person-centered plan, PCP) để điều phối viên dựa vào đó lập ngân sách. Tờ này không ghi mốc thời gian.
-- **Lanterman:** [trang của trung tâm](https://lanterman.org/client-and-family-services/self-determination-program/sdp-eligibility-and-enrollment/) hướng dẫn báo cho điều phối viên dịch vụ, tham dự buổi định hướng rồi nộp giấy chứng nhận để bắt đầu lập kế hoạch. Trang không nêu mốc thời gian. Quý vị có thể gửi câu hỏi về selfdetermination@lanterman.org.
-- **San Gabriel/Pomona:** lúc chúng tôi kiểm tra, trang của trung tâm vẫn mô tả buổi định hướng cũ chỉ gồm một buổi hai giờ. Quý vị nhớ hoàn tất đủ cả hai phần.
-- **South Central:** lúc chúng tôi kiểm tra, [trang của trung tâm](https://sclarc.org/self-determination-program.php) vẫn ghi chỉ chấp nhận buổi định hướng do chính trung tâm tổ chức. Tuy nhiên, [chỉ thị của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2026/03/D-2026-Self-DeterminationProgram-002.pdf) nêu rõ từ ngày 1 tháng 4 năm 2026, chỉ buổi định hướng của Hội Đồng Tiểu Bang mới hợp lệ. Nếu trung tâm nào nói khác, quý vị có thể hỏi tiểu bang qua SDP@dds.ca.gov.
-- **Eastern Los Angeles:** chúng tôi chưa so sánh quy trình của trung tâm này. Xin hỏi thẳng điều phối viên dịch vụ của quý vị hoặc gửi email đến SDP@elarc.org.
+- **Harbor:** [trang ghi danh của trung tâm](https://www.harborrc.org/services/self-determination-program-sdp/) xếp việc chọn FMS ở bước thứ ba, trước ngân sách. Sau đó nhóm của Harbor xem lại kế hoạch chi tiêu và gửi lại một bản đã được chấp thuận.
+- **Westside:** [tờ hướng dẫn một trang của trung tâm](https://westsiderc.org/wp-content/uploads/2026/05/SDP-Enrollment.pdf) xếp việc chọn FMS, và chọn Người Hướng Dẫn Độc Lập (independent facilitator) nếu quý vị muốn có, ở bước thứ hai. Tiếp theo là bản kế hoạch riêng cho từng người (person-centered plan, PCP). Điều phối viên dùng bản kế hoạch đó để lập ngân sách. Tờ này không đưa ra thời gian nào.
+- **Lanterman:** [trang của trung tâm](https://lanterman.org/client-and-family-services/self-determination-program/sdp-eligibility-and-enrollment/) hướng dẫn báo cho điều phối viên dịch vụ, dự buổi định hướng và nộp giấy chứng nhận; từ đó việc lập kế hoạch bắt đầu. Trang này không đưa ra thời gian nào. Có thể gửi câu hỏi đến selfdetermination@lanterman.org.
+- **San Gabriel/Pomona:** khi chúng tôi kiểm tra, trang của trung tâm vẫn mô tả buổi định hướng cũ, chỉ có một buổi hai giờ. Quý vị cần cả hai phần.
+- **South Central:** khi chúng tôi kiểm tra, [trang của trung tâm](https://sclarc.org/self-determination-program.php) vẫn ghi rằng trung tâm chỉ nhận buổi định hướng của chính mình. [Chỉ thị của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2026/03/D-2026-Self-DeterminationProgram-002.pdf) ghi rằng từ ngày 1 tháng 4 năm 2026, chỉ có buổi định hướng của Hội Đồng Tiểu Bang được tính. Nếu một trung tâm nói khác, xin hỏi tiểu bang qua SDP@dds.ca.gov.
+- **Eastern Los Angeles:** chúng tôi chưa so sánh các bước của trung tâm này. Xin hỏi điều phối viên dịch vụ của quý vị, hoặc viết thư đến SDP@elarc.org.
 
-Một lưu ý hữu ích từ chính buổi định hướng của tiểu bang: bản kế hoạch riêng cho từng người (PCP) là tùy chọn, không bắt buộc. Nếu tờ hướng dẫn của trung tâm liệt kê bước này, quý vị hãy hỏi xem mình có thể đi tiếp mà không cần làm bản PCP riêng hay không.
+Buổi định hướng của chính tiểu bang cho biết quý vị không bắt buộc phải làm thêm một bản kế hoạch riêng cho từng người (PCP). Nếu tờ hướng dẫn của một trung tâm ghi đó là một bước, hãy hỏi xem quý vị có thể tiếp tục mà không cần bản này không.
 
-[Luật tiểu bang](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8) yêu cầu ban hành quy trình thống nhất toàn tiểu bang, kèm thời hạn rõ ràng, chậm nhất vào ngày 1 tháng 3 năm 2027—bao gồm ghi danh, ngân sách, kế hoạch chi tiêu, FMS và hỗ trợ chuyển tiếp. Nếu quý vị đọc bài viết này sau ngày đó, hãy xin điều phối viên dịch vụ bản lịch trình mới của tiểu bang trước tiên.
+[Luật tiểu bang](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8) đòi hỏi phải có các thủ tục chung cho toàn tiểu bang, kể cả thời hạn, chậm nhất là ngày 1 tháng 3 năm 2027. Các thủ tục này phải nói về việc ghi danh, ngân sách, kế hoạch chi tiêu, FMS và sự giúp đỡ trong thời gian chuyển tiếp. Nếu quý vị đọc bài này sau ngày đó, trước tiên hãy xin điều phối viên dịch vụ lịch trình mới của tiểu bang.
 
 ## Những chỗ mất nhiều tuần nhất
 
-Ngay cả khi gia đình rất chủ động, tiến độ thường dễ bị chững lại ở bốn khâu sau:
+**Yêu cầu họp.** Hãy yêu cầu bằng văn bản và ghi lại ngày gửi. Trung tâm khu vực phải tổ chức cuộc họp IPP trong vòng 30 ngày kể từ khi quý vị yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe và sự an toàn của người đó, hoặc để người đó được tiếp tục ở trong nhà của mình. Nếu không ai trả lời tin nhắn của quý vị, xin xem [phải làm gì khi điều phối viên dịch vụ không trả lời](/vi/blog/service-coordinator-not-responding).
 
-**Yêu cầu họp.** Luôn gửi yêu cầu bằng văn bản và giữ lại ngày gửi. Trung tâm khu vực phải tổ chức cuộc họp IPP trong vòng 30 ngày kể từ ngày quý vị yêu cầu, hoặc trong vòng 7 ngày nếu khẩn cấp cho sức khỏe, sự an toàn của người đó hay để giữ chỗ ở hiện tại. Nếu tin nhắn của quý vị bị bỏ ngỏ, xin xem bài [phải làm gì khi điều phối viên dịch vụ không trả lời](/vi/blog/service-coordinator-not-responding).
+**Những nhu cầu không có trong IPP.** Ngân sách được lập từ IPP. Nếu nhu cầu đã thay đổi, hãy nêu ra tại cuộc họp ở mốc 12 tuần, đừng đợi đến khi bản nháp được gửi đến. Bài [cách tính ngân sách](/vi/blog/self-determination-budget-how-calculated) giải thích những gì được tính vào.
 
-**Những nhu cầu chưa có trong IPP.** Ngân sách được tính trực tiếp từ IPP. Nếu nhu cầu của con em quý vị đã thay đổi, hãy nêu ngay ở buổi họp mốc 12 tuần chứ đừng đợi đến khi bản nháp gửi về. Bài [cách tính ngân sách](/vi/blog/self-determination-budget-how-calculated) giải thích từng khoản được tính vào.
+**Kiểm tra lý lịch.** Nếu quý vị định tự thuê người làm để chăm sóc cá nhân, họ cần được tiểu bang chấp thuận (clearance) trước ca làm đầu tiên. [Tiểu bang cho biết](https://www.dds.ca.gov/initiatives/sdp/background-checks/) bước lấy dấu vân tay có thể mất từ 1 đến 90 ngày. Thời gian đó có thể dài hơn cả 12 tuần đếm ngược, nên hãy tìm những người này sớm.
 
-**Kiểm tra lý lịch.** Nếu quý vị định tự thuê người làm để chăm sóc cá nhân, họ phải có chấp thuận lý lịch (clearance) trước ca làm đầu tiên. [Tiểu bang cho biết](https://www.dds.ca.gov/initiatives/sdp/background-checks/) riêng khâu lấy dấu vân tay có thể kéo dài từ 1 đến 90 ngày—lâu hơn cả 12 tuần đếm ngược—vì vậy hãy tìm người sớm.
-
-**Liên lạc với nhà cung cấp dịch vụ quá trễ.** Theo tờ hướng dẫn của North Los Angeles County, người làm và các nhà cung cấp dịch vụ được ghi danh trong bốn tuần cuối. Bởi thế, quý vị nên bắt đầu trao đổi với các cơ quan ngay khoảng thời điểm gửi yêu cầu họp IPP. Ngoài ra, hướng dẫn năm 2024 của tiểu bang cho phép ghi chi phí ước tính và chỉ cần nêu loại nhà cung cấp dịch vụ, còn buổi định hướng năm 2026 lại nói kế hoạch phải chỉ rõ ai sẽ cung cấp từng dịch vụ. Hãy hỏi xem Trung tâm khu vực của quý vị chấp nhận cách nào.
+**Liên lạc với nhà cung cấp quá trễ.** Theo tờ hướng dẫn của North Los Angeles County, người làm và các nhà cung cấp được ghi danh trong bốn tuần cuối. Vì vậy, hãy bắt đầu nói chuyện với các cơ quan vào khoảng lúc quý vị yêu cầu họp IPP. Hướng dẫn năm 2024 của tiểu bang cho phép ghi chi phí ước tính và nói rằng kế hoạch có thể chỉ ghi loại nhà cung cấp. Buổi định hướng năm 2026 của tiểu bang nói rằng kế hoạch phải cho thấy ai sẽ cung cấp từng dịch vụ. Xin hỏi trung tâm của quý vị chấp nhận cách nào.
 
 ## Sự giúp đỡ miễn phí trong lúc quý vị chuẩn bị
 
-Quý vị không phải tự xoay xở một mình. Sau khi xong buổi định hướng, Trung tâm khu vực có thể chi trả cho sự hỗ trợ tiền ghi danh mà không trừ vào ngân sách sau này. [Hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2024/07/Initial_PCP_and_Preenrollment_Transition_Supports.pdf) cho phép tối đa $1,000 cho một bản kế hoạch riêng cho từng người và tối đa 40 giờ hướng dẫn làm thủ tục ghi danh. Trung tâm cũng có thể duyệt thêm tùy từng hoàn cảnh, chẳng hạn khi ngôn ngữ chính của gia đình không phải tiếng Anh hoặc khi gia đình không có ai ở gần phụ giúp.
+Sau buổi định hướng, Trung tâm khu vực có thể trả tiền cho những sự giúp đỡ không lấy từ ngân sách sau này. [Hướng dẫn của tiểu bang](https://www.dds.ca.gov/wp-content/uploads/2024/07/Initial_PCP_and_Preenrollment_Transition_Supports.pdf) cho phép trả tối đa $1,000 cho một bản kế hoạch riêng cho từng người và tối đa 40 giờ hướng dẫn để ghi danh. Có thể được chấp thuận nhiều hơn tùy từng trường hợp, ví dụ khi ngôn ngữ chính của gia đình không phải là tiếng Anh, hoặc khi không có ai ở gần để giúp.
 
-Quý vị hãy yêu cầu khoản hỗ trợ này ngay lúc nộp giấy chứng nhận định hướng.
+Hãy xin sự giúp đỡ này khi quý vị nộp giấy chứng nhận.
 
 ## Một thư quý vị có thể gửi ngay hôm nay
 
@@ -148,24 +148,24 @@ Quý vị hãy yêu cầu khoản hỗ trợ này ngay lúc nộp giấy chứng
 >
 > Xin cảm ơn, (họ tên và số điện thoại của quý vị)
 
-Nếu con em quý vị tự ra quyết định cho mình, thư nên gửi từ chính người đó hoặc ghi rõ rằng người đó đồng ý.
+Nếu người đó tự ra quyết định cho mình, thư nên do chính người đó gửi, hoặc nói rõ rằng người đó đồng ý.
 
 ## Câu hỏi thường gặp
 
-**Dịch vụ có ngưng trong lúc chúng tôi đang ghi danh không?** Không. Buổi định hướng của tiểu bang nêu rõ các dịch vụ trong bản IPP hiện tại vẫn chạy liên tục trong giai đoạn chuyển tiếp và chỉ dừng vào ngày liền trước ngày bắt đầu đã thống nhất. Nếu quý vị đang chuyển từ SLS sang, xin xem thêm bài [chuyển từ sống có hỗ trợ sang chương trình](/vi/blog/switch-from-supported-living-to-self-determination).
+**Dịch vụ có ngưng trong lúc chúng tôi đang ghi danh không?** Không. Buổi định hướng của tiểu bang cho biết các dịch vụ trong IPP hiện tại vẫn tiếp tục trong thời gian chuyển tiếp. Các dịch vụ đó ngưng vào ngày liền trước ngày bắt đầu đã thống nhất. Xin xem [chuyển từ sống có hỗ trợ sang chương trình](/vi/blog/switch-from-supported-living-to-self-determination) nếu quý vị ở trong trường hợp đó.
 
-**Trung tâm khu vực có thể từ chối, hoặc buộc chúng tôi tham gia không?** Luật quy định Trung tâm khu vực không được ép buộc cũng không được ngăn cấm việc tham gia làm điều kiện để nhận các dịch vụ khác. Tuy nhiên, người tham gia vẫn phải đáp ứng quy định của chương trình, như đang nhận dịch vụ của Trung tâm khu vực và không sống trong cơ sở chăm sóc sức khỏe dài hạn được cấp phép. Nếu một người đang ở trong cơ sở như vậy nhưng dự kiến dọn ra trong vòng 90 ngày, họ vẫn có thể yêu cầu bắt đầu lập kế hoạch trước.
+**Trung tâm khu vực có thể từ chối, hoặc buộc chúng tôi tham gia không?** Luật ghi rằng Trung tâm khu vực không được buộc tham gia hay cấm tham gia làm điều kiện để nhận các dịch vụ khác. Tuy vậy, người đó phải đáp ứng các quy định của chương trình, chẳng hạn đang nhận dịch vụ của Trung tâm khu vực và không sống trong một cơ sở chăm sóc sức khỏe dài hạn được cấp phép. Người đang ở trong một cơ sở như vậy và dự kiến sẽ dọn ra trong vòng 90 ngày có thể yêu cầu bắt đầu lập kế hoạch.
 
-**Nếu chúng tôi đổi ý sau khi bắt đầu thì sao?** Người tham gia có thể rời chương trình bất cứ lúc nào, và Trung tâm khu vực có trách nhiệm bảo đảm dịch vụ không bị gián đoạn. Lưu ý rằng người tự nguyện rời chương trình sẽ không thể quay lại trong ít nhất 12 tháng, và sau đó cần đáp ứng lại điều kiện tham gia cùng sự chấp thuận của nhóm lập kế hoạch.
+**Nếu chúng tôi đổi ý sau khi bắt đầu thì sao?** Người đó có thể rời chương trình bất cứ lúc nào, và Trung tâm khu vực phải bảo đảm dịch vụ không bị gián đoạn. Người tự nguyện rời chương trình không thể tham gia lại trong ít nhất 12 tháng, và sau đó phải đáp ứng lại các quy định để được tham gia và được nhóm lập kế hoạch chấp thuận.
 
-**Nếu chúng tôi dọn đến một nơi khác trong Quận Los Angeles thì sao?** Người tham gia vẫn có thể ở lại trong chương trình khi chuyển sang khu vực của một Trung tâm khu vực khác, miễn là vẫn hội đủ điều kiện. Quý vị chỉ cần báo trước cho cả hai trung tâm trước khi dọn nhà.
+**Nếu chúng tôi dọn đến một nơi khác trong Quận Los Angeles thì sao?** Người tham gia có thể ở lại trong chương trình sau khi dọn đến khu vực của một Trung tâm khu vực khác, miễn là vẫn còn hội đủ điều kiện. Hãy báo cho cả hai trung tâm trước khi dọn nhà.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Tại Bism Supported Living, chúng tôi là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), đồng thời đồng hành cùng những người tham gia Chương Trình Tự Quyết khắp Quận Los Angeles. Chúng tôi không ghi danh thay cho gia đình hay ấn định ngân sách; phần đó thuộc về gia đình và Trung tâm khu vực. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết khắp Quận Los Angeles. Chúng tôi không ghi danh cho ai và không ấn định ngân sách; đó là việc giữa gia đình và Trung tâm khu vực. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Phần chúng tôi góp sức nằm ở khâu nhà cung cấp dịch vụ trong lịch trình của quý vị. Bism có thể cùng gia đình quý vị bắt đầu lên kế hoạch ngay cả trước khi ngân sách và kế hoạch chi tiêu được duyệt, còn phần hỗ trợ trả qua chương trình sẽ bắt đầu đúng ngày khởi động của con em quý vị. Nếu quý vị đang cân nhắc tự thuê người làm, xin so sánh trước qua bài [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers). Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Trong lịch trình này, phần của chúng tôi là phần nhà cung cấp dịch vụ. Bism có thể bắt đầu cùng quý vị lên kế hoạch trước khi ngân sách và kế hoạch chi tiêu của quý vị được chấp thuận. Sự hỗ trợ được trả qua chương trình bắt đầu vào ngày bắt đầu của người đó. Nếu quý vị muốn tự thuê người làm hơn, trước tiên hãy so sánh [thuê một cơ quan hay tự thuê người làm](/vi/blog/self-determination-hire-agency-or-own-workers). Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Khi quý vị đã có ngày họp IPP, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Khi quý vị đã có ngày họp IPP, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

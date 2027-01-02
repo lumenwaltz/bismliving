@@ -2,10 +2,10 @@
 number: 55
 slug: "regional-center-purchase-of-service-authorization"
 title: "What Is a Regional Center Purchase of Service Authorization (and Why Services Wait for It)?"
-description: "Told you're waiting for the POS? Learn what a Regional Center purchase of service authorization is, why agencies wait for it, and what to do if it stalls."
+description: "Told you are waiting for the POS? What a Regional Center purchase of service authorization is, why agencies wait for it, and what to do if it stalls."
 keyword: "regional center purchase of service authorization"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/how-long-to-start-supported-living-services"
@@ -21,82 +21,80 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-The IPP meeting went well. Everyone agreed that supported living is the right path, you picked an agency you feel good about, and then you hear a phrase that stops everything cold: "We're waiting for the POS." Suddenly, everything sits on hold until that document comes through.
+"We're waiting for the POS." If you've already agreed on services at your Individual Program Plan (IPP) meeting and chosen an agency, you may be wondering what else needs to happen before the first visit.
 
-If you're stuck in that waiting period, this guide breaks down what a purchase of service authorization actually is, why agencies have to wait for it, where it fits into starting Supported Living Services (SLS), and what steps you can take if things seem stalled.
+This guide explains what a purchase of service authorization is, why agencies wait for it, where it fits in getting Supported Living Services (SLS), and what you can do if it seems stuck.
 
 ## What "POS" means
 
-The Department of Developmental Services (DDS) puts it plainly: "A purchase of service (POS) is created when a regional center pays a provider (also called a vendor) to deliver a service to a regional center client." Simply put, the POS is the payment mechanism the Regional Center uses to fund the services written into your loved one's Individual Program Plan (IPP). For the bigger picture of how the system works, see [what a Regional Center does](/blog/what-regional-centers-do).
+The Department of Developmental Services (DDS) puts it simply: "A purchase of service (POS) is created when a regional center pays a provider (also called a vendor) to deliver a service to a regional center client." In other words, the POS is how the Regional Center pays for the services in your loved one's Individual Program Plan (IPP). For the bigger picture, see [what a Regional Center does](/blog/what-regional-centers-do).
 
-The **authorization** itself is the Regional Center's official approval to pay a specific provider for a specific service for one person. Under state rules, an authorization must be obtained from the Regional Center for every service it pays for. It's normally issued in writing, and it can be sent electronically.
+The **authorization** is the Regional Center's approval to pay a particular provider for a particular service for one person. State rules say an authorization must be obtained from the Regional Center for every service it pays for. It is normally in writing, and it can be electronic.
 
-Lanterman Regional Center outlines how this works on its website: the service coordinator "may request authorization for funding," and "the provider receives a written authorization before services begin."
+Lanterman Regional Center describes the steps on its website: the service coordinator "may request authorization for funding," and "the provider receives a written authorization before services begin."
 
 ## Why services wait for it
 
-State rules require that the authorization come **before** support starts. An agency can bill only for services that were actually delivered and that the Regional Center authorized ahead of time. Regional Centers are very direct about this:
+State rules say the authorization must come **before** the service. An agency may bill only for services that were actually provided and that the Regional Center authorized. Regional Centers repeat this in their own words:
 
 - Lanterman "only reimburses providers for services that are included in the IPP and delivered after an authorization is received."
 - Westside Regional Center tells its providers they "should not provide any service for a regional center without written authorization for payment from the regional center."
 
-So when an agency tells you it's waiting on the authorization, it isn't dragging its feet—it's following state rules.
+So when an agency says it is waiting for the authorization, it is following the rules, not stalling.
 
-There is one narrow exception. In an emergency when no one at the Regional Center can be reached (such as overnight or on a weekend), a provider can be authorized after the fact. Even then, the Regional Center has to be notified within five working days and must agree that the service was necessary and appropriate.
+There is one narrow exception. In an emergency, when no one at the Regional Center can be reached (for example at night or on a weekend), a provider can be authorized afterwards. The Regional Center has to be told within five working days and has to agree the service was necessary and appropriate.
 
 ## Where the authorization fits in getting SLS
 
-When you're setting up supported living, there's usually more than one authorization along the way:
+For supported living there is usually more than one authorization along the way:
 
-1. **The IPP meeting.** Your team agrees on the services your loved one needs. At the end of the meeting, the Regional Center must give you a list of the agreed services showing—when known—the projected start date, how often the service will happen, for how long, and which provider will deliver it.
-2. **Signing the plan.** Your loved one (or their parent, conservator, or authorized representative) signs the IPP or the list of agreed services before anything begins. If you disagree with one part of the plan, you can note that right on the document, and the parts everyone agreed on can still move forward.
-3. **The agency's SLS assessment.** Some Regional Centers issue a separate authorization so the agency you chose can complete its assessment. North Los Angeles County Regional Center, for instance, authorizes an assessment for the provider a family chooses.
-4. **The Regional Center's review.** Before purchasing a service, each Regional Center has to verify that the request follows its own DDS-approved purchase of service policies and that other sources of support, such as In-Home Supportive Services (IHSS), are used first where they apply.
-5. **The authorization for ongoing SLS.** Once the plan is finalized, the Regional Center authorizes the agency to provide the approved hours. Under Lanterman's written standard, for example, SLS is authorized for up to 12 months at a time and reviewed each year. Lanterman may also pay an agency for up to three months before a move to help find housing and line up supports.
+1. **The IPP meeting.** The team agrees on services. At the end, the Regional Center must give you a list of the agreed services with, if known, the projected start date, how often, for how long, and the provider.
+2. **Signing.** The person (or their parent, conservator or authorized representative) signs the IPP or the list before services start. If you disagree with part of it, you can say so on the plan, and the parts you agree with can still start.
+3. **The agency's SLS assessment.** Some Regional Centers authorize the chosen agency to do the assessment. North Los Angeles County Regional Center, for example, authorizes an assessment for the provider a family chooses.
+4. **The Regional Center's review.** Before buying a service, each Regional Center must check that it follows its own purchase of service policies (approved by DDS) and that other sources of help, such as In-Home Supportive Services (IHSS), are used first where they apply.
+5. **The authorization for SLS.** Once the plan is agreed, the Regional Center authorizes the agency to provide the hours in it. Lanterman's written standard, for example, says SLS is authorized for up to 12 months at a time and reviewed each year. Lanterman may also pay an agency for up to three months before a move to help find a home and arrange support.
 
-Because every Regional Center handles the exact sequence a little differently, ask yours how its process works. For the full timeline from start to move-in, see [how long it takes to get supported living services](/blog/how-long-to-start-supported-living-services).
+Details differ by Regional Center, so ask yours how it works. For the whole timeline, see [how long it takes to get supported living services](/blog/how-long-to-start-supported-living-services).
 
 ## How long should it take?
 
-We found no fixed deadline in state law for how fast an authorization must be issued. What the law does require is that the IPP include an approximate start date for each service along with timelines for the steps needed to get it going. Those dates are your clearest benchmark: if they come and go with nothing starting, it's completely reasonable to follow up and ask why.
+We found no deadline in state law for this step. The law does say the IPP must give an approximate start date for each service and timelines for the steps needed to begin it. Those dates are your best yardstick: if they pass and nothing has started, it is reasonable to ask why.
 
 ## What to do while you wait
 
-Waiting in the dark is frustrating, so a few quick checks can keep things moving:
-
-- **Double-check that you signed.** Services can't begin until the IPP or the list of agreed services is signed.
-- **Check the projected start date** in the IPP and on the list of agreed services.
-- **Follow up with your service coordinator in writing:** ask whether the authorization has been sent to the agency, which service it covers, how many hours were approved, and what start date is listed. Save a copy of your message.
-- **Check in with the agency** to confirm whether it received the authorization and whether the details match your plan.
-- **Request an IPP meeting** if the projected dates have already passed. You have the right to ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request—or within 7 days if it's urgent for your loved one's health and safety or to keep them in their home.
-- **Reach out for backup if you're stuck.** Our guide on [when your service coordinator is not responding](/blog/service-coordinator-not-responding) walks through your next options. You can also contact DDS's Ombudsperson office, which helps clients and families run into fewer roadblocks when accessing services (877-658-9731, Ombudsperson@dds.ca.gov).
+- **Check that you signed.** Services start only after the IPP or the list of agreed services is signed.
+- **Look up the start date** in the IPP and on the list of agreed services.
+- **Ask your service coordinator in writing:** has the authorization been sent to the agency, for which service, how many hours, and from what date? Keep a copy of your message.
+- **Ask the agency** whether it has received the authorization and whether it matches the plan.
+- **Ask for an IPP meeting** if the dates have passed. You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
+- **Get help if you are stuck.** See our guide on [when your service coordinator is not responding](/blog/service-coordinator-not-responding). DDS's Ombudsperson office helps clients and families who have problems accessing their services (877-658-9731, Ombudsperson@dds.ca.gov).
 
 ## Should an agency start before the authorization arrives?
 
-Usually not, outside the narrow emergency exception mentioned above. Regional Centers only pay for services they've authorized. On top of that, state rules allow an agency to bill the person or family directly for services the family requested that the Regional Center didn't authorize. Before you ever say yes to starting early, get in writing who will be responsible for paying.
+Usually not, outside the emergency exception above. Regional Centers pay only for services they authorized. State rules also allow an agency to bill the person or family for services the family asked for that the Regional Center did not authorize. Before agreeing to any early start, get in writing who will pay.
 
-Once services are authorized, the agency must accept the state's rate as payment in full and cannot charge your family anything extra for those services.
+Once services are authorized, the agency must accept the state's rate as payment in full and may not charge the family extra for those services.
 
 ## If the authorization does not match the plan
 
 If the Regional Center decides not to fund a service you asked for, it must send you a written notice within five business days of that decision, unless you agreed to it.
 
-Similarly, if the Regional Center decides to approve fewer hours than your plan calls for—or to cut or end an existing service—without your agreement, it must send you a written notice. You have 60 days from the day you receive that notice to appeal. If the Regional Center is cutting or ending a service your loved one already receives and you want services to keep going during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
+If the Regional Center decides to give fewer hours than the plan, or to cut or end a service in it, without your agreement, it must send you a written notice. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
 
-Once that authorization lands and support begins, our guide to [the first 30 days with a new SLS agency](/blog/first-30-days-with-a-new-sls-agency) walks through what to expect next.
+Once services do start, our guide to [the first 30 days with a new SLS agency](/blog/first-30-days-with-a-new-sls-agency) covers what comes next.
 
 ## Frequently asked questions
 
-**Is the authorization the same as the IPP?** No. The IPP is the plan your team agrees on and signs. The authorization is the Regional Center's approval to pay a specific provider for a service in that plan. Services have to wait for both.
+**Is the authorization the same as the IPP?** No. The IPP is the plan you agree on and sign. The authorization is the Regional Center's approval to pay a specific provider for a service in that plan. Services wait for both.
 
-**Who receives the authorization?** The provider does. Lanterman, for example, states that the provider receives a written authorization before services begin. Your family receives the list of agreed services at the end of the IPP meeting.
+**Who receives the authorization?** The provider. Lanterman, for example, says the provider receives a written authorization before services begin. Your family receives the list of agreed services at the end of the IPP meeting.
 
-**Does an authorization last forever?** Not for SLS at Lanterman, for example: it authorizes SLS for up to 12 months at a time and reviews it every year. Other Regional Centers set their own terms, so ask your service coordinator how yours handles renewals.
+**Does an authorization last forever?** Not for SLS at Lanterman, for example: it authorizes SLS for up to 12 months at a time and reviews it each year. Other Regional Centers set their own terms, so ask yours.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center—and if a different Regional Center serves your family, it simply has to agree to use our services, which we'll check on with your service coordinator. We're ready to start the assessment as soon as the Regional Center authorizes it. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our team speaks English, Spanish, and Vietnamese. You can learn more about [Bism's SLS and ILS services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. We can start the assessment as soon as the Regional Center authorizes it. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, fill out the Request services form on bismliving.com and we'll reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

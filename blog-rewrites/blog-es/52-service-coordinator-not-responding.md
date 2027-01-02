@@ -3,10 +3,10 @@ number: 52
 slug: "service-coordinator-not-responding"
 lang: es
 title: "¿Su coordinador de servicios del Centro Regional no responde? Cómo hacer que las cosas avancen"
-description: "¿Su coordinador de servicios no responde? A quién llamar en cada Centro Regional de LA, los plazos que marca la ley y dónde pedir ayuda externa."
+description: "¿Su coordinador de servicios no responde? A quién llamar en cada Centro Regional de LA, los plazos de la ley y dónde conseguir ayuda externa."
 keyword: "coordinador de servicios del centro regional no responde"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "52-service-coordinator-not-responding.md"
 internalLinks:
@@ -23,27 +23,29 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Usted dejó un mensaje de voz la semana pasada y luego envió un correo electrónico de seguimiento. La fecha prevista para el siguiente paso en el plan de su ser querido ya pasó y nadie le ha devuelto la llamada. A veces hay un motivo completamente común, como un permiso, unas vacaciones o un cambio de coordinador. Sea cual sea la razón, los servicios de la persona no tendrían por qué quedar estancados mientras usted espera. Muchos Centros Regionales ofrecen vías de respaldo justamente para estos casos, y la ley fija plazos concretos en los que usted puede apoyarse.
+Dejó un mensaje de voz y luego envió un correo electrónico. Ya pasó la fecha que figura en el plan y sigue sin respuesta.
+
+Muchos Centros Regionales ofrecen otra vía de contacto cuando el coordinador no está disponible. Al volver a comunicarse, tenga a mano la solicitud original y las fechas en que llamó o escribió.
 
 ## De qué es responsable un coordinador de servicios
 
-Cada cliente de un Centro Regional tiene un coordinador de servicios asignado. Según la ley, esa persona es responsable de llevar a cabo, supervisar y dar seguimiento al Plan del Programa Individual (IPP), lo que incluye gestionar los servicios incluidos en el plan. El Departamento de Servicios de Desarrollo (DDS) define al coordinador de servicios como su contacto principal en el Centro Regional. Para ver el panorama completo, consulte [lo que hacen un Centro Regional y un coordinador de servicios](/es/blog/what-regional-centers-do).
+Cada cliente de un Centro Regional tiene un coordinador de servicios asignado. La ley hace a esa persona responsable de llevar a cabo, supervisar y dar seguimiento al Plan del Programa Individual (IPP), lo que incluye conseguir los servicios que indica el plan. El Departamento de Servicios de Desarrollo (DDS) dice que el coordinador de servicios es su contacto principal en el Centro Regional. Para ver el panorama completo, consulte [lo que hacen un Centro Regional y un coordinador de servicios](/es/blog/what-regional-centers-do).
 
 ## Paso 1: Haga que su mensaje sea fácil de atender
 
-Cuando un coordinador atiende a decenas de familias, un mensaje claro y puntual facilita una respuesta rápida. Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman) recomienda incluir estos tres datos en todo mensaje telefónico:
+Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman) sugiere que todo mensaje telefónico incluya:
 
 - Su nombre completo y el nombre completo de la persona que recibe los servicios
 - Un número de teléfono y los mejores horarios para devolverle la llamada
 - El motivo concreto de su llamada
 
-Enviar un correo electrónico también conviene mucho, porque deja un registro con fecha. Lleve además una bitácora sencilla: anote la fecha y la hora en que llamó, con quién habló, qué le indicaron y cuándo dejó mensajes de voz o mandó correos electrónicos. La propia guía del DDS para familias sugiere llevar este registro.
+El correo electrónico también es útil, porque le da un registro con fecha. Lleve un registro sencillo: la fecha y la hora en que llamó, con quién habló, qué le dijeron y cuándo dejó mensajes de voz o envió correos electrónicos. La guía del DDS para familias sugiere llevar este tipo de registro.
 
-Si hay un asunto que no puede esperar hasta la próxima reunión, expréselo sin rodeos. El DDS les recuerda a las familias que, cuando necesitan algo de inmediato, deben hacérselo saber directamente a su coordinador de servicios.
+Si algo no puede esperar hasta la próxima reunión, dígalo claramente. El DDS les dice a las familias que, si necesitan algo de inmediato, se lo hagan saber a su coordinador de servicios.
 
 ## Paso 2: Use la vía de respaldo de su Centro Regional
 
-No encontramos una regla estatal única sobre qué tan rápido debe contestar un coordinador de servicios; cada Centro Regional establece sus propios criterios. Según lo que verificamos en diciembre de 2026, esto es lo que publicaban los sitios web de varios Centros Regionales del Condado de Los Ángeles:
+No encontramos una regla estatal sobre qué tan rápido tiene que responder un coordinador de servicios. Varios Centros Regionales del Condado de Los Ángeles publican sus propias reglas. Según lo que verificamos en diciembre de 2026, esto es lo que decían sus sitios web:
 
 | Centro Regional | Tiempo de respuesta que indica | Si no recibe respuesta | Asuntos urgentes o fuera del horario de oficina |
 |---|---|---|---|
@@ -54,56 +56,54 @@ No encontramos una regla estatal única sobre qué tan rápido debe contestar un
 | San Gabriel/Pomona | No se indica en la página que leímos | El equipo de guardia (On-Duty Team) ayuda cuando usted no logra comunicarse con el personal: Ondutyteam@sgprc.org o (909) 620-7722, en horario de oficina | Número principal (909) 620-7722, que aparece como disponible las 24 horas del día, los 7 días de la semana |
 | Eastern Los Angeles (Este de Los Ángeles, ELARC) | No se indica en la página que leímos | No se indica en la página que leímos | Sus líneas de oficina tienen un servicio de contestación fuera del horario de oficina: Alhambra (626) 299-4700, Whittier (562) 698-0146 |
 
-La página de Westside data de 2022, por lo que conviene confirmar esos detalles directamente con Westside. La página de contacto de South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles) publica su número principal, (213) 744-7000, pero no encontramos sus reglas para comunicarse con el personal. En cualquier centro, siempre puede marcar la línea principal y preguntar quién atiende las llamadas mientras un coordinador está ausente. NLACRC también recuerda que, ante una emergencia médica, debe llamar al 9-1-1.
+La página de Westside es de 2022, así que confirme los datos con Westside. La página de contacto de South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles) indica su número principal, (213) 744-7000, pero no encontramos sus reglas para comunicarse con el personal. En cualquier centro, usted puede llamar a la línea principal y preguntar quién atiende las llamadas cuando un coordinador está ausente. NLACRC agrega que, en una emergencia médica, usted debe llamar al 9-1-1.
 
-## Paso 3: Haga la solicitud por escrito y apóyese en las fechas de la ley
+## Paso 3: Haga la solicitud por escrito y use las fechas de la ley
 
-Incluso si cuesta obtener respuesta por teléfono, la ley establece plazos claros con los que usted cuenta:
+Algunas reglas le dan fechas firmes, pase lo que pase con su coordinador:
 
-- Puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene la obligación de realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
-- El IPP debe incluir una fecha aproximada de inicio para cada servicio y los plazos de los pasos necesarios para ponerlo en marcha. Si esas fechas ya pasaron, escríbalo y pregunte qué está frenando el proceso y quién tiene a su cargo el siguiente paso. Nuestra guía sobre [cuánto se tarda en empezar la vida con apoyo](/es/blog/how-long-to-start-supported-living-services) explica cada etapa.
-- Si no ha tenido una reunión o visita en persona durante los últimos 12 meses, el Centro Regional debe programar una en un horario y lugar que le resulten convenientes a usted.
+- Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
+- El IPP tiene que indicar una fecha aproximada de inicio para cada servicio y los plazos de los pasos necesarios para comenzarlo. Si esas fechas ya pasaron, dígalo por escrito y pregunte qué está deteniendo las cosas y quién es responsable del siguiente paso. Nuestra guía sobre [cuánto se tarda en empezar la vida con apoyo](/es/blog/how-long-to-start-supported-living-services) explica las etapas.
+- Si no ha tenido una reunión o una visita en persona en los últimos 12 meses, el Centro Regional tiene que realizar una en un horario y un lugar que le convengan a usted.
 
-Si está solicitando un servicio nuevo, como Servicios de Vida con Apoyo (SLS) o Servicios de Vida Independiente (ILS), [nuestra carta de solicitud de ejemplo](/es/blog/letter-requesting-supported-living-services) muestra exactamente qué incluir.
+Si está pidiendo un servicio nuevo, como Servicios de Vida con Apoyo (SLS) o Servicios de Vida Independiente (ILS), [nuestra carta de solicitud de ejemplo](/es/blog/letter-requesting-supported-living-services) muestra qué incluir.
 
 ## Paso 4: Pida otro coordinador de servicios
 
-Si siente que la relación de trabajo simplemente no está funcionando, el DDS confirma que usted puede pedir un nuevo coordinador de servicios. La ley establece que un coordinador continúa a cargo de un plan solo si todos están de acuerdo, así que solicitar un cambio está dentro de sus derechos. Además, si el Centro Regional cambia de manera permanente a su coordinador, debe avisarle por escrito dentro de los 10 días hábiles.
+Si la relación no está funcionando, el DDS dice que usted puede pedir otro coordinador de servicios. La ley dice que un coordinador de servicios puede seguir a cargo de un plan solo si todos están de acuerdo, así que usted puede pedir un cambio. Si el Centro Regional cambia a su coordinador de forma permanente, tiene que avisarle por escrito dentro de los 10 días hábiles.
 
-La forma de solicitarlo depende de cada Centro Regional. Lanterman indica comunicarse con el gerente regional de su unidad, y señala que cada año se consulta a las familias si desean continuar con su coordinador actual. La página de Westside recomienda comunicárselo a su coordinador o al supervisor del coordinador. Cuando llegue un nuevo coordinador, enviarle un resumen breve de cómo va el caso junto con una copia de su registro ayuda a ponerse al día con rapidez.
+La forma de pedirlo varía según el Centro Regional. Lanterman dice que se comunique con el gerente regional de su unidad, y que cada año se les pregunta a las familias si quieren conservar a su coordinador. La página de Westside dice que se lo diga a su coordinador o al supervisor del coordinador. Cuando empieza un nuevo coordinador, ayuda enviarle un resumen corto de cómo están las cosas y una copia de su registro.
 
 ## Paso 5: Consiga ayuda externa
 
-Usted no tiene por qué lidiar con el silencio por su cuenta. Hay dos recursos estatales pensados para orientar y acompañar a las familias y a los clientes:
+- **Office of the Developmental Services Ombudsperson (Oficina del Defensor del Pueblo del DDS, una oficina neutral que orienta pero no representa a la familia).** Es una oficina independiente dentro del DDS que abrió en octubre de 2025. Ayuda solo cuando se lo piden, explica los derechos y ofrece orientación neutral, y el DDS dice que puede escuchar quejas y ayudarle a organizar una reunión con su Centro Regional. No actúa como su representante en una apelación. Llame al 1-877-658-9731 (de 10 a.m. a 3 p.m., de lunes a viernes, excepto días feriados; en inglés y en español, con intérprete si lo pide) o escriba a Ombudsperson@dds.ca.gov.
+- **Office of Clients' Rights Advocacy (Oficina de Defensa de los Derechos de los Clientes, OCRA).** Forma parte de Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad). Ofrece información legal, asesoramiento y representación gratuitos a los clientes de los Centros Regionales, y los familiares pueden pedirle que defienda los derechos del cliente. Llame al 1-800-390-7032 (TTY 877-669-6023).
 
-- **Office of the Developmental Services Ombudsperson (Oficina del Defensor del Pueblo del DDS, una oficina neutral que orienta pero no representa a la familia).** Es una oficina independiente dentro del DDS que abrió en octubre de 2025. Interviene solo cuando se lo solicitan, explica los derechos y ofrece orientación imparcial; además, el DDS señala que puede escuchar quejas y ayudarle a concretar una reunión con su Centro Regional. No representa a la familia en una apelación. Llame al 1-877-658-9731 (de 10 a.m. a 3 p.m., de lunes a viernes, excepto días feriados; en inglés y español, con intérprete si lo pide) o escriba a Ombudsperson@dds.ca.gov.
-- **Office of Clients' Rights Advocacy (Oficina de Defensa de los Derechos de los Clientes, OCRA).** Forma parte de Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad). Brinda información legal, asesoramiento y representación gratuitos a los clientes de los Centros Regionales, y los familiares pueden pedirle que defienda los derechos del cliente. Llame al 1-800-390-7032 (TTY 877-669-6023).
-
-En nuestra guía de [ayuda gratuita de defensa en el Condado de Los Ángeles](/es/blog/free-advocacy-help-los-angeles-county) encontrará las oficinas locales. Acudir a la próxima reunión con una persona de apoyo a su lado también puede marcar la diferencia; consulte [cómo llevar a un defensor a su reunión del IPP](/es/blog/bringing-an-advocate-to-your-ipp-meeting).
+Nuestra guía de [ayuda gratuita de defensa en el Condado de Los Ángeles](/es/blog/free-advocacy-help-los-angeles-county) indica las oficinas locales. Tener a una persona de apoyo con usted en la próxima reunión también puede ayudar; consulte [cómo llevar a un defensor a su reunión del IPP](/es/blog/bringing-an-advocate-to-your-ipp-meeting).
 
 ## Cuando no es solo lentitud: decisiones, quejas y quejas formales
 
-A veces el problema no es una demora, sino una decisión con la que usted no está de acuerdo. En ese caso corresponde una apelación, no una queja. Cuando el Centro Regional rechaza una solicitud, debe contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito en el que explique los motivos y sus derechos de apelación. Conviene actuar pronto: usted dispone de 60 días a partir del día en que recibe el aviso para apelar. Si el Centro Regional va a reducir o terminar un servicio que usted ya recibe y desea que siga activo mientras se resuelve la apelación, esta debe enviarse o recibirse dentro de los 30 días posteriores a recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor.
+Si el Centro Regional tomó una decisión con la que usted no está de acuerdo, eso es una apelación, no una queja. Si el Centro Regional le dice que no a su solicitud, tiene que contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito que explique las razones y sus derechos de apelación. Actúe rápido. Usted tiene 60 días para apelar, a partir del día en que recibió el aviso. Si el Centro Regional va a reducir o terminar un servicio que usted ya recibe y usted quiere que continúe durante la apelación, su apelación tiene que enviarse o recibirse dentro de los 30 días después de recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor.
 
-Si usted considera que se está negando indebidamente un derecho, existe un procedimiento aparte, que además está próximo a cambiar:
+Si usted cree que se está negando indebidamente un derecho, hay un proceso aparte, y va a cambiar pronto:
 
-- **Una queja sobre derechos individuales, hasta el 31 de enero de 2027.** Envíe el formulario DS 255 del estado, o una carta firmada y fechada, al director del Centro Regional, quien debe entregarle una propuesta de solución por escrito dentro de 20 días hábiles. Si no queda conforme, tiene 15 días hábiles desde que recibe esa propuesta para enviar la queja por escrito al director del Departamento de Servicios de Desarrollo (DDS).
-- **Una queja formal (grievance), a partir del 1 de febrero de 2027.** Las quejas formales se presentan ante el DDS en línea, de manera oral o por escrito, y pueden ser presentadas por la persona, su representante autorizado u otra persona con su consentimiento por escrito. A partir de la fecha en que el DDS remite la queja formal al Centro Regional, este dispone de 60 días para enviar un plan de solución por escrito (plazo que puede extenderse hasta por 14 días), y usted tiene 15 días desde que recibe el plan para pedir al DDS que lo revise. Primero, el DDS verifica si el caso corresponde a una queja formal y, si no corresponde, debe ayudarle a ubicar el procedimiento adecuado.
+- **Una queja sobre derechos individuales, hasta el 31 de enero de 2027.** Envíe el formulario DS 255 del estado, o una carta firmada y con fecha, al director del Centro Regional, quien tiene que enviarle por escrito una propuesta de solución dentro de 20 días hábiles. Si no está conforme, tiene 15 días hábiles a partir de que recibe la propuesta de solución para enviar la queja por escrito al director del Departamento de Servicios de Desarrollo (DDS).
+- **Una queja formal (grievance), a partir del 1 de febrero de 2027.** Las quejas formales se presentan ante el DDS en línea, de forma oral o por escrito, y las puede presentar la persona, su representante autorizado u otra persona con el consentimiento por escrito de la persona. Después, el Centro Regional tiene 60 días, a partir de la fecha en que el DDS remite la queja formal al Centro Regional, para enviar un plan de solución por escrito (puede extender este plazo hasta por 14 días), y usted puede pedirle al DDS que lo revise dentro de los 15 días después de recibir el plan. El DDS primero revisa si lo que se presentó cuenta como una queja formal y, si no cuenta, tiene que ayudarle a encontrar el proceso correcto.
 
-Recuerde que las quejas y las quejas formales son distintas de las apelaciones. Los desacuerdos sobre las horas de servicio se tramitan por la vía de apelación y sus plazos.
+Las quejas y las quejas formales son distintas de las apelaciones. Los desacuerdos sobre las horas pasan por el proceso de apelación y sus plazos.
 
 ## Preguntas frecuentes
 
-**¿Cuánto debería tardar un coordinador de servicios en responder?** No encontramos una regla estatal única. Cada Centro Regional fija la suya: Lanterman indica que sus coordinadores hacen todo lo posible por devolver las llamadas antes del final del siguiente día hábil, y NLACRC establece de 2 a 3 días hábiles.
+**¿Cuánto debería tardar un coordinador de servicios en responder?** No encontramos una regla estatal. Cada Centro Regional fija la suya: Lanterman dice que sus coordinadores hacen todo lo posible por devolver las llamadas antes del final del siguiente día hábil, y NLACRC dice que de 2 a 3 días hábiles.
 
-**¿Puedo pedir otro coordinador de servicios?** Sí. El DDS señala que usted puede pedir uno que se ajuste mejor a su familia, y la ley establece que un coordinador sigue a cargo de un plan solo si todos están de acuerdo.
+**¿Puedo pedir otro coordinador de servicios?** Sí. El DDS dice que usted puede pedir uno que sea más adecuado, y la ley dice que un coordinador puede seguir a cargo de un plan solo si todos están de acuerdo.
 
-**¿Y si es una emergencia y la oficina está cerrada?** Si la salud o la seguridad de alguien está en peligro inmediato, llame al 9-1-1. Para asuntos urgentes que requieren atención del Centro Regional, la mayoría de los centros de la tabla de arriba cuentan con una línea fuera del horario de oficina o un servicio de contestación.
+**¿Y si es una emergencia y la oficina está cerrada?** Si la salud o la seguridad de alguien está en peligro inmediato, llame al 9-1-1. Para asuntos urgentes que necesitan al Centro Regional, la mayoría de los centros de la tabla de arriba tienen una línea fuera del horario de oficina o un servicio de contestación.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS, y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si a su familia la atiende otro Centro Regional, ese centro solo tiene que aceptar usar nuestros servicios, y nosotros lo confirmaremos directamente con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Nuestra oficina está ubicada en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Para empezar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

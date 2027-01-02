@@ -4,10 +4,10 @@ slug: "caregiver-succession-plan-regional-center"
 lang: es
 title: "Plan de sucesión de los cuidadores y el Centro Regional"
 h1: "Plan de sucesión de los cuidadores: qué pedirle al Centro Regional, con un formulario de una página"
-description: "¿Quién acompañará a su hijo o hija cuando usted ya no pueda? Conozca de qué deben hablar cada año los Centros Regionales, qué preguntar y un formulario práctico de una página."
+description: "¿Quién cuidará a su hijo o hija cuando usted ya no pueda? De qué tienen que hablar cada año los Centros Regionales, qué preguntar y un formulario de una página."
 keyword: "quién cuidará a mi hijo con discapacidad cuando yo no esté"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "63-caregiver-succession-plan-regional-center.md"
 internalLinks:
@@ -47,37 +47,39 @@ sources:
 datePublished: 2026-12-31
 ---
 
-Un plan de sucesión de los cuidadores (caregiver succession plan) deja por escrito quién apoyará a su hijo o hija, y dónde podría vivir, cuando usted ya no pueda hacerse cargo. Cuando un cliente recibe cuidado en el hogar familiar, el Centro Regional tiene la obligación de plantear este tema a más tardar cuando la persona cumpla 22 años, y luego todos los años. Si finalmente se redacta o no un plan es decisión del adulto o de su representante.
+Si usted ya no pudiera cuidar a su hijo adulto o a su hija adulta, ¿quién le ayudaría y dónde le gustaría vivir? Un plan de sucesión de los cuidadores (caregiver succession plan) deja las respuestas por escrito.
 
-Esta guía está pensada para padres y madres que hoy todavía pueden llevar el cuidado diario y desean aprovechar bien esa conversación anual. Si la emergencia ya llegó, vaya directo a [qué hacer cuando uno de los padres ya no puede cuidar](/es/blog/when-parents-can-no-longer-provide-care).
+Cuando un cliente recibe cuidado en el hogar familiar, el Centro Regional tiene que hablar de este tema a más tardar cuando la persona cumpla 22 años, y luego cada año. El adulto, o su representante, decide si se escribe un plan.
+
+Esta guía es para padres y madres que todavía pueden con el cuidado y quieren aprovechar bien esa conversación anual. Si la crisis ya llegó, lea mejor [qué hacer cuando uno de los padres ya no puede cuidar](/es/blog/when-parents-can-no-longer-provide-care).
 
 ## Qué pide la ley
 
-La obligación aparece en una parte breve de [la ley del estado sobre los planes del Centro Regional](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.). Su redacción se actualizó a partir del 1 de enero de 2027, pero el deber del Centro Regional sigue siendo el mismo. Consta de dos pasos:
+La regla es una parte corta de [la ley del estado sobre los planes del Centro Regional](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.). El texto se actualizó con efecto a partir del 1 de enero de 2027, pero la obligación no cambió. La regla tiene dos pasos.
 
-1. **Una conversación, cada año.** Debe realizarse a más tardar cuando la persona cumpla 22 años y cada año a partir de entonces, mientras siga recibiendo cuidado en el hogar familiar.
-2. **Un plan por escrito, si la persona lo desea.** Puede nombrar a quienes podrían hacerse cargo más adelante, señalar posibles lugares donde vivir y sumar cualquier otro detalle importante para su familia.
+1. **Una conversación, cada año.** Tiene que hacerse a más tardar cuando la persona cumpla 22 años, y desde entonces cada año, mientras la persona reciba cuidado en el hogar familiar.
+2. **Un plan, si la persona quiere tenerlo.** Puede nombrar a personas que podrían dar el cuidado más adelante y posibles lugares para vivir. Puede incluir más que eso.
 
-La «sucesión de los cuidadores» se refiere al momento en que el cuidador principal ya no puede encargarse *por completo* del cuidado de la persona; no se trata únicamente de un fallecimiento. Un problema fuerte de espalda, un diagnóstico médico nuevo o mudarse a un hogar de vida asistida (assisted living) pueden dar pie a ese momento.
+La «sucesión de los cuidadores» es el momento en que el cuidador principal ya no puede encargarse *por completo* del cuidado de la persona. Así que no se trata solo de un fallecimiento. Un problema de espalda, un diagnóstico nuevo o una mudanza a un hogar de vida asistida (assisted living) pueden provocarla.
 
-Conviene tener claras las expectativas: la ley no aprueba por adelantado ningún servicio futuro ni garantiza una vivienda. Un plan es un registro claro de nombres, deseos y próximos pasos, preparado con calma antes de que alguien lo necesite en medio de una urgencia.
+La ley no aprueba ningún servicio para el futuro ni promete una vivienda. Un plan es un conjunto de nombres, deseos y próximos pasos, puestos por escrito antes de que alguien los necesite.
 
 ## Dónde va en el IPP
 
-El estado cuenta con un formato estándar para el Plan del Programa Individual (IPP), y todos los planes deben pasar a ese formato a más tardar al final de 2027. Cuatro secciones encajan de lleno con este tema:
+El estado tiene un formato estándar para el Plan del Programa Individual (IPP), y todos los planes deben pasar a ese formato a más tardar a fines de 2027. Cuatro partes de ese formato tienen que ver con este tema.
 
-- **Visión para el futuro (Vision for the Future).** La [guía del estado para el personal de los Centros Regionales](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf) indica preguntar aquí por los planes a largo plazo conforme envejecen los cuidadores.
-- **Vida hogareña/Vivienda (Home Life/Housing).** Aquí es donde su hijo o hija expresa cómo le gustaría vivir: solo, con compañeros, con familia o en un entorno grupal.
-- **Planificación de emergencias (Emergency Planning).** La guía incluye expresamente entre las emergencias que deben preverse el fallecimiento de un cuidador o el momento en que un cuidador ya no puede cubrir todo lo necesario.
-- **La página de firmas.** La [Página de Acuerdo y Firma del IPP](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentA-IndividualProgramPlan_Agreement_and_SignatureForm.pdf) que se firma en la reunión trae una casilla de «Plan de sucesión de los cuidadores» (en inglés, Caregiver Succession Plan) para dejar constancia de que se trató el tema.
+- **Visión para el futuro (Vision for the Future).** La [guía del estado para el personal de los Centros Regionales](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf) pide a ese personal que pregunte aquí por los planes a largo plazo cuando los cuidadores son de edad avanzada.
+- **Vida hogareña/Vivienda (Home Life/Housing).** Aquí la persona dice cómo le gustaría vivir: sola, con otras personas, con su familia o en un entorno de grupo.
+- **Planificación de emergencias (Emergency Planning).** Entre las emergencias para las que hay que planificar, la guía incluye que un cuidador fallezca o que ya no pueda hacer lo suficiente.
+- **La página de firmas.** La [Página de Acuerdo y Firma del IPP](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentA-IndividualProgramPlan_Agreement_and_SignatureForm.pdf), que se firma en la reunión, tiene una casilla de «Plan de sucesión de los cuidadores» (en inglés, Caregiver Succession Plan) para mostrar que se habló del tema.
 
-Ojo con un detalle: el texto del formulario puede dar a entender que la conversación anual aplica solo a quienes optaron por escribir un plan. La ley exige la conversación cada año en ambos casos. Si la casilla aparece marcada pero nadie recuerda haber hablado del tema, pida tener esa conversación como se debe.
+El texto del formulario puede dar la impresión de que la conversación anual es solo para quienes decidieron tener un plan. La ley exige la conversación cada año en cualquiera de los dos casos. Si la casilla está marcada y nadie recuerda esa conversación, pida que se haga como corresponde.
 
-Además, aunque algunos IPP se redacten de nuevo solo cada tres años, la charla sobre la sucesión de los cuidadores corresponde todos los años, así que póngala sobre la mesa en cada revisión anual.
+Algunos IPP se vuelven a escribir solo cada tres años. Aun así, la conversación sobre la sucesión de los cuidadores se tiene que hacer cada año, así que plantee el tema en la revisión anual.
 
 ## Un formulario de una página para la sucesión de los cuidadores
 
-Este formulario es nuestro, no un documento oficial del estado. Siéntese a llenarlo junto con su hijo o hija y luego pídale a su coordinador de servicios que lo adjunte al IPP. Puede escribirlo con lápiz, y dejar alguna casilla en blanco también ayuda, porque le muestra al equipo justo en qué hace falta trabajar.
+Este formulario es nuestro, no del estado. Llénelo con su hijo o hija y después pida que se adjunte al IPP. Puede usar lápiz. Una casilla vacía también sirve, porque le muestra al equipo en qué hay que trabajar.
 
 **Este formulario es sobre:** (nombre de la persona) **Fecha:** (fecha) **Cuidador principal ahora:** (nombre, y qué hace en un día difícil, no en uno fácil)
 
@@ -111,63 +113,63 @@ Este formulario es nuestro, no un documento oficial del estado. Siéntese a llen
 
 **Próximos pasos:** (qué, quién, para cuándo)
 
-**Este formulario no le da autoridad legal a nadie.** Si usted es el tutor, o si recibe el SSI en nombre de su hijo o hija, anotar a alguien aquí no le transfiere automáticamente esas funciones. Una corte tiene que designar al próximo tutor, y el [Seguro Social](https://www.law.cornell.edu/cfr/text/20/416.650) debe elegir a la siguiente persona que administrará el SSI. Infórmese sobre ambas cosas ahora que hay calma.
+**Este formulario no le da autoridad legal a nadie.** Si usted es el tutor, o si recibe el SSI en nombre de la persona, quien usted anote aquí no toma su lugar automáticamente. Una corte tiene que nombrar al próximo tutor. El [Seguro Social](https://www.law.cornell.edu/cfr/text/20/416.650) tiene que elegir a la próxima persona que recibirá el SSI en nombre de su hijo o hija. Pregunte por las dos cosas ahora.
 
-**Deje algunos datos fuera del formulario.** Las copias circularán entre agencias y personal. No anote dónde guarda llaves de repuesto, códigos de alarma ni números de identificación; compártalos únicamente con las personas de confianza que tomarán su lugar.
+**Deje algunos datos fuera del formulario.** Las copias llegarán a agencias y a su personal. No escriba dónde se esconden las llaves, ni códigos de alarma, ni números de identificación. Dígaselos solo a las personas en quienes confía para tomar su lugar.
 
-Probablemente la primera fila sea la más difícil. Un nombre en el papel es apenas una esperanza mientras esa persona no haya dicho que sí y por ese plazo concreto. Una hermana quizá pueda quedarse una semana, pero no un año entero. Anote las dos respuestas con sinceridad.
+La primera fila es la difícil. Un nombre es solo una esperanza hasta que esa persona haya dicho que sí, y por ese tiempo. Una hermana tal vez pueda mudarse a la casa por una semana, pero no por un año. Escriba las dos respuestas.
 
 ## Qué servicios tendrían que cambiar
 
-Deténgase a revisar qué deja de funcionar el mismo día en que el cuidador principal ya no puede seguir:
+Piense en lo que se detiene el día en que el cuidador ya no puede seguir.
 
-**IHSS.** El condado aprueba las horas de los Servicios de Apoyo en el Hogar (IHSS) para el adulto, no para el padre o la madre. Si uno de los padres es el cuidador pagado, quien tome su lugar tendrá que [inscribirse y recibir la aprobación como proveedor](https://www.cdss.ca.gov/inforesources/cdss-programs/ihss/ihss-provider-resources) antes de poder cobrar. Una persona de respaldo puede preguntarle desde hoy al condado qué pide ese trámite.
+**IHSS.** El condado aprueba las horas de los Servicios de Apoyo en el Hogar (IHSS) para el adulto, no para el padre o la madre. Si uno de los padres es el ayudante pagado, otra persona tiene que [inscribirse y recibir la aprobación como proveedor](https://www.cdss.ca.gov/inforesources/cdss-programs/ihss/ihss-provider-resources) antes de poder recibir pago. Una persona de respaldo podría preguntarle desde ahora al condado qué hay que hacer.
 
-**Horas sin pago.** Cuéntelas todas, incluidas las noches, los traslados y las llamadas médicas. El Centro Regional no puede dimensionar ese apoyo si usted no se lo muestra.
+**Horas sin pago.** Cuéntelas, incluidas las noches, los viajes para llevar y traer a la persona y las llamadas. El Centro Regional no puede verlas si usted no se las muestra.
 
-**Ayuda para quedarse en el hogar familiar.** El [Apoyo Familiar Coordinado (CFS)](https://www.dds.ca.gov/services/coordinated-family-support-service/) está pensado para adultos que eligen seguir viviendo en el hogar de su familia y ayuda a coordinar los servicios a su alrededor. En nuestra guía sobre [servicios para un adulto que vive con sus padres](/es/blog/sls-while-living-with-parents) repasamos otras alternativas.
+**Ayuda para quedarse en el hogar familiar.** El [Apoyo Familiar Coordinado (CFS)](https://www.dds.ca.gov/services/coordinated-family-support-service/) es para adultos que eligen vivir en el hogar de su familia. Ayuda a organizar los servicios alrededor de ellos. Nuestra guía sobre [servicios para un adulto que vive con sus padres](/es/blog/sls-while-living-with-parents) explica otras opciones.
 
-**Ayuda en un hogar propio.** La vida con apoyo aplica únicamente a una vivienda donde no viva ninguno de los padres ni un tutor, y suele tomar varios meses organizarla. Si su ser querido sueña con tener su propia casa más adelante, la columna «Primeros meses» necesitará una solución puente.
+**Ayuda en un hogar propio.** La vida con apoyo es solo para un hogar donde no vive ninguno de los padres ni un tutor. Es común que tarde varios meses en organizarse. Si eso es lo que su hijo o hija quiere para más adelante, la columna «Primeros meses» necesita una respuesta distinta.
 
 ## Preguntas para llevar a la reunión
 
-Envíe esta lista a su coordinador de servicios con una o dos semanas de anticipación para que llegue preparado:
+Envíeselas al coordinador de servicios una o dos semanas antes.
 
-- ¿Cuándo tuvimos por última vez la conversación sobre la sucesión de los cuidadores, y qué quedó por escrito?
+- ¿Cuándo tuvimos por última vez la conversación sobre la sucesión de los cuidadores, y qué se puso por escrito?
 - Si me internaran en el hospital esta noche, ¿a quién debería llamar mi familia? ¿Qué se podría organizar en los primeros dos días?
-- ¿Qué estancias cortas u horas adicionales se podrían usar, y qué trámites podemos dejar listos ahora?
-- Si el hermano de (nombre) toma mi lugar y brinda el cuidado en su propia casa, ¿qué servicios continúan y cuáles requieren una nueva decisión?
-- Si (nombre) quiere vivir en su propia casa algún día, ¿qué podemos iniciar este año?
+- ¿Qué estancias cortas u horas adicionales se podrían usar, y qué trámites podemos terminar ahora?
+- Si el hermano de (nombre) toma mi lugar y da el cuidado en la casa de él, ¿qué servicios continúan y cuáles necesitan una nueva decisión?
+- Si (nombre) quiere tener su propio lugar algún día, ¿qué podemos empezar este año?
 - ¿Quién es responsable de cada próximo paso, y para qué fecha?
 
-Considere invitar al familiar que podría tomar su lugar. La persona que recibe los servicios tiene derecho a invitar a quien desee a su reunión del IPP, y también puede pedir que un familiar reciba aviso por escrito de las reuniones del IPP y de cualquier Aviso de acción (NOA).
+Invite también al familiar que podría tomar su lugar. La persona que recibe los servicios puede invitar a quien quiera. También puede pedir que un familiar reciba un aviso por escrito de las reuniones del IPP y de cualquier Aviso de acción (NOA).
 
-Recuerde que usted puede solicitar una reunión del IPP en cualquier momento. El Centro Regional debe celebrarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
+Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
 
 ## Cuando la conversación es difícil
 
-Es muy comprensible que su hijo o hija oiga «cuando yo ya no esté» y se cierre por completo. Pruebe a abrir la conversación con una pregunta mucho más pequeña y cotidiana: «Si yo tuviera gripe una semana, ¿a quién te gustaría tener aquí?». Muchas veces esa sola respuesta llena toda la primera columna.
+Puede que su hijo o hija oiga «cuando yo ya no esté» y no escuche nada de lo que sigue. Pruebe a empezar con una pregunta más pequeña: «Si yo tuviera gripe una semana, ¿a quién te gustaría tener aquí?». Muchas veces, la respuesta llena la primera columna.
 
-También ocurre que los familiares discrepen sobre quién debería encargarse de cada tarea. La ley pone la decisión en manos del adulto o de su representante, así que partan siempre de lo que su ser querido desea. Si necesita apoyo para sopesar las opciones, la [toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making) ofrece un buen camino.
+Puede que los familiares no estén de acuerdo sobre quién debería hacer qué. La ley deja la decisión en manos del adulto, o de su representante, así que empiecen por lo que quiere el adulto. Si necesita ayuda para comparar las opciones, la [toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making) es una forma de hacerlo.
 
-Cuando tengan un borrador, pónganlo a prueba en la vida real. Muéstrele primero a la persona de respaldo las medicinas y la rutina del día; después déjela encargarse de un fin de semana común con el formulario en mano mientras usted sale de casa, localizable por teléfono. Enseguida le contará qué detalles faltaron en la hoja.
+Después, pongan a prueba el plan. Primero, muéstrele a la persona de respaldo las medicinas y la rutina diaria. Luego, deje que se encargue de un fin de semana normal, con el formulario en la mano y con usted fuera de la casa, pero disponible por teléfono. Esa persona le dirá qué le faltó al formulario.
 
 ## Preguntas frecuentes
 
-**¿Es lo mismo que una carta de intención o un testamento?** No. Una carta de intención es la descripción personal que hace la familia sobre la vida y el cuidado de su ser querido. Un testamento o un fideicomiso es un documento legal sobre bienes. El plan de sucesión de los cuidadores forma parte de la planificación del Centro Regional. Muchas familias necesitan más de uno de estos documentos, y un abogado puede orientarle con los documentos legales.
+**¿Es lo mismo que una carta de intención o un testamento?** No. Una carta de intención es la descripción que hace la propia familia de la vida y el cuidado de una persona. Un testamento o un fideicomiso es un documento legal sobre bienes. El plan de sucesión de los cuidadores es parte de la planificación del Centro Regional. Muchas familias necesitan más de uno de estos documentos, y un abogado puede orientarle sobre los documentos legales.
 
-**Mi hijo tiene 45 años y nadie ha hablado nunca de esto. ¿Es demasiado tarde?** Para nada. La ley exige tener esta conversación cada año después de los 22 años mientras reciba cuidado en el hogar familiar. Usted puede pedirla hoy mismo, sin esperar a la próxima revisión.
+**Mi hijo tiene 45 años y nadie ha hablado nunca de esto. ¿Es demasiado tarde?** No. La ley exige la conversación cada año después de que cumplió 22 años, mientras reciba cuidado en el hogar familiar. Usted puede pedirla ahora, sin esperar a la próxima revisión.
 
-**¿Puede mi hija decir que no a un plan?** Sí. La conversación debe hacerse cada año, pero ella o su representante decide si necesita escribir un plan. El tema volverá a plantearse al año siguiente y siempre podrá cambiar de opinión.
+**¿Puede mi hija decir que no a un plan?** Sí. La conversación tiene que hacerse, pero ella o su representante decide si se necesita un plan. El tema volverá a tratarse el año siguiente, y ella puede cambiar de opinión.
 
-**Si nombramos a un hermano o una hermana, ¿queda como responsable legal?** La ley sobre estos planes habla únicamente de nombrar a personas que *podrían* encargarse del cuidado; no crea ninguna obligación legal. Consulte con un abogado sobre figuras legales como tutor o fideicomisario.
+**Si nombramos a un hermano o una hermana, ¿queda como responsable legal?** La ley sobre estos planes solo habla de nombrar a personas que *podrían* dar el cuidado. No dice nada sobre una obligación legal. Pregúntele a un abogado sobre funciones como la de tutor o la de fideicomisario.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompañamos a adultos en todo el Condado de Los Ángeles, incluidas personas que se mudan del hogar familiar a su propia casa. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si a su familia la atiende otro Centro Regional, basta con que ese centro acepte usar nuestros servicios, y nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, incluidas personas que se mudan del hogar familiar al propio. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
-No brindamos asesoramiento legal. Si su hijo o hija planea mudarse a la casa de un familiar, es posible que la vida con apoyo no sea el servicio indicado, así que pregúntele a su coordinador de servicios cuáles se ajustan mejor. En cambio, si vivir en su propia casa es una de las opciones de su formulario, con gusto le explicamos cómo funcionan los SLS; nuestra guía sobre [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home) recorre los pasos habituales.
+No damos asesoramiento legal. Si su hijo o hija se va a mudar a la casa de un familiar, es posible que la vida con apoyo no sea el servicio adecuado, así que pregúntele a su coordinador de servicios cuáles sí lo son. Si un hogar propio es una de las opciones del formulario, puede preguntarnos sobre los SLS. Nuestra guía sobre [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home) muestra los pasos habituales.
 
-Para comenzar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

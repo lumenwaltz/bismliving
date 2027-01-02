@@ -2,10 +2,10 @@
 number: 17
 slug: "independent-living-skills-training"
 title: "What Does ILS Teach? A Guide to Independent Living Skills Training for Adults"
-description: "Wondering what independent living skills training for adults actually teaches? Explore ILS skill areas, real-world examples, monthly hours, and IPP goal tips."
+description: "What does independent living skills training for adults teach? See ILS skill areas, real examples, monthly hours, and how ILS fits your Regional Center IPP."
 keyword: "independent living skills training adults"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/sls-vs-ils-difference"
@@ -21,116 +21,116 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-Maybe your adult child is eager to ride the bus on their own, pay for their own groceries, or call the doctor's office without you sitting beside them. Or maybe you've found yourself quietly wondering how they'll handle everyday tasks once you aren't right there to step in. Independent living skills training for adults—known as ILS—is a Regional Center service built for moments just like these.
+Taking the bus to work might start with learning where to get off. With Independent Living Services (ILS), an adult can practice that trip with a staff member until the route feels familiar.
 
-In this guide, we'll walk through what ILS actually teaches using real-life examples, how many monthly hours are typically available, where training can take place, how to write strong goals into the Individual Program Plan (IPP), and how ILS can serve as a stepping stone toward Supported Living Services (SLS).
+This guide explains what ILS teaches, with real-life examples. You will also learn how many hours are usually available, where ILS can happen, how goals go into the Individual Program Plan (IPP), and how ILS can be a step toward Supported Living Services (SLS).
 
 ## What is ILS?
 
-At its core, Independent Living Services (ILS) is hands-on coaching and training. An instructor works alongside the adult to build new everyday skills—or hold onto skills they already have—so they can live as independently as possible. ILS is designed for adults. For a young adult aged 18 to 22 who is still eligible for special education and doesn't have a diploma or certificate of completion, the Regional Center generally cannot fund ILS unless the planning team decides the school cannot meet that need or grants an exemption.
+Independent Living Services (ILS) is mostly training. A staff member works with the adult to learn new skills, or keep skills they already have, so they can live as independently as possible. ILS is a service for adults. For a young adult aged 18 to 22 who is still eligible for special education and has no diploma or certificate of completion, the Regional Center generally cannot pay for ILS unless the planning team decides the school cannot meet the need or grants an exemption.
 
-ILS is distinct from SLS. While SLS typically provides more direct, ongoing hands-on help for as long as it's needed in a home the adult rents or owns, ILS centers on teaching and skill-building. For a side-by-side comparison, read [the difference between SLS and ILS](/blog/sls-vs-ils-difference).
+ILS is different from SLS. SLS usually gives more direct, hands-on help, for as long as it is needed, in a home the person rents or owns. ILS focuses on teaching. For a side-by-side look, read [the difference between SLS and ILS](/blog/sls-vs-ils-difference).
 
-One big advantage for families: ILS can start while your adult child is still living at home with you, or after they've moved into their own place. Nobody has to sign a lease first.
+One big plus: ILS can happen while the adult still lives in a parent's home, or in their own place. You do not have to move out first.
 
 ## Skill areas in independent living skills training for adults
 
-ILS focuses on the real, day-to-day pieces of adult life. Rather than following a one-size-fits-all checklist, training grows directly out of the goals in your loved one's IPP. State rules list the areas ILS can cover, including cooking, cleaning, shopping, money management, public transportation, personal health and hygiene, self-advocacy, using medical and dental services, knowing how to get emergency help, and home and community safety. Here's what those areas often look like in practice.
+ILS covers the everyday tasks of adult life. Training is based on the person's own goals in their IPP, not a one-size-fits-all checklist. State rules list the areas ILS can cover, including cooking, cleaning, shopping, money management, public transportation, personal health and hygiene, self-advocacy, using medical and dental services, knowing how to get emergency help, and home and community safety. Here are common areas, with examples.
 
 ### Money and budgeting
 
-- Knowing what income arrives each month (such as SSI or a paycheck)
-- Putting together a simple budget for rent, groceries, and fun
+- Knowing what money comes in each month (like SSI or a paycheck)
+- Making a simple budget for rent, food and fun
 - Paying bills on time
 - Using a debit card or banking app safely
 - Spotting scams and saying no when someone asks for money
 
 ### Transportation and getting around
 
-- Planning a route with a transit app or a printed bus schedule
-- Practicing a bus or train trip alongside staff first, then riding solo
-- Knowing what to do if you miss your stop or get turned around
-- Using paratransit or a ride service, when that's the right fit
-- Walking neighborhood routes safely
+- Planning a trip with a transit app or a printed schedule
+- Riding a bus or train route with a staff member, then alone
+- Knowing what to do if you miss a stop or get lost
+- Using a paratransit or ride service, if that fits
+- Walking routes safely in the neighborhood
 
 ### Self-advocacy
 
-- Speaking up at the IPP meeting about what matters to you
+- Speaking up at the IPP meeting about what you want
 - Asking questions at the doctor's office or the bank
-- Knowing your rights and exactly who to call when you need help
+- Knowing your rights and who to call for help
 - Saying "no" or "I need a break" clearly and calmly
 
 ### Health and medical management
 
-- Scheduling and keeping medical appointments
-- Taking medication on time, with reminders if helpful
-- Refilling prescriptions before they run out
+- Making and keeping medical appointments
+- Taking medicine on time, with reminders if needed
+- Refilling prescriptions
 - Knowing when to call a doctor and when to call 911
-- Building steady habits around sleep, movement, and simple meals
+- Healthy habits like sleep, exercise and simple meals
 
 ### Home and daily living
 
 - Cooking basic meals and following a recipe
-- Shopping for groceries with a written list
-- Keeping up with cleaning and laundry
-- Sticking with personal care routines
-- Practicing everyday home safety, like using the stove and locking doors
+- Grocery shopping with a list
+- Cleaning and doing laundry
+- Personal care routines
+- Basic home safety, like using the stove and locking doors
 
 ## How many ILS hours can you get?
 
-Monthly hours depend on your loved one's needs and what the planning team agrees on. Under the Department of Developmental Services (DDS) rate reform FAQ (April 2025) and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month, and the Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team.
+Hours depend on the person's needs and what the planning team agrees to. Under the Department of Developmental Services rate reform FAQ (April 2025) and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month. The Regional Center's executive director can approve exceptions in extenuating circumstances identified by the planning team.
 
-Individual Regional Centers also publish their own written standards. For example, Frank D. Lanterman Regional Center's ILS standard (approved by the state in March 2025) notes that goals can typically be reached with 16 to 30 hours of training a month over no more than about two years—though hours are always decided person by person, and some adults need support for longer. Services are reviewed every six months. Disability Rights California also points out that the law gives a person the right to receive ILS for as long as they need it and can show a benefit.
+Regional Centers also have their own written standards. For example, Frank D. Lanterman Regional Center's ILS standard (approved by the state in March 2025) says goals can typically be reached with 16 to 30 hours of training a month, over no more than about two years, but hours are always decided person by person, and some people may need help for longer. Services are reviewed every six months. Disability Rights California says the law gives a person the right to get ILS for as long as they need it and can show a benefit.
 
-Because practices vary from one office to another, ask your service coordinator how your Regional Center approaches ILS hours.
+Ask your service coordinator how your Regional Center handles ILS hours, since practices can vary.
 
 ## Setting ILS goals in the IPP
 
-ILS goals belong right in the IPP—the written plan outlining the person's goals, services, and supports. California law asks for specific, time-limited objectives so everyone can tell whether progress is happening. Compare these two examples:
+ILS goals belong in the IPP, the written plan that lists the person's goals, services and supports. The law asks for specific, time-limited objectives that allow progress to be measured. For example:
 
 - **Vague:** "Learn to manage money."
 - **Clear:** "Maria will make a weekly grocery budget and shop within it, with staff support at first and alone within six months."
 
-A few practical tips before your meeting:
+Tips for the meeting:
 
-1. Let your adult child voice their own goals first, in their own words.
-2. Focus on two or three high-priority areas instead of trying to tackle ten at once.
-3. Paint a clear picture of what a typical day looks like right now, and what it could look like with training.
-4. Ask for ILS by name and explain why it's needed.
+1. Let the adult share their own goals first, in their own words.
+2. Pick two or three priority areas instead of ten.
+3. Describe what a typical day looks like now, and what it could look like.
+4. Ask for ILS by name and say why it is needed.
 
-Remember, you can request an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it's urgent for the person's health and safety or to keep them in their home. Our guide on [how to ask for ILS at your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils) walks you through getting ready.
+You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home. Our guide on [how to ask for ILS at your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils) walks you through preparing.
 
 ## Measuring progress
 
-ILS works best when everyone can actually see growth happening over time. State rules require the ILS agency to review the person's progress on their IPP goals and send written progress reports to the Regional Center, and Lanterman's standard calls for those updates every six months. Ask the agency how they track skills and how often they'll share updates with your family. Many agencies break a skill down into clear steps, such as:
+ILS works best when everyone can see progress. State rules require the ILS agency to review the person's progress on their IPP goals and send written progress reports to the Regional Center, and Lanterman's standard asks for these every six months. Ask the ILS agency how they track skills and how often they will share progress with you. Some track a skill in steps, like:
 
-- Staff handles the task while the person watches
+- Staff does it while the person watches
 - The person does it with staff guiding each step
 - The person does it with reminders only
-- The person completes it on their own
+- The person does it on their own
 
-Checking in regularly helps families and the planning team decide what to focus on next. Some skills may always need a gentle reminder, and that's completely okay—ILS can also help someone maintain skills they already have. The real goal is greater choice and confidence, not perfection.
+Regular updates help families and the planning team decide what to work on next. Some skills may always need a reminder, and that is okay. ILS can also help a person keep skills they already have. The goal is more choice and confidence, not perfection.
 
 ## ILS as a path to supported living
 
-Many families use ILS as a comfortable stepping stone. An adult can practice cooking, budgeting, and taking the bus while still living under your roof, and later—when moving out feels closer—the team can talk about whether SLS makes more sense.
+Some families use ILS as a stepping stone. An adult might build cooking, money and bus skills while still living at home. Later, when they are ready to move, the team can talk about whether SLS is a better fit.
 
-That said, ILS is never a required "test" someone has to pass before getting SLS. SLS should not be denied just because of the type or level of a person's disability, and plenty of adults move straight into SLS. If you're weighing your timing, take a look at [signs your loved one is ready for supported living](/blog/ready-for-supported-living) and our guide to [planning a move from the family home](/blog/adult-child-moving-out-family-home).
+ILS is not a required "test" before SLS, though. SLS should not be denied just because of the type or level of a person's disability. Some people move straight to SLS. For help thinking it through, see [signs your loved one is ready for supported living](/blog/ready-for-supported-living) and our guide to [planning a move from the family home](/blog/adult-child-moving-out-family-home).
 
 ## Frequently asked questions
 
-**Can you get ILS while living with your parents?** Yes. ILS can happen right in a parent's home or in the adult's own apartment. SLS is different, because it requires a home the adult rents or owns.
+**Can you get ILS while living with your parents?** Yes. ILS can be received in a parent's home or in your own place. SLS is different, since it requires a home the adult rents or owns.
 
-**How many hours of ILS does the Regional Center give?** Under the April 2025 DDS rate reform FAQ and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month based on assessed need, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. Because your Regional Center's own standard may describe a typical monthly range, check with your service coordinator.
+**How many hours of ILS does the Regional Center give?** Under the April 2025 DDS rate reform FAQ and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month, based on assessed need, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. Your Regional Center's own standard may describe a typical number of hours, so ask your service coordinator.
 
-**Do you pay for ILS services?** Generally, Regional Center services come at no cost to the family, though the Regional Center may ask first about insurance or other available resources.
+**Do you pay for ILS services?** Generally, Regional Center services do not cost the family. The Regional Center may ask about insurance or other resources first.
 
-**How do I get ILS for my adult child?** Let your service coordinator know you'd like ILS and request an IPP meeting. You can also ask for a list of local ILS agencies or name one you already want to work with—the Regional Center has to consider your choice of provider.
+**How do I get ILS for my adult child?** Tell your service coordinator you want ILS and ask for an IPP meeting. You can also ask for a list of ILS agencies or name one you would like to use; the Regional Center has to consider your choice of provider.
 
 ## How Bism can help
 
-Bism provides ILS for adults, teaching the everyday skills that build real independence: budgeting, cooking, transportation, and self-advocacy. We support adults across Los Angeles County and are vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we'll check on that with your service coordinator. Our deepest day-to-day coverage is in Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance, and Tujunga, and our staff speak English, Spanish, and Vietnamese. You can learn more about [Bism's ILS services](/#services).
+Bism provides ILS for adults. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga, and our staff speak English, Spanish and Vietnamese. Learn more about [Bism's ILS services](/#services).
 
-Ready to talk through next steps? Fill out the Request services form on bismliving.com and we'll reply within one business day, or ask your Regional Center service coordinator about adding ILS to your IPP.
+Ready to talk? Use the Request services form on bismliving.com and we will reply within one business day, or ask your Regional Center service coordinator about adding ILS to your IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -3,10 +3,10 @@ number: 76
 slug: "how-to-choose-fms-self-determination-california"
 title: "How to Choose an FMS for Self-Determination in California"
 h1: "Choosing a Financial Management Service: 15 Questions for the First Call"
-description: "How to choose an FMS for California's Self-Determination Program: 15 questions to ask on your first call, and the answers California's 2026 standards require."
+description: "How to choose an FMS for California's Self-Determination Program: 15 questions for the first call, and the answer the state's 2026 standards call for."
 keyword: "how to choose an fms self determination program"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/self-determination-hire-agency-or-own-workers"
@@ -56,29 +56,31 @@ linkFrom:
 datePublished: 2026-12-31
 ---
 
-Picking a Financial Management Service (FMS) gets a lot less stressful when you break it into two simple steps: decide on your FMS model first, then call at least two companies that serve your Regional Center and ask every one of them the exact same questions. The right match is a company that's accepting new participants right now, can pay for everything in your draft plan, follows a clear payment schedule you can actually see, and has a real person who picks up the phone. And take a deep breath—you aren't locked in forever. If a company isn't working out, you can switch later.
+Choose your financial management service (FMS) model, then call at least two companies that serve your Regional Center. Ask each the same questions.
 
-An FMS is the organization that pays providers and workers out of your Self-Determination Program (SDP) budget, and [everyone in the program must have one](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). It's worth taking your time with this choice. In a [2025 Harbor Regional Center survey](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf), just 56 percent of respondents said they were satisfied working with their FMS—the lowest satisfaction score on the entire list. (Keep in mind that survey had only 52 replies, all from a single center, though it mirrors what many families say out loud.)
+Are you taking new clients? Can you pay for everything in my draft plan? Can I see your payment schedule? Who answers if there's a problem with a check?
+
+You can change companies later.
+
+FMS stands for financial management service. It is the company that pays providers from the budget in the Self-Determination Program, and [everyone in the program must have one](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). In a [2025 Harbor Regional Center survey](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf), only 56 percent of people were satisfied with working with theirs, the lowest score on the list. That survey had just 52 replies, all from one center.
 
 ## Before you pick up the phone
 
-A few minutes of prep makes those first calls much smoother.
+**Know your model.** The three models differ in who employs the workers.
 
-**Know your model.** The three FMS models differ in one main way: who legally employs the workers.
+- **Bill payer:** you buy only from agencies and businesses. You cannot hire employees.
+- **Co-employer:** you hire workers and share the employer role with the FMS.
+- **Sole employer:** you hire workers and are the employer yourself.
 
-- **Bill payer:** You buy services only from agencies and businesses. You can't hire your own employees under this model.
-- **Co-employer:** You hire your own workers and share the employer role with the FMS.
-- **Sole employer:** You hire your own workers and take on the full employer role yourself.
+If you are not sure, read about [hiring an agency or your own workers](/blog/self-determination-hire-agency-or-own-workers) first.
 
-Not sure which setup fits your family best? Read our comparison of [hiring an agency or your own workers](/blog/self-determination-hire-agency-or-own-workers) before you start calling.
+**Have a draft plan.** A rough list of services, hours and providers is enough. Without it, no company can tell you whether it can pay for what you want. Our [example spending plan](/blog/self-determination-spending-plan-example-adult) shows the parts.
 
-**Pull together a draft plan.** It doesn't need to be polished—a rough list of services, weekly hours, and providers is plenty. Without it, no FMS can give you an honest answer about whether they can pay for everything you have in mind. Our [example spending plan](/blog/self-determination-spending-plan-example-adult) walks through what goes into one.
-
-**Grab the right contact list.** The state's [FMS contact list](https://www.dds.ca.gov/initiatives/sdp/financial-management-service-contact-list/) is organized by Regional Center and shows which models and languages each company offers. If you hear great things about a company that isn't listed for your Regional Center, ask your service coordinator whether using them is an option.
+**Get the right list.** The state's [FMS contact list](https://www.dds.ca.gov/initiatives/sdp/financial-management-service-contact-list/) is sorted by Regional Center. It shows each company's models and languages. If you want one that is not listed for your center, ask your service coordinator.
 
 ## The 15 questions
 
-In October 2026, California published [standards every FMS must meet](https://www.dds.ca.gov/wp-content/uploads/2026/10/Attachment-A.pdf). In the table below, answers marked "State standard" come straight from those rules; the rest are practical checks we recommend to families.
+In October 2026 the state published [standards every FMS must meet](https://www.dds.ca.gov/wp-content/uploads/2026/10/Attachment-A.pdf). Answers marked "State standard" come from that document. The others are our suggestions.
 
 | | Ask this | The answer you want to hear |
 |---|---|---|
@@ -98,69 +100,67 @@ In October 2026, California published [standards every FMS must meet](https://ww
 | 14 | Do you, or a business you own, sell any other service we might buy? | No. State standard |
 | 15 | How do we complain, and how do we leave? | A written complaint process that takes no more than 60 calendar days, and a move to a new FMS within 60 calendar days of your request. State standard |
 
-Jot down the name of the person you spoke with and the date of your call. For questions 6, 10, 11, and 15, ask them to send their answers by email so you have them in writing.
+Write down who you spoke with and the date. Ask for the answers to 6, 10, 11 and 15 by email.
 
 ## Which answers matter most to you?
 
-Every question helps, though a few will carry extra weight depending on your family's plan.
+It depends on the plan.
 
-**Mostly agencies and classes.** Pay closest attention to questions 5 and 10. A small neighborhood art studio that has to wait a month to get paid might decide not to take your next booking.
+**Mostly agencies and classes.** Look hardest at 5 and 10. A small art studio that waits a month for its money may not take the next booking.
 
-**Hiring your own workers.** Zero in on questions 6, 11, and 13. Good workers are hard to find, and someone whose paycheck arrives late may not stick around.
+**Your own workers.** Look at 6, 11 and 13. A worker who is paid late may leave.
 
-**A parent who speaks little English.** Start with question 9, and ask to hold that very first phone call in your language. How smoothly they handle it tells you a lot.
+**A parent who speaks little English.** Start with 9, and ask to have the first call in your language.
 
-**A family brand-new to all of this.** Put the most weight on questions 8 and 12—quick communication and clear monthly statements will save you headaches all year.
+**A family new to all of this.** Weigh 8 and 12 the most.
 
 ## How much can employer costs differ?
 
-More than most families realize. This only applies if you hire your own workers, because payroll taxes, workers' compensation, and paid sick leave all come out of your budget on top of the hourly wage.
+More than most families expect. This only matters if you hire your own workers. Payroll taxes, workers' compensation and sick leave come out of the budget on top of the wage.
 
-The state posts [each company's approved percentage](https://www.dds.ca.gov/wp-content/uploads/2026/12/SummaryOfApprovedFMSEmployerBurden_20261218.pdf). On the list dated December 18, 2026, co-employer companies ranged from about 17 to 25 percent (counting only companies with every column filled in). We checked these figures in December 2026.
+The state posts [each company's approved percentage](https://www.dds.ca.gov/wp-content/uploads/2026/12/SummaryOfApprovedFMSEmployerBurden_20261218.pdf). On the list dated December 18, 2026, co-employer companies ran from about 17 to 25 percent. That counts only those with every column filled in. We checked these figures in December 2026.
 
-To see what that gap looks like in real dollars, here's a made-up example:
+Here is what that gap means, with a wage and hours we made up:
 
 | Made-up example: $24 an hour wage, 20 hours a week | At 17.23 percent | At 24.86 percent |
 |---|---|---|
 | Employer costs per hour | $4.14 | $5.97 |
 | Full cost per hour | $28.14 | $29.97 |
 
-Over 52 weeks, that difference adds up to roughly $1,900. Still, the lowest percentage isn't automatically the best deal—weigh it alongside how responsive and reliable the company is. Also keep an eye out for "TBD" on the state's list. That means workers' compensation hasn't been added into the total yet, so be sure to ask what that number will be.
+Over 52 weeks, the difference is about $1,900. A lower figure is not always the better deal, so compare it with the service you get. Watch for "TBD" on the list too. It means the workers' compensation cost is not in that total yet, so ask for it.
 
-Normally, an FMS can adjust its employer burden rate once a year, and an increase doesn't by itself make your budget any bigger. For a full side-by-side breakdown, read [what an agency hour and your own worker's hour cost](/blog/self-determination-agency-rate-vs-hiring-cost).
+A company can normally change its figure once a year. A rise does not by itself make the budget bigger. For the full comparison, see [what an agency hour and your own worker's hour cost](/blog/self-determination-agency-rate-vs-hiring-cost).
 
 ## What does the state's review mean for your choice?
 
-Right now, every FMS in California is being reviewed against those new October 2026 standards. The state's [status sheet of December 4, 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SDP_FMS_VendorSubmissionStatus.pdf) listed 37 companies: 32 had turned in their documents and 5 had not. Six were actively under review, and none was marked finished yet.
+Every FMS is being checked against the new standards. The state's [status sheet of December 4, 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SDP_FMS_VendorSubmissionStatus.pdf) listed 37 companies. Of those, 32 had sent in their documents and 5 had not. Six were under review, and none was shown as finished.
 
-Reviews move in batches of at least six companies, with up to 45 calendar days per group. Because of that queue, seeing "not started" next to a company's name doesn't mean anything is wrong.
+Reviews go in groups of at least six, up to 45 calendar days for each group. So "not started" says nothing bad about a company.
 
-"Not submitted," on the other hand, is a genuine red flag. Documents were due by November 28, 2026. San Diego Regional Center, which is running the statewide review, treats any company that missed that deadline as not meeting the standards. That company gets 30 days from its written notice to fix the problem, and if it doesn't, it can lose its approval. If you're already using a company in that spot, your Regional Center is required to write to you and help you transition to another FMS if you'd like to switch.
+"Not submitted" is a real warning. The documents were due by November 28, 2026. San Diego Regional Center, which runs the review, treats a company that missed that date as not meeting the standards. The company gets 30 days from the written notice to correct that, and can then lose its approval. If you are already with such a company, your Regional Center must write to you and help you find another if you want to change.
 
-Because this sheet updates as reviews move along, pull up the latest version on the actual day you make your choice.
+Look at the newest sheet on the day you decide, because it changes.
 
 ## After you choose
 
-Once you've picked a company, three quick steps will help you start off on solid footing:
+1. **Read the service agreement before you sign.** It should cover payday, background checks, your duties and how either side can end it. You must get a signed copy before services begin.
+2. **Ask about set-up help.** For three months from the enrollment date, the Regional Center can pay the FMS for [extra help with getting started](https://www.dds.ca.gov/wp-content/uploads/2023/12/Self-Determination_Program_FMS_Transition_Supports.pdf). It covers hiring steps, background checks and reading the monthly statement.
+3. **Ask when your paperwork is due.** Harbor Regional Center, for example, says the paperwork goes to the FMS 15 days before the start date. Other centers may differ.
 
-1. **Read the service agreement before you sign.** It should spell out payday, background checks, your responsibilities, and how either side can end the agreement. Make sure you receive a signed copy before any services begin.
-2. **Ask about set-up help.** For three months from your enrollment date, the Regional Center can pay the FMS to provide [extra help with getting started](https://www.dds.ca.gov/wp-content/uploads/2023/12/Self-Determination_Program_FMS_Transition_Supports.pdf)—covering hiring steps, background checks, and how to read your monthly statement.
-3. **Find out when your paperwork is due.** Harbor Regional Center, for example, requires paperwork to reach the FMS 15 days before your start date, though other Regional Centers may follow a different schedule.
-
-Choosing your FMS is just one piece of joining SDP. You can see all [the enrollment steps in Los Angeles](/blog/how-to-enroll-self-determination-program-los-angeles) in our step-by-step guide.
+The FMS is one part of joining. See [the enrollment steps in Los Angeles](/blog/how-to-enroll-self-determination-program-los-angeles) for the rest.
 
 ## Frequently asked questions
 
-**Can the FMS turn down something in our plan?** The Regional Center certifies your plan, not the FMS. Even so, the FMS has to check four things before releasing a payment: the service must appear in the certified plan, the provider must be qualified, the rate must be reasonable, and the money must be available in your budget. If an FMS says no, ask them to tell you which specific check failed.
+**Can the FMS turn down something in our plan?** The Regional Center certifies the plan, not the FMS. But the FMS has to check each item before it pays. The service must be in the certified plan, the provider must be qualified, the rate must be reasonable and the money must be there. If it says no, ask which check failed.
 
-**Can the FMS drop us?** Yes, though they normally have to give you at least 60 calendar days' notice. That notice can be shorter if the planning team identifies a health and safety risk, or if the company loses its approval.
+**Can the FMS drop us?** Yes, but it normally has to give at least 60 calendar days' notice. The notice can be shorter if the planning team finds a health and safety risk, or if the company loses its approval.
 
-**Can our service coordinator pick one for us?** No—the choice always belongs to the person in the program. Your service coordinator can share the list of companies and walk you through how the models work, then leave the final decision to you.
+**Can our service coordinator pick one for us?** The choice belongs to the person in the program. The coordinator can help you find companies and explain the models.
 
 ## How Bism can help
 
-We want to be clear about our role: Bism Supported Living is a support agency, not an FMS. We can't pay your workers or manage your budget, and we don't recommend specific FMS companies in this article. For that choice, lean on the state's list, your service coordinator, and honest feedback from other families.
+Bism Supported Living is a support agency, not an FMS. We cannot pay your workers or run your budget, and this article does not recommend a company. For that choice, use the state's list, your service coordinator and other families.
 
-Where we do step in is the day-to-day support side. We work with adults in the Self-Determination Program across Los Angeles County, and we're glad to start planning with you even before your budget and spending plan are officially approved. If you'd like to include agency support hours in your draft plan before you call an FMS, fill out the Request services form on bismliving.com—we'll get back to you within one business day.
+We come in on the support side. We work with people in the Self-Determination Program across Los Angeles County, and we can start planning with you before your budget and spending plan are approved. If you want an agency's hours in your draft before you call an FMS, send the Request services form on bismliving.com. We reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

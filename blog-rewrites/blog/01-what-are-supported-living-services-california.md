@@ -2,10 +2,10 @@
 number: 1
 slug: "what-are-supported-living-services-california"
 title: "What Are Supported Living Services (SLS) in California? A Plain-Language Guide for Families"
-description: "Supported Living Services in California help adults with developmental disabilities live in a home of their own. Learn what SLS covers, how it's funded, and how to begin."
+description: "Supported living services in California help adults with developmental disabilities live in a home of their own. Learn what SLS includes and how to start."
 keyword: "supported living services California"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/sls-vs-ils-difference"
@@ -21,98 +21,96 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-If your adult son, daughter, brother, or sister has a developmental disability, you've probably heard the phrase "supported living" come up at a Regional Center meeting and wondered what it actually looks like in real life. Or maybe your loved one is the one bringing it up—asking, *"When do I get my own place?"*
+"When can I have my own place?"
 
-Supported Living Services in California (usually called SLS) exist for that exact moment. At its core, SLS helps adults with developmental disabilities live in a home of their own, with steady, personalized support built around the life they want. Below, we'll walk through what SLS really is, what kind of help it covers, how housing and funding work, and what the first steps look like.
+In California, Supported Living Services (SLS) help adults with developmental disabilities live in a home they rent or own. One person might want help keeping up with bills. Another might need someone there overnight.
 
-## What are Supported Living Services in California?
+## What are supported living services in California?
 
-SLS is a Regional Center service for adults 18 and older who want to live in a home they rent or own—and control as their own. That last part matters: it isn't a parent's house, a conservator's home, or a licensed facility. It's truly their own place.
+SLS is a service for adults (18 and older) who are Regional Center clients. It gives them the support they need to live in a home they own or rent and control as their own. That home is not the home of a parent or a conservator. It is the person's own place.
 
-Across California, 21 nonprofit Regional Centers contract with the Department of Developmental Services (DDS) to coordinate care under a state law called the Lanterman Act. Once SLS is written into a person's plan, the Regional Center pays a supported living agency to deliver the support. If you ever see service code 896 on Regional Center paperwork, that's SLS.
+California has 21 Regional Centers. They are nonprofit agencies under contract with the Department of Developmental Services (DDS), and they coordinate services under a state law called the Lanterman Act. When SLS is part of a person's plan, the Regional Center pays a supported living agency to provide the support. In Regional Center paperwork, SLS is listed as service code 896.
 
-Families often ask how SLS differs from Independent Living Services (ILS). In short, ILS focuses mainly on teaching skills, while SLS typically offers more hands-on, day-to-day help. If you're weighing the two, take a look at our guide to [SLS vs. ILS](/blog/sls-vs-ils-difference).
+SLS usually gives more hands-on help than Independent Living Services (ILS), which focuses mostly on teaching skills. If you are trying to decide between the two, read our guide to [SLS vs. ILS](/blog/sls-vs-ils-difference).
 
 ## The core ideas behind supported living
 
-Supported living isn't just a service category—it's built around a few straightforward beliefs about how adults deserve to live:
+SLS is built on a few simple principles.
 
-- **A home of their own.** Your loved one lives in their own house or apartment, not a facility.
-- **Real choice.** They decide where they live and who, if anyone, shares their home.
-- **Relationships and community.** Good support helps someone build friendships and feel rooted in their neighborhood, not isolated inside four walls.
-- **Support that bends with life.** Services are tailored to the person and can shift as their needs change—and continue for as long as they're needed.
+- **A home of your own.** The person lives in their own home, not a facility.
+- **Choice.** The person chooses where they live and who they live with.
+- **Relationships and community.** Support should help the person build friendships and be part of their neighborhood.
+- **Flexible, tailored support.** Services fit the person and change as their needs change. Support can continue for as long as it is needed.
 
-A few myths trip families up early on, so it helps to clear them up right away. You do not need a roommate to get SLS. Nobody should be turned down for SLS simply because of the type or level of their disability. And "readiness" isn't a pass-or-fail test the Regional Center gets to decide alone—what your loved one wants, along with the full planning team's view, carries real weight.
+A few things are often misunderstood. A roommate is not required. A person should not be denied SLS just because of the type or level of their disability. And "readiness" is not a test the Regional Center sets on its own. The person's wishes and the whole planning team matter.
 
 ## What SLS can include
 
-No two SLS plans look alike, because no two lives look alike. Depending on what your loved one needs, an SLS team can help with:
+Every SLS plan is different, because every person is different. Depending on what the person needs, supported living services can include help with:
 
-- Finding a place to live and getting moved in
-- Choosing housemates, if they want to live with someone
-- Furnishing and setting up the home
-- Finding, hiring, and training personal attendants
-- Everyday routines like personal care, cooking, and keeping the house tidy
-- Managing money and staying on top of bills
-- Getting to medical appointments and keeping up with health care
-- Putting an emergency plan in place
-- Getting involved in community activities
-- Building a "circle of support" made up of friends, family, and neighbors
+- Choosing a home and moving in
+- Choosing housemates, if the person wants them
+- Furnishing the home
+- Choosing, hiring and training personal attendants
+- Daily living activities like personal care, cooking and cleaning
+- Managing money and paying bills
+- Getting medical care and managing health needs
+- Planning for emergencies
+- Taking part in community activities
+- Building a "circle of support" of friends, family and neighbors
 - Working toward job goals
 
-How much support someone gets varies widely. One person might only need a few check-in hours a week; another might need help through most of the day, or staff on hand around the clock. Under California law, support should be available as often and for as long as it's needed. In practice, the exact number of approved hours comes down to the person's assessed needs and the Regional Center's review of the plan.
+Some people need a few hours of support each week. Others need support for much of the day, and some have staff with them around the clock. The law says support should be available as often and for as long as it is needed. How many hours are approved depends on the person's assessed needs and on the Regional Center's review of the plan.
 
 ## Who supported living is for
 
-In general, SLS is designed for adults who:
+In general, SLS is for adults who:
 
-1. Qualify for Regional Center services due to a developmental disability—such as an intellectual disability, autism, cerebral palsy, epilepsy, or a closely related condition.
-2. Are at least 18 years old.
-3. Want to live in their own rented or owned home, rather than with parents or in a licensed facility.
+1. Are eligible for Regional Center services because of a developmental disability, such as intellectual disability, autism, cerebral palsy, epilepsy, or a closely related condition.
+2. Are 18 or older.
+3. Want to live in their own home, rented or owned, rather than in a parent's home or a licensed facility.
 
-For a closer look at eligibility, see our guide on [who qualifies for SLS](/blog/who-qualifies-for-supported-living-services).
+You can learn more in our article on [who qualifies for SLS](/blog/who-qualifies-for-supported-living-services).
 
-## How SLS is paid for—and why housing is separate
+## How SLS is funded, and why housing is separate
 
-One of the biggest surprises for families is that the Regional Center generally pays for the *support*, not the *housing*.
+In general, the Regional Center pays for the *support services*. It does not pay for the *home*.
 
-Your loved one covers their own rent or mortgage, groceries, and utilities, typically using SSI or other income. Move-in expenses like a security deposit and furniture are also the person's responsibility, though some families choose to pitch in. A Regional Center can help with move-in costs only in limited circumstances, and it requires the executive director's approval.
+The person pays their own rent or mortgage, food and utilities, usually with SSI or other income. Move-in costs, like a security deposit and furniture, are the person's own costs (some families choose to help). The Regional Center can pay them only in limited cases, with its executive director's approval.
 
-Even though SLS doesn't pay rent, people receiving SLS may qualify for housing assistance such as a HUD Section 8 Housing Choice Voucher. The tough reality is that local waiting lists are often closed or very long. When we checked in December 2026, both the Los Angeles County and Pasadena Section 8 waiting lists were closed to new applicants, and Glendale's and Burbank's housing pages listed theirs as closed too (Glendale's has been closed since 2001). Your best move is to sign up for email or text alerts so you can apply the moment a list opens, and ask both your service coordinator and your SLS agency which local lists are open right now.
+SLS does not pay rent, but people who receive SLS may qualify for housing help such as a HUD Section 8 Housing Choice Voucher. Many local waiting lists are closed or very long. When we checked in December 2026, the Section 8 waiting lists of Los Angeles County and Pasadena were closed to new sign-ups. Glendale's and Burbank's housing pages also list theirs as closed (Glendale's since 2001). Sign up for notices so you can apply as soon as a list opens, and ask your service coordinator and your SLS agency which housing lists are open now.
 
-There's also an important safeguard built into the rules: an SLS agency shouldn't act as the person's landlord or hold a financial stake in their home. Keeping housing and support separate means your loved one can switch agencies without risking their lease. State rules allow an exception only if the agency puts the reason in writing for the Regional Center, shows it's genuinely better for the person, and the person understands and agrees. Some Regional Centers—including North Los Angeles County Regional Center—don't allow that exception at all.
+There is also a rule that protects the person. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
-Finally, the Regional Center steps in to fund SLS when other public programs and natural supports (like family and friends) can't cover the full need. A major piece of that puzzle is county In-Home Supportive Services (IHSS), which is why many SLS plans pair IHSS hours with SLS hours. For the full picture, read [who pays for supported living](/blog/who-pays-for-supported-living).
+The Regional Center buys SLS when other resources and natural supports (like family and friends) cannot fully meet the need. One of those other resources is In-Home Supportive Services (IHSS) from the county, so many SLS plans combine IHSS hours with SLS hours. For a full breakdown, see [who pays for supported living](/blog/who-pays-for-supported-living).
 
 ## How to get started with SLS
 
-While every Regional Center has its own quirks, the road to SLS usually follows six steps:
+The basic path looks like this:
 
-1. Let your Regional Center service coordinator know you'd like to explore SLS.
-2. Attend an SLS orientation if your Regional Center asks for one (some require this before the IPP meeting).
-3. Request an Individual Program Plan (IPP) meeting to talk through the goal.
-4. Interview and choose a supported living agency that feels like a good fit.
-5. Wait for the Regional Center to arrange an SLS assessment—usually carried out by the agency you picked—so the agency can draft a support plan.
-6. Meet again as an IPP team to approve the plan and get services rolling.
+1. Tell your Regional Center service coordinator that you want SLS.
+2. Attend an SLS orientation if your Regional Center requires one. Some Regional Centers ask you to do this before the IPP meeting.
+3. Ask for an Individual Program Plan (IPP) meeting to discuss it.
+4. Choose a supported living agency.
+5. The Regional Center arranges an SLS assessment, usually done by the agency you chose, and the agency writes a support plan.
+6. The IPP team meets to approve the plan, and services can begin.
 
-Because this process often takes several months from start to finish, it pays to start the conversation earlier than you think you need to. Our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services) walks through each stage in detail.
+This process commonly takes several months, so starting early helps. Our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services) walks through each stage in detail.
 
 ## Frequently asked questions
 
-**Do families pay for supported living services in California?** Generally, no. Regional Center services usually come at no cost to the family, though the Regional Center may ask about insurance or other available resources. Your loved one does pay their own day-to-day living costs, such as rent and food.
+**Do families pay for supported living services in California?** Generally, no. Regional Center services usually come at no cost to the family, though the Regional Center may ask about insurance or other resources. The person does pay their own living costs, such as rent and food.
 
-**Can my adult child get SLS while living with me?** Generally, no. SLS is meant for a home the adult rents or owns, not a parent's or conservator's home. If your adult child still lives with you, Independent Living Services (ILS) can be a great place to start. One caveat to keep in mind: if your child is between 18 and 22 and still eligible for special education—without a diploma or certificate of completion—the Regional Center generally can't fund ILS unless the planning team decides the school can't meet that need or grants an exemption.
+**Can my adult child get SLS while living with me?** Generally, no. SLS is for a home the person owns or rents, not the home of a parent or conservator. If your adult child lives with you, Independent Living Services (ILS) may be a good place to start. If your adult child is 18 to 22 and still eligible for special education, with no diploma or certificate of completion, the Regional Center generally cannot pay for ILS, unless the planning team decides the school cannot meet the need or grants an exemption.
 
-**Does a person have to be "high functioning" to get SLS?** Not at all. Nobody should be denied SLS simply because of the type or level of their disability. The support plan is built around what the person actually needs.
+**Does a person have to be "high functioning" to get SLS?** No. A person should not be denied SLS just because of the type or level of their disability. Support is based on what the person needs.
 
-**Can we change SLS agencies later?** Yes. You always have the right to choose—and change—your SLS provider and staff. You can also request a different service coordinator if the fit isn't working.
+**Can we change SLS agencies later?** Yes. You can choose and change your SLS provider and staff. You can also ask for a new service coordinator.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of SLS and ILS for neurodivergent adults across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center; if your family is served by a different Regional Center, that center simply needs to agree to use our services, and we're happy to check on that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS for neurodivergent adults. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Learn more about [Bism's SLS and ILS services](/#services).
 
-Every Direct Support Professional (DSP) on our team goes through onboarding in person-centered planning, positive behavior support, and trauma-informed care, followed by ongoing training. We also grow intentionally and slowly, because consistency matters—we want our DSPs to stay long enough to genuinely know the people they support. You can read more about [Bism's SLS and ILS services](/#services).
-
-Whenever you're ready to talk things through, fill out the Request services form on bismliving.com and we'll get back to you within one business day. You can also bring up adding SLS to your IPP directly with your Regional Center service coordinator.
+When you are ready to talk, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to your IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

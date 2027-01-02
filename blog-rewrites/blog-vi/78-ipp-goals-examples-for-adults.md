@@ -4,10 +4,10 @@ slug: "ipp-goals-examples-for-adults"
 lang: vi
 title: "Mục tiêu IPP cho người lớn: ví dụ để mang đến cuộc họp"
 h1: "30 mục tiêu IPP cho người lớn, có chỗ trống để ghi lời của chính người đó"
-description: "Ba mươi mục tiêu IPP cho người lớn khuyết tật phát triển, sắp xếp theo phương diện cuộc sống, có chỗ trống để điền, bước đầu tiên cụ thể và sự hỗ trợ nên hỏi."
+description: "Ba mươi mục tiêu IPP cho người lớn khuyết tật phát triển, xếp theo phương diện cuộc sống, có chỗ trống để điền, bước đầu tiên và sự hỗ trợ nên hỏi."
 keyword: "ví dụ mục tiêu IPP cho người lớn"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "78-ipp-goals-examples-for-adults.md"
 internalLinks:
@@ -39,19 +39,21 @@ sources:
 datePublished: 2026-12-31
 ---
 
-Khi ngồi xuống viết mục tiêu cho Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP), nhiều gia đình thấy chuyện này nghe có vẻ trang trọng quá mức, trong khi thực chất mình chỉ đang nói về đời sống hằng ngày của một con người thật sự. Một mục tiêu IPP tốt cho người lớn nêu rõ điều người đó thật lòng mong muốn trong cuộc sống của mình, đặt ra một bước đầu tiên có ngày cụ thể, và ghi rõ ai sẽ giúp. «Chậm nhất là vào tháng 3, mỗi Chủ Nhật tôi sẽ ăn cơm với chị tôi, và anh tôi sẽ chở tôi đi» là một mục tiêu. «Sẽ nhận 40 giờ hỗ trợ» là một dịch vụ—và bao giờ cũng nên viết mục tiêu trước.
+«Chậm nhất là vào tháng 3, mỗi Chủ Nhật tôi sẽ ăn cơm với chị tôi, và anh tôi sẽ chở tôi đi.»
 
-Trang này dành cho những người lớn là khách hàng của Trung tâm khu vực cùng cha mẹ và người thân đang chuẩn bị họp với họ. [Luật tiểu bang](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) quy định rằng các mục tiêu IPP phải xuất phát từ nhu cầu, sở thích và những lựa chọn cuộc sống của chính người đó, có thời hạn rõ ràng và có cách đơn giản để nhìn thấy sự tiến bộ.
+Đọc mục tiêu IPP này, cả nhóm biết quý vị muốn làm gì, khi nào bắt đầu và ai sẽ phụ giúp. Hãy ghi mục tiêu trước. Những chi tiết như «40 giờ hỗ trợ» thì ghi vào phần dịch vụ.
+
+Trang này dành cho người lớn là khách hàng của Trung tâm khu vực và những người giúp họ. IPP là Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan). [Luật tiểu bang](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) ghi rằng các mục tiêu trong đó phải dựa trên nhu cầu, sở thích và những lựa chọn cho cuộc sống của người đó. Các bước cần có thời hạn và có cách để thấy sự tiến bộ.
 
 ## Cách dùng danh sách này
 
-Mẫu kế hoạch thống nhất của tiểu bang—dự kiến sẽ áp dụng cho mọi bản kế hoạch chậm nhất là vào cuối năm 2027—chia đời sống thành 12 phương diện. [Trang web về IPP của tiểu bang](https://www.dds.ca.gov/rc/ipp/) cho biết một bản kế hoạch cần ít nhất một phương diện, và Trung tâm khu vực không nên ấn định một con số cố định. Dù vậy, quý vị nhớ giữ một nguyên tắc thực tế: mỗi dịch vụ mà Trung tâm khu vực chi trả đều cần có phương diện cuộc sống tương ứng trong kế hoạch. Trước khi bỏ trống phương diện nào, hãy kiểm tra chắc chắn rằng không có dịch vụ hiện tại nào đang dựa vào phương diện đó.
+Mẫu kế hoạch của tiểu bang chia cuộc sống thành 12 phương diện, và mọi bản kế hoạch phải được chuyển sang mẫu này chậm nhất là vào cuối năm 2027. [Trang web về IPP của tiểu bang](https://www.dds.ca.gov/rc/ipp/) cho biết một bản kế hoạch cần có ít nhất một phương diện, và Trung tâm khu vực không nên đặt ra con số nhất định. Nhưng mỗi dịch vụ mà Trung tâm khu vực trả tiền đều cần có phương diện cuộc sống của dịch vụ đó trong kế hoạch. Trước khi bỏ một phương diện nào, hãy kiểm tra xem có dịch vụ hiện tại nào dựa vào phương diện đó không.
 
-1. Đọc lớn tiếng một vài điều mong muốn cùng với con em quý vị, và bỏ qua những mục mà con em mình chỉ nhún vai, không thiết tha.
-2. Điền vào chỗ trống bằng chính lời của con em quý vị, rồi chỉnh lại bước đầu tiên sao cho hợp với nếp sinh hoạt hằng ngày.
-3. Mang bản ghi chú này tới cuộc họp. Hãy xem cột cuối cùng là những sự hỗ trợ nên hỏi thử, chứ không phải lời hứa chắc chắn sẽ được duyệt.
+1. Hãy đọc lớn tiếng một số điều mong muốn cùng với con em quý vị. Bỏ qua điều nào mà người đó chỉ nhún vai (không thiết tha).
+2. Điền vào chỗ trống bằng lời của người đó, và sửa bước đầu tiên cho hợp.
+3. Mang trang này đến cuộc họp. Cột cuối cùng là sự hỗ trợ nên hỏi, không phải lời hứa rằng sẽ được chấp thuận.
 
-Trong các ví dụ dưới đây, «tôi» chính là người lớn đó. Bản kế hoạch hoàn toàn có thể viết theo ngôi thứ nhất nếu người đó yêu cầu.
+«Tôi» là người lớn đó. Bản kế hoạch có thể được viết theo cách này nếu người đó yêu cầu.
 
 ## 30 mục tiêu để điền vào
 
@@ -79,7 +81,7 @@ Trên mẫu: Mối Quan Hệ (6 đến 9); Cá Nhân/Sự Phát Triển Cảm X�
 | 9. Tôi muốn biết ai sẽ giúp tôi khi (ba hoặc má) của tôi không còn giúp được nữa. | Chậm nhất là vào mùa hè, gia đình tôi và tôi sẽ viết điều đó ra. | Điều phối viên dịch vụ; anh chị em |
 | 10. Tôi muốn tưởng nhớ (người đã mất) bằng cách (điều tôi muốn làm). | Vào (ngày), tôi sẽ đi thăm mộ hoặc làm một cuốn sách hình. | Gia đình; chuyên viên tư vấn về mất mát |
 
-Với mục tiêu 9, gia đình quý vị có thể bắt đầu bằng [mẫu kế hoạch về người sẽ chăm sóc sau này](/vi/blog/caregiver-succession-plan-regional-center) của chúng tôi.
+Với mục tiêu 9, xin dùng [mẫu kế hoạch về người sẽ chăm sóc sau này](/vi/blog/caregiver-succession-plan-regional-center) của chúng tôi.
 
 ### Việc làm, học tập và tiền bạc
 
@@ -129,22 +131,22 @@ Trên mẫu: Lựa Chọn/Đại Diện (26 đến 28); Cân Nhắc về An Toà
 | 29. Tôi muốn ở nhà một mình trong (bao lâu) và thấy an toàn. | Chậm nhất là vào tháng 4, tôi sẽ thử 30 phút, với một cuộc gọi khi hết giờ. | Huấn luyện kỹ năng; điện thoại hoặc thiết bị gắn ở cửa |
 | 30. Tôi muốn biết phải làm gì nếu có người làm tôi đau hoặc ép tôi. | Chậm nhất là vào tháng 3, tôi sẽ nêu tên hai người mà tôi sẽ nói cho biết. | Lớp học về an toàn; điều phối viên dịch vụ |
 
-Quý vị nhớ bàn bạc và thống nhất với cả nhóm về mục tiêu 24 và 29 trước khi để ai thử thực hiện. Riêng với mục tiêu 29, nếu con em quý vị đang nhận giám sát bảo vệ (protective supervision) qua Dịch Vụ Hỗ Trợ Tại Nhà (IHSS)—vốn dành cho người cần có người trông nom bên cạnh 24 giờ mỗi ngày—quý vị nên hỏi kỹ cách diễn đạt mục tiêu này trước khi ghi vào kế hoạch.
+Hãy thống nhất về mục tiêu 24 và 29 với cả nhóm trước khi có ai thử. Nếu người đó được giám sát bảo vệ (protective supervision) qua Dịch Vụ Hỗ Trợ Tại Nhà (IHSS), dành cho những người cần có người ở bên 24 giờ mỗi ngày, xin hỏi nên viết mục tiêu 29 như thế nào.
 
-Nếu cần thêm ý tưởng xoay quanh chuyện nấu ăn, trả hóa đơn hay đi xe buýt, mời quý vị xem [20 ví dụ về mục tiêu kỹ năng sống độc lập](/vi/blog/independent-living-skills-goals-examples) của chúng tôi.
+Về nấu ăn, hóa đơn và các tuyến xe buýt, xin dùng [20 ví dụ về mục tiêu kỹ năng sống độc lập](/vi/blog/independent-living-skills-goals-examples) của chúng tôi.
 
 ## Biến một yêu cầu về dịch vụ thành mục tiêu
 
-Khi quý vị vào cuộc họp để xin thêm giờ hỗ trợ, cả nhóm cần hình dung được cuộc sống thật sự phía sau yêu cầu ấy. Một cách chuyển ý rất dễ là tự hỏi: **trong một tuần bình thường, điều gì sẽ khác đi?** Dưới đây là hai ví dụ tự đặt ra—khi đưa vào kế hoạch, mỗi câu vẫn cần thêm ngày cụ thể và tên người giúp:
+Nếu quý vị định xin thêm giờ, nhóm cần biết những giờ đó để làm gì. Hãy hỏi: **trong một tuần bình thường, điều gì sẽ khác đi?** Dưới đây là hai ví dụ tự đặt ra. Mỗi ví dụ vẫn cần thêm ngày và người giúp.
 
 - «Thêm giờ» trở thành «Tôi muốn ra ngoài buổi tối mỗi tháng hai lần, và về nhà khi tôi muốn về.»
 - «Sống có hỗ trợ» trở thành «Tôi muốn có nhà riêng của mình, gần chỗ làm, có người giúp vào bữa sáng và giờ đi ngủ.»
 
-Nếu con em quý vị đang mơ ước dọn ra ở riêng, trước hết quý vị nên xem bài [người thân của quý vị đã sẵn sàng sống có hỗ trợ chưa](/vi/blog/ready-for-supported-living).
+Nếu điều mong muốn là dọn ra ở riêng, trước hết xin đọc bài [người thân của quý vị đã sẵn sàng sống có hỗ trợ chưa](/vi/blog/ready-for-supported-living).
 
-## Một mục tiêu, đi qua hết năm câu hỏi của mẫu
+## Một mục tiêu, đi qua hết các câu hỏi của mẫu
 
-Mỗi phương diện cuộc sống trên mẫu IPP của tiểu bang đều có cùng năm câu hỏi gợi ý, lấy từ [bản hướng dẫn của tiểu bang dành cho các Trung tâm khu vực](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf). «Quan trọng với» nói lên điều mang lại niềm vui và ý nghĩa nhất cho người đó; «Quan trọng cho» nói về điều giữ cho người đó khỏe mạnh và an toàn. Hãy xem ví dụ của Marco, 34 tuổi (nhân vật tự đặt ra), khi điền mục tiêu 25:
+Mỗi phương diện cuộc sống trên mẫu đều có cùng năm câu hỏi gợi ý. Các câu này lấy từ [bản hướng dẫn của tiểu bang dành cho các Trung tâm khu vực](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf). «Quan trọng với» là điều có ý nghĩa nhất đối với người đó. «Quan trọng cho» là điều giữ cho người đó khỏe mạnh và an toàn. Marco, 34 tuổi, là nhân vật tự đặt ra. Anh ấy đang dùng mục tiêu 25.
 
 | Câu hỏi gợi ý trên mẫu | Câu trả lời của Marco (tự đặt ra) |
 |---|---|
@@ -154,24 +156,24 @@ Mỗi phương diện cuộc sống trên mẫu IPP của tiểu bang đều có
 | Điều gì quan trọng cho tôi? (cho sức khỏe và sự an toàn của tôi) | Uống thuốc chống động kinh lúc 9 giờ. Về nhà an toàn. |
 | Cần làm gì? | Nếu nhóm đồng ý, cơ quan của tôi dời bốn tiếng hỗ trợ sang các tối Thứ Sáu, bắt đầu từ tháng 3. Người anh em họ của tôi mua vé. Tôi đặt chuông báo lúc 9:00. Chúng tôi xem lại vào tháng 6. |
 
-Dòng cuối cùng chỉ rõ ai lo từng phần và chính xác khi nào bắt đầu.
+Dòng cuối cho biết ai làm từng phần và khi nào bắt đầu.
 
-## Nếu con em quý vị không dùng lời nói
+## Nếu người đó không dùng lời nói
 
-Ngay cả khi người lớn không giao tiếp bằng lời nói, mục tiêu ấy vẫn hoàn toàn là của họ. Trong một tháng, quý vị hãy để ý xem họ hay tìm đến điều gì và đẩy điều gì ra xa, rồi viết lại thật giản dị những gì mình quan sát được: «Ana mỉm cười và ở lại lâu hơn khi có nước. Chậm nhất là vào tháng 6, mỗi Thứ Bảy Ana sẽ đi hồ bơi với anh trai của mình.» (Ana là nhân vật tự đặt ra.) Chỉ nên dùng chữ «tôi» khi những người hiểu họ nhất thật sự chắc chắn; nếu không, hãy viết tên của họ như ở đây, và ghi rõ trong kế hoạch vì sao gia đình biết họ thích điều đó.
+Mục tiêu vẫn là của người đó. Trong một tháng, hãy quan sát xem họ tìm đến điều gì và đẩy điều gì ra xa. Rồi viết lại những gì quý vị thấy: «Ana mỉm cười và ở lại lâu hơn khi có nước. Chậm nhất là vào tháng 6, mỗi Thứ Bảy Ana sẽ đi hồ bơi với anh trai của mình.» (Ana là nhân vật tự đặt ra.) Chỉ dùng chữ «tôi» nếu những người hiểu người đó nhất thấy chắc chắn. Nếu không, hãy viết tên của họ, như ở đây. Hãy ghi trong kế hoạch vì sao quý vị biết điều đó.
 
 ## Câu hỏi thường gặp
 
-**Nếu gia đình muốn một điều mà con em mình không muốn thì sao?** Nếu đó là vấn đề sức khỏe hoặc an toàn, hãy ghi vào mục «quan trọng cho» (cho sức khỏe và sự an toàn). Dù thế nào, mục tiêu chính vẫn nên xuất phát từ điều con em quý vị thực sự thích. Cha mẹ có thể lo chuyện cân nặng trong khi con em mình lại mê nhảy múa—sắp xếp nhảy múa mỗi tuần hai lần có thể đáp ứng hài hòa cả hai mong muốn.
+**Nếu chúng tôi muốn một điều mà người đó không muốn thì sao?** Nếu đó là điều về sức khỏe hoặc an toàn, hãy viết vào phần «quan trọng cho» (cho sức khỏe và sự an toàn). Dù thế nào, mục tiêu vẫn phải là của người đó. Cha mẹ có thể lo về cân nặng, còn người đó thì thích nhảy múa. Nhảy múa mỗi tuần hai lần có thể đáp ứng cả hai.
 
-**Làm sao biết một mục tiêu có đang hiệu quả không?** [Tập sách «Kế Hoạch của Quý Vị» (Your Plan)](https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf) của tiểu bang gợi ý nên rà soát lại khoảng sáu tháng một lần. Cả nhà chỉ cần hỏi hai câu: bước đầu tiên đã diễn ra chưa, và con em quý vị có còn thích mục tiêu đó không? Sở thích có thể thay đổi, và người đó luôn có quyền bỏ một mục tiêu không còn hứng thú nữa—chỉ cần kiểm tra trước xem có dịch vụ hiện tại nào đang dựa vào phương diện cuộc sống ấy hay không.
+**Làm sao biết một mục tiêu có kết quả?** [Tập sách «Kế Hoạch của Quý Vị» (Your Plan)](https://www.dds.ca.gov/wp-content/uploads/2024/09/Your_Plan.pdf) của tiểu bang gợi ý xem lại khoảng sáu tháng một lần. Hãy hỏi bước đầu tiên đã được làm chưa, và người đó có còn muốn mục tiêu đó không. Họ có thể bỏ một mục tiêu mà họ không còn quan tâm. Trước đó, hãy kiểm tra xem có dịch vụ hiện tại nào dựa vào phương diện cuộc sống đó không.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Rất nhiều mục tiêu IPP ý nghĩa chẳng cần tới cơ quan dịch vụ nào cả, chỉ cần một người anh em họ, một lớp học gần nhà hay một chương trình của quận.
+Nhiều mục tiêu trong số này không cần đến cơ quan nào, chỉ cần một người anh em họ, một lớp học hoặc quận.
 
-Còn khi con em quý vị cần sự hỗ trợ thêm tại nhà để sống tự lập và an toàn, Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận cho Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) dành cho người lớn khắp Quận Los Angeles. Nhân viên hỗ trợ trực tiếp của chúng tôi đều hoàn thành khóa đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, và đội ngũ của chúng tôi có nhân viên nói tiếng Việt, tiếng Anh và tiếng Tây Ban Nha. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc địa bàn của một Trung tâm khu vực khác, trung tâm đó cần đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Về sự hỗ trợ tại nhà, Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khắp Quận Los Angeles. Nhân viên hỗ trợ trực tiếp của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, và chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Quý vị đang chuẩn bị cho buổi họp sắp tới? Xin xem thêm [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils) và những điều nên trao đổi trong cuộc họp. Khi sẵn sàng trò chuyện về kế hoạch hỗ trợ tại nhà, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils) và nên nói gì trong cuộc họp. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

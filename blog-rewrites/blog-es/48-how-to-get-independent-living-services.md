@@ -3,10 +3,10 @@ number: 48
 slug: "how-to-get-independent-living-services"
 lang: es
 title: "Cómo obtener Servicios de Vida Independiente (ILS) por medio de su Centro Regional"
-description: "Guía paso a paso para obtener Servicios de Vida Independiente (ILS) en un Centro Regional de California: quién califica, cómo pedirlos en el IPP, la evaluación, las horas y cómo elegir proveedor."
+description: "Cómo obtener Servicios de Vida Independiente (ILS) de un Centro Regional de California: quién califica, pedirlos en el IPP, evaluación, horas y proveedor."
 keyword: "cómo obtener servicios de vida independiente"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "48-how-to-get-independent-living-services.md"
 internalLinks:
@@ -15,7 +15,7 @@ internalLinks:
   - href: "/es/blog/sls-vs-ils-difference"
     text: "la diferencia entre SLS e ILS"
   - href: "/es/blog/sls-while-living-with-parents"
-    text: "qué hay disponible mientras su hijo o hija adulto vive con usted"
+    text: "qué hay disponible mientras su hijo adulto o su hija adulta vive con usted"
   - href: "/es/blog/ipp-meeting-ask-for-sls-ils"
     text: "cómo prepararse para su reunión del IPP"
   - href: "/es/blog/supported-living-glendale-pasadena-burbank-lanterman"
@@ -25,17 +25,19 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Tal vez su hijo o hija adulto tiene ganas de preparar la cena por su cuenta, viajar sin compañía en autobús o llevar el control de su propio dinero, y alguien le mencionó los Servicios de Vida Independiente (ILS). Saber que existe ese apoyo es un excelente primer paso, pero entender cómo pedirlo suele generar muchas preguntas. En esta guía le explicamos, paso a paso, cómo obtener servicios de vida independiente por medio de un Centro Regional de California y en qué fijarse al elegir la agencia que los brinda. Si desea ver ejemplos concretos de las áreas que abarcan, consulte [qué enseñan los ILS](/es/blog/independent-living-skills-training).
+«Quiero aprender a preparar la cena por mi cuenta. ¿Podemos hablar de los Servicios de Vida Independiente (ILS)?»
+
+Así puede empezar la conversación con su Centro Regional. A continuación encontrará los pasos para solicitar los ILS y elegir una agencia. Para ver más ejemplos, consulte [qué enseñan los ILS](/es/blog/independent-living-skills-training).
 
 ## Qué son los ILS
 
-La ley estatal establece que los Centros Regionales deben brindar servicios de habilidades para la vida independiente a los adultos, de acuerdo con su Plan del Programa Individual (IPP). Esta capacitación acompaña a la persona para que aprenda o conserve las habilidades necesarias para vivir en su propio hogar (una vivienda que la persona compra o alquila y controla como suya), o para ganar independencia mientras vive en casa de uno de sus padres, de un familiar o de otra persona. Los ILS se centran sobre todo en la enseñanza práctica, y las reglas estatales indican que deben darse en entornos reales, como la cocina, el supermercado y el autobús, no dentro de un centro.
+La ley estatal dice que los Centros Regionales tienen que brindar servicios de habilidades para la vida independiente a un adulto, de acuerdo con su Plan del Programa Individual (IPP). La capacitación ayuda a la persona a aprender o mantener las habilidades para vivir en su propio hogar (una vivienda que la persona compra o alquila y controla como suya), o para ser más independiente mientras vive en el hogar de uno de sus padres, de un familiar o de otra persona. Los ILS son sobre todo capacitación, y las reglas del estado dicen que tiene que darse en lugares reales, como la cocina, la tienda y el autobús, no en un centro.
 
-Si su ser querido necesita más ayuda práctica diaria en un lugar propio que capacitación en habilidades, es posible que los Servicios de Vida con Apoyo (SLS) se ajusten mejor. Consulte [la diferencia entre SLS e ILS](/es/blog/sls-vs-ils-difference).
+Si su ser querido necesita más ayuda práctica en un lugar propio, los Servicios de Vida con Apoyo (SLS) pueden ser una mejor opción. Vea [la diferencia entre SLS e ILS](/es/blog/sls-vs-ils-difference).
 
 ## Quién puede recibir ILS
 
-Para recibir ILS, la persona debe ser adulta y cliente de un Centro Regional. Además, cada Centro Regional tiene sus propios estándares por escrito, y algunos incluyen condiciones adicionales. Así los detallaban tres Centros Regionales del Condado de Los Ángeles cuando los revisamos en diciembre de 2026:
+La persona tiene que ser cliente de un Centro Regional y ser adulta. Los Centros Regionales también tienen sus propios estándares por escrito, y algunos agregan condiciones. Estos son tres del Condado de Los Ángeles, según lo que estaba publicado cuando los verificamos en diciembre de 2026:
 
 | | Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman) | Westside Regional Center (Centro Regional Westside) | Harbor Regional Center (Centro Regional Harbor) |
 |---|---|---|---|
@@ -44,70 +46,70 @@ Para recibir ILS, la persona debe ser adulta y cliente de un Centro Regional. Ad
 | Otras condiciones | Tener disposición para participar y querer aprender; una meta sobre la vida independiente en el plan | Para recibir ILS en el hogar familiar, primero se tienen que nombrar metas de independencia | (no se indica ninguna) |
 | Evaluación | Por medio de un proceso de planificación centrada en la persona | La organiza Westside y la hace un proveedor vendorizado | El nivel de servicios se fija por medio de una evaluación formal |
 
-Hay una regla estatal que rige en todos los Centros Regionales. Cuando una persona de 18 a 22 años sigue siendo elegible para educación especial y todavía no ha recibido un diploma ni un certificado de terminación de estudios (certificate of completion), la ley estatal indica que el Centro Regional no puede comprar programas de vida independiente, salvo que el equipo de planificación determine que la escuela no puede cubrir esa necesidad o conceda una exención. En cuanto la persona obtiene su diploma o certificado de terminación de estudios, ese límite desaparece. Vea [qué cambia cuando termina la educación especial](/es/blog/adult-services-after-special-education-ends).
+Hay una regla estatal que se aplica en todos los Centros Regionales. Para una persona de 18 a 22 años que sigue siendo elegible para educación especial y no ha recibido un diploma ni un certificado de terminación de estudios (certificate of completion), la ley del estado dice que el Centro Regional no puede comprar programas de vida independiente, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención. Una vez que la persona tiene un diploma o un certificado de terminación de estudios, ese límite ya no se aplica. Vea [qué cambia cuando termina la educación especial](/es/blog/adult-services-after-special-education-ends).
 
-Vivir con la familia tampoco es un impedimento. El Departamento de Servicios de Desarrollo (DDS) confirma que una persona puede recibir ILS tanto en el hogar de sus padres como en su propia casa. Para conocer otras opciones de acompañamiento mientras vive con usted, vea [qué hay disponible mientras su hijo o hija adulto vive con usted](/es/blog/sls-while-living-with-parents). Y si desea ver exactamente cómo describe los ILS su Centro Regional, Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad) aconseja solicitar su política de compra de servicios (Purchase of Service).
+Vivir con la familia no es un obstáculo. El Departamento de Servicios de Desarrollo (DDS) dice que las personas pueden recibir ILS mientras viven en el hogar de uno de sus padres o en su propio hogar. Para otros tipos de ayuda en casa, vea [qué hay disponible mientras su hijo adulto o su hija adulta vive con usted](/es/blog/sls-while-living-with-parents). Para ver cómo describe los ILS su propio Centro Regional, Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad) sugiere pedir su política de compra de servicios (Purchase of Service).
 
-## Paso 1: acuerden las metas con su ser querido
+## Paso 1: Acuerden las metas con su ser querido
 
-Los ILS se construyen alrededor de las metas propias de su ser querido. La ley pide objetivos específicos y con un plazo claro para poder medir el avance; por eso, «hacer cada semana una lista de compras del supermercado y comprar sin pasarse del presupuesto» funciona mucho mejor que «ser más independiente».
+Los ILS se organizan alrededor de las propias metas de la persona. La ley pide objetivos específicos y con un plazo definido, que permitan medir el progreso, así que «hacer cada semana una lista de compras del supermercado y comprar sin pasarse del presupuesto» funciona mejor que «ser más independiente».
 
-También vale la pena pensar en dónde podrá practicar su hijo o hija adulto en la vida diaria. El estándar de Westside indica que no financiará los ILS si a la persona se le impide aplicar las habilidades en todas las áreas de sus metas por motivos distintos de la falta de habilidad (por ejemplo, que no se le permita manejar su propio dinero o usar la cocina), hasta que esa situación cambie. Aunque su Centro Regional no tenga esa regla por escrito, acordar en casa algunas oportunidades reales para practicar ayuda a que lo aprendido se afiance.
+Piense también en dónde puede practicar su hijo adulto o su hija adulta. El estándar de Westside dice que no pagará los ILS si a la persona se le impide usar las habilidades en todas las áreas de sus metas por razones distintas de la falta de habilidad (sus ejemplos: que no se le permita manejar su propio dinero o usar la cocina), hasta que eso cambie. Aunque su Centro Regional no tenga una regla así, vale la pena acordar en casa algunas oportunidades reales para practicar.
 
-## Paso 2: pida una reunión del IPP
+## Paso 2: Pida una reunión del IPP
 
-Comuníquese con su coordinador de servicios (de preferencia por correo electrónico, para que la fecha quede clara) y pida una reunión del IPP para hablar sobre los ILS. Usted tiene derecho a solicitar una reunión del IPP en cualquier momento. El Centro Regional debe realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y la seguridad de la persona o para que pueda continuar viviendo en su hogar.
+Dígale a su coordinador de servicios que la persona quiere ILS, de preferencia por correo electrónico para que la fecha quede clara, y pida una reunión del IPP para hablar del tema. Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
 
-Nuestra guía sobre [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) explica qué llevar y cómo plantear la conversación.
+Nuestra guía sobre [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) explica qué llevar y qué decir.
 
-## Paso 3: la evaluación de ILS
+## Paso 3: La evaluación de ILS
 
-Cuente con que alguien observará desde qué punto parte su ser querido. Los tres documentos de los Centros Regionales incluidos en la tabla describen una evaluación, y Disability Rights California señala que a veces se necesita evaluar el nivel de habilidades de la persona para demostrar que requiere ILS. Pregúntele a su coordinador de servicios quién realiza esa evaluación en su Centro Regional y cuánto suele tardar.
+Cuente con que alguien revise el punto de partida de la persona. Los tres documentos de los Centros Regionales que mencionamos arriba describen una evaluación, y Disability Rights California señala que una persona puede necesitar una evaluación de su nivel de habilidades para demostrar que necesita ILS. Pregúntele a su coordinador de servicios quién la hace en su Centro Regional y cuánto tarda por lo general.
 
-## Paso 4: elija un proveedor de ILS
+## Paso 4: Elija un proveedor de ILS
 
-Los ILS son brindados por agencias que el Centro Regional ha aprobado (vendorizado). Usted puede pedirle una lista de nombres a su coordinador de servicios, entrevistar a varias agencias para comparar o mencionar directamente una agencia que ya conozca. La ley pide que el Centro Regional y la persona evalúen juntos varios factores al elegir proveedor, entre ellos su capacidad para ofrecer servicios de calidad, su éxito en el cumplimiento de las metas del plan, el costo y la preferencia de la propia persona.
+Los ILS los brindan agencias que el Centro Regional aprobó (vendorizó). Usted puede pedirle nombres a su coordinador de servicios, entrevistar a más de una o nombrar una agencia que ya conozca. La ley les pide al Centro Regional y a la persona que tomen en cuenta varias cosas al elegir un proveedor, entre ellas la capacidad del proveedor para dar servicios de calidad, su éxito con las metas del plan, el costo y la propia elección de proveedor de la persona.
 
-Algunas preguntas muy útiles para hacerle a una agencia de ILS:
+Preguntas que vale la pena hacerle a una agencia de ILS:
 
-- **¿Dónde se realizará la capacitación?** Debe darse en casa y en la comunidad, no en un centro.
-- **¿Cómo van a medir el progreso y cómo lo podremos ver nosotros?** Las normas estatales exigen que la agencia revise el progreso al menos dos veces al año y envíe un informe escrito al Centro Regional. Pregunte si su ser querido (y la familia, si la persona está de acuerdo) también recibirá una copia.
-- **¿Qué ocurre durante el primer mes?** Dentro de los 30 días posteriores a recibir el IPP, la agencia debe poner por escrito cómo acompañará cada meta de la que es responsable.
-- **¿Cuál es su procedimiento de quejas?** Toda agencia de ILS debe contar con un procedimiento interno de quejas por escrito y revisarlo cada año.
-- **¿Cómo capacitan a su personal y qué idiomas hablan?** Las reglas dejan a criterio de cada agencia de ILS tener o no un plan escrito de capacitación de personal, así que es muy razonable preguntar.
-- **¿La capacitación puede adaptarse al horario de trabajo o de estudio?** El estándar de Westside destaca que los ILS pueden combinarse con el colegio comunitario (community college) o con un programa de trabajo.
+- **¿Dónde se va a dar la capacitación?** Debe darse en casa y en la comunidad, no en un centro.
+- **¿Cómo van a medir el progreso, y cómo lo vamos a ver nosotros?** Las reglas del estado exigen que la agencia revise el progreso por lo menos dos veces al año y envíe un informe por escrito al Centro Regional. Pregunte si la persona (y, con el acuerdo de la persona, la familia) también lo va a ver.
+- **¿Qué pasa en el primer mes?** Dentro de los 30 días después de recibir el IPP, la agencia tiene que poner por escrito cómo va a ayudar con cada meta de la que es responsable.
+- **¿Cuál es su procedimiento de quejas?** Toda agencia de ILS tiene que tener un procedimiento interno de quejas por escrito y revisarlo cada año.
+- **¿Cómo capacitan a su personal, y qué idiomas hablan sus empleados?** Las reglas permiten que una agencia de ILS decida si tiene o no un plan de capacitación del personal por escrito, así que es razonable preguntar.
+- **¿La capacitación se puede organizar según el horario del trabajo o de la escuela?** El estándar de Westside señala que los ILS se pueden combinar con el colegio comunitario (community college) o con un programa de trabajo.
 
-## Cuántas horas y por cuánto tiempo
+## Cuántas horas, y por cuánto tiempo
 
-Las horas se determinan persona por persona dentro del IPP. Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025), los ILS suelen tener un límite de hasta 80 horas al mes, con excepciones que puede autorizar el director ejecutivo del Centro Regional en circunstancias especiales identificadas por el equipo de planificación. Conviene recordar que ese número es un tope máximo, no la cantidad habitual.
+Las horas se deciden persona por persona en el IPP. Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025), los ILS son, por lo general, de hasta 80 horas al mes, con posibles excepciones que puede aprobar el director ejecutivo del Centro Regional en circunstancias especiales identificadas por el equipo de planificación. Ese es un límite, no una cantidad típica.
 
-Los estándares de cada Centro Regional muestran mejor lo que suele verse en la práctica, y varían entre sí:
+Los estándares de los Centros Regionales describen lo que es habitual, y son distintos:
 
-- **Lanterman** señala que normalmente las metas pueden alcanzarse con 16 a 30 horas de capacitación al mes durante un máximo aproximado de dos años, aunque las horas siempre se definen caso por caso y algunas personas pueden necesitar apoyo por más tiempo. Los servicios se revisan cada seis meses. Para más detalles locales, vea [nuestra guía del área del Centro Regional Lanterman](/es/blog/supported-living-glendale-pasadena-burbank-lanterman).
-- **Westside** establece que el progreso debe revisarse después de un año y aclara que el apoyo puede aumentar temporalmente cuando hay cambios importantes en la vida, como mudarse a un vecindario nuevo o perder un empleo.
+- **Lanterman** dice que las metas por lo general se pueden alcanzar con 16 a 30 horas de capacitación al mes, en un período de no más de unos dos años, pero las horas siempre se deciden persona por persona, y algunas personas pueden necesitar ayuda por más tiempo. Los servicios se revisan cada seis meses. Para saber más sobre Lanterman, vea [nuestra guía del área del Centro Regional Lanterman](/es/blog/supported-living-glendale-pasadena-burbank-lanterman).
+- **Westside** dice que el progreso se tiene que revisar después de un año, y que el apoyo puede aumentar por un tiempo cuando la vida cambia, por ejemplo, después de mudarse a un vecindario nuevo o de perder un trabajo.
 
-Disability Rights California subraya además que la ley reconoce a la persona el derecho a recibir ILS durante todo el tiempo que los necesite y pueda demostrar que le resultan beneficiosos.
+Disability Rights California dice que la ley le da a la persona el derecho de recibir ILS durante el tiempo que los necesite y pueda demostrar que le benefician.
 
-## Cuándo empiezan los ILS y qué hacer si le dicen que no
+## Cuándo empiezan los ILS, y si la respuesta es no
 
-No existe un plazo legal único para el inicio de los ILS, pero el IPP debe indicar una fecha aproximada de comienzo para cada servicio y los plazos de los pasos necesarios para ponerlo en marcha. La persona (o su tutor, conservator, si tiene uno) firma el IPP. Si usted no está de acuerdo con alguna parte, puede dejarlo anotado en el plan, y las partes en las que sí coincide pueden comenzar de todas maneras.
+No encontramos un plazo legal único para que empiecen los ILS, pero el IPP tiene que dar una fecha aproximada de inicio para cada servicio y los plazos de los pasos necesarios para comenzarlo. La persona, o su tutor (conservator) si tiene uno, firma el IPP. Si no está de acuerdo con una parte, puede indicarlo en el plan, y las partes con las que sí está de acuerdo pueden comenzar de todos modos.
 
-Si el Centro Regional rechaza su solicitud, debe contar con su consentimiento por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito en el que explique sus razones y sus derechos de apelación. No deje pasar el tiempo: usted cuenta con 60 días desde el día en que recibió el aviso para apelar. Si el Centro Regional planea reducir o terminar un servicio que usted ya tiene y desea que continúe durante la apelación, su apelación debe enviarse o recibirse dentro de los 30 días posteriores a recibir el aviso y a más tardar en la fecha en que el cambio entre en vigor.
+Si el Centro Regional le dice que no a su solicitud, tiene que contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito que explique las razones y sus derechos de apelación. Actúe rápido. Usted tiene 60 días para apelar, a partir del día en que recibió el aviso. Si el Centro Regional va a reducir o terminar un servicio que usted ya recibe y usted quiere que continúe durante la apelación, su apelación tiene que enviarse o recibirse dentro de los 30 días después de recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor.
 
 ## Preguntas frecuentes
 
-**¿Puede mi hijo o hija adulto recibir ILS mientras vive con nosotros?** Sí. El DDS señala que los ILS se pueden recibir tanto en el hogar de uno de los padres como en el propio hogar de la persona. Con los SLS es distinto: no se pueden brindar en la casa de los padres ni de un tutor.
+**¿Puede mi hijo adulto o mi hija adulta recibir ILS mientras vive con nosotros?** Sí. El DDS dice que los ILS se pueden recibir en el hogar de uno de los padres o en el propio hogar de la persona. Los SLS son diferentes: no se pueden brindar en el hogar de uno de los padres ni de un tutor.
 
-**¿Necesitamos una evaluación antes de que empiecen los ILS?** Cuente con que habrá una. Los documentos de Lanterman, Westside y Harbor que consultamos describen una evaluación. Pregúntele a su coordinador de servicios cómo se maneja en su Centro Regional.
+**¿Necesitamos una evaluación antes de que empiecen los ILS?** Cuente con que habrá una. Los documentos de Lanterman, Westside y Harbor que leímos describen una. Pregúntele a su coordinador de servicios cómo lo maneja su Centro Regional.
 
-**¿Pueden ayudar los ILS con la mudanza?** Sí. El estándar de ILS de Lanterman incluye elegir un nuevo hogar y el apoyo con la mudanza entre sus áreas de enfoque, y la ley permite que los ILS continúen una vez que la persona vive en su propia casa.
+**¿Pueden ayudar los ILS con la mudanza?** Sí. El estándar de ILS de Lanterman incluye elegir un nuevo hogar y la ayuda con la mudanza entre sus áreas de enfoque, y la ley dice que los ILS pueden continuar una vez que la persona vive en su propio hogar.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Nuestros ILS acompañan a los adultos para desarrollar habilidades prácticas del día a día: presupuesto, cocina, transporte y autodefensa. Uno de los grupos a los que acompañamos con frecuencia es el de los adultos que buscan «desarrollar habilidades antes de una transición planificada». Como en Bism ofrecemos tanto SLS como ILS, su familia no tendrá que empezar de cero con otra agencia si las necesidades cambian con el tiempo.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Uno de los grupos que acompañamos es el de los adultos que buscan «desarrollar habilidades antes de una transición planificada». Bism ofrece tanto SLS como ILS, así que no tiene que empezar de nuevo con otra agencia si las necesidades cambian.
 
-Acompañamos a adultos en todo el Condado de Los Ángeles y estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si a su familia la atiende otro Centro Regional, ese centro solo debe aceptar utilizar nuestros servicios, y con gusto lo confirmaremos con su coordinador de servicios. Nuestra cobertura más constante se encuentra en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestro equipo habla inglés, español y vietnamita, y nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, con capacitación continua después.
+Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestro personal habla inglés, español y vietnamita, y nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después.
 
-Al solicitar ILS, usted puede nombrar directamente a Bism como la agencia que le gustaría elegir. Para empezar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Cuando pida ILS, puede indicar a Bism como la agencia que le gustaría usar. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

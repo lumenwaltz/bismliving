@@ -2,10 +2,10 @@
 number: 16
 slug: "roommates-supported-living"
 title: "Roommates in Supported Living: How Matching Works and How to Make It Last"
-description: "Considering a supported living roommate? Learn how roommate matching works in SLS, which questions to ask, and practical habits that help a shared home last."
+description: "Thinking about a supported living roommate? Learn how roommate matching works in SLS, which questions to ask, and how to keep a shared home working well."
 keyword: "supported living roommate"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/supported-living-housing-los-angeles"
@@ -21,102 +21,100 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-For many families, the idea of a supported living roommate starts with one practical reality: rent in Los Angeles is expensive. For others, the real hope is companionship—someone to share a meal with or trade stories at the end of the day. And of course, plenty of adults want a quiet apartment all to themselves, which is completely fine too.
-
-If you or your adult child is getting ready for Supported Living Services (SLS), this guide covers whether a roommate is required, the real pros and cons, how matching works, what to ask before signing a lease, and what to do if a living arrangement stops feeling right.
+You don't need a roommate to receive Supported Living Services (SLS). Sharing rent can help in Los Angeles, but sharing a home also means sorting out everyday questions. How quiet do you like it at night? How often do friends come over?
 
 ## Is a roommate required in supported living?
 
-No. Under California's SLS rules, the adult chooses where and with whom they live—a roommate is never required to receive SLS. Because that choice belongs to the person, having a roommate should not be made a condition of getting SLS.
+No. Under California's SLS rules, the adult chooses where and with whom they live. A roommate is not required to get SLS. Because the person has the right to choose where and with whom to live, having a roommate should not be made a condition of getting SLS.
 
-Sharing a home is simply one option, and it's the adult's decision to make, not the agency's and not the Regional Center's. In person-centered planning, the entire plan grows out of the person's own needs and preferences, with family right there as partners.
+Sharing a home is one choice, and it is the person's choice, not the agency's or the Regional Center's. In person-centered planning, the plan is built around the adult's needs and preferences, with family as partners.
 
 ## Pros and cons of having a roommate
 
 **Possible benefits:**
 
-- **Lower living costs.** Splitting rent and utilities makes a big difference when someone lives on SSI or a modest income. Our guide on [who pays for supported living](/blog/who-pays-for-supported-living) explains why housing costs are kept separate from services.
-- **Built-in company.** A compatible housemate can mean having someone to share dinner with or ride the bus alongside.
-- **More housing options.** Combining two incomes can open doors to apartments that would be out of reach for one person alone. See [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles) for local options.
+- **Lower living costs.** Splitting rent and utilities matters on SSI or a small income. Our guide on [who pays for supported living](/blog/who-pays-for-supported-living) explains why housing costs are separate from services.
+- **Company.** A good housemate can be someone to share dinner or a bus ride with.
+- **More housing options.** Two incomes can open up apartments that one person could not afford alone. See [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles) for more.
 
 **Possible downsides:**
 
-- **Less privacy.** Sharing a kitchen and bathroom takes patience and give-and-take.
-- **Different daily rhythms.** One person may love early mornings while the other prefers staying up late.
-- **Everyday friction.** Noise, tidiness, visitors, and shared groceries are the most common sore spots.
-- **Lease commitments.** When both names are on a lease, one roommate deciding to move out can affect the other.
+- **Less privacy.** Shared kitchens and bathrooms take patience.
+- **Different routines.** One person may be an early riser and the other a night owl.
+- **Conflict.** Noise, cleanliness, guests and shared food are the usual sore spots.
+- **Lease ties.** If both names are on the lease, one person moving out can affect the other.
 
 ## How supported living roommate matching works
 
-Helping find suitable housemates is one of the practical ways SLS can support a move. Good matching isn't rushed—it's a steady, thoughtful process centered on what each person wants. Every agency handles the details a little differently, but it typically unfolds like this:
+Finding suitable housemates is one of the things SLS can help with. Matching is a slow, careful process built around what each person wants. Details vary by agency, but it often looks like this:
 
-1. **Start with the person.** The SLS agency takes time to learn the adult's daily routines, interests, sensory preferences, communication style, and absolute deal-breakers.
-2. **Look for promising matches.** The agency may know other adults it supports who are also looking for a housemate. Families sometimes bring a match of their own, too, such as a friend from a day program or school.
-3. **Spend time together first.** Short, relaxed hangouts work best: grabbing coffee, going for a walk, or sharing a meal. Some people need several get-togethers before they know how they feel.
-4. **Talk through the practical details.** Before anyone signs a lease, both people discuss rent splits, bedroom assignments, chores, quiet hours, and guests.
-5. **Make the choice together.** Both adults should genuinely want to live together—no one should ever feel talked into it.
+1. **Start with the person.** The SLS agency gets to know the adult's routines, interests, sensory needs, communication style and deal-breakers.
+2. **Look for possible matches.** The agency may know other people it supports who also want a housemate. Families sometimes find a match on their own, too, such as a friend from a day program or school.
+3. **Meet a few times.** Short, low-pressure meetings work well: coffee, a walk, a meal. Some people need several visits before they know how they feel.
+4. **Talk through the details.** Rent split, bedrooms, chores, quiet hours and guests are discussed before anyone signs a lease.
+5. **Decide together.** Both adults should say yes. No one should feel pushed into it.
 
 Bism offers roommate matching as part of its SLS services.
 
 ### Each person keeps their own SLS plan
 
-This part often surprises families in a good way. Even when two adults share an apartment, each person keeps their own Individual Program Plan (IPP) and their own SLS support plan, with hours based on their own assessed needs. Two SLS users who live together will usually work with the same SLS agency, and shared household tasks like cooking and laundry may be split between their support hours. If one roommate needs more day-to-day help, that doesn't shrink the other roommate's voice in their own life.
+This part surprises some families. Even when two people share a home, each person has their own Individual Program Plan (IPP) and their own SLS support plan. Support hours come from each person's own assessed needs. Two SLS users who live together will usually have the same SLS agency, and shared chores like cooking and laundry may be split between their hours. If one roommate needs more help, that does not reduce the other roommate's say in their own life.
 
-Just as important, the home belongs to the people living there—a place they own or rent and control as their own. An SLS agency shouldn't be the person's landlord or hold a money stake in their home, so the person can always change agencies without risking their housing. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, don't allow it at all.
+The home belongs to the people who live there: a home they own or rent and control as their own. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Compatibility questions to ask before moving in
 
-Use these questions to kick off an honest conversation. Give the adult room to answer in their own words, with support if it helps:
+Use these questions as a starting point. Let the adult answer in their own words, with support if needed.
 
-- What does a really good day at home look like for you?
-- What time do you usually wake up and head to bed?
-- How do you feel about background noise and TV volume?
-- How tidy do you like shared spaces to stay?
-- How often do you like having friends or family visit?
+- What does a good day at home look like for you?
+- What time do you usually wake up and go to bed?
+- How do you feel about noise and TV volume?
+- How clean do you like shared spaces?
+- How often do you like to have visitors?
 - Do you have pets, or any allergies?
-- When a disagreement comes up, how do you like to work through it?
+- How do you like to handle a disagreement?
 
-Don't skip the practical questions either: which neighborhood feels right, how close they want to be to transit or family, and what each person can comfortably pay every month.
+Also ask practical questions: which neighborhood, how close to transit or family, and what each person can pay each month.
 
 ## Make it last: house agreements and good habits
 
-Putting a simple house agreement in writing saves a lot of guesswork and stress later. Plain language, pictures, or a straightforward checklist all work great. Consider covering:
+A written house agreement can prevent a lot of stress. Plain words, pictures or a simple checklist work fine. It can include:
 
-- How rent and utility bills are split, and when they're due
-- A simple chore chart
+- How rent and bills are split, and when they are due
+- A chore chart
 - Quiet hours
-- Guidelines for guests and overnight visitors
-- What's shared (groceries, dishes, streaming accounts) and what stays separate
-- How to speak up about a problem, and who can help talk it through
+- Rules for guests and overnight visitors
+- What gets shared (food, dishes, streaming accounts) and what does not
+- How to bring up a problem, and who can help
 
-Revisit the agreement every few months to see what's working. Support staff can help each roommate voice their thoughts, while the roommates themselves make the decisions together.
+Review the agreement every few months. Staff can help each roommate speak up, but the roommates make decisions together.
 
 ## What if the roommate situation isn't working?
 
-Even after careful matching, sometimes a pairing just doesn't click—and that isn't anyone's failure. Here are steady steps you can take:
+Even with careful matching, a pairing sometimes does not work out. That is not a failure. Steps to try:
 
-1. **Speak up early.** Little annoyances grow into big frustrations when everyone stays quiet.
-2. **Call a house meeting.** With staff support, each roommate can share what feels hard and what they need.
-3. **Tweak the house agreement.** Updating a chore chart or quiet-hours rule often takes the pressure off.
-4. **Loop in the planning team.** Reach out to your service coordinator if bigger adjustments are needed. You can ask for an IPP meeting at any time—the Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
-5. **Plan a transition if needed.** If one person decides it's time to move out, the team can map out the next steps together, including how to handle the lease and shared costs.
+1. **Name the problem early.** Small issues grow when no one talks about them.
+2. **Hold a house meeting.** With staff support, each person shares what is hard and what they need.
+3. **Adjust the agreement.** A new chore chart or quiet-hours rule can help.
+4. **Involve the planning team.** Talk with the service coordinator if bigger changes are needed. You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
+5. **Plan a move if needed.** If someone decides to move out, the team can plan the transition, including what happens with the lease and costs.
 
-If your concern is with how the agency is handling things, remember you always have the right to switch your SLS provider. Because the Regional Center usually assigns the same SLS agency to housemates who live together, talk with your service coordinator about how a change would work for both roommates. Our guide on [questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) can help you compare options.
+If you have concerns about the agency's role, remember that you can change your SLS provider. Because the Regional Center usually uses the same SLS agency for people who share a home, talk with your service coordinator about how a change would work for both roommates. Our article on [questions to ask a supported living agency](/blog/how-to-choose-supported-living-agency) can help you compare options.
 
 ## Frequently asked questions
 
-**Do you have to have a roommate to get supported living services?** No. A roommate is never required for SLS—the adult decides whether to live on their own or share a home.
+**Do you have to have a roommate to get supported living services?** No. A roommate is not required for SLS. The adult chooses whether to live alone or with others.
 
-**Can my adult child live with a friend in supported living?** Often, yes, as long as both adults want to live together. Each person keeps their own plan, and if both receive SLS, they will usually work with the same SLS agency.
+**Can my adult child live with a friend in supported living?** Often, yes, if both adults want to live together. Each person keeps their own plan. If both receive SLS, they will usually have the same SLS agency.
 
-**Do roommates share support staff?** Sometimes. When both roommates receive SLS, the planning team can agree that shared tasks—such as cooking, laundry, and grocery shopping—are split between their support hours. Each person's remaining hours and goals still come from their own assessment and plan. Ask your SLS agency how day-to-day scheduling would look.
+**Do roommates share support staff?** Sometimes. When roommates both receive SLS, the planning team can decide that some tasks, such as cooking, laundry and shopping, are shared, and those hours are split between them. Each person's other hours and goals come from their own assessment and plan. Ask your SLS agency how scheduling would work.
 
-**What happens to the lease if a roommate moves out?** That depends on how the lease is written. Read every term carefully before signing and talk ahead of time about what would happen if one roommate leaves. If your family is just starting to map out the move, see [planning a move from the family home](/blog/adult-child-moving-out-family-home).
+**What happens to the lease if a roommate moves out?** It depends on the lease. Read it carefully before signing, and plan ahead for what would happen if one person leaves. If you are just getting started, see [planning a move from the family home](/blog/adult-child-moving-out-family-home).
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we'll check on that with your service coordinator. Our office is in Glendale, roommate matching is part of [our supported living services](/#services), and our staff speak English, Spanish, and Vietnamese.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale. Roommate matching is part of [our supported living services](/#services). Our staff speak English, Spanish and Vietnamese.
 
-Want to talk through supported living or roommate matching? Fill out the Request services form on bismliving.com and we'll reply within one business day, or ask your Regional Center service coordinator about adding SLS to your IPP.
+To talk about supported living or roommate matching, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to your IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

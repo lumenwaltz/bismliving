@@ -2,10 +2,10 @@
 number: 11
 slug: "who-pays-for-supported-living"
 title: "Who Pays for Supported Living? Rent, SSI and What the Regional Center Covers"
-description: "Wondering who pays for supported living in California? Learn what the Regional Center covers, what your adult child pays (often with SSI), and how IHSS and Section 8 can help."
+description: "Who pays for supported living in California? Learn what the Regional Center covers, what the adult pays (often with SSI), and how IHSS and Section 8 can help."
 keyword: "who pays for supported living"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/what-are-supported-living-services-california"
@@ -21,89 +21,87 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-When families first hear about supported living, money is almost always one of the first questions on their minds—and for good reason. Who pays for supported living? Will you have to pay for support staff out of pocket? And what about rent, groceries, and the electric bill?
+Who pays the staff? Who pays the rent?
 
-The short answer is that supported living has two separate sides, and each one is paid for differently. The support itself—the staff who help your adult child with daily life—is usually funded by the Regional Center. Everyday living costs like rent, food, and utilities are usually paid by your adult child, often through SSI or other income.
-
-Below, we'll walk through both sides clearly, along with move-in costs, IHSS, Section 8, and some realistic budgeting tips for living in Los Angeles County.
+In supported living, the Regional Center usually pays for staff to help with daily life. The adult usually pays for rent, groceries and utilities out of SSI or other income. It helps to work out those costs before signing a lease.
 
 ## Two separate buckets: services and living costs
 
-In California, Supported Living Services (SLS) are deliberately designed so that support and housing stay separate. If you're just starting to learn about the program, our guide to [what supported living services are](/blog/what-are-supported-living-services-california) covers the basics.
+In California, Supported Living Services (SLS) are set up so that the support and the housing are kept apart. If you're new to the idea, our guide to [what supported living services are](/blog/what-are-supported-living-services-california) explains the basics.
 
-It helps to picture two distinct buckets:
+It helps to think of two buckets:
 
-- **Services:** staff support with everyday life—cooking, cleaning, personal care, managing money, getting to medical appointments, and staying active in the community. This bucket is usually funded by the Regional Center.
-- **Living costs:** rent or a mortgage, groceries, utilities, a phone bill, clothing, and personal spending. Your adult child covers this bucket from their own income.
+- **Services:** staff support with things like cooking, cleaning, personal care, managing money, getting to medical appointments and taking part in the community. This is usually funded by the Regional Center.
+- **Living costs:** rent or mortgage, food, utilities, phone, clothing and personal spending. These are paid by the adult with their own income.
 
-That separation is intentional. It's part of what makes the apartment or house genuinely theirs. It's also why an SLS agency shouldn't act as the person's landlord or hold a financial stake in their home: that way, if the agency ever stops feeling like the right fit, your child can switch providers without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it's better for the person, and the person understands and agrees. Some Regional Centers, including North Los Angeles County Regional Center, don't allow it at all.
+This split is on purpose. It is part of what makes the home truly the person's own. It is also why an SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## What the Regional Center pays for in supported living
 
-Under California's Lanterman Act, Regional Centers coordinate and fund services for people with developmental disabilities. In general, families don't pay for Regional Center services, though the Regional Center may ask first about health insurance or other available resources.
+Regional Centers coordinate and fund services for people with developmental disabilities under California's Lanterman Act. In general, you don't pay for Regional Center services. The Regional Center may ask about health insurance or other resources first.
 
-Once SLS is written into your adult child's Individual Program Plan (IPP), the Regional Center pays the SLS agency directly for the agreed-upon support. Part of that funding may come through Medi-Cal and the Medicaid HCBS Waiver, which is why your service coordinator will often ask about Medi-Cal coverage. In general, families never see a bill for these services.
+When SLS is written into the person's Individual Program Plan (IPP), the Regional Center pays the SLS agency for the support that was agreed on. Some of this funding may come through Medi-Cal and the Medicaid HCBS Waiver, which is one reason your service coordinator may ask about Medi-Cal. In general, families don't receive a bill for these services.
 
-A couple of important rules guide what the Regional Center can approve:
+A few rules shape what the Regional Center will fund:
 
-- **Other help comes first.** The Regional Center funds SLS only when "generic resources" and "natural supports" can't cover the need. Generic resources are public programs like IHSS or Medi-Cal, while natural supports are the family, friends, and neighbors who already lend a hand.
-- **There is a cost limit.** State rules say the yearly cost of a person's supported living plan generally can't be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who isn't living in a licensed home, a plan also meets the rule when its cost falls within the range the Regional Center spends on supported living for other people with comparable needs. Cost is never the only factor, though—your child's needs and preferences have to be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026, so ask your service coordinator whether it's been issued and how your Regional Center weighs cost today.
+- **Other help comes first.** The Regional Center buys SLS only when "generic resources" and "natural supports" can't meet the need. Generic resources are public programs like IHSS or Medi-Cal. Natural supports are family, friends and neighbors who already help.
+- **There is a cost limit.** State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 ## What the adult pays for: SSI, income and the monthly budget
 
-Running the household itself falls on the adult living there. Many people in supported living rely on SSI (Supplemental Security Income), while others combine benefits with wages from a job. Because SSI payment amounts adjust every year and depend on a person's living arrangement, check current figures at ssa.gov—and talk with Social Security about how a move could affect benefits before anyone signs a lease.
+The adult pays for the costs of running a household. Many people in supported living use SSI (Supplemental Security Income) for this. Others use wages from a job or other benefits. SSI amounts change every year, and the amount also depends on the person's living arrangement, so check the current figures at ssa.gov. It's also smart to ask Social Security how a move could affect benefits before you sign a lease.
 
-Here's the honest reality of living in Los Angeles: rents across much of LA County are steep compared with a monthly SSI check. Many adults make the numbers work by:
+Here is the honest part. Rents in much of LA County are high compared with what a person living on SSI receives. Many people make it work by:
 
 - [sharing a home with a roommate](/blog/roommates-supported-living) to split rent and utilities
 - applying for housing assistance, such as a Section 8 voucher
-- bringing in wages from a part-time or full-time job (Social Security doesn't count every dollar a person earns, so ask Social Security how work income would affect benefits)
-- accepting help from family, if family is able and willing to chip in
+- adding income from a part-time or full-time job. Social Security does not count all of a person's wages. Ask Social Security how work income would affect benefits.
+- getting help from family, if family is able and willing
 
-One important heads-up about family help: before anyone else pays part of your child's rent, mortgage, or utilities, ask Social Security how it will affect SSI. When someone else covers part of a person's rent, mortgage, or utility bills, SSI can drop. The same can happen if a relative owns the home and charges less than the going market rent—check with Social Security before agreeing on a figure. On the other hand, if a family member pays a different kind of bill, like a phone bill, straight to the company, that doesn't reduce SSI (though handing the person cash to pay it can). And when an adult shares a home and pays their own fair share of rent and utilities, this rule generally doesn't reduce SSI.
+One caution about family help: before anyone else pays part of the rent, mortgage or utilities, ask Social Security how it will affect SSI. When someone else pays part of a person's rent, mortgage or utilities, SSI can go down. If a relative owns the home and charges less than the going rent, that can also lower SSI: ask Social Security before agreeing on the amount. If a family member pays another bill, such as the phone bill, straight to the company, that does not lower SSI. Giving the person cash to pay it can lower SSI. When the person shares a home and pays their own fair share of the rent and utilities, this rule generally does not lower SSI.
 
-Putting everything down on paper makes the numbers much less intimidating. Try walking through a simple monthly budget together with your adult child:
+A simple monthly budget can make the picture clearer. Try these steps together with your adult child:
 
-1. Write down every source of monthly income (SSI, wages, and any other benefits).
-2. List fixed monthly bills: rent, utilities, phone, and transportation.
-3. List flexible expenses: groceries, clothing, fun, and savings.
-4. Compare the two sides and make adjustments before choosing a place.
+1. Write down all monthly income (SSI, wages, other benefits).
+2. List fixed costs: rent, utilities, phone, transportation.
+3. List flexible costs: groceries, clothing, fun, savings.
+4. Compare the two lists and adjust before choosing a home.
 
-For a closer look at realistic local options, read our guide to [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles).
+For more on what's realistic in LA, see our guide to [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles).
 
 ## Move-in costs: deposits, furniture and setting up
 
-Move-in expenses—like a security deposit and basic furniture—are the person's own costs, though some families choose to help out. The Regional Center can step in to pay them only in limited situations, and it requires the executive director's approval.
+Move-in costs, like a security deposit and furniture, are the person's own costs (some families choose to help). The Regional Center can pay them only in limited cases, with its executive director's approval.
 
-Plan ahead for the usual startup costs:
+Common move-in costs include:
 
 - security deposit and first month's rent
-- utility setup fees or deposits
-- a bed, bedding, and essential furniture
-- kitchenware, cleaning supplies, and towels
+- utility setup or deposits
+- a bed, bedding and basic furniture
+- kitchen items, cleaning supplies and towels
 
-Start putting money aside early if you can, while keeping SSI's resource limit in mind: for an individual, countable savings are generally capped at $2,000 (in 2026), and going over that line can pause SSI. Talk with Social Security or a benefits counselor before building up savings in your adult child's name. Also keep in mind that tracking down furniture and getting an apartment set up is something SLS can actually help with—ask your SLS agency what they can assist with, and ask your service coordinator about local community groups that donate or help with household items.
+Start saving early if you can. Keep in mind that SSI has a savings limit: for one person, generally $2,000 in countable savings (in 2026). Going over it can stop SSI. Ask Social Security or a benefits counselor before building up savings in the person's name. Finding furniture and setting up the home is one of the things SLS can help with, so ask your SLS agency, and ask your service coordinator about local groups that help with household items.
 
 ## Help that can stretch the budget: IHSS and Section 8
 
-**IHSS (In-Home Supportive Services)** is a county program that pays for personal care and domestic help at home. Because the Regional Center won't fund SLS to replace IHSS, it generally requires anyone who qualifies to apply. That's why so many supported living plans combine IHSS hours with SLS hours. You can read more about [how IHSS and supported living work together](/blog/ihss-and-supported-living-services).
+**IHSS (In-Home Supportive Services)** is a county program that pays for personal care and domestic help. The Regional Center won't buy SLS to replace IHSS, and it generally requires the person to apply for IHSS if they're eligible. That's why many SLS plans combine IHSS hours and SLS hours. Learn more about [how IHSS and supported living work together](/blog/ihss-and-supported-living-services).
 
-**Section 8 (Housing Choice Vouchers)** is a federal HUD program that helps pay rent. An SLS agency doesn't cover rent, but adults receiving SLS may still qualify for a voucher. The catch is that local waiting lists are often closed or very long. When we checked in December 2026, both Los Angeles County's and Pasadena's Section 8 waiting lists were closed to new applicants, and Glendale's and Burbank's housing pages listed theirs as closed as well (Glendale's has been closed since 2001). Sign up for local alert lists so you're notified the moment a list reopens, and ask both your service coordinator and your SLS agency which housing lists are open right now.
+**Section 8 (Housing Choice Vouchers)** is a federal HUD program that helps pay rent. The SLS agency does not pay rent, but people who receive SLS may qualify for a voucher. Many local waiting lists are closed or very long. When we checked in December 2026, the Section 8 waiting lists of Los Angeles County and Pasadena were closed to new sign-ups. Glendale's and Burbank's housing pages also list theirs as closed (Glendale's since 2001). Sign up for notices so you can apply as soon as a list opens, and ask your service coordinator and your SLS agency which housing lists are open now.
 
 ## Frequently asked questions
 
-**Do parents have to pay for supported living in California?** In general, no. Regional Center services, including SLS, are generally provided at no cost to families. Your adult child covers their own living expenses and move-in costs, though some parents choose to help.
+**Do parents have to pay for supported living in California?** In general, no. Regional Center services, including SLS, are generally provided at no cost to the family. The adult pays their own living costs. Move-in costs are the person's own costs too, though some families choose to help.
 
-**Does SSI cover rent in supported living?** SSI gives many adults a monthly base for rent, groceries, and everyday expenses. Because rents across much of LA County are high compared with what SSI provides, many people stretch their budget with roommates, housing vouchers, or work income.
+**Does SSI cover rent in supported living?** SSI is a monthly payment that many people use for rent, food and other living costs. Rents in much of LA County are high compared with what a person living on SSI receives, so many people use roommates, housing vouchers or work income.
 
-**Can the Regional Center pay my adult child's rent?** Generally, no—rent and household bills belong to the person living there. State law allows a Regional Center to help with rent or household costs only if its executive director confirms in writing that it's necessary because a risk of homelessness—or a medical, behavioral, or psychiatric condition—puts the person's health and safety (or someone else's) at risk. That assistance is normally limited to six months and can continue only if the Regional Center determines it's still needed and reviews that decision every quarter. Help with move-in costs is also limited to special cases, so talk with your service coordinator.
+**Can the Regional Center pay my adult child's rent?** Generally, no. Rent and household costs are the person's own. State law allows the Regional Center to help with rent or household costs only if its executive director confirms in writing that this is needed because a risk of homelessness, or a medical, behavioral or psychiatric condition, puts the person's health and safety (or someone else's) at risk. Help is normally limited to six months, and can continue only if the Regional Center finds it is still needed and reviews that finding each quarter. Help with move-in costs is also possible only in limited cases. Ask your service coordinator.
 
-**Is there a fee to use an SLS agency?** The Regional Center pays the agency for approved services. When you interview agencies, go ahead and ask each one directly whether there's ever any charge to you.
+**Is there a fee to use an SLS agency?** The Regional Center pays the agency for approved services. When you interview agencies, ask each one directly whether there is any charge to you.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS, supporting adults across Los Angeles County from our office in Glendale. We're vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it has to agree to use our services, and we'll check on that with your service coordinator. Alongside SLS, our ILS builds everyday independence skills like budgeting, cooking, transportation, and self-advocacy. Take a closer look at [Bism's SLS and ILS services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Learn more about [Bism's SLS and ILS services](/#services).
 
-Ready to talk through your options? Fill out the Request services form on bismliving.com and we'll reply within one business day, or ask your Regional Center service coordinator about adding SLS or ILS to the IPP.
+Ready to talk? Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to the IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

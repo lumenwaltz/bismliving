@@ -3,10 +3,10 @@ number: 29
 slug: "what-a-direct-support-professional-does"
 lang: es
 title: "¿Qué hace un Profesional de Apoyo Directo? Guía para las familias sobre los DSP en la vida con apoyo"
-description: "¿Qué hace un Profesional de Apoyo Directo en la vida con apoyo? Qué cubren las reglas de California, los límites en salud, la capacitación obligatoria y cómo se selecciona al personal."
+description: "¿Qué hace un profesional de apoyo directo en la vida con apoyo? La ayuda que indican las reglas de California, límites en salud, capacitación y selección."
 keyword: "qué hace un profesional de apoyo directo"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "29-what-a-direct-support-professional-does.md"
 internalLinks:
@@ -23,42 +23,40 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Una vez que comienza la vida con apoyo, la persona a quien su familia verá con más frecuencia será probablemente el Profesional de Apoyo Directo (DSP): el miembro del personal que llega al hogar y acompaña a su ser querido en las tareas acordadas en su plan. Las reglas de California sobre los Servicios de Vida con Apoyo (SLS) llaman a estos trabajadores «personal de servicio directo» (direct service staff).
+El Profesional de Apoyo Directo (DSP) va a su casa para ayudarle con las tareas de su plan. Las normas de California sobre los Servicios de Vida con Apoyo (SLS) usan el término «personal de servicio directo» (direct service staff).
 
-En esta guía le explicamos qué incluye este trabajo, dónde están sus límites, qué reglas de capacitación se aplican en cada lugar y cómo pueden colaborar las familias con el personal. Si aún está conociendo lo básico del programa, empiece con nuestra guía sobre [los servicios de vida con apoyo en California](/es/blog/what-are-supported-living-services-california).
+Esta guía explica lo que incluye este trabajo, lo que no incluye, qué reglas de capacitación se aplican y dónde, y cómo pueden trabajar las familias con el personal. Para lo básico, empiece con nuestra guía sobre [los servicios de vida con apoyo en California](/es/blog/what-are-supported-living-services-california).
 
 ## ¿Qué hace un Profesional de Apoyo Directo?
 
-El Departamento de Servicios de Desarrollo (DDS) describe a los DSP como trabajadores pagados que brindan apoyo directo, acompañan a las personas en «el aprendizaje de nuevas habilidades, orientación y asistencia personal», y ayudan a «mantener la salud y la seguridad de la persona y el cuidado de su hogar».
+El Departamento de Servicios de Desarrollo (DDS) describe a los DSP como trabajadores pagados que dan apoyo directo, que ayudan a las personas con «el aprendizaje de nuevas habilidades, orientación y asistencia personal», y que ayudan a «mantener la salud y la seguridad de la persona y el cuidado de su hogar».
 
-En la vida con apoyo, es el plan individual de su ser querido el que define lo que un DSP hace en el día a día. Las normas estatales de SLS detallan los tipos de apoyo que pueden incluirse:
+En la vida con apoyo, el plan de la persona decide lo que un DSP realmente hace. Las reglas del estado sobre SLS indican los tipos de ayuda que pueden incluir los SLS:
 
 - **Vida diaria:** planear las comidas, hacer las compras, cocinar, mantener el hogar limpio y seguro, y manejar el dinero
-- **Salud:** encontrar servicios médicos adecuados y programar las citas
-- **Hogar:** elegir una vivienda y mudarse a ella, encontrar compañeros de vivienda, conseguir muebles y resolver desacuerdos con los arrendadores (las personas o empresas que alquilan la vivienda)
-- **Moverse con seguridad:** aprender a usar el transporte, la policía, los bomberos y la ayuda de emergencia disponible en la comunidad
+- **Salud:** encontrar servicios médicos adecuados y hacer las citas
+- **Hogar:** elegir un hogar y mudarse a él, encontrar compañeros de vivienda, conseguir muebles y resolver desacuerdos con los arrendadores (las personas o empresas que les alquilan la vivienda)
+- **Moverse con seguridad:** aprender a usar el transporte, la policía, los bomberos y la ayuda de emergencia que hay en la comunidad
 - **Hacerse escuchar:** tratar con agencias del gobierno y hacer valer sus derechos a través de la autodefensa
 - **Personas y comunidad:** construir relaciones, incluido un círculo de apoyo, y participar en la vida de la comunidad
 - **Emergencias:** asistencia de emergencia las 24 horas, incluida una persona que responde a las llamadas de ayuda
 
-La ley estatal agrega la capacitación y el apoyo en habilidades sociales, conductuales y de la vida diaria, así como el acompañamiento para desarrollar metas de empleo.
+La ley estatal agrega la capacitación y el apoyo en habilidades sociales, conductuales y de la vida diaria, y la ayuda para desarrollar metas de empleo.
 
-Conviene ver esta lista como un menú de posibilidades y no como una lista fija que todo DSP deba seguir al pie de la letra. La ley estatal establece que los servicios deben ser «flexibles y adaptados» a cada persona y que funcionan mejor «dentro del contexto de las actividades diarias de la persona». Nuestro artículo sobre [un día típico en la vida con apoyo](/es/blog/typical-day-in-supported-living) muestra cuánto puede variar ese acompañamiento de una persona a otra.
+Esto es lo que pueden incluir los SLS, no una lista que todo DSP tiene que completar. La ley estatal dice que los servicios tienen que ser «flexibles y adaptados» a la persona y que funcionan mejor «dentro del contexto de las actividades diarias de la persona». Nuestro artículo sobre [un día típico en la vida con apoyo](/es/blog/typical-day-in-supported-living) muestra lo distinto que eso puede verse.
 
 ## Lo que un DSP no hace
 
-Conocer los límites de este papel es tan útil como saber lo que sí cubre:
+**Tomar las decisiones de la persona por ella.** La capacitación del DDS para los DSP que trabajan en hogares con licencia lo dice claramente: «no podemos impedir las relaciones sociales», y «un DSP no puede tomar decisiones sobre las otras personas que un adulto verá».
 
-**Tomar las decisiones de la persona por ella.** La capacitación del DDS para los DSP que trabajan en hogares con licencia lo dice con claridad: «no podemos impedir las relaciones sociales», y «un DSP no puede tomar decisiones sobre las otras personas que un adulto verá».
+**Tareas de salud más allá de lo permitido.** Los límites dependen del lugar y de quién capacitó al DSP y ordenó la tarea:
 
-**Realizar tareas de salud más allá de lo permitido.** Los límites exactos dependen del entorno y de quién capacitó al trabajador y ordenó la tarea:
+- La misma capacitación del estado, escrita para el personal de centros de cuidado comunitario con licencia, enseña que un DSP «SOLO puede ayudar con la autoadministración de medicamentos», y que las inyecciones, los supositorios y los enemas «solo los debe administrar un profesional de la salud con licencia».
+- Para los Servicios de Apoyo en el Hogar (IHSS), la ley estatal permite los «servicios paramédicos», como dar medicamentos o tareas que perforan la piel, solo cuando un profesional de la salud con licencia los ordena, y solo bajo la dirección de ese profesional.
 
-- Esa misma capacitación estatal, pensada para el personal de centros de cuidado comunitario con licencia, enseña que un DSP «SOLO puede ayudar con la autoadministración de medicamentos», y que las inyecciones, los supositorios y los enemas «solo los debe administrar un profesional de la salud con licencia».
-- En el caso de los Servicios de Apoyo en el Hogar (IHSS), la ley estatal permite los «servicios paramédicos», como administrar medicamentos o realizar tareas que perforan la piel, únicamente cuando un profesional de la salud con licencia los ordena y bajo su dirección.
+Las reglas de SLS incluyen «encontrar servicios médicos adecuados y hacer las citas» como ayuda de SLS. Si su ser querido necesita ayuda con medicamentos o con un procedimiento de salud, pídale a la agencia por escrito que le diga lo que su personal puede y no puede hacer, y pregúntele a su coordinador de servicios quién se encarga del resto.
 
-Las reglas de SLS incluyen «encontrar servicios médicos adecuados y hacer las citas» dentro del apoyo de SLS. Si su ser querido necesita ayuda directa con medicamentos o con algún procedimiento de salud, pídale a la agencia por escrito qué puede y qué no puede hacer su personal, y consulte con su coordinador de servicios quién cubre lo demás.
-
-**Reemplazar a IHSS.** La ley estatal establece que un Centro Regional no debe comprar servicios de vida con apoyo para «sustituir a IHSS», y los estándares de North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC) lo reiteran. Por eso, muchas personas cuentan tanto con un DSP como con un proveedor de IHSS. Vea [cómo funcionan juntos IHSS y SLS](/es/blog/ihss-and-supported-living-services).
+**Reemplazar a IHSS.** La ley estatal dice que un Centro Regional no debe comprar servicios de vida con apoyo para «sustituir a IHSS», y los estándares de North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC) lo repiten. Por eso, muchas personas tienen tanto un DSP como un proveedor de IHSS. Vea [cómo funcionan juntos IHSS y SLS](/es/blog/ihss-and-supported-living-services).
 
 ## Capacitación de los DSP: qué reglas se aplican y dónde
 
@@ -69,42 +67,40 @@ Las reglas de SLS incluyen «encontrar servicios médicos adecuados y hacer las 
 | Capacitación anual de SLS | El mismo personal de SLS | Por lo menos una vez al año, sobre la práctica de los SLS y cómo la agencia cumple las metas del IPP. |
 | DSP University | Voluntaria | Gratuita y en línea. El DDS la lanzó el 6 de mayo de 2026. Se planea que tenga tres niveles de unas 48 horas cada uno; parte del primer nivel estaba disponible en el lanzamiento. Abierta a los DSP en entornos comunitarios que trabajan para un proveedor de servicios de un Centro Regional. |
 
-Según la definición de las propias reglas, un hogar de vida con apoyo no es un centro de cuidado con licencia. Por eso el requisito de las 70 horas se aplica a centros con licencia, mientras que para los SLS se exigen la orientación de las primeras dos semanas y la capacitación anual de la agencia. El Centro Regional puede eximir de estos requisitos a una agencia que atiende no más de un hogar si la calidad no se verá afectada.
+Un hogar de vida con apoyo, según la propia definición de las reglas, no es un centro de cuidado con licencia. La regla de las 70 horas se aplica a los centros con licencia. El personal de SLS debe asistir a la orientación dentro de las dos primeras semanas de trabajo y recibir capacitación al menos una vez al año. El Centro Regional puede eximir de estas a una agencia que atiende no más de un hogar si la calidad no se verá afectada.
 
-El personal de SLS también debe saber brindar primeros auxilios y RCP (CPR) «según la necesidad» de la persona que acompaña, y contar con cualquier licencia que el trabajo exija por ley.
+El personal de SLS también tiene que poder dar primeros auxilios y RCP (CPR) «según la necesidad» de la persona que apoya, y tener cualquier licencia que el trabajo exija por ley.
 
 ## Verificación de antecedentes y selección del personal
 
-Para convertirse en proveedor de SLS, una agencia normalmente requiere un «diseño de servicio» (service design) por escrito aprobado por el Centro Regional. Ese documento debe detallar sus criterios de contratación y la forma en que selecciona al «personal pagado, consultores y voluntarios que tendrán contacto directo» con las personas atendidas. Las normas indican que la verificación de antecedentes del personal es «discrecional» y queda fijada en el contrato de cada agencia, de modo que las prácticas cambian de un proveedor a otro. Pregunte directamente qué verificaciones realiza la agencia antes de contratar.
+Para ser proveedor de SLS, una agencia normalmente necesita un «diseño de servicio» (service design) por escrito que el Centro Regional aprueba. Este tiene que describir los criterios de contratación de la agencia y cómo selecciona al «personal pagado, consultores y voluntarios que tendrán contacto directo» con las personas que atiende. Las reglas dicen que la verificación de antecedentes del personal es «discrecional» y que se establece en el contrato de cada agencia, así que las prácticas varían. Pregunte qué verificaciones hace la agencia.
 
-Los proveedores de IHSS pasan por un proceso independiente con el condado que incluye toma de huellas digitales y verificación de antecedentes penales.
+Los proveedores de IHSS pasan por un proceso aparte del condado que incluye huellas digitales y una verificación de antecedentes penales.
 
 ## Cómo pueden trabajar las familias con los DSP
 
-Una buena comunicación desde el principio facilita el camino para todos:
+- **Ponga a la persona en primer lugar.** El paquete informativo de SLS de NLACRC dice que la persona «debería tener POR LO MENOS la decisión final» sobre quién trabaja con ella.
+- **Comparta pronto lo que sabe.** Las rutinas, la forma de comunicarse y lo que ayuda en un día difícil son cosas que tienen su lugar en el plan.
+- **Pida la capacitación de SLS.** Cada agencia tiene que ofrecer capacitación a la persona y a los miembros no pagados de su círculo de apoyo, que cubra los derechos, cómo reportar el abuso y el procedimiento de quejas de la agencia.
+- **Pónganse de acuerdo sobre cómo recibir noticias** con su ser querido y con la agencia, respetando la privacidad del adulto.
+- **Hable pronto de sus preocupaciones.** Empiece con el procedimiento de quejas por escrito de la agencia, y después hable con su coordinador de servicios. El Centro Regional también tiene que reunirse en persona con cada cliente de SLS por lo menos cada tres meses. Nuestra guía sobre [los primeros 30 días con una nueva agencia de SLS](/es/blog/first-30-days-with-a-new-sls-agency) explica las señales de alerta y a quién avisar.
 
-- **Ponga a la persona en primer lugar.** El paquete informativo de SLS de NLACRC afirma que la persona «debería tener POR LO MENOS la decisión final» sobre quién trabaja con ella.
-- **Comparta desde el inicio lo que usted sabe.** Las rutinas diarias, la manera de comunicarse y lo que ayuda en un día difícil merecen quedar reflejados en el plan.
-- **Pida la capacitación de SLS.** Cada agencia debe ofrecer capacitación a la persona y a los miembros no pagados de su círculo de apoyo sobre sus derechos, cómo reportar el abuso y el procedimiento de quejas de la agencia.
-- **Acuerden cómo recibir noticias** junto con su ser querido y la agencia, respetando siempre la privacidad de la persona adulta.
-- **Hable a tiempo cuando algo le preocupe.** Empiece usando el procedimiento de quejas por escrito de la agencia y, si hace falta, acuda a su coordinador de servicios. Además, el Centro Regional tiene que reunirse en persona con cada cliente de SLS por lo menos una vez cada tres meses. Nuestra guía sobre [los primeros 30 días con una nueva agencia de SLS](/es/blog/first-30-days-with-a-new-sls-agency) explica las señales de alerta y a quién acudir.
-
-Si alguna vez sospecha abuso o negligencia hacia un adulto mayor o un adulto dependiente en el Condado de Los Ángeles, Servicios de Protección para Adultos (APS) recibe reportes las 24 horas del día al 1 (877) 477-3646. En una emergencia inmediata, llame al 911.
+Si sospecha abuso o negligencia de un adulto mayor o de un adulto dependiente en el Condado de Los Ángeles, Servicios de Protección para Adultos (APS) recibe reportes las 24 horas del día al 1 (877) 477-3646. En una emergencia, llame al 911.
 
 ## Preguntas frecuentes
 
-**¿Un DSP es lo mismo que un proveedor de IHSS?** No. Un DSP de SLS trabaja para una agencia de SLS a la que paga el Centro Regional, mientras que un proveedor de IHSS está inscrito a través del condado. Una persona puede contar con ambos.
+**¿Un DSP es lo mismo que un proveedor de IHSS?** No. Un DSP de SLS trabaja para una agencia de SLS a la que le paga el Centro Regional. Un proveedor de IHSS está inscrito con el condado. Una persona puede tener los dos.
 
-**¿El personal de SLS tiene que tomar la capacitación estatal de 70 horas para DSP?** Esa capacitación de 70 horas es obligatoria en los centros de cuidado comunitario con licencia. El personal de SLS debe completar la orientación de su agencia dentro de las dos primeras semanas y recibir capacitación por lo menos una vez al año. DSP University es voluntaria.
+**¿El personal de SLS tiene que tomar la capacitación estatal de 70 horas para DSP?** Esa capacitación es obligatoria en los centros de cuidado comunitario con licencia. El personal de SLS necesita la orientación de su agencia dentro de dos semanas y capacitación por lo menos una vez al año. DSP University es voluntaria.
 
-**¿Puede mi ser querido elegir o cambiar a su DSP?** Sí. Las personas adultas que reciben SLS tienen derecho a elegir y cambiar a su personal de servicio directo.
+**¿Puede mi ser querido elegir o cambiar a su DSP?** Sí. Las personas que reciben SLS tienen derecho a elegir y cambiar a su personal de servicio directo.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS), y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si a su familia la atiende otro Centro Regional, ese centro solo tiene que aceptar usar nuestros servicios; nosotros con gusto lo confirmaremos junto con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, seguida de capacitación continua. Nuestro equipo habla inglés, español y vietnamita, y podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
+Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Cuando desee dar el primer paso, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

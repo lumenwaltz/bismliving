@@ -5,8 +5,8 @@ title: "Self-Determination: Agency Rate vs. Hiring Your Own Worker"
 h1: "Agency Rate or Your Own Worker? Comparing the Cost in the Self-Determination Program"
 description: "How to compare an agency's hourly rate with the full cost of hiring your own worker in Self-Determination, with a made-up example and a blank version."
 keyword: "self determination program hourly rate agency vs employee"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/self-determination-hire-agency-or-own-workers"
@@ -51,13 +51,15 @@ image:
 datePublished: 2026-12-31
 ---
 
-When families look at the Self-Determination Program (SDP), one question comes up almost right away: *Should we hire our own worker or go with an agency?* Hiring directly can definitely cost less per hour, but the hourly wage isn't the whole bill. Before you put the two side by side, you have to factor in employer costs—payroll taxes, workers' compensation, and paid sick leave. An agency's hourly rate should already bake those costs in for its staff.
+When you compare an agency's hourly rate with a worker's hourly wage, what's missing from the wage?
 
-We want to be upfront: we're an agency ourselves, so keep that in mind as you read. Our goal here is simply to give you an honest, apples-to-apples calculation you can run on your own, whichever way the numbers land for your family. If you're still sorting out [who does what in each route](/blog/self-determination-hire-agency-or-own-workers)—including who counts as the legal employer—our earlier guide breaks that down.
+If you hire directly through the Self-Determination Program (SDP), add payroll taxes, workers' compensation and paid sick leave. An agency's rate should already include those costs for its employees. Hiring directly may still cost less.
 
-## What the hourly wage leaves out
+We are an agency, so read this with that in mind. The aim is a fair sum you can do yourself, whichever way it comes out. For [who does what in each route](/blog/self-determination-hire-agency-or-own-workers), including who the legal employer is, see our earlier guide.
 
-Whenever someone hires their own worker under SDP, the budget pays both the worker's wage and what's called the "employer burden." [The state's guidance](https://www.dds.ca.gov/wp-content/uploads/2024/05/Self-Determination-Program-Employer-Burden-and-Other-Employment-Related-Costs.pdf) defines that term narrowly to cover these specific costs:
+## What a wage leaves out
+
+When a person hires their own worker, the budget pays the wage and also the "employer burden." [The state's guidance](https://www.dds.ca.gov/wp-content/uploads/2024/05/Self-Determination-Program-Employer-Burden-and-Other-Employment-Related-Costs.pdf) limits that term to these costs:
 
 - Social Security and Medicare taxes
 - federal and state unemployment taxes
@@ -65,15 +67,15 @@ Whenever someone hires their own worker under SDP, the budget pays both the work
 - workers' compensation insurance
 - paid sick leave
 
-Your financial management service (FMS)—the organization that runs payroll—sets its own percentage for this, and it varies from company to company. When we reviewed [the state's summary dated December 18, 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SummaryOfApprovedFMSEmployerBurden_20261218.pdf), entries that included workers' compensation ranged from 17.23 to 24.86 percent of pay. Watch closely, though: some entries still list workers' compensation as to be decided, which makes their totals look lower than what you'll actually spend. Others are more than two years old, so always ask your FMS for next year's figure.
+The financial management service (FMS), which runs payroll, tells you its percentage. It varies by company. We looked at [the state's summary dated December 18, 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SummaryOfApprovedFMSEmployerBurden_20261218.pdf). Entries that included workers' compensation came to between 17.23 and 24.86 percent of pay. Some entries list that insurance as still to be decided, so their totals look lower than the full cost. Some are also more than two years old, so ask for next year's figure.
 
-Get that percentage in writing, and confirm whether workers' compensation is rolled into it.
+Ask for the percentage in writing, and ask whether workers' compensation is in it.
 
-**Who buys workers' compensation depends on your FMS model.** Only two models allow a participant to hire their own workers. In the co-employer model, the FMS arranges the workers' compensation policy. In the sole employer model, you buy it yourself. Almost all of the "to be decided" entries on the state list belong to the sole employer model, so get a real quote for that policy before you run your comparison—your worker has to be covered before their very first shift.
+**Who buys that insurance depends on the model.** Only two models let the person hire workers. In the co-employer model, the FMS gets the workers' compensation insurance. In the sole employer model, you do. Almost all the "to be decided" entries are for the sole employer model, so get a price for that policy before you compare. The worker must be covered before the first shift.
 
-## Putting the two totals side by side
+## The two sums side by side
 
-Let's walk through a completely made-up example to see how the math shakes out. None of these figures represent typical pay, and $40 isn't Bism's rate.
+These numbers are made up to show the arithmetic. They are not typical pay, and $40 is not Bism's rate.
 
 | Invented example: 12 hours a week, 624 hours a year | Your own worker (invented) | Agency (invented) |
 |---|---|---|
@@ -83,13 +85,13 @@ Let's walk through a completely made-up example to see how the math shakes out. 
 | Hours in a year | x 624 | x 624 |
 | **Cost for the year** | **$17,971.20** | **$24,960.00** |
 
-In this scenario, hiring your own worker saves $11.20 an hour, or $6,988.80 over the course of a year. At $28.80 an hour, that savings would buy roughly 243 extra hours of support from the same worker. For plenty of families, that extra time settles the question right there.
+In this example, hiring costs $11.20 less per hour, or $6,988.80 less over the year. At $28.80 an hour, that would buy about 243 more hours of the same worker's time. For some families, that settles it.
 
-Notice the catch, though: a quick glance at $24 versus $40 looks like a $16 gap. Once employer costs are added in, the real gap shrinks—still meaningful, just smaller than it first appears.
+A quick comparison of $24 with $40 would have shown a gap of $16. The true gap is smaller, but it is still there.
 
-## What do you actually get for the difference?
+## What do you get for the difference?
 
-Money is only half the equation. The other half is the behind-the-scenes work of managing support, and most of that work doesn't have a line item in your budget.
+The second half of the comparison is work, and most of it has no line in the budget.
 
 | | Your own worker | An agency |
 |---|---|---|
@@ -100,13 +102,13 @@ Money is only half the equation. The other half is the behind-the-scenes work of
 | Overtime | Comes from the budget if the worker earns it | Ask whether the rate changes |
 | Health insurance, vacation or other extras | From the budget, if you agree to them or the law requires them | The agency's cost. Ask if it changes the rate |
 
-As [the state's orientation](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf) points out, an agency is required to hire, supervise, and pay its own employees. That overhead makes up a big share of an agency's hourly rate. Of course, it's only worth paying for if the agency actually does those things well—so don't hesitate to ask for specifics.
+[The state's orientation](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf) says a business must hire, supervise and pay its own employees. That is a large part of what a rate pays for. It is worth paying for only if the agency does it well, so ask for details.
 
-Now weigh your own time against the dollar gap. In our invented example, the difference comes to $134.40 a week. Would you rather stretch your budget for more hours, or hand off recruiting, payroll questions, and last-minute shift cancellations to someone else? Both choices make total sense. A parent who already has a trusted caregiver in mind will naturally lean one way, while a parent working night shifts may lean the other.
+Now put your own time next to the difference. In the example, it is $134.40 a week. Would you rather have that money for more support, or have someone else handle hiring, payroll questions and empty shifts? Both answers are reasonable. A parent with a trusted worker already in mind may answer differently from one who works nights.
 
-## Plug in your own numbers
+## Your own numbers
 
-Copy this blank worksheet and drop in your real quotes. Just make sure you use the exact same number of hours in both columns.
+Copy this table and fill it in. Use the same number of hours in both columns.
 
 | Line | Your own worker | Agency |
 |---|---|---|
@@ -119,36 +121,36 @@ Copy this blank worksheet and drop in your real quotes. Just make sure you use t
 | **G. Total: E + F** | **(amount)** | **(amount)** |
 | H. Your hours a week on hiring, scheduling and cover | (hours) | (hours) |
 
-Leave the FMS's own fee out of both columns—the Regional Center pays the full cost of the FMS separately, outside your loved one's individual budget.
+Leave the cost of the FMS out of both columns. The Regional Center pays the full cost of the FMS, outside the person's budget.
 
-## Questions to ask before you trust an agency quote
+## Questions to ask about an agency's quote
 
-A single hourly rate can leave a lot unsaid. Because [the state's billing guidance](https://www.dds.ca.gov/wp-content/uploads/2023/12/SDP-Billing-Requirements-for-Services.pdf) states that the participant and provider agree up front on the type, cost, and frequency of services, this is the right moment to ask:
+A single number can hide a lot. [The state's billing guidance](https://www.dds.ca.gov/wp-content/uploads/2023/12/SDP-Billing-Requirements-for-Services.pdf) says the person and the provider agree on the type, cost and frequency of services, so this is the time to ask:
 
-- Is this one flat rate for all hours, or does it change for nights, weekends, and holidays?
+- Is this one rate for all hours, or does it change for nights, weekends and holidays?
 - Is there a minimum number of hours per visit or per week?
-- Are mileage, training, or supervision billed on top of the hourly rate?
-- Is the rate the same at home and out in the community?
-- When could the rate go up, and how much advance notice would we get?
+- Are mileage, training or supervision charged on top?
+- Is the rate the same at home and in the community?
+- When could the rate go up, and how much notice would we get?
 
-Ask for every answer in writing before services begin. And whether you hire directly or work with an agency, our checklist on [emergencies and backup staff](/blog/emergencies-backup-staffing-supported-living) can help you plan ahead for sick days.
+Get the answers in writing before support starts. For the sick-day question, our checklist on [emergencies and backup staff](/blog/emergencies-backup-staffing-supported-living) can help with either route.
 
-Keep in mind, you don't have to pick just one path for the whole week. Our [example spending plan](/blog/self-determination-spending-plan-example-adult) blends both—using an agency for most hours and a directly hired worker for four hours a week.
+You do not have to choose one route for everything. Our [example spending plan](/blog/self-determination-spending-plan-example-adult) uses an agency for most hours and a hired worker for four hours a week.
 
 ## Frequently asked questions
 
-**Can we pay our own worker any wage we agree on?** Not quite. Under [the state's standards for FMS companies](https://www.dds.ca.gov/wp-content/uploads/2026/10/Attachment-A.pdf), the FMS has to confirm that the wage is reasonable and meets both state and local minimum wage laws. The yearly total also has to fit within the budget.
+**Can we pay our own worker any wage we agree on?** Not quite. Under [the state's standards for FMS companies](https://www.dds.ca.gov/wp-content/uploads/2026/10/Attachment-A.pdf), the FMS must confirm that the wage is reasonable and meets the state and local minimum wage. The yearly cost also has to fit the budget.
 
-**Does the budget go up if the FMS raises its employer costs?** Not for that reason alone. The state makes clear that a change in employer burden isn't, by itself, grounds to adjust the individual budget. You may need to adjust hours or wages instead, so check with your FMS each year to see whether its percentage is changing.
+**Does the budget go up if the FMS raises its employer costs?** Not for that reason alone. The state says a change in employer burden is not, by itself, a reason to adjust the budget. You may have to change hours or wages, so ask the FMS each year whether its percentage will change.
 
-**Do we add employer costs to an agency's rate?** No. The agency is the legal employer of its staff and pays those costs itself. If a quote ever lists payroll taxes as a separate charge on top of the hourly rate, ask why.
+**Do we add employer costs to an agency's rate?** No. The agency employs its staff and pays those costs itself. If a quote lists payroll taxes as a separate charge, ask why.
 
 ## How Bism can help
 
-If stretching every dollar for the lowest hourly cost is your top priority—and someone in your family has the bandwidth to manage an employee—hiring directly may be the better fit. Your FMS can walk you through the employer rules, and any tax questions are best taken to a tax professional.
+If the lowest cost per hour matters most and someone in the family can manage a worker, hiring directly may suit you better than an agency. Your FMS can explain the employer rules. Tax questions belong with a tax professional.
 
-If you'd rather have an agency take care of recruiting, scheduling, and payroll, take time to compare more than one. Bism Supported Living is a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County, including participants in the Self-Determination Program. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support, and trauma-informed care, followed by ongoing training. Our staff speak English, Spanish, and Vietnamese.
+If you would rather have an agency handle the staffing, compare more than one. Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese.
 
-Ready to explore your options? Fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

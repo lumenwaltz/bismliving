@@ -2,10 +2,10 @@
 number: 3
 slug: "who-qualifies-for-supported-living-services"
 title: "Who Qualifies for Supported Living Services? Eligibility Explained"
-description: "Wondering who qualifies for supported living services in California? Here's a plain-language look at Regional Center eligibility, SLS rules for adults 18+, and how to apply."
+description: "Who qualifies for supported living services in California? Learn Regional Center eligibility, the SLS rules for adults 18+, and how to apply step by step."
 keyword: "who qualifies for supported living services"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/what-are-supported-living-services-california"
@@ -21,22 +21,22 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-When families first hear about supported living, the very first question is almost always the same: *"Would my son or daughter even qualify?"* It's a completely fair question. The rules can look tangled from the outside, and nobody wants to picture a whole new chapter only to hit a wall.
+"Would my son or daughter qualify for supported living?"
 
-Below, we break down who qualifies for supported living services in California in plain, straightforward terms. Eligibility works in two layers: first, qualifying for Regional Center services, and second, meeting a few rules specific to Supported Living Services (SLS). We'll also walk through how to apply if your loved one isn't a Regional Center client yet.
+There are two questions to check in California. Is the person eligible for Regional Center services? Do they meet the requirements for Supported Living Services (SLS)? If they haven't applied to a Regional Center yet, we've included the steps below.
 
 ## Two layers of eligibility
 
-It helps to think of SLS eligibility like walking through two doors:
+Think of SLS eligibility like two doors.
 
-1. **The Regional Center door.** California's 21 Regional Centers—7 of which serve Los Angeles County—coordinate services for people with developmental disabilities under a state law called the Lanterman Act.
-2. **The SLS door.** Once your loved one is a Regional Center client, SLS adds a few straightforward requirements, mainly around age and where they live.
+1. **The Regional Center door.** California's Regional Centers coordinate services for people with developmental disabilities under a state law called the Lanterman Act. There are 21 Regional Centers in California, and 7 of them serve Los Angeles County.
+2. **The SLS door.** Once someone is a Regional Center client, SLS has its own basic requirements, mostly about age and where the person lives.
 
-If you're still getting your bearings with supported living, our guide to [what supported living services are](/blog/what-are-supported-living-services-california) is a good place to start.
+If you are new to SLS, our guide to [what supported living services are](/blog/what-are-supported-living-services-california) is a helpful starting point.
 
 ## Layer one: Regional Center eligibility under the Lanterman Act
 
-In general, a person qualifies for Regional Center services if they have a developmental disability that:
+In general, a person is eligible for Regional Center services if they have a developmental disability that:
 
 - **Started before age 18**
 - **Is expected to continue indefinitely** (a lasting condition, not a short-term one)
@@ -50,13 +50,13 @@ Qualifying conditions include:
 - Autism
 - Cerebral palsy
 - Epilepsy
-- Conditions closely related to intellectual disability, or that require similar treatment
+- Conditions closely related to intellectual disability, or that need similar treatment
 
-A mental health diagnosis on its own doesn't qualify, and neither does a learning disability alone. A condition that is solely physical also doesn't count by itself.
+A mental health diagnosis alone is not enough. A learning disability alone is not enough either. A condition that is only physical does not count on its own.
 
 ### What does "substantial disability" mean?
 
-In practical terms, it means the person faces significant challenges in at least three of these seven areas of life:
+It means the person has significant challenges in at least three of these areas of life:
 
 1. Self-care
 2. Understanding and using language (receptive and expressive language)
@@ -66,68 +66,68 @@ In practical terms, it means the person faces significant challenges in at least
 6. Capacity for independent living
 7. Economic self-sufficiency
 
-The Regional Center makes this determination by looking at what's generally expected for someone of the person's age.
+The Regional Center decides this, and it looks at what is expected for the person's age.
 
 ### What does not affect eligibility
 
-Two worries come up constantly, so let's put them to rest right away: family income doesn't affect Regional Center eligibility, and neither does immigration status. In general, families don't pay for Regional Center services, though the Regional Center may ask about health insurance or other resources that could help cover certain needs.
+Family income does not affect Regional Center eligibility. Neither does immigration status. In general, you do not pay for Regional Center services, though the Regional Center may ask about insurance or other resources that could help cover some needs.
 
 ## Layer two: who qualifies for supported living services specifically
 
-Once someone is a Regional Center client, SLS itself has just a few additional rules. In general, SLS is for adults who:
+Once the person is a Regional Center client, SLS has a few more requirements. In general, SLS is for adults who:
 
 - **Are 18 or older**
 - **Live, or want to live, in a home they own or rent and control as their own**
 - **Do not live in the home of a parent or conservator**
 
-That last rule is easy to overlook, so it's worth flagging: SLS can't be provided in a parent's home or a conservator's home. If your adult child already has a conservator—or you're weighing whether to pursue one—our article on [conservatorship and supported decision-making](/blog/turning-18-conservatorship-supported-decision-making) walks through the options.
+That last point matters. SLS is not provided in a parent's home or a conservator's home. If your adult child has a conservator, or you are thinking about one, our article on [conservatorship and supported decision-making](/blog/turning-18-conservatorship-supported-decision-making) explains the options.
 
 ### Level of disability is not a barrier
 
-If you take away one thing from this guide, make it this: nobody should be turned down for SLS simply because of the type or level of their disability. Supported living isn't reserved for adults who can already cook, clean, and balance a checkbook on their own. The support plan is built around what the person actually needs. California law states that support should be available as often and for as long as it's needed, while the exact number of approved hours comes down to the person's assessed needs and the Regional Center's review of the plan.
+This is one of the most important things to know. A person should not be denied SLS just because of the type or level of their disability. SLS is not only for people who already cook, clean and manage money on their own. Support is built around what the person needs. The law says support should be available as often and for as long as it is needed. How many hours are approved depends on the person's assessed needs and on the Regional Center's review of the plan.
 
-A few other myths that often hold families back:
+A few other common worries:
 
-- **A roommate isn't required.**
-- **"Readiness" isn't a test the Regional Center decides alone.** Your loved one's wishes and the full planning team's perspective carry real weight.
-- **The Regional Center looks at other supports first.** It funds SLS when generic resources (like county In-Home Supportive Services, or IHSS) and natural supports (like family and friends) can't cover the full need. If your loved one may qualify for IHSS, the Regional Center generally requires applying for it.
+- **A roommate is not required.**
+- **"Readiness" is not a test the Regional Center sets on its own.** The person's wishes and the whole planning team matter.
+- **The Regional Center considers other supports first.** It buys SLS when generic resources (like IHSS from the county) and natural supports (like family and friends) cannot meet the need. If the person may qualify for IHSS, the Regional Center generally requires applying for it.
 
 ## Not a Regional Center client yet? How to apply
 
-If your loved one has never been connected with a Regional Center, the first step is reaching out to the Regional Center that serves their home address. Here's how the timeline generally unfolds:
+If your loved one has never been a Regional Center client, the first step is to contact the Regional Center that serves the address where your loved one lives. Here is what generally happens next:
 
-1. **Intake.** Within 15 working days of your request, the Regional Center must complete an intake and let you know what happens next: that your loved one is eligible, that it will schedule an assessment, or that the answer is no (either not eligible or no assessment). If the answer is no, they must give you a written notice, and the clock to appeal starts right then.
-2. **Assessment.** The Regional Center reviews existing records and may run its own evaluations. If an assessment is needed, it must be finished within 120 days after intake (roughly four months)—or within 60 days if waiting would put your loved one's health or safety at risk, further delay their development, or place them at imminent risk of moving to a more restrictive living setting. If any of those apply, be sure to say so during intake.
-3. **Decision.** Once the person is found eligible, the Regional Center has 60 days after the assessment wraps up to complete an Individual Program Plan (IPP).
-4. **If found not eligible.** You'll receive a letter explaining why, and you have 60 days from the day you receive that notice to file an appeal.
+1. **Intake.** Within 15 working days of your request, the Regional Center must do an intake and tell you what happens next: that your loved one is eligible, that it will do an assessment, or that the answer is no (not eligible, or no assessment). If the answer is no, you must get a written notice, and the time to appeal starts then.
+2. **Assessment.** The Regional Center reviews records and may do its own evaluations. If an assessment is needed, it must be done within 120 days after intake (about four months). It must be done within 60 days if waiting would put the person's health or safety at risk, would further delay their development, or would put them at imminent risk of having to move to a more restrictive place to live. If any of these applies, say so at intake.
+3. **Decision.** If the person is found eligible, the Regional Center must complete an Individual Program Plan (IPP) within 60 days after the assessment is finished.
+4. **If found not eligible.** You will get a letter explaining the decision. You have 60 days from the day you got the notice to appeal.
 
 ### Tips for applying
 
-- Gather school records, medical records, and any past evaluations—especially anything documented before age 18.
-- Jot down real-life examples of daily challenges in the seven areas listed above.
-- Ask for an interpreter if you'd like one.
-- Keep a simple notebook or log of who you talked to and when.
+- Gather school records, medical records and any past evaluations, especially ones from before age 18.
+- Write down examples of daily challenges in the areas listed above.
+- Ask for an interpreter if you need one.
+- Keep a simple log of who you spoke with and when.
 
-Adults can apply even if they never received services as a child, as long as the developmental disability started before age 18. Once eligibility is in place, our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services) walks through how to request supported living.
+Adults can apply too, even if they never received services as a child, as long as the disability began before 18. Once eligible, our [step-by-step guide to getting SLS](/blog/how-to-get-supported-living-services) explains how to request supported living.
 
 ## If the answer is no
 
-Hearing "no" doesn't have to be the end of the road. Whether the Regional Center finds your loved one ineligible or later denies SLS, you have the right to appeal. Free advocacy and guidance are available through the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California (disabilityrightsca.org). Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) lays out your options calmly, one step at a time.
+A "no" is not always the final answer. If the Regional Center finds the person not eligible, or later denies SLS, you have the right to appeal. Free help is available from the Office of Clients' Rights Advocacy (OCRA), part of Disability Rights California (disabilityrightsca.org). Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) walks through your options calmly, step by step.
 
 ## Frequently asked questions
 
-**Does autism qualify for supported living services?** Yes—autism is one of the qualifying conditions for Regional Center services. As long as the person meets the other criteria (a substantial disability that began before age 18, and being an adult living in—or planning to move into—their own home), they can be considered for SLS.
+**Does autism qualify for supported living services?** Autism is one of the qualifying conditions for Regional Center services. If the person meets the other requirements (substantial disability, started before 18, and is an adult living in, or planning to move into, their own home), they may be considered for SLS.
 
-**Does family income affect eligibility?** No. Neither family income nor immigration status affects Regional Center eligibility.
+**Does family income affect eligibility?** No. Family income and immigration status do not affect Regional Center eligibility.
 
-**My adult child is 30 and never had Regional Center services. Can we still apply?** Generally, yes. What matters is that the developmental disability started before age 18, not how old your loved one is when you first apply.
+**My adult child is 30 and never had Regional Center services. Can we still apply?** Generally, yes. What matters is that the developmental disability started before age 18, not when you first applied.
 
-**Can someone get SLS while living with their parents?** Generally, no. SLS is meant for a home the adult owns or rents, not a parent's or conservator's home. Independent Living Services (ILS), however, can be provided in a parent's home.
+**Can someone get SLS while living with their parents?** Generally, no. SLS is for a home the person owns or rents, not the home of a parent or conservator. Independent Living Services (ILS) can be provided in a parent's home.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of SLS and ILS for adults 18 and older across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center; if your family is served by a different Regional Center, that center simply needs to agree to use our services, and we'll check on that with your service coordinator. If you're still figuring out where your loved one stands, we're always happy to talk it through—and [Our FAQ](/#faq) covers plenty of other common questions too.
+Bism is a Regional Center vendored provider of SLS and ILS for adults 18 and older. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If you are not sure where your loved one stands, we are happy to talk it through. [Our FAQ](/#faq) covers more common questions.
 
-Fill out the Request services form on bismliving.com and we'll reply within one business day. If your loved one is already a Regional Center client, you can also bring up adding SLS to the IPP directly with your service coordinator.
+Use the Request services form on bismliving.com and we will reply within one business day. If your loved one is already a Regional Center client, you can also ask your service coordinator about adding SLS to the IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

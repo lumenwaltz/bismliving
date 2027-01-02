@@ -3,10 +3,10 @@ number: 5
 slug: "supported-living-services-los-angeles-county"
 lang: es
 title: "Servicios de Vida con Apoyo en el Condado de Los Ángeles: una guía de los 7 Centros Regionales de LA"
-description: "Guía práctica para familias sobre los Servicios de Vida con Apoyo en el Condado de Los Ángeles: sus 7 Centros Regionales, diferencias locales, vivienda y cómo elegir proveedor."
+description: "Guía para familias sobre la vida con apoyo en el Condado de Los Ángeles: sus 7 Centros Regionales, diferencias locales, vivienda y cómo elegir un proveedor."
 keyword: "servicios de vida con apoyo Los Ángeles"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "05-supported-living-services-los-angeles-county.md"
 internalLinks:
@@ -23,19 +23,19 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-El Condado de Los Ángeles es inmenso: va desde la playa hasta el desierto alto y abarca decenas de ciudades. Por eso, cuando una familia comienza a averiguar sobre los servicios de vida con apoyo en Los Ángeles, la primera duda suele ser la más práctica de todas: ¿con quién tenemos que comunicarnos?
+¿A qué Centro Regional debe llamar para preguntar por la vida con apoyo en el Condado de Los Ángeles? Tenga a mano su dirección completa.
 
-La respuesta depende directamente de su dirección. Al Condado de LA lo atienden 7 Centros Regionales distintos, cada uno a cargo de su propia zona. Esos límites siguen los distritos de salud del condado y no las fronteras de las ciudades, por lo que algunos códigos postales están divididos entre dos o incluso tres Centros Regionales. En esta guía le mostramos los 7 centros, explicamos qué es igual bajo la ley estatal y qué cambia a nivel local, hablamos con franqueza sobre la vivienda en Los Ángeles y compartimos consejos para elegir un proveedor que conozca bien su Centro Regional.
+Los siete Centros Regionales del condado se dividen el territorio según los distritos de salud. Un mismo código postal puede abarcar zonas de dos o hasta tres centros.
 
 ## Qué son los servicios de vida con apoyo
 
-Los Servicios de Vida con Apoyo (SLS) acompañan a adultos de 18 años o más con discapacidades del desarrollo para que vivan en una vivienda que alquilan o compran, y que controlan como suya. El acompañamiento es personalizado y flexible: puede abarcar la rutina diaria, la cocina, el manejo del dinero, las citas médicas, las actividades en la comunidad, la elección de compañeros de vivienda y más.
+Los Servicios de Vida con Apoyo (SLS) ayudan a adultos de 18 años o más con discapacidades del desarrollo a vivir en una vivienda de la que son dueños o que alquilan, y que controlan como suya. El apoyo es personal y flexible. Puede incluir ayuda con la vida diaria, la cocina, el dinero, la atención médica, las actividades de la comunidad, la elección de compañeros de vivienda y más.
 
-Los SLS se coordinan y financian mediante los Centros Regionales, que son agencias sin fines de lucro contratadas por el Departamento de Servicios de Desarrollo (DDS) de California. En todo el estado hay 21 Centros Regionales, y 7 de ellos atienden al Condado de Los Ángeles.
+Los SLS se coordinan y se financian a través de los Centros Regionales, que son agencias sin fines de lucro con contrato con el Departamento de Servicios de Desarrollo (DDS) de California. Hay 21 Centros Regionales en todo el estado, y 7 de ellos atienden al Condado de Los Ángeles.
 
 ## Los 7 Centros Regionales del Condado de Los Ángeles
 
-Cada Centro Regional cubre determinadas zonas según la dirección del hogar. Aquí tiene un resumen general de los siete:
+Cada Centro Regional atiende un conjunto de zonas según la dirección del hogar. Aquí están, con descripciones generales:
 
 1. **North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC), nlacrc.org.** Atiende el Valle de San Fernando, el Valle de Santa Clarita y el Valle del Antílope (Antelope Valley). Oficina principal en Chatsworth, (818) 778-1900.
 2. **San Gabriel/Pomona Regional Center (Centro Regional San Gabriel/Pomona, SGPRC), sgprc.org.** Atiende unas 30 ciudades en las zonas de El Monte, Foothill y Pomona de los valles de San Gabriel y de Pomona, como Arcadia, Covina, El Monte, Pomona y West Covina. Algunas partes de Pasadena, Temple City y Whittier se comparten con otros centros.
@@ -45,70 +45,70 @@ Cada Centro Regional cubre determinadas zonas según la dirección del hogar. Aq
 6. **South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles, SCLARC), sclarc.org.** Atiende los distritos de salud de Compton, San Antonio, South, Southeast y Southwest.
 7. **Harbor Regional Center (Centro Regional Harbor, HRC), harborrc.org.** Atiende los distritos de salud de Bellflower, Harbor, Long Beach y Torrance. Oficina en Torrance.
 
-Como estas descripciones son generales y los códigos postales divididos suelen confundir a muchas familias, lo más seguro es consultar el buscador estatal de Centros Regionales en dds.ca.gov/rc/lookup-rcs-by-county o llamar directamente al centro. Si su familia vive cerca de Glendale, Pasadena o Burbank, nuestra guía local sobre [la vida con apoyo en Glendale, Pasadena y Burbank](/es/blog/supported-living-glendale-pasadena-burbank-lanterman) profundiza en esa zona.
+Estas son solo descripciones generales, y algunos códigos postales están divididos entre centros. Para confirmarlo, use la búsqueda de Centros Regionales del estado en dds.ca.gov/rc/lookup-rcs-by-county o llame al centro. Si vive cerca de Glendale, Pasadena o Burbank, nuestra guía local sobre [la vida con apoyo en Glendale, Pasadena y Burbank](/es/blog/supported-living-glendale-pasadena-burbank-lanterman) da más detalles.
 
 ## Servicios de vida con apoyo en Los Ángeles: la misma ley, diferencias locales
 
-Los 7 Centros Regionales del Condado de LA se rigen por la misma ley estatal, la Ley Lanterman. Eso garantiza que las reglas fundamentales de los SLS sean iguales en todo el condado:
+Los 7 Centros Regionales siguen la misma ley estatal, la Ley Lanterman. Eso significa que las reglas básicas de los SLS son las mismas en todo el Condado de LA:
 
-- Los SLS son para adultos de 18 años o más que viven en una vivienda propia o alquilada, no en casa de uno de los padres ni de un tutor (conservator).
-- La persona elige dónde vive y con quién, si desea compartir casa. Nunca es obligatorio tener un compañero de vivienda.
-- A nadie se le deben negar los SLS solo por el tipo o el grado de su discapacidad.
-- Los servicios se incorporan por medio del Plan del Programa Individual (IPP).
-- Por lo general, el Centro Regional paga una evaluación de SLS realizada por la agencia que usted elija, y el equipo del IPP también completa un cuestionario estatal sobre las necesidades de apoyo de la persona.
+- Los SLS son para adultos de 18 años o más en una vivienda de la que son dueños o que alquilan, no en el hogar de uno de los padres ni de un tutor (conservator).
+- La persona elige dónde y con quién vive. No es obligatorio tener un compañero de vivienda.
+- A una persona no se le deben negar los SLS solo por el tipo o el nivel de su discapacidad.
+- Los servicios se agregan por medio del Plan del Programa Individual (IPP).
+- Por lo general, el Centro Regional paga una evaluación de SLS hecha por la agencia que usted elija. El equipo del IPP también llena un cuestionario del estado sobre las necesidades de apoyo de la persona.
 
-Puede revisar cada paso con calma en nuestra [guía paso a paso para obtener SLS](/es/blog/how-to-get-supported-living-services).
+Los pasos básicos se explican en nuestra [guía paso a paso para obtener SLS](/es/blog/how-to-get-supported-living-services).
 
 ### Dónde pueden variar las políticas locales
 
-Aunque la ley es la misma, cada Centro Regional tiene sus propios trámites y tiempos:
+Cada Centro Regional tiene sus propios procedimientos y su propio ritmo. Por ejemplo:
 
-- **Orientaciones.** Algunos Centros Regionales piden asistir a una orientación sobre SLS antes de avanzar. NLACRC, por ejemplo, ofrece una cada mes (consulte el sitio web de NLACRC para verificar si la próxima sesión es en línea o en persona).
-- **Plazos.** El tiempo de espera cambia bastante. NLACRC informa a las familias que el proceso puede tardar de tres meses a un año desde el inicio hasta concluir el plan de apoyo, mientras que Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad) señala que puede tomar hasta seis meses.
-- **Documentos y reuniones.** La manera de programar reuniones y tramitar solicitudes puede variar de un Centro Regional a otro.
+- **Orientaciones.** Algunos Centros Regionales exigen una orientación sobre SLS antes de seguir adelante. NLACRC ofrece una cada mes (consulte el sitio web de NLACRC para saber si la próxima sesión es en línea o en persona).
+- **Plazos.** El tiempo que tarda el proceso puede variar. NLACRC les dice a las familias que puede tardar de tres meses a un año, desde el inicio del proceso hasta terminar el plan de apoyo de la persona, mientras que Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad) dice que puede tardar hasta seis meses.
+- **Documentos y reuniones.** La forma en que se programan las reuniones y en que avanzan las solicitudes puede variar de un Centro Regional a otro.
 
-Una buena pregunta para plantear desde el principio a su coordinador de servicios es: «¿Cuáles son los pasos para los SLS en nuestro Centro Regional, y hay una orientación a la que debamos asistir?».
+Si tiene dudas, pregúntele a su coordinador de servicios: «¿Cuáles son los pasos para los SLS en nuestro Centro Regional, y hay una orientación?».
 
 ## La realidad de la vivienda en Los Ángeles
 
-Hablemos con sinceridad: conseguir vivienda suele ser la parte más difícil de la vida con apoyo en Los Ángeles.
+Seamos sinceros: la vivienda suele ser la parte más difícil de la vida con apoyo en Los Ángeles.
 
-Por regla general, el Centro Regional financia los servicios de apoyo, no la vivienda. La persona paga su propia renta, la comida y los servicios públicos, normalmente con la Seguridad de Ingreso Suplementario (SSI) u otros ingresos. Como las rentas en gran parte del Condado de LA son altas frente a lo que recibe una persona que vive de SSI, armar un presupuesto realista es una pieza clave del plan. Los gastos de mudanza, como el depósito de seguridad y los muebles, también corren por cuenta de la persona (aunque algunas familias eligen colaborar); el Centro Regional solo puede cubrirlos en casos muy limitados y con la aprobación de su director ejecutivo.
+Por lo general, el Centro Regional paga los servicios de apoyo, no la vivienda. La persona paga la renta, la comida y los servicios públicos, por lo general con Seguridad de Ingreso Suplementario (SSI) u otros ingresos. En gran parte del Condado de LA, las rentas son altas en comparación con lo que recibe una persona que vive de SSI, así que hacer un presupuesto es una parte importante de la planificación. Los gastos de mudanza, como el depósito de seguridad y los muebles, los paga la propia persona (algunas familias deciden ayudar). El Centro Regional puede pagarlos solo en casos limitados, con la aprobación de su director ejecutivo.
 
-Muchas familias en Los Ángeles combinan alternativas como estas:
+Las familias en Los Ángeles a menudo consideran opciones como estas:
 
-- **Compartir vivienda con un compañero de vivienda** para repartir la renta y los servicios públicos. Cada persona conserva su propio plan, aunque dos personas que reciben SLS y viven juntas suelen trabajar con la misma agencia de SLS, y tareas compartidas como cocinar o lavar la ropa pueden dividirse entre las horas de ambas.
-- **Solicitar un Vale de Elección de Vivienda (Sección 8) de HUD.** Quienes reciben SLS pueden solicitarlo, aunque muchas listas de espera locales están cerradas o avanzan despacio. Cuando verificamos en diciembre de 2026, las listas de espera de la Sección 8 del Condado de Los Ángeles y de Pasadena estaban cerradas a nuevas inscripciones, y las páginas de vivienda de Glendale y de Burbank también indicaban que sus listas seguían cerradas (la de Glendale, desde 2001). Inscríbase para recibir avisos y presentar su solicitud apenas se abra una lista, y consulte con su coordinador de servicios y su agencia de SLS qué listas están abiertas en este momento.
-- **Programas de vivienda asequible** administrados por las autoridades de vivienda del condado y de distintas ciudades.
+- **Compartir una vivienda con un compañero de vivienda** para dividir la renta y los servicios públicos. Cada persona mantiene su propio plan, pero dos personas que reciben SLS y viven juntas por lo general tendrán la misma agencia de SLS, y las tareas compartidas, como cocinar y lavar la ropa, pueden dividirse entre sus horas.
+- **Solicitar un Vale de Elección de Vivienda (Sección 8) de HUD.** Las personas que reciben SLS pueden solicitarlo, pero muchas listas de espera locales están cerradas o son muy largas. Según lo que verificamos en diciembre de 2026, las listas de espera de la Sección 8 del Condado de Los Ángeles y de Pasadena estaban cerradas a nuevas inscripciones. Las páginas de vivienda de Glendale y de Burbank también indican que sus listas están cerradas (la de Glendale, desde 2001). Inscríbase para recibir avisos y así poder presentar su solicitud en cuanto se abra una lista, y pregúntele a su coordinador de servicios y a su agencia de SLS qué listas de vivienda están abiertas ahora.
+- **Programas de vivienda asequible** administrados por las autoridades de vivienda locales del condado y de algunas ciudades.
 
-Conviene recordar siempre una regla pensada para proteger a su ser querido: la agencia de SLS no debe ser la arrendadora de la persona ni tener un interés económico en su vivienda, de modo que pueda cambiar de agencia sin arriesgar su contrato de renta. Las reglas estatales admiten una excepción únicamente si la agencia lo justifica por escrito ante el Centro Regional, demuestra que es mejor para la persona y la persona lo entiende y está de acuerdo. Algunos Centros Regionales, como NLACRC, no permiten esta excepción bajo ningún motivo. Para profundizar, consulte nuestra guía sobre [cómo encontrar vivienda para la vida con apoyo en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
+Una regla de protección que conviene recordar: una agencia de SLS no debe ser el arrendador de la persona (quien le alquila la vivienda) ni tener un interés económico en su vivienda. Así, la persona puede cambiar de agencia sin perder su vivienda. Las reglas del estado permiten una excepción solo si la agencia la explica por escrito al Centro Regional y demuestra que es mejor para la persona, y la persona lo entiende y está de acuerdo. Algunos Centros Regionales, como NLACRC, no la permiten en absoluto. Para ver una guía completa, consulte [cómo encontrar vivienda para la vida con apoyo en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
 
 ## Cómo elegir un proveedor de vida con apoyo en Los Ángeles
 
-Usted elige la agencia de SLS, y siempre puede cambiarla más adelante. En un condado tan amplio, vale la pena buscar un proveedor que:
+Usted elige la agencia de SLS y puede cambiarla más adelante. En un condado tan grande, ayuda elegir un proveedor que:
 
-- **Conozca su Centro Regional.** Una agencia familiarizada con los procedimientos de su Centro Regional evita retrasos innecesarios.
-- **Trabaje en su zona.** Cuando el personal conoce el vecindario, el transporte público y los recursos locales, puede acompañar mucho mejor la vida diaria en comunidad.
-- **Hable el idioma de su familia.** Pregunte sin pena qué idiomas habla el personal.
-- **Mantenga estabilidad en su equipo.** Pregunte cuánto tiempo suelen permanecer los Profesionales de Apoyo Directo (DSP) y cómo asignan al personal con cada persona.
-- **Respete las decisiones de su ser querido.** Busque un acompañamiento con planificación centrada en la persona y atención basada en el trauma.
+- **Conozca su Centro Regional.** Una agencia que conoce el proceso de su Centro Regional puede ayudar a que las cosas avancen con más facilidad.
+- **Trabaje en su zona.** Si el personal conoce su vecindario, el transporte y los recursos locales, puede apoyar mejor la vida en la comunidad.
+- **Hable el idioma de su familia.** Pregunte qué idiomas habla el personal.
+- **Mantenga al mismo personal.** Pregunte cuánto tiempo suele quedarse el personal y cómo la agencia asigna al personal a cada persona.
+- **Respete las decisiones de la persona.** Busque un apoyo centrado en la persona, con atención basada en el trauma.
 
-Nuestra lista de [preguntas para hacerle a una agencia de vida con apoyo](/es/blog/how-to-choose-supported-living-agency) le ayudará a comparar opciones con tranquilidad.
+Nuestra lista de [preguntas para hacerle a una agencia de vida con apoyo](/es/blog/how-to-choose-supported-living-agency) puede ayudarle a comparar.
 
 ## Preguntas frecuentes
 
 **¿Cuántos Centros Regionales hay en el Condado de Los Ángeles?** Siete: NLACRC, SGPRC, Westside, Lanterman, ELARC, SCLARC y Harbor.
 
-**¿Cómo sé qué Centro Regional me atiende?** Depende de la dirección de su vivienda, y algunos códigos postales están divididos entre centros. Consulte el buscador estatal de Centros Regionales en dds.ca.gov/rc/lookup-rcs-by-county o llame al Centro Regional para confirmarlo.
+**¿Cómo sé qué Centro Regional me atiende?** Depende de la dirección de su hogar, y algunos códigos postales están divididos entre centros. Use la búsqueda de Centros Regionales del estado en dds.ca.gov/rc/lookup-rcs-by-county, o llame al Centro Regional para confirmarlo.
 
-**¿Tengo que asistir a una orientación sobre SLS en Los Ángeles?** Algunos Centros Regionales la solicitan. NLACRC, por ejemplo, ofrece una orientación sobre SLS cada mes (revise el sitio web de NLACRC para confirmar si la próxima sesión es en línea o en persona). Pregúntele a su coordinador de servicios qué aplica en su centro.
+**¿Tengo que asistir a una orientación sobre SLS en Los Ángeles?** Algunos Centros Regionales la exigen. NLACRC, por ejemplo, ofrece una orientación sobre SLS cada mes (consulte el sitio web de NLACRC para saber si la próxima sesión es en línea o en persona). Pregúntele a su coordinador de servicios.
 
-**¿Las familias pagan los servicios de vida con apoyo en Los Ángeles?** Por lo general, no: los servicios del Centro Regional no tienen costo para la familia. La persona cubre sus propios gastos cotidianos, como la renta y la alimentación.
+**¿Las familias pagan los servicios de vida con apoyo en Los Ángeles?** Por lo general, los servicios del Centro Regional no tienen costo para la familia. La persona paga sus propios gastos de vida, como la renta y la comida.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living acompañamos a adultos neurodivergentes en todo el Condado de Los Ángeles mediante SLS y Servicios de Vida Independiente (ILS). Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman); si a su familia la atiende otro Centro Regional, basta con que ese centro acepte utilizar nuestros servicios, y con gusto lo confirmamos junto con su coordinador de servicios. Nuestra oficina está en Glendale y nuestro equipo habla inglés, español y vietnamita. Las comunidades donde tenemos presencia más constante son Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism ofrece SLS y Servicios de Vida Independiente (ILS) a adultos neurodivergentes. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale, y nuestro personal habla inglés, español y vietnamita. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Cuando se sienta listo para conversar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar directamente con su coordinador de servicios del Centro Regional sobre incluir SLS o ILS en su IPP.
+Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar con su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

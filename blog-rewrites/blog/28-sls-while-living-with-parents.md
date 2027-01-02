@@ -2,10 +2,10 @@
 number: 28
 slug: "sls-while-living-with-parents"
 title: "Can My Adult Child Get Supported Living Services While Living With Me?"
-description: "Can an adult get supported living services while living with parents? Learn the rule, what support is available at home, and how to use this time to prepare for a move."
+description: "Can an adult get supported living services while living with parents? The rule, what help is available at home, and how to use that time to prepare for a move."
 keyword: "supported living services while living with parents"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/independent-living-skills-training"
@@ -21,64 +21,64 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Parents often ask whether Supported Living Services (SLS) can get started while everyone is still living under the same roof. The short answer is generally no. That said, the years your adult child spends at home don't have to be spent without support—and they can be some of the best time you have to get ready for a smooth move.
+Can Supported Living Services (SLS) start while an adult still lives with their parents? Generally, no. You can ask about other support at home now and start planning for a move before you have a new address.
 
 ## The rule: SLS is for the person's own home
 
-Under California rules, a person can be found eligible for SLS through the Individual Program Plan (IPP) process once they're at least 18 and prefer SLS and living in "a home that is not the place of residence of a parent or conservator." The regulations define an SLS home as one "in which no parent or conservator of the consumer resides," and one that the person chooses, owns or rents, and controls. Put simply, SLS is designed for adults living in a home they own or rent and call their own.
+State rules say a person can be found eligible for SLS, through the IPP process, when they are at least 18 and prefer SLS and living in "a home that is not the place of residence of a parent or conservator." The rules define the SLS home as one "in which no parent or conservator of the consumer resides," and which the person chooses, owns or rents, and controls. In plain terms, SLS is for adults who live in a home they own or rent and control as their own.
 
-The Department of Developmental Services (DDS) repeats this in its own guidance, and Regional Centers reinforce it too. North Los Angeles County Regional Center, for example, asks families to sign a form stating that the home they choose "cannot be the place of residence of my parent(s) or conservator(s)."
+DDS repeats this in its own guidance, and Regional Centers do too. North Los Angeles County Regional Center, for example, asks families to sign a form saying the home they choose "cannot be the place of residence of my parent(s) or conservator(s)."
 
-If your family's living setup is out of the ordinary, talk it through with your service coordinator to see how the rule applies.
+If your situation is unusual, ask your service coordinator how the rule applies.
 
 ## What is available while your adult child lives with you
 
-Living at home doesn't mean doing everything on your own. Depending on your loved one's needs and goals, several supports can be built into their IPP:
+Living at home does not mean going without help. Depending on the person's needs and plan, these can be part of the Individual Program Plan (IPP):
 
-**Independent Living Services (ILS).** ILS focuses on building real-world skills, and state law specifically says it can help an adult "achieve greater independence while living in the home of a parent." DDS confirms that ILS can be delivered right in a parent's home. Under the DDS rate reform FAQ (April 2025) and the state's service code descriptions (January 2026), ILS is generally capped at up to 80 hours per month, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. Keep in mind that 80 hours is a ceiling, not a typical schedule: Lanterman Regional Center's ILS standard (approved by the state in March 2025) notes that goals can typically be reached with 16 to 30 hours of training a month. Read more in our guide to [independent living skills training](/blog/independent-living-skills-training).
+**Independent Living Services (ILS).** ILS is skills training, and state law says it can help an adult "achieve greater independence while living in the home of a parent." DDS confirms ILS can be received in a parent's home. Under the DDS rate reform FAQ (April 2025) and the state's service code descriptions (January 2026), ILS is generally up to 80 hours per month, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. That is a limit, not a typical amount: Lanterman Regional Center's ILS standard (approved by the state in March 2025) says goals can typically be reached with 16 to 30 hours of training a month. Read more about [independent living skills training](/blog/independent-living-skills-training).
 
-**In-Home Supportive Services (IHSS).** IHSS is a state program run by your county for in-home help, and it requires a Medi-Cal eligibility determination. The state's IHSS page says you "must live at home or an abode of your own choosing," and a county social worker visits the home to assess what help is needed. Family members can often be paid as IHSS providers. Because the Regional Center won't buy services that IHSS would cover when someone qualifies but doesn't apply, it usually expects your family to submit an application. See [how IHSS and SLS work together](/blog/ihss-and-supported-living-services).
+**In-Home Supportive Services (IHSS).** IHSS is a state program run by your county for in-home help, and it requires a Medi-Cal eligibility determination. The state's IHSS page says you "must live at home or an abode of your own choosing," and a county social worker visits the home to assess needs. Family members can often be paid as IHSS providers. Because the Regional Center will not buy services IHSS would cover when a person qualifies but does not apply, it usually expects an application. See [how IHSS and SLS work together](/blog/ihss-and-supported-living-services).
 
-**Respite.** In-home respite provides temporary care and supervision for a Regional Center client "who resides with a family member." State law says it's meant to help families keep their loved one at home, keep them safe when family members are away, and give caregivers a much-needed break.
+**Respite.** In-home respite is temporary care and supervision for a Regional Center client "who resides with a family member." The law says it is meant to help families keep the person at home, keep the person safe when family members are away, and give family members a break.
 
-**Day and work services.** DDS includes community and day programs as well as employment support among Regional Center services. A "tailored day service" can be built around fewer days or hours and focus on paid work, volunteering, or college. One important nuance: for a young adult aged 18 to 22 who is still eligible for special education and doesn't yet have a diploma or certificate of completion, the Regional Center generally can't pay for ILS, day programs, or work services unless the planning team decides the school can't meet the need or grants an exemption. IHSS and respite aren't limited this way.
+**Day and work services.** DDS lists community and day programs and employment among Regional Center services. A "tailored day service" can be built around fewer days or hours and can focus on paid work, volunteering or college. For a young adult aged 18 to 22 who is still eligible for special education and has no diploma or certificate of completion, the Regional Center generally cannot pay for ILS, day programs or work services, unless the planning team decides the school cannot meet the need or grants an exemption. IHSS and respite are not limited this way.
 
-**Participant-directed services.** DDS notes that some services allow the person or family to choose who to hire, set the schedule, and oversee the work—and these can be used while living in the family home. DDS notes that a spouse or parent generally can't be the paid worker for respite or ILS under this option.
+**Participant-directed services.** DDS says some services let the family or person choose who to hire, when to schedule and how to supervise, and these can be used by people living in their family home. DDS says a spouse or parent generally cannot be the paid worker for respite or ILS this way.
 
-ILS, respite, and day services are funded by the Regional Center through the IPP, while IHSS hours are approved and paid through your county's IHSS program. Exactly what's offered—and how many hours—is decided through the IPP and can vary by Regional Center.
+ILS, respite and day services are paid by the Regional Center through the IPP; IHSS hours are approved and paid through the county IHSS program. What is offered, and how much, is decided through the IPP and can differ by Regional Center.
 
 ## Using this time to prepare
 
-Many families treat the years at home as a steady runway toward independence:
+A few ways families use the years at home:
 
-- **Aim ILS goals at the move.** Budgeting, meal planning, riding public transportation, and keeping up with medical appointments are practical ILS goals that translate directly into running a home of one's own.
-- **Use the caregiver succession talk.** When an adult is cared for in the family home, state law requires an IPP conversation about caregiver succession no later than their 22nd birthday and every year after. If the person or their representative wants one, the plan can name who might step in later and map out future housing options.
-- **Ask early.** Disability Rights California notes that someone turning 18 soon can ask for an SLS assessment at an IPP meeting, so they're ready to move once eligible.
-- **Adjust the plan as life shifts.** You can request an IPP meeting at any time. The Regional Center must hold it within 30 days of your request—or within 7 days if it's urgent for your loved one's health and safety or to keep them in their home.
-- **Talk through readiness together.** Our guide on [whether your loved one is ready](/blog/ready-for-supported-living) offers practical questions to kick off that conversation.
+- **Aim ILS goals at the move.** Budgeting, meal planning, using public transportation and handling medical appointments are common ILS goals that carry into a home of one's own.
+- **Use the caregiver succession talk.** When the person is cared for in the family home, the law requires an IPP discussion of caregiver succession no later than the 22nd birthday and every year after. If the person or their representative wants one, a plan can name who could provide care later and possible housing options.
+- **Ask early.** Disability Rights California says someone turning 18 soon can ask for an SLS assessment at an IPP meeting, so they can move once eligible.
+- **Change the plan as things change.** You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
+- **Talk about readiness together.** Our guide on [whether your loved one is ready](/blog/ready-for-supported-living) has questions to start with.
 
 ## The months before a move
 
-Once a move is actually on the horizon, SLS itself can step in to help make it happen. Under state rules, SLS covers help choosing and moving into a home and finding housemates, if your loved one wants one—a roommate is never required.
+Once a move is in sight, SLS itself can help get there. Under state rules, SLS covers help selecting and moving into a home and finding housemates, if the person wants one. A roommate is not required.
 
-Some Regional Centers will also fund part of that prep work before move-in day. Lanterman Regional Center's written standard, for instance, says it may pay an agency or person for up to three months before the move "to secure an appropriate residence and arrange support services." Ask your service coordinator whether your Regional Center offers something similar.
+A Regional Center may pay for some of this work before the move. Lanterman Regional Center's written standard, for example, says it may pay an agency or person for up to three months before the move "to secure an appropriate residence and arrange support services." Ask your service coordinator whether your Regional Center does the same.
 
-It also pays to plan the financial side early. Your loved one covers rent, food, and utilities, typically with SSI or other income. Move-in costs like a security deposit and furniture are also the person's own responsibility (though some families choose to pitch in); the Regional Center can pay for them only in limited cases, with its executive director's approval. And if your loved one has Medi-Cal, the SLS agency must help with the IHSS application within five days of moving in. For the full timeline from first request to move-in, see [how long it takes to start SLS](/blog/how-long-to-start-supported-living-services).
+Plan the money side early. The person pays rent, food and utilities, usually with SSI or other income. Move-in costs, like a security deposit and furniture, are the person's own costs (some families choose to help). The Regional Center can pay them only in limited cases, with its executive director's approval. If the person has Medi-Cal, the SLS agency must help with the IHSS application within five days of moving in. For the full timeline, see [how long it takes to start SLS](/blog/how-long-to-start-supported-living-services).
 
 ## Frequently asked questions
 
-**Can my adult child get SLS if they live with me?** Generally, no. SLS is meant for a home the adult owns or rents and controls, where no parent or conservator lives. In the meantime, ILS, IHSS, and respite can provide steady support at home.
+**Can my adult child get SLS if they live with me?** Generally, no. SLS is for a home the adult owns or rents and controls, where no parent or conservator lives. ILS, IHSS and respite can help in the meantime.
 
-**Can I be paid to help my adult child at home?** Often, yes. Family members can frequently be paid as IHSS providers once the county approves hours and they finish enrollment—check with your county IHSS office to get started.
+**Can I be paid to help my adult child at home?** Often, family members can be paid as IHSS providers once the county approves hours and they complete enrollment. Ask your county IHSS office.
 
-**Can we start the SLS process before my adult child moves out?** Yes. You can ask for SLS at an IPP meeting well before you have a home, and the agency can help find one once the plan is approved.
+**Can we start the SLS process before my adult child moves out?** Yes. You can ask for SLS at an IPP meeting before you have a home, and the agency can help find one once the plan is approved.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS, supporting adults across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center. If a different Regional Center serves your family, that center simply has to agree to use our services—and we'll check on that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-We offer roommate matching and support up to 24 hours a day whenever a person's plan calls for it. Our team speaks English, Spanish, and Vietnamese, and our office is located at 201 N Brand Blvd, Suite 200, in Glendale. Learn more about [Bism's SLS and ILS services](/#services).
+We offer roommate matching, and support up to 24 hours a day when the person's plan calls for it. Our staff speak English, Spanish and Vietnamese, and our office is at 201 N Brand Blvd, Suite 200, in Glendale. Learn more about [Bism's SLS and ILS services](/#services).
 
-Whenever you're ready to get started, fill out the Request services form on bismliving.com and we'll reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

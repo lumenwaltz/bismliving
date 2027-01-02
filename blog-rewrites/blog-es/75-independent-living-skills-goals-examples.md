@@ -6,8 +6,8 @@ title: "Metas de vida independiente: ejemplos para adultos"
 h1: "Metas de habilidades para la vida independiente: 20 ejemplos para adultos en California"
 description: "20 metas de vida independiente para adultos con discapacidades del desarrollo en California: la versión débil, una mejor y cómo medir el progreso."
 keyword: "ejemplos de metas de vida independiente"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "75-independent-living-skills-goals-examples.md"
 sources:
@@ -39,25 +39,27 @@ internalLinks:
 datePublished: 2026-12-31
 ---
 
-Una buena meta de habilidades para la vida independiente deja cuatro cosas claras desde el principio: qué va a hacer la persona, con qué frecuencia, con cuánta ayuda y para qué fecha. «Aprender a cocinar» suena bien en el papel, pero resulta demasiado vago para comprobarlo. En cambio, «Para el 30 de junio, voy a cocinar dos cenas por semana, con el personal en el cuarto de al lado» es tan claro que cualquiera (el adulto, la familia, la agencia y el Centro Regional) puede ver de inmediato si está funcionando.
+«Para el 30 de junio, voy a cocinar dos cenas por semana, con el personal en el cuarto de al lado».
 
-Los 20 ejemplos que siguen están pensados para adultos en California que ya reciben Servicios de Vida Independiente (ILS) de un Centro Regional, o que se preparan para solicitarlos. Los ILS ofrecen capacitación práctica en habilidades cotidianas, tanto en casa como en la comunidad; aquí puede ver [qué enseñan los ILS](/es/blog/independent-living-skills-training). Casi todas las listas de metas que circulan en internet se escribieron para planes escolares, llenas de porcentajes y número de intentos. Los adultos merecen metas que encajen en una semana real.
+Así puede saber cómo va avanzando. Al escribir su meta, indique qué quiere hacer, con qué frecuencia, cuánta ayuda necesitará y para qué fecha.
 
-## ¿Qué pasa con una meta una vez que entra en el plan?
+Los 20 ejemplos de abajo son para adultos que reciben Servicios de Vida Independiente (ILS) de un Centro Regional de California, o que están por pedirlos. Los ILS son capacitación en habilidades de todos los días, en casa y en la comunidad; aquí puede ver [qué enseñan los ILS](/es/blog/independent-living-skills-training). La mayoría de las listas de metas en internet están escritas para planes escolares, con puntuaciones y número de intentos. Los adultos necesitan metas que encajen en una semana normal.
 
-Cuando la meta queda escrita en el Plan del Programa Individual (IPP), pasa a ser la hoja de ruta de la agencia de ILS. Las normas estatales establecen con claridad qué debe hacer la agencia a partir de ahí:
+## Qué pasa con una meta una vez que está en el plan
 
-- Dentro de los 30 días posteriores a recibir el plan, la agencia debe poner por escrito cómo va a acompañar cada meta de la que es responsable.
-- Al menos dos veces al año debe evaluar el avance y enviar un informe por escrito al Centro Regional.
-- Ese informe debe señalar [qué está impidiendo el progreso](https://www.law.cornell.edu/regulations/california/17-CCR-56720) y de qué manera planea resolverlo la agencia.
+La meta se escribe en el Plan del Programa Individual (IPP). Desde ese momento es la lista de tareas de la agencia de ILS, y las reglas del estado dicen qué hace la agencia con ella:
 
-Una meta vaga termina produciendo informes vagos, y la redacción también pesa a futuro. Por ejemplo, el [estándar de ILS](https://lanterman.org/wp-content/uploads/2025/03/ILS-Services.pdf) de Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman), aprobado por el estado en marzo de 2025, indica que la continuidad del servicio depende del avance hacia las metas; si no hay un progreso razonable, el equipo analiza otras opciones. Por eso conviene elegir un primer paso verdaderamente alcanzable y dejar escrito arriba el sueño más grande.
+- Dentro de los 30 días después de recibir el plan, la agencia tiene que poner por escrito cómo va a ayudar con cada meta de la que es responsable.
+- Por lo menos dos veces al año tiene que revisar el progreso y enviar un informe por escrito al Centro Regional.
+- Ese informe tiene que decir [qué está impidiendo el progreso](https://www.law.cornell.edu/regulations/california/17-CCR-56720) y cómo lo va a resolver la agencia.
 
-## Veinte metas de ILS: versión débil y versión práctica
+Una meta vaga les da a todos un informe vago. La forma de redactarla también puede afectar lo que viene después. Por ejemplo, el [estándar de ILS](https://lanterman.org/wp-content/uploads/2025/03/ILS-Services.pdf) de Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman), aprobado por el estado en marzo de 2025, dice que la continuación del servicio se basará en el progreso hacia las metas. Si no hay un progreso razonable, el equipo considera otros servicios. Así que haga el primer paso lo bastante pequeño para que se pueda lograr, y escriba arriba el sueño más grande.
 
-Cada versión mejor responde qué se hará, con qué frecuencia, con cuánta ayuda y para cuándo. Las fechas, los montos y las cantidades son inventados, así que adáptelos a la realidad de su ser querido. Todas hablan en primera persona («voy a…»), porque la meta le pertenece al adulto.
+## Veinte metas de ILS: débiles y mejores
 
-Una precaución importante: póngase de acuerdo con todo el equipo antes de intentar cualquier meta vinculada con medicamentos, el uso de la estufa o salir sin compañía. Y si la persona recibe supervisión protectora (protective supervision) de los Servicios de Apoyo en el Hogar (IHSS), dirigida a quienes necesitan a alguien presente las 24 horas del día, consulte primero cómo debe redactarse la meta.
+Cada versión mejor dice qué, con qué frecuencia, con cuánta ayuda y para cuándo. Las fechas, las cantidades de dinero y los números son inventados, así que ponga los de la persona. Quien habla en primera persona («voy a…») es el adulto, porque la meta es suya.
+
+Póngase de acuerdo con todo el equipo antes de que alguien intente una meta sobre las medicinas, la estufa o estar fuera sin compañía. Si la persona recibe supervisión protectora (protective supervision) de los Servicios de Apoyo en el Hogar (IHSS), que es para personas que necesitan a alguien presente las 24 horas del día, pregunte cómo se debe redactar la meta.
 
 ### Comida y cocina
 
@@ -104,50 +106,50 @@ Una precaución importante: póngase de acuerdo con todo el equipo antes de inte
 | 19. Estar a salvo en casa. | Para el 30 de abril, cada vez que suene la alarma de humo, voy a llegar a nuestro punto de reunión en tres minutos o menos, sin que nadie me diga que salga. | Un simulacro al mes con el tiempo medido, tres seguidos |
 | 20. Conservar la independencia. | Durante los próximos seis meses, voy a seguir lavando mi propia ropa todas las semanas, y el personal va a preguntarme cómo voy una vez al mes. | Semanas en que no lo hice; si son dos seguidas, hablamos |
 
-Fíjese en la número 20: está redactada de manera distinta a propósito. Los ILS no sirven únicamente para aprender habilidades nuevas, sino también para mantener las que ya se lograron. Si su hijo o hija adulto cumple bien una rutina precisamente porque alguien hace seguimiento, déjelo escrito en la meta para que ese acompañamiento no parezca innecesario en la siguiente revisión.
+La número 20 es distinta a propósito. Los ILS pueden ayudar a una persona a conservar una habilidad, además de aprender una nueva. Si su hijo adulto o su hija adulta hace algo bien solo porque alguien le pregunta cómo va, dígalo en la meta. De lo contrario, ese seguimiento puede parecer innecesario en la próxima revisión.
 
-## Escriba su propia meta en una sola oración
+## Escriba la suya en una oración
 
-Complete esta fórmula sencilla:
+Llene los espacios:
 
 > Para el (fecha), voy a (hacer qué), (dónde), (con qué frecuencia), con (cuánta ayuda). Lo sabremos porque (lo que vamos a contar o ver).
 
-Antes de llenarla, conviene definir dos puntos:
+Hay dos cosas que conviene definir antes de llenarla.
 
-**Cuál es el punto de partida hoy.** Escriba primero una frase directa y honesta, como: «Ahora preparo cereal y sándwiches. Mi mamá se encarga de la estufa». Sin esa línea inicial, dentro de seis meses nadie podrá saber con certeza cuánto se avanzó. Si aún no han revisado habilidad por habilidad, [nuestra lista de 40 habilidades](/es/blog/independent-living-skills-checklist-adults) facilita ese primer paso.
+**Cómo están las cosas hoy.** Primero escriba una línea honesta: «Ahora preparo cereal y sándwiches. Mi mamá se encarga de la estufa». Sin ella, nadie podrá decir dentro de seis meses si algo cambió. Si todavía no han revisado cada habilidad, [nuestra lista de 40 habilidades](/es/blog/independent-living-skills-checklist-adults) es una manera rápida de hacerlo.
 
-**Cómo irá disminuyendo la ayuda, y cuándo.** La tarea puede mantenerse igual mientras el apoyo se retira poco a poco: primero el personal a mi lado, después en el cuarto de al lado y más adelante una llamada al terminar.
+**Cuánto va a disminuir la ayuda, y cuándo.** La ayuda puede ir bajando mientras la tarea sigue igual: el personal a mi lado, después en el cuarto de al lado, después una llamada al terminar.
 
-Cuando tenga su borrador, compárelo con la prueba del propio estado. La [guía del estado para escribir el plan](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf) verifica si cada resultado es específico, medible, realista y con plazo, y pregunta además si le importa de verdad a la persona y si fue ella quien dirigió la conversación.
+Luego compare la oración con la prueba del propio estado. La [guía del estado para escribir el plan](https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf) pregunta si un resultado es específico, se puede medir, es realista y tiene un plazo. También pregunta si le importa a la persona, y si fue la persona quien dirigió la conversación.
 
-Si quiere ver metas como estas dentro de un plan completo, revise el [plan de ejemplo de «Monica»](https://www.dds.ca.gov/wp-content/uploads/2024/04/Monicas_Sample_IPP_Document_04252024.pdf), publicado por el estado, donde ella se reúne cada semana con su personal de ILS para repasar su presupuesto.
+Para ver metas como estas dentro de un plan completo, consulte el [plan de ejemplo de «Monica»](https://www.dds.ca.gov/wp-content/uploads/2024/04/Monicas_Sample_IPP_Document_04252024.pdf), publicado por el estado. Ella se reúne con el personal de ILS todas las semanas para repasar su presupuesto.
 
-## Cinco tipos de metas que conviene devolver
+## Metas que conviene devolver
 
-Usted tiene todo el derecho de pedir otra redacción antes de firmar. Conviene cuestionar estas propuestas:
+Usted puede pedir otra redacción antes de que alguien firme. Vale la pena cuestionar estas:
 
-- **Un servicio disfrazado de meta.** «Recibirá 20 horas de ILS al mes» describe lo que hace la agencia, pero no dice nada sobre lo que la persona será capaz de lograr.
-- **Un porcentaje que nadie puede visualizar.** «Hará un presupuesto con 80% de precisión» deja a todos adivinando. Es mucho más útil contar cenas cocinadas, viajes en autobús o cuentas pagadas a tiempo.
-- **El deseo de otra persona.** Si al adulto no le interesa tender la cama, seis meses de clases para tender la cama serán frustrantes para todos. Pregúntele primero qué desea cambiar en su vida.
-- **Una meta enfocada solo en dejar de hacer algo.** «No gastará demasiado» no le da al personal ninguna habilidad concreta que enseñar; «Voy a revisar mi saldo antes de comprar», sí.
-- **Una meta que el hogar todavía no permite.** Si a la persona aún no se le permite usar la estufa, una meta de cocina no podrá avanzar. Acuerden primero cómo y cuándo se hará la práctica segura.
+- **Un servicio escrito como meta.** «Recibirá 20 horas de ILS al mes» dice lo que hace la agencia. No dice nada sobre lo que la persona va a poder hacer.
+- **Un porcentaje que nadie puede imaginar.** «Hará un presupuesto con 80% de precisión» deja a todos adivinando. Mejor cuenten cenas, viajes en autobús o cuentas pagadas.
+- **El deseo de otra persona.** Si al adulto no le importa tender la cama, seis meses de lecciones para tender la cama van a salir mal. Pregúntele qué quiere cambiar.
+- **Una meta sobre dejar de hacer algo.** «No gastará demasiado» no le da al personal nada que enseñar. «Voy a revisar mi saldo antes de comprar» sí.
+- **Una meta que el hogar no permite.** Si a la persona no se le permite usar la estufa, una meta de cocina no puede avanzar. Primero pónganse de acuerdo sobre el tiempo de práctica.
 
-Esta guía se centra solo en los ILS. Para metas sobre empleo, salud, amistades y vivienda, consulte [metas para el resto del plan](/es/blog/ipp-goals-examples-for-adults), y para llegar bien preparado a la cita, lea [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils).
+Esta página trata solo de los ILS. Para el trabajo, la salud, las amistades y dónde vivir, vea [metas para el resto del plan](/es/blog/ipp-goals-examples-for-adults). Para la reunión misma, lea [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils).
 
 ## Preguntas frecuentes
 
-**¿Y si la meta no se cumple para la fecha?** Tómelo como información valiosa, no como un fracaso. El informe de la agencia debe explicar qué obstaculizó el avance, así que pida revisar ese apartado. A partir de ahí, el equipo puede mover la fecha, dividir el paso en metas más pequeñas o probar otra manera de enseñar. Recuerde que usted puede pedir una reunión del IPP en cualquier momento: el Centro Regional debe realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y la seguridad de la persona o para que conserve su hogar.
+**¿Y si la meta no se cumple para la fecha?** Tómelo como información. El informe de la agencia tiene que decir qué lo impidió, así que pida esa parte. Entonces el equipo puede cambiar la fecha, hacer el paso más pequeño o enseñarlo de otra manera. Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
 
-**¿Cómo es una meta de ILS para alguien que necesita mucha ayuda?** Puede centrarse en un paso concreto dentro de una rutina más amplia. «Este mes, voy a elegir la cena entre dos fotos todas las noches» es una verdadera meta de cocina, igual que «Para el 30 de junio, voy a entregarle mi tarjeta al conductor y a sentarme en mi lugar en cada viaje en autobús, con el personal detrás de mí».
+**¿Cómo es una meta de ILS para alguien que necesita mucha ayuda?** Puede ser un solo paso de una tarea más grande. «Este mes, voy a elegir la cena entre dos fotos todas las noches» es una verdadera meta de cocina. También lo es «Para el 30 de junio, voy a entregarle mi tarjeta al conductor y a sentarme en mi lugar en cada viaje en autobús, con el personal detrás de mí».
 
-**¿Quién lleva el registro?** Acuerden ese detalle desde el momento en que escriben la meta. Muchas veces basta una marca en el calendario de la cocina, una foto o un recibo, y el propio adulto puede encargarse de llevarlo. Pregúntele a la agencia qué anota su personal después de cada visita y cómo podrán ver esas notas usted y su ser querido.
+**¿Quién lleva el registro?** Pónganse de acuerdo sobre eso cuando escriban la meta. Una marca en el calendario de la cocina, una foto o un recibo suele ser suficiente, y el propio adulto puede llevarlo. Pregúntele a la agencia qué anota su personal después de cada visita, y cómo lo podrán ver tanto usted como el adulto.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) e ILS. Nuestro equipo de ILS acompaña a adultos a desarrollar las habilidades prácticas para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Acompañamos a adultos en todo el Condado de Los Ángeles, y nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) e ILS. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Bism acompaña a adultos en todo el Condado de Los Ángeles, y nuestro personal habla inglés, español y vietnamita.
 
-Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman); si a su familia la atiende otro Centro Regional, basta con que ese centro acepte usar nuestros servicios, y nosotros lo confirmaremos con su coordinador de servicios. Y si su hijo o hija adulto ya cuenta con una agencia de ILS con la que está contento, no nos necesita para afinar las metas: lleve esta página directamente a esa agencia.
+Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si su hijo adulto o su hija adulta ya tiene una agencia de ILS que le gusta, usted no nos necesita para mejorar las metas. Llévele esta página a esa agencia.
 
-Si está buscando proveedor, elija una meta de las tablas, ajústela a la medida de su ser querido y péguela en el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
+Si está buscando una agencia, elija una meta de las tablas y cámbiela para que se ajuste. Después use el formulario «Solicitar servicios» en bismliving.com y péguela ahí. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

@@ -4,10 +4,10 @@ slug: "independent-living-skills-checklist-adults"
 lang: vi
 title: "Bảng kiểm tra kỹ năng sống độc lập cho người lớn khuyết tật"
 h1: "Bảng kiểm tra kỹ năng sống độc lập cho người lớn khuyết tật phát triển"
-description: "Cùng xem qua 40 kỹ năng hằng ngày cho người lớn khuyết tật phát triển, rồi xem mỗi câu trả lời gợi ý dịch vụ nào tại California: ILS, IHSS hay SLS."
+description: "Xem 40 kỹ năng hằng ngày của một người lớn khuyết tật phát triển, rồi xem mỗi câu trả lời hướng đến dịch vụ nào ở California: ILS, IHSS hay SLS."
 keyword: "bảng kiểm tra kỹ năng sống độc lập cho người khuyết tật"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "67-independent-living-skills-checklist-adults.md"
 internalLinks:
@@ -50,25 +50,27 @@ image:
 datePublished: 2026-12-31
 ---
 
-Khi bắt đầu nghĩ đến việc giúp con em đã trưởng thành sống tự lập hơn, nhiều cha mẹ dễ cảm thấy băn khoăn trước một câu hỏi lớn: gia đình mình thật sự cần xin loại dịch vụ nào? Bảng kiểm tra kỹ năng sống độc lập này chia sinh hoạt thường ngày thành 40 việc cụ thể trong tám nhóm, từ nấu bữa ăn cho tới xử lý tình huống khẩn cấp. Ở mỗi dòng, quý vị chọn một trong ba ô: tự làm được, cần được dạy, hoặc cần có người ở bên. «Cần được dạy» gợi ý hướng huấn luyện kỹ năng, còn «cần có người ở bên» gợi ý sự hỗ trợ trực tiếp và thường xuyên.
+Quý vị đã tự nấu bữa tối được chưa? Có cần người chỉ thêm vài lần hay lần nào nấu cũng cần có người bên cạnh?
 
-Bảng này được soạn cho người lớn khuyết tật phát triển tại California cùng gia đình và những người hiểu rõ họ nhất. Quý vị có thể in ra hoặc chép các bảng vào sổ tay để cùng trò chuyện ở nhà. Đây đơn thuần là một tờ ghi chép thực tế cho gia đình: không phải mẫu đơn của tiểu bang, không chấm điểm đậu hay rớt, và không thay thế buổi đánh giá của Trung tâm khu vực.
+Hãy nghĩ đến những câu hỏi đó khi xem từng việc trong bảng. Có 40 việc thường ngày, chia thành tám nhóm, từ nấu ăn đến ứng phó khi có chuyện khẩn cấp.
 
-## Cách cùng nhau đánh dấu bảng kiểm tra
+Bảng này dành cho một người lớn khuyết tật phát triển ở California và những người hiểu rõ họ. Quý vị có thể in trang này hoặc chép lại các bảng. Chúng tôi viết ra để gia đình tự dùng. Đây không phải là mẫu của tiểu bang, không có điểm số, và không thay thế buổi đánh giá của Trung tâm khu vực.
 
-Quý vị hãy mời con em mình trả lời trước theo cách thoải mái nhất với họ: nói trực tiếp, chỉ tay, dùng hình ảnh hoặc thiết bị hỗ trợ. Sau đó quý vị mới ghi thêm phần quan sát của mình. Nếu hai bên nhìn nhận khác nhau về một việc, cứ giữ nguyên cả hai câu trả lời thay vì chọn một.
+## Cách đánh dấu bảng kiểm tra
 
-- **Tự làm được** nghĩa là việc đó được hoàn tất mà không cần người khác làm phụ. Việc dùng chuông nhắc trên điện thoại, bảng hướng dẫn bằng hình hay ngăn tủ dán nhãn vẫn được tính là tự làm được.
-- **Cần được dạy** nghĩa là con em quý vị đã làm được một phần, hoặc làm được khi có người nhắc, và có thể tiến bộ rõ rệt nếu được tập luyện đều đặn.
-- **Cần có người ở bên** nghĩa là nếu không có người kế bên, việc đó sẽ không thực hiện được hoặc không bảo đảm an toàn.
+Hãy để người lớn đó trả lời trước, theo cách của họ: nói, chỉ tay, dùng hình ảnh hoặc một thiết bị. Sau đó thêm những gì quý vị thấy. Nếu hai câu trả lời khác nhau, hãy giữ cả hai.
 
-Quý vị hãy đánh dấu theo những gì diễn ra thực tế trong tháng vừa qua, chứ không phải một lần hiếm hoi vào ngày đặc biệt thuận lợi. Nếu con em quý vị chưa từng có cơ hội thử một việc nào đó, cứ ghi «chưa thử» bên cạnh dòng đó. Rất nhiều người lớn đơn giản chỉ vì chưa bao giờ được giao dùng bếp hay cầm thẻ ngân hàng, và điều ấy hoàn toàn không nói lên giới hạn học hỏi của họ.
+- **Tự làm được** nghĩa là việc đó được làm xong mà không cần người khác. Có dùng chuông báo trên điện thoại, danh sách bằng hình hay ngăn tủ có dán nhãn thì vẫn được tính là tự làm được.
+- **Cần được dạy** nghĩa là người đó làm được một phần, hoặc làm được khi có lời nhắc, và có thể học thêm nếu được tập.
+- **Cần có người ở bên** nghĩa là nếu không có ai ở đó thì việc sẽ không được làm, hoặc sẽ không an toàn.
 
-Nếu có dòng nào không cần thiết trong cuộc sống của con em quý vị, cứ bỏ qua tự nhiên.
+Hãy đánh dấu theo những gì đã diễn ra trong tháng vừa qua, không phải điều đã xảy ra một lần vào một ngày tốt. Nếu con em quý vị chưa từng có dịp để thử, hãy ghi «chưa thử» bên cạnh việc đó. Nếu từ trước đến giờ vẫn có người khác nấu ăn, cả nhà có thể thử nấu chung một bữa để xem người đó cần tập thêm ở khâu nào.
+
+Hãy bỏ qua dòng nào không quan trọng với người đó.
 
 ## Bảng kiểm tra: 40 kỹ năng trong tám nhóm
 
-Tám nhóm dưới đây bám sát [13 lĩnh vực kỹ năng mà quy định của tiểu bang liệt kê](https://www.law.cornell.edu/regulations/california/17-CCR-56742) cho các chương trình sinh hoạt độc lập ở California, trải dài từ nấu ăn, mua sắm đến phương tiện công cộng, tự bênh vực cho bản thân và an toàn trong nhà. Còn 40 việc cụ thể bên dưới là phần chúng tôi tự biên soạn cho dễ áp dụng.
+Các nhóm này dựa theo [13 lĩnh vực kỹ năng mà quy định của tiểu bang liệt kê](https://www.law.cornell.edu/regulations/california/17-CCR-56742) cho các chương trình sinh hoạt độc lập. Các lĩnh vực đó đi từ nấu ăn và mua sắm đến phương tiện công cộng, tự bênh vực cho mình và an toàn trong nhà. Còn 40 việc cụ thể trong các nhóm là do chúng tôi viết.
 
 ### 1. Thức ăn và nấu nướng
 
@@ -150,9 +152,9 @@ Tám nhóm dưới đây bám sát [13 lĩnh vực kỹ năng mà quy định c�
 | Ở nhà một mình hai giờ một cách an toàn | ☐ | ☐ | ☐ |
 | Biết gọi cho ai khi mọi việc không diễn ra theo kế hoạch | ☐ | ☐ | ☐ |
 
-## Các câu trả lời gợi ý hướng đi nào
+## Các câu trả lời gợi ý điều gì
 
-Thay vì cộng dồn thành một điểm số chung, quý vị hãy nhìn xu hướng trong từng nhóm. Chỉ một dấu đánh trong nhóm an toàn và khẩn cấp đôi khi quan trọng hơn cả năm dấu trong nhóm bếp núc.
+Hãy xem các dấu trong từng nhóm cho thấy điều gì, thay vì cộng tất cả lại thành một tổng số. Một dấu trong nhóm an toàn có thể quan trọng hơn năm dấu trong nhóm nấu nướng.
 
 | Các dấu của quý vị | Điều đó gợi ý gì | Nên hỏi về điều gì |
 |---|---|---|
@@ -162,23 +164,23 @@ Thay vì cộng dồn thành một điểm số chung, quý vị hãy nhìn xu h
 | Phần lớn là «cần có người ở bên», đang sống hoặc dự định sống trong nhà riêng của mình | Sự hỗ trợ liên tục, không chỉ những buổi học | Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) |
 | Nhiều chỗ «chưa thử» | Quý vị chưa biết được | Những dịp an toàn để thử tại nhà, rồi đánh dấu lại |
 
-Một lưu ý rất quan trọng về an toàn: xin đừng thử chuyện uống thuốc, đứng bếp hay ở nhà một mình bằng cách bỏ con em quý vị lại một mình. Hãy bàn trước với nhóm lập kế hoạch về những việc này.
+Đừng thử việc uống thuốc, dùng bếp hay ở một mình bằng cách bỏ người đó lại một mình. Trước hết hãy thống nhất với nhóm lập kế hoạch về những việc này.
 
-**Dịch vụ ILS** tập trung vào huấn luyện kỹ năng thực tế. Luật tiểu bang quy định các Trung tâm khu vực phải cung cấp dịch vụ ILS cho người lớn theo đúng kế hoạch của họ, bất kể họ đang ở riêng hay sống cùng gia đình. (Từ 18 đến 22 tuổi, học sinh vẫn đang học chương trình giáo dục đặc biệt thường phải xin qua nhà trường trước.) Dịch vụ ILS không chỉ dạy kỹ năng mới mà còn giúp con em quý vị duy trì những kỹ năng đã có. Xin xem thêm bài [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training) để có thêm ví dụ gần gũi.
+**Dịch vụ ILS** là dịch vụ huấn luyện. Luật tiểu bang ghi rằng các Trung tâm khu vực phải cung cấp dịch vụ ILS cho người lớn, phù hợp với bản kế hoạch của họ, dù họ sống riêng hay sống với gia đình. (Từ 18 đến 22 tuổi, học sinh vẫn còn nhận giáo dục đặc biệt thường phải tìm đến nhà trường trước.) Dịch vụ này cũng có thể giúp một người giữ được kỹ năng họ đã có. Xin xem [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training) để biết các ví dụ.
 
-**IHSS** là chương trình của quận mang lại [sự giúp đỡ tại nhà cho người khuyết tật hội đủ điều kiện](https://www.cdss.ca.gov/inforesources/ihss), và cần có quyết định đủ điều kiện hưởng Medi-Cal trước. Nhân viên xã hội của quận sẽ đến nhà xem con em quý vị có thể làm an toàn những việc nào. Xin nhớ bảng này không phải là mẫu đơn IHSS, và ô «tự làm được» ở đây vẫn có thể nhờ chuông báo hay bảng hình. Trước ngày nhân viên quận tới thăm, quý vị nên ghi sẵn những việc cần trợ giúp vào một ngày khó khăn, tần suất ra sao và chuyện gì sẽ xảy ra nếu không có người phụ.
+**IHSS** là một chương trình của quận, [giúp đỡ tại nhà cho người khuyết tật hội đủ điều kiện](https://www.cdss.ca.gov/inforesources/ihss). Trước hết phải có quyết định cho biết người đó có hội đủ điều kiện nhận Medi-Cal hay không. Nhân viên xã hội của quận đến nhà và xem người đó có thể làm an toàn những việc nào. Bảng kiểm tra này không phải là mẫu của IHSS, và ở đây «tự làm được» vẫn có thể là làm được nhờ chuông báo hoặc danh sách bằng hình. Để chuẩn bị cho lần đến nhà đó, hãy ghi ra những sự giúp đỡ cần có vào một ngày khó khăn, bao lâu một lần, và điều gì xảy ra nếu không có.
 
-**Hỗ trợ cá nhân** nghĩa là có nhân viên làm thay hoặc hỗ trợ trực tiếp cho người đó. Theo [bản mô tả các dịch vụ](https://www.dds.ca.gov/wp-content/uploads/2026/02/ServiceCodeDescriptions_January2026.pdf) của tiểu bang, dịch vụ này có thể dùng ngay tại nhà gia đình khi không có nguồn công cộng nào khác phù hợp, đó là lý do IHSS thường được xét đến trước tiên.
+**Hỗ trợ cá nhân** nghĩa là một nhân viên làm thay người đó một việc hoặc giúp họ làm việc đó. [Bản mô tả các dịch vụ](https://www.dds.ca.gov/wp-content/uploads/2026/02/ServiceCodeDescriptions_January2026.pdf) của tiểu bang ghi rằng dịch vụ này có thể được dùng trong nhà gia đình. Dịch vụ này dành cho lúc không có sự giúp đỡ công cộng nào khác, vì vậy IHSS thường được nói đến trước.
 
-**Dịch vụ SLS** mang [sự hỗ trợ đến tận nhà riêng của người đó](https://www.law.cornell.edu/regulations/california/17-CCR-58614), thường xuyên bao nhiêu và lâu dài bao nhiêu tùy theo nhu cầu. Dịch vụ này không thể cung cấp trong nhà của cha mẹ hoặc người bảo hộ. Muốn thấy hai chương trình này phối hợp ra sao khi con em quý vị sống riêng, xin đọc bài [IHSS và dịch vụ SLS phối hợp với nhau thế nào](/vi/blog/ihss-and-supported-living-services). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+**Dịch vụ SLS** đem [sự hỗ trợ đến nhà riêng của người đó](https://www.law.cornell.edu/regulations/california/17-CCR-58614), thường xuyên bao nhiêu và lâu bao nhiêu tùy theo nhu cầu. Dịch vụ này không thể được cung cấp trong nhà của cha mẹ hay của người bảo hộ. Để biết hai chương trình đi cùng nhau ra sao, xin đọc [IHSS và dịch vụ SLS phối hợp với nhau thế nào](/vi/blog/ihss-and-supported-living-services). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Trong thực tế, phần lớn mọi người sẽ kết hợp nhiều nguồn hỗ trợ. Một người có thể cần người hướng dẫn đi xe buýt, đồng thời cần có người ở kế bên lúc uống thuốc. Cả hai đều có thể nằm chung trong một kế hoạch, và nhóm lập kế hoạch sẽ cùng thống nhất cách kết hợp phù hợp nhất.
+Phần lớn mọi người cuối cùng dùng kết hợp nhiều thứ. Một người có thể cần được dạy đi xe buýt và cần có người ở bên khi uống thuốc. Đó có thể là hai dịch vụ trong cùng một bản kế hoạch, và nhóm lập kế hoạch quyết định những dịch vụ nào phù hợp.
 
-## Đem bảng kiểm tra tới Trung tâm khu vực
+## Từ bảng kiểm tra đến Trung tâm khu vực
 
-Quý vị hãy mời con em mình khoanh tròn tối đa ba việc mà họ muốn cải thiện nhất. Hãy ưu tiên đúng những việc họ quan tâm, kể cả khi quý vị vốn muốn chọn ba việc khác, vì đó chính là nền tảng cho một mục tiêu thật sự có ý nghĩa. Bài [20 ví dụ về mục tiêu ILS](/vi/blog/independent-living-skills-goals-examples) của chúng tôi sẽ giúp quý vị diễn đạt rõ ràng để đưa vào Kế Hoạch Chương Trình Cá Nhân (IPP).
+Hãy khoanh tròn tối đa ba việc mà người lớn đó muốn thay đổi nhất. Hãy chọn những việc họ quan tâm, dù quý vị có thể đã chọn việc khác. Đó sẽ là khởi đầu của một mục tiêu. [20 ví dụ về mục tiêu ILS](/vi/blog/independent-living-skills-goals-examples) của chúng tôi cho thấy cách viết một mục tiêu.
 
-Kế đó, quý vị gửi một lá thư ngắn cho điều phối viên dịch vụ:
+Sau đó gửi cho điều phối viên dịch vụ một thư ngắn:
 
 > Kính gửi (tên điều phối viên dịch vụ),
 >
@@ -188,24 +190,24 @@ Kế đó, quý vị gửi một lá thư ngắn cho điều phối viên dịch
 >
 > Xin cảm ơn, (họ tên và số điện thoại của quý vị)
 
-Trung tâm khu vực sẽ tiến hành đánh giá chính thức riêng. Luật tiểu bang quy định buổi đánh giá nên do người có chuyên môn thực hiện, diễn ra tại môi trường quen thuộc hằng ngày bất cứ khi nào có thể, và lắng nghe thông tin từ chính người đó, gia đình cùng bạn bè. Nhờ vậy, quý vị hoàn toàn có thể đề nghị quan sát việc nấu ăn ngay trong bếp nhà mình và đi xe buýt trên một tuyến xe thật. Để biết rõ từng bước kế tiếp, xin xem [cách nhận dịch vụ ILS, từng bước một](/vi/blog/how-to-get-independent-living-services).
+Trung tâm khu vực tự làm đánh giá của mình. Luật tiểu bang ghi rằng việc đánh giá nên do những người đủ điều kiện thực hiện, và ở những nơi quen thuộc hằng ngày bất cứ khi nào có thể. Luật cũng ghi rằng thông tin nên đến từ chính người đó, gia đình và bạn bè. Vì vậy, quý vị có thể yêu cầu xem việc nấu ăn ngay trong nhà bếp của người đó và xem việc đi xe buýt trên một chuyến xe buýt thật. Về phần còn lại của quy trình, xin xem [cách nhận dịch vụ ILS, từng bước một](/vi/blog/how-to-get-independent-living-services).
 
 ## Câu hỏi thường gặp
 
-**Con tôi có phải đạt một bảng kiểm tra kỹ năng trước khi dọn ra ở riêng không?** Không. Không ai nên bị từ chối dịch vụ SLS chỉ vì loại hay mức độ khuyết tật của mình. Rất nhiều kỹ năng sinh hoạt hoàn toàn có thể học *sau khi* dọn ra riêng, khi đã có sự hỗ trợ ổn định đi kèm. Bài viết [người thân của quý vị đã sẵn sàng sống có hỗ trợ chưa](/vi/blog/ready-for-supported-living) đi sâu hơn vào câu hỏi này.
+**Con tôi có phải đạt một bảng kiểm tra kỹ năng trước khi dọn ra ở riêng không?** Không. Một người không nên bị từ chối dịch vụ SLS chỉ vì loại hoặc mức độ khuyết tật của họ. Các kỹ năng có thể được học sau khi dọn nhà, khi đã có sự hỗ trợ. Bài viết của chúng tôi [người thân của quý vị đã sẵn sàng sống có hỗ trợ chưa](/vi/blog/ready-for-supported-living) nói về câu hỏi đó.
 
-**Bao lâu chúng tôi nên điền lại một lần?** Vì đây là bảng ghi chép cho gia đình nên không có quy định cứng nhắc; làm lại trước mỗi cuộc họp lập kế hoạch là một thói quen rất tốt. Khi dịch vụ ILS đã chạy, điền lại mỗi năm hai lần sẽ rất khớp nhịp, vì [quy định của tiểu bang đòi hỏi cơ quan](https://www.law.cornell.edu/regulations/california/17-CCR-56720) phải đánh giá tiến độ ít nhất hai lần mỗi năm, giúp gia đình dễ đối chiếu ghi chú với cơ quan.
+**Bao lâu chúng tôi nên điền lại một lần?** Không có quy định nào cho một bảng gia đình tự dùng. Điền lại trước mỗi cuộc họp lập kế hoạch là một thói quen tốt. Nếu dịch vụ ILS đã bắt đầu, mỗi năm hai lần là hợp lý, vì [quy định của tiểu bang đòi hỏi cơ quan](https://www.law.cornell.edu/regulations/california/17-CCR-56720) phải xem xét sự tiến bộ ít nhất mỗi năm hai lần. Quý vị có thể so sánh các ghi chú với nhau.
 
-**Nếu trường học hoặc chương trình ban ngày đánh dấu khác thì sao?** Đó thật ra là thông tin rất đáng giá. Một người rất hay làm tốt một việc ở môi trường này nhưng lại cần giúp ở môi trường khác. Quý vị chỉ cần ghi rõ việc đó diễn ra ở đâu, điều gì đã giúp ích và ai có mặt, rồi đem cả hai bản đến buổi họp.
+**Nếu trường học hoặc chương trình ban ngày đánh dấu khác thì sao?** Biết được điều đó rất có ích. Người ta thường làm được một việc ở nơi này mà không làm được ở nơi khác. Hãy ghi lại việc đó được làm ở đâu, điều gì đã giúp và ai có mặt, rồi mang cả hai bản đến cuộc họp.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Tại Bism Supported Living, chúng tôi là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận cho cả Dịch Vụ Sống Có Hỗ Trợ (SLS) lẫn Dịch Vụ Sinh Hoạt Độc Lập (ILS). Chương trình Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi đồng hành cùng người lớn rèn luyện những kỹ năng thiết thực để sống tự lập hơn: quản lý chi tiêu, nấu ăn, đi lại và tự lên tiếng cho mình. Vì chúng tôi cung cấp cả dịch vụ SLS lẫn dịch vụ ILS, gia đình quý vị không phải làm quen lại từ đầu với một cơ quan mới nếu nhu cầu của con em thay đổi theo thời gian.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Bism cung cấp cả dịch vụ SLS lẫn dịch vụ ILS, nên quý vị không phải bắt đầu lại với một cơ quan mới nếu nhu cầu thay đổi.
 
-Nếu phần lớn các dấu nằm ở cột «cần có người ở bên» và con em quý vị đang sống chung nhà với gia đình, bước đầu tiên phù hợp nhất là liên lạc văn phòng IHSS của quận và điều phối viên dịch vụ của quý vị, vì dịch vụ SLS không áp dụng trong nhà của cha mẹ.
+Nếu phần lớn các dấu của quý vị là «cần có người ở bên» và con em quý vị sống với quý vị, hãy bắt đầu với văn phòng IHSS của quận và điều phối viên dịch vụ của quý vị. Dịch vụ SLS không phải là dịch vụ dành cho nhà của cha mẹ.
 
-Chúng tôi đồng hành cùng người lớn khắp Quận Los Angeles và được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu gia đình quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý sử dụng dịch vụ của chúng tôi, và chúng tôi sẽ vui lòng trao đổi với điều phối viên dịch vụ của quý vị để kiểm tra. Đội ngũ của chúng tôi có nhân viên nói tiếng Việt, tiếng Anh và tiếng Tây Ban Nha.
+Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Khi quý vị và con em đã khoanh tròn ba việc ưu tiên nhất, xin gửi cho chúng tôi qua mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Khi quý vị đã khoanh tròn ba việc, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com và cho chúng tôi biết đó là những việc gì. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

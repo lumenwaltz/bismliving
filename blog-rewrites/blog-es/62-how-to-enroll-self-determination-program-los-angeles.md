@@ -4,10 +4,10 @@ slug: "how-to-enroll-self-determination-program-los-angeles"
 lang: es
 title: "Autodeterminación en Los Ángeles: cómo inscribirse"
 h1: "Cómo inscribirse en el Programa de Autodeterminación en Los Ángeles, contando hacia atrás desde el primer día"
-description: "Guía paso a paso para inscribirse en el Programa de Autodeterminación en el Condado de LA, quién hace cada paso y un calendario contando hacia atrás desde el inicio."
+description: "Los pasos para entrar al Programa de Autodeterminación en el Condado de LA, quién hace cada uno y un calendario que cuenta hacia atrás desde el inicio."
 keyword: "cómo inscribirse en el programa de autodeterminación"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "62-how-to-enroll-self-determination-program-los-angeles.md"
 internalLinks:
@@ -63,25 +63,27 @@ image:
 datePublished: 2026-12-31
 ---
 
-Para inscribirse en el Programa de Autodeterminación (SDP), hay cuatro grandes pasos: completar una orientación estatal en dos partes, trabajar con su Centro Regional en un presupuesto y un plan de gastos, y registrarse con una empresa de pagos. Todavía no existe un calendario único que aplique por igual a todos los Centros Regionales, por eso muchas familias sienten que avanzan a ciegas con las fechas. Como referencia, [el calendario de North Los Angeles County Regional Center](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) (Centro Regional del Norte del Condado de Los Ángeles, NLACRC) sitúa la reunión del presupuesto 12 semanas antes de la fecha de inicio.
+Para participar en el Programa de Autodeterminación (SDP), complete las dos partes de la orientación estatal, prepare el presupuesto y el plan de gastos con el Centro Regional e inscríbase con una empresa que se encargue de los pagos.
 
-¿Aún está evaluando si este programa le conviene a su familia? Empiece por leer [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
+Los plazos varían. [El calendario de North Los Angeles County Regional Center](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) (Centro Regional del Norte del Condado de Los Ángeles, NLACRC) sitúa la reunión del presupuesto 12 semanas antes del inicio.
+
+¿Todavía lo está pensando? Empiece por [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
 ## Antes de elegir una fecha: la orientación
 
-Todo comienza aquí: nadie puede inscribirse sin completar la orientación. El [State Council on Developmental Disabilities](https://scdd.ca.gov/sdp-orientation/) (Consejo Estatal sobre Discapacidades del Desarrollo, SCDD) la imparte en línea en dos partes de dos horas cada una, empezando por la Parte A. Cuando verificamos la información en diciembre de 2026, había sesiones cada mes en inglés y en español, y también se podía solicitar vietnamita y otros idiomas. Revise las fechas disponibles en la página del SCDD.
+Nadie puede inscribirse sin ella. El [State Council on Developmental Disabilities](https://scdd.ca.gov/sdp-orientation/) (Consejo Estatal sobre Discapacidades del Desarrollo, SCDD) da la orientación en línea, en dos partes de dos horas cada una. La Parte A va primero. Según lo que verificamos en diciembre de 2026, había sesiones cada mes en inglés y en español, y se podía pedir vietnamita y otros idiomas. Consulte las fechas en la página del SCDD.
 
-Tenga a mano el número de Identificador único de cliente (UCI) de su ser querido. El SCDD lo solicita antes de emitir los certificados y, una vez confirmados los datos, suele enviarlos en un plazo de dos semanas.
+Tenga a la mano el número de Identificador único de cliente (UCI) de la persona. El SCDD lo pide antes de enviar los certificados. El SCDD dice que los certificados por lo general se envían dentro de dos semanas, una vez confirmados los datos.
 
-¿Ya tomó una orientación anteriormente? Si la terminó antes del 1 de abril de 2026, sigue siendo válida.
+Una orientación terminada antes del 1 de abril de 2026 sigue siendo válida.
 
-Si su ser querido todavía no tiene Medi-Cal, conviene preguntar ahora. Quienes ingresan al programa aceptan solicitarlo si podrían calificar, y el Centro Regional tiene la obligación de ayudar si hace falta. De todos modos, quien no califique para Medi-Cal también puede entrar al programa.
+Si la persona no tiene Medi-Cal, pregunte por Medi-Cal ahora. Las personas del programa aceptan solicitarlo si es posible que califiquen, y el Centro Regional tiene que ayudar si hace falta. Quien no califica para Medi-Cal también puede entrar al programa.
 
-En cuanto reciba ambos certificados, envíeselos a su coordinador de servicios. A partir de ahí, el coordinador debe entregarle tres cosas: el Plan del Programa Individual (IPP) más reciente, información sobre el apoyo disponible durante el cambio y los pasos para iniciar el presupuesto.
+Envíele los dos certificados al coordinador de servicios. Entonces el coordinador tiene que darle tres cosas: el Plan del Programa Individual (IPP) más reciente, información sobre la ayuda durante el cambio y los pasos para empezar el presupuesto.
 
 ## El calendario, contando hacia atrás desde la fecha de inicio
 
-Siete Centros Regionales atienden al Condado de Los Ángeles. En diciembre de 2026 revisamos las páginas de inscripción de cinco de ellos: NLACRC, Harbor Regional Center (Centro Regional Harbor), Westside Regional Center (Centro Regional Westside), Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman) y San Gabriel/Pomona Regional Center (Centro Regional San Gabriel/Pomona). De los cinco, solo NLACRC publica plazos semana por semana en una hoja divulgada ese mes, mientras que Harbor indica una única fecha límite. Para facilitar la lectura, la segunda columna usa fechas inventadas a partir de un inicio ficticio el 1 de junio de 2027; ningún Centro Regional ha prometido avanzar tan rápido.
+Siete Centros Regionales atienden al Condado de Los Ángeles. En diciembre de 2026 leímos las páginas de inscripción de cinco: NLACRC, Harbor Regional Center (Centro Regional Harbor), Westside Regional Center (Centro Regional Westside), Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman) y San Gabriel/Pomona Regional Center (Centro Regional San Gabriel/Pomona). De esos cinco, solo NLACRC da los tiempos semana por semana, en una hoja publicada ese mes. Harbor da una sola fecha límite. Las fechas de la segunda columna son inventadas y parten de una fecha de inicio inventada, el 1 de junio de 2027. Ningún Centro Regional ha prometido ir así de rápido.
 
 | Cuenta hacia atrás | Fecha (ejemplo inventado) | Qué tiene que pasar | Quién lo hace | De quién es el plazo |
 |---|---|---|---|---|
@@ -97,44 +99,42 @@ Siete Centros Regionales atienden al Condado de Los Ángeles. En diciembre de 20
 | El día anterior | 31 de mayo | Último día de los servicios anteriores | Todos | Orientación del estado |
 | Inicio | 1 de junio | Empieza el plan de gastos | Todos | Orientación del estado |
 
-Hay un detalle en la hoja de NLACRC que conviene aclarar desde el principio: dice (en palabras que traducimos del inglés) que el plan de gastos vence «a más tardar el día 15 del mes anterior» y también «6 semanas antes». Como suelen caer en fechas distintas, pregunte cuál de los dos plazos aplica su coordinador.
+Hay un detalle en la hoja de NLACRC por el que conviene preguntar. Dice, en palabras que aquí traducimos del inglés, que el plan de gastos se tiene que entregar «a más tardar el día 15 del mes anterior» y también «6 semanas antes». Esos pueden ser días distintos, así que pregunte cuál de los dos se aplica.
 
-Además, deje algo de margen por si el equipo no llega a un acuerdo en la primera reunión. La ley estatal exige programar otra reunión dentro de 15 días, a menos que la persona solicite una fecha posterior o que el equipo acuerde otra. Esta regla rige en todos los Centros Regionales, así que téngala en cuenta si anticipa conversar más a fondo sobre las horas.
+Si el equipo no llega a un acuerdo en la reunión, la ley del estado dice que se tiene que realizar otra reunión dentro de 15 días, a menos que la persona pida una fecha posterior o que el equipo acuerde una. Eso se aplica en todos los Centros Regionales, así que cuente con ese tiempo si espera un desacuerdo sobre las horas.
 
-A la empresa de pagos se le conoce como proveedor de Servicios de Gestión Financiera, o FMS. Cada participante cuenta con uno, y el Centro Regional cubre su costo por separado.
+La empresa de pagos se llama proveedor de Servicios de Gestión Financiera, o FMS. Todo participante tiene uno, y el Centro Regional lo paga.
 
 ## Lo que publican los demás Centros Regionales de Los Ángeles
 
-En los demás centros del condado los pasos son prácticamente los mismos, aunque en distinto orden:
+Los pasos son casi los mismos, en distinto orden.
 
-- **Harbor:** [su página de inscripción](https://www.harborrc.org/services/self-determination-program-sdp/) coloca la elección del FMS en tercer lugar, antes del presupuesto. Después, el equipo de Harbor revisa el plan de gastos y le devuelve una copia aprobada.
-- **Westside:** [su hoja de una página](https://westsiderc.org/wp-content/uploads/2026/05/SDP-Enrollment.pdf) le pide elegir un FMS (y un facilitador, si desea uno) como segundo paso. Luego sigue la planificación centrada en la persona (un plan centrado en la persona), que el coordinador utiliza para armar el presupuesto. No publica plazos.
-- **Lanterman:** [su página](https://lanterman.org/client-and-family-services/self-determination-program/sdp-eligibility-and-enrollment/) indica avisarle a su coordinador de servicios, tomar la orientación y entregar el certificado para iniciar la planificación. No publica plazos. Puede enviar sus preguntas a selfdetermination@lanterman.org.
-- **San Gabriel/Pomona:** cuando la revisamos, su página todavía describía la orientación anterior de una sola sesión de dos horas. Recuerde que usted necesita completar las dos partes.
-- **South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles):** cuando la revisamos, [su página](https://sclarc.org/self-determination-program.php) todavía decía que solo acepta su propia orientación. Sin embargo, la [instrucción del estado](https://www.dds.ca.gov/wp-content/uploads/2026/03/D-2026-Self-DeterminationProgram-002.pdf) establece que, desde el 1 de abril de 2026, únicamente cuenta la orientación del SCDD. Si algún Centro Regional le indica lo contrario, consulte al estado en SDP@dds.ca.gov.
-- **Eastern Los Angeles Regional Center (Centro Regional del Este de Los Ángeles):** no hemos comparado sus pasos escritos. Pregúntele directamente a su coordinador de servicios o escriba a SDP@elarc.org.
+- **Harbor:** [su página de inscripción](https://www.harborrc.org/services/self-determination-program-sdp/) pone la elección del FMS en tercer lugar, antes del presupuesto. Después, el equipo de Harbor revisa el plan de gastos y le devuelve a usted una copia aprobada.
+- **Westside:** [su hoja de una página](https://westsiderc.org/wp-content/uploads/2026/05/SDP-Enrollment.pdf) le pide elegir un FMS, y un facilitador si quiere uno, como segundo paso. Después viene un plan centrado en la persona. El coordinador usa ese plan para preparar el presupuesto. No indica tiempos.
+- **Lanterman:** [su página](https://lanterman.org/client-and-family-services/self-determination-program/sdp-eligibility-and-enrollment/) dice que le avise a su coordinador de servicios, tome la orientación y entregue el certificado, y con eso empieza la planificación. No indica tiempos. Puede enviar sus preguntas a selfdetermination@lanterman.org.
+- **San Gabriel/Pomona:** cuando la verificamos, su página todavía describía la orientación anterior, de una sola sesión de dos horas. Usted necesita las dos partes.
+- **South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles):** cuando la verificamos, [su página](https://sclarc.org/self-determination-program.php) todavía decía que solo acepta su propia orientación. La [instrucción del estado](https://www.dds.ca.gov/wp-content/uploads/2026/03/D-2026-Self-DeterminationProgram-002.pdf) dice que, desde el 1 de abril de 2026, solo cuenta la orientación del SCDD. Si un Centro Regional le dice otra cosa, pregúntele al estado en SDP@dds.ca.gov.
+- **Eastern Los Angeles Regional Center (Centro Regional del Este de Los Ángeles):** no hemos comparado sus pasos. Pregúntele a su coordinador de servicios o escriba a SDP@elarc.org.
 
-Un recordatorio útil de la orientación estatal: contar con un plan centrado en la persona por separado es opcional. Si la hoja de su Centro Regional lo incluye como paso, pregunte si puede avanzar sin él.
+La propia orientación del estado dice que un plan centrado en la persona aparte es opcional. Si la hoja de un Centro Regional lo muestra como un paso, pregunte si puede seguir adelante sin ese plan.
 
-[La ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8) exige que existan procedimientos uniformes para todo el estado, con plazos claros, a más tardar el 1 de marzo de 2027. Deben abarcar la inscripción, los presupuestos, los planes de gastos, el FMS y el apoyo durante la transición. Si usted lee esto después de esa fecha, pídale primero a su coordinador de servicios el nuevo calendario estatal.
+[La ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8) exige procedimientos para todo el estado, con plazos, a más tardar el 1 de marzo de 2027. Tienen que cubrir la inscripción, los presupuestos, los planes de gastos, el FMS y la ayuda durante el cambio. Si está leyendo esto después de esa fecha, pregunte primero a su coordinador de servicios por los nuevos plazos del estado.
 
 ## Dónde se pierden las semanas
 
-Incluso cuando una familia se organiza bien, el proceso suele atrasarse en cuatro puntos concretos:
+**La solicitud de la reunión.** Hágala por escrito y anote la fecha en que la envió. El Centro Regional tiene que realizar una reunión del IPP dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar. Si nadie contesta sus mensajes, consulte [qué hacer cuando un coordinador de servicios no responde](/es/blog/service-coordinator-not-responding).
 
-**La solicitud de la reunión.** Hágalo siempre por escrito y guarde la fecha en que la envió. El Centro Regional tiene que celebrar una reunión del IPP dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar. Si sus mensajes no reciben respuesta, consulte [qué hacer cuando un coordinador de servicios no responde](/es/blog/service-coordinator-not-responding).
+**Las necesidades que no están en el IPP.** El presupuesto sale del IPP. Si las necesidades cambiaron, dígalo en la reunión de las 12 semanas, no después de que llegue el borrador. [Cómo se calcula el presupuesto](/es/blog/self-determination-budget-how-calculated) explica qué se incluye.
 
-**Las necesidades que no figuran en el IPP.** El presupuesto nace del IPP. Si cambiaron las necesidades de su ser querido, plantéelo en la reunión de las 12 semanas y no espere a recibir el borrador. [Cómo se calcula el presupuesto](/es/blog/self-determination-budget-how-calculated) explica qué entra en esa cuenta.
+**La verificación de antecedentes.** Si piensa contratar a sus propios trabajadores para el cuidado personal, ellos necesitan la autorización antes de su primer turno. [El estado dice](https://www.dds.ca.gov/initiatives/sdp/background-checks/) que el paso de las huellas digitales puede tardar de 1 a 90 días. Eso puede durar más que toda la cuenta de 12 semanas, así que busque pronto a esos trabajadores.
 
-**La verificación de antecedentes.** Si piensa contratar a sus propios trabajadores para el cuidado personal, necesitan aprobación antes de su primer turno. [El estado señala](https://www.dds.ca.gov/initiatives/sdp/background-checks/) que el trámite de huellas digitales puede tardar de 1 a 90 días, lo que puede superar toda la cuenta regresiva de 12 semanas. Por eso conviene buscar a esos trabajadores cuanto antes.
-
-**Los proveedores contactados demasiado tarde.** En la hoja de NLACRC, trabajadores y proveedores se inscriben durante las últimas cuatro semanas, de modo que conviene empezar a hablar con las agencias más o menos cuando pide la reunión del IPP. Tenga presente un matiz entre documentos estatales: la guía de 2024 permite costos estimados e indicar el tipo de proveedor, mientras que la orientación de 2026 señala que el plan debe indicar quién prestará cada servicio. Pregunte a su Centro Regional qué formato acepta.
+**Los proveedores a los que se llama demasiado tarde.** En la hoja de NLACRC, los trabajadores y los proveedores se inscriben en las últimas cuatro semanas. Así que empiece a hablar con las agencias más o menos cuando pida la reunión del IPP. La guía del estado de 2024 permite un costo aproximado y dice que el plan puede indicar el tipo de proveedor. La orientación del estado de 2026 dice que el plan tiene que indicar quién dará cada servicio. Pregunte a su Centro Regional qué acepta.
 
 ## Ayuda gratuita mientras se prepara
 
-Usted no tiene que armar todo esto solo. Después de terminar la orientación, el Centro Regional puede pagar una ayuda previa que no sale de su futuro presupuesto. [La guía del estado](https://www.dds.ca.gov/wp-content/uploads/2024/07/Initial_PCP_and_Preenrollment_Transition_Supports.pdf) contempla hasta $1,000 para un plan centrado en la persona y hasta 40 horas de asesoría para inscribirse. También se puede aprobar más apoyo caso por caso, por ejemplo cuando el idioma principal de la familia no es el inglés o cuando no hay nadie cerca que pueda ayudar.
+Después de la orientación, el Centro Regional puede pagar una ayuda que no sale del futuro presupuesto. [La guía del estado](https://www.dds.ca.gov/wp-content/uploads/2024/07/Initial_PCP_and_Preenrollment_Transition_Supports.pdf) permite hasta $1,000 para un plan centrado en la persona y hasta 40 horas de asesoría para inscribirse. Se puede aprobar más según cada caso, por ejemplo cuando el idioma principal de la familia no es el inglés o cuando no hay nadie cercano que pueda ayudar.
 
-Pida este apoyo justo en el momento en que envíe los certificados.
+Pídala cuando entregue los certificados.
 
 ## Un mensaje que puede enviar hoy
 
@@ -148,24 +148,24 @@ Pida este apoyo justo en el momento en que envíe los certificados.
 >
 > Gracias, (su nombre), (número de teléfono).
 
-Si su ser querido toma sus propias decisiones, conviene que el mensaje salga de su parte o que deje claro que está de acuerdo.
+Si la persona toma sus propias decisiones, el mensaje debería venir de ella, o decir que está de acuerdo.
 
 ## Preguntas frecuentes
 
-**¿Se detienen los servicios mientras nos inscribimos?** No. La orientación del estado confirma que los servicios de su IPP actual continúan durante toda la transición y solo terminan el día anterior a la fecha de inicio acordada. Si viene de SLS, consulte [cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination).
+**¿Se detienen los servicios mientras nos inscribimos?** No. La orientación del estado dice que los servicios del IPP actual continúan durante el cambio. Terminan el día anterior a la fecha de inicio acordada. Si es su caso, consulte [cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination).
 
-**¿El Centro Regional puede decir que no, u obligarnos a entrar?** La ley establece que ningún Centro Regional puede exigir ni prohibir la entrada al programa como condición para recibir otros servicios. La persona sí debe cumplir los requisitos del programa, como recibir servicios del Centro Regional y no vivir en un centro de atención médica a largo plazo con licencia. Quien viva en uno de esos centros y espere salir dentro de 90 días puede pedir que comience la planificación.
+**¿El Centro Regional puede decir que no, u obligarnos a entrar?** La ley dice que un Centro Regional no puede exigir ni prohibir que la persona entre al programa como condición para recibir otros servicios. La persona sí tiene que cumplir las reglas del programa, como estar recibiendo servicios del Centro Regional y no vivir en un centro de atención médica a largo plazo con licencia. Si se espera que una persona salga de uno de esos centros dentro de 90 días, esa persona puede pedir que empiece la planificación.
 
-**¿Y si cambiamos de opinión después de empezar?** La persona puede salir del programa en cualquier momento, y el Centro Regional debe garantizar que no haya interrupciones en sus servicios. Quien sale por decisión propia no puede regresar durante al menos 12 meses, y al volver deberá cumplir de nuevo los requisitos de ingreso y contar con la aprobación del equipo de planificación.
+**¿Y si cambiamos de opinión después de empezar?** La persona puede salir en cualquier momento, y el Centro Regional tiene que asegurarse de que no haya una interrupción en los servicios. Quien sale del programa por decisión propia no puede volver durante por lo menos 12 meses. Después tiene que cumplir otra vez los requisitos de ingreso y tener la aprobación del equipo de planificación.
 
-**¿Y si nos mudamos a otra parte del Condado de Los Ángeles?** Un participante puede permanecer en el programa tras mudarse al área de otro Centro Regional, siempre que siga siendo elegible. Solo avise con anticipación a ambos Centros Regionales antes de mudarse.
+**¿Y si nos mudamos a otra parte del Condado de Los Ángeles?** Un participante puede seguir en el programa después de mudarse a la zona de otro Centro Regional, siempre que siga siendo elegible. Avíseles a los dos Centros Regionales antes de la mudanza.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y también acompañamos a personas que participan en el Programa de Autodeterminación en todo el Condado de Los Ángeles. Nosotros no inscribimos en el programa ni definimos presupuestos; esa parte queda exclusivamente entre su familia y el Centro Regional.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y también acompañamos a personas del Programa de Autodeterminación en todo el Condado de Los Ángeles. No inscribimos a nadie ni fijamos presupuestos; eso queda entre la familia y el Centro Regional.
 
-Donde sí podemos acompañarle es en la parte de los proveedores dentro de su calendario. Podemos empezar a planificar junto con usted antes de que se aprueben su presupuesto y su plan de gastos, y el apoyo pagado mediante el programa arranca en la fecha oficial de inicio de su ser querido. Si todavía duda entre trabajar con una agencia o contratar directamente, revise primero [una agencia o sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers). Nuestro personal habla inglés, español y vietnamita.
+Donde podemos ayudar es en la parte del calendario que les toca a los proveedores. Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. El apoyo pagado por medio del programa comienza en la fecha de inicio de la persona. Si prefiere emplear usted mismo a los trabajadores, compare primero [una agencia o sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers). Nuestro personal habla inglés, español y vietnamita.
 
-Cuando ya tenga fecha para su reunión del IPP, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Cuando tenga la fecha de una reunión del IPP, use el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

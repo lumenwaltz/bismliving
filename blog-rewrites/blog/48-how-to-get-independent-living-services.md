@@ -2,10 +2,10 @@
 number: 48
 slug: "how-to-get-independent-living-services"
 title: "How to Get Independent Living Services (ILS) Through Your Regional Center"
-description: "Step-by-step guide to getting Independent Living Services (ILS) from a California Regional Center: who qualifies, the IPP request, the assessment, hours, and choosing a provider."
+description: "How to get Independent Living Services (ILS) from a California Regional Center: who qualifies, the IPP request, the assessment, hours and choosing a provider."
 keyword: "how to get independent living services"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/independent-living-skills-training"
@@ -23,17 +23,19 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Maybe your adult son or daughter wants to cook dinner on their own, take the bus without a ride, or keep track of their own paycheck—and someone mentioned Independent Living Services (ILS). Knowing the name of the service is a great start, but figuring out how to request it is another story. Below, we'll walk through how to get independent living services through a California Regional Center, step by step, and what to look for when choosing an agency. For concrete examples of the skills covered, see [what ILS teaches](/blog/independent-living-skills-training).
+"I want to learn to cook dinner on my own. Can we talk about Independent Living Services (ILS)?"
 
-## What ILS actually is
+You can start with a request like that when you call your Regional Center. Below are the steps for requesting ILS and choosing an agency. For more examples, see [what ILS teaches](/blog/independent-living-skills-training).
 
-Under California law, Regional Centers must provide independent living skills services to adults in line with their Individual Program Plan (IPP). The focus is hands-on training—helping your loved one build or keep the skills needed to live in their own place, or to have more independence while living with parents, relatives, or someone else. State rules require ILS training to happen in real-life settings, like the kitchen, the grocery store, and the city bus, rather than inside a center.
+## What ILS is
 
-If your loved one needs ongoing, hands-on daily support in a place of their own rather than skills coaching, Supported Living Services (SLS) may be a better fit. Read more in [the difference between SLS and ILS](/blog/sls-vs-ils-difference).
+State law says Regional Centers must provide independent living skills services to an adult, in line with their Individual Program Plan (IPP). The training helps the person learn or keep the skills to live in their own home, or to be more independent while living in the home of a parent, relative or someone else. ILS is mostly training, and state rules say it must happen in real places, such as the kitchen, the store and the bus, not in a center.
+
+If your loved one needs more hands-on help in a place of their own, Supported Living Services (SLS) may fit better. See [the difference between SLS and ILS](/blog/sls-vs-ils-difference).
 
 ## Who can get ILS
 
-To receive ILS, the person must be an adult and a Regional Center client. Beyond that, each Regional Center has its own written standards, and some add specific conditions. Here is how three Los Angeles County Regional Centers outlined their requirements when we checked in December 2026:
+The person must be a Regional Center client and an adult. Regional Centers also have their own written standards, and some add conditions. Here are three from Los Angeles County, as posted when we checked in December 2026:
 
 | | Frank D. Lanterman Regional Center | Westside Regional Center | Harbor Regional Center |
 |---|---|---|---|
@@ -42,70 +44,70 @@ To receive ILS, the person must be an adult and a Regional Center client. Beyond
 | Other conditions | Willing to take part and wants to learn; a goal about independent living in the plan | For ILS in the family home, goals for independence must be named first | (none listed) |
 | Assessment | Through a person-centered planning process | Arranged by Westside, done by a vendored provider | Level of services set through a formal assessment |
 
-One statewide rule applies everywhere. If an adult aged 18 to 22 is still eligible for special education and hasn't earned a diploma or certificate of completion, state law says the Regional Center shall not buy independent living programs—unless the planning team determines the school cannot meet the need or grants an exemption. As soon as your loved one receives a diploma or certificate of completion, that restriction lifts. See [what changes when special education ends](/blog/adult-services-after-special-education-ends).
+One state rule applies at every Regional Center. For a person aged 18 to 22 who is still eligible for special education and has not received a diploma or certificate of completion, state law says the Regional Center shall not buy independent living programs, unless the planning team finds the school cannot meet the need or grants an exemption. Once the person has a diploma or certificate of completion, that limit no longer applies. See [what changes when special education ends](/blog/adult-services-after-special-education-ends).
 
-Living at home with family doesn't disqualify anyone. The Department of Developmental Services (DDS) confirms that adults can receive ILS whether they live in a parent's home or their own home. For other supports available under your roof, see [what is available while your adult child lives with you](/blog/sls-while-living-with-parents). And to see the exact wording your own Regional Center uses, Disability Rights California recommends asking for its purchase of service policy.
+Living with family is not a barrier. The Department of Developmental Services (DDS) says people can get ILS while living in a parent's home or in their own home. For other help at home, see [what is available while your adult child lives with you](/blog/sls-while-living-with-parents). To see how your own Regional Center describes ILS, Disability Rights California suggests asking for its purchase of service policy.
 
 ## Step 1: Agree on goals with your loved one
 
-ILS is built around what *your loved one* wants to learn. State law calls for specific, time-limited objectives whose progress can actually be measured—so "make a weekly grocery list and shop within budget" carries much more weight than "be more independent."
+ILS is built around the person's own goals. The law asks for specific, time-limited objectives that allow progress to be measured, so "make a weekly grocery list and shop within budget" works better than "be more independent."
 
-It also helps to think ahead about where your adult child will get real practice. Westside Regional Center's standard notes that it won't fund ILS if a person is prevented from using those skills across all their goal areas for reasons other than lack of skill (giving examples like not being allowed to manage their own money or use the kitchen), until that changes. Even if your Regional Center doesn't spell out that exact rule, agreeing at home on a few genuine, everyday ways to practice makes the training stick.
+Also think about where your adult child can practice. Westside's standard says it will not fund ILS if the person is kept from using the skills in all of their goal areas for reasons other than a lack of skill (its examples: not being allowed to manage their own money, or to use the kitchen), until that changes. Even where your Regional Center has no such rule, it is worth agreeing at home on a few real chances to practice.
 
 ## Step 2: Ask for an IPP meeting
 
-Reach out to your service coordinator—ideally by email so you have a clear date stamp—and ask for an IPP meeting to talk about adding ILS. You can request an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it's urgent for the person's health and safety or needed to keep them in their home.
+Tell your service coordinator that the person wants ILS, ideally by email so the date is clear, and ask for an IPP meeting to discuss it. You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home.
 
-Our guide on [how to prepare for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils) covers what to bring and how to frame the conversation.
+Our guide on [how to prepare for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils) covers what to bring and what to say.
 
 ## Step 3: The ILS assessment
 
-Plan on someone taking a closer look at where your loved one is starting from. All three Regional Center documents in the table above call for an assessment, and Disability Rights California notes that a skills assessment may be needed to show why ILS makes sense. Ask your service coordinator who handles the assessment at your Regional Center and how long it typically takes.
+Expect someone to look at where the person is starting from. All three Regional Center documents above describe an assessment, and Disability Rights California notes that a person may need an assessment of their skill levels to show they need ILS. Ask your service coordinator who carries it out at your Regional Center and how long it usually takes.
 
 ## Step 4: Choose an ILS provider
 
-ILS is delivered by agencies that your Regional Center has approved (vendored). You can ask your service coordinator for a list of names, talk with a few agencies to compare, or name an agency you already trust. Under state law, the Regional Center and the person weigh several factors together when picking a provider, including quality of services, track record in meeting plan goals, cost, and the person's own choice.
+ILS is provided by agencies the Regional Center has approved (vendored). You can ask your service coordinator for names, interview more than one, or name an agency you already know. The law asks the Regional Center and the person to weigh several things when choosing a provider, including the provider's ability to deliver quality services, its success with the plan's goals, cost, and the person's own choice of provider.
 
-Helpful questions to ask an ILS agency:
+Questions worth asking an ILS agency:
 
-- **Where will training take place?** It should happen at home and out in the community, not in a center.
-- **How will you track progress, and how will we see it?** State rules require the agency to review progress at least twice a year and send a written report to the Regional Center. Ask whether your loved one—and, with their permission, your family—will receive copies too.
-- **What happens during the first month?** Within 30 days of receiving the IPP, the agency must write out how it will help with every goal it's responsible for.
-- **What is your grievance procedure?** Every ILS agency must keep a written internal grievance procedure and review it every year.
-- **How do you train your staff, and what languages do they speak?** State rules leave it up to each ILS agency whether to keep a written staff training plan, so it's completely fair to ask.
-- **Can sessions work around school or a job?** Westside's standard specifically notes that ILS can run alongside community college or a work program.
+- **Where will training happen?** It should take place at home and in the community, not in a center.
+- **How will you measure progress, and how will we see it?** State rules require the agency to review progress at least twice a year and send a written report to the Regional Center. Ask whether the person (and, with their agreement, the family) will see it too.
+- **What happens in the first month?** Within 30 days of receiving the IPP, the agency must put in writing how it will help with each goal it is responsible for.
+- **What is your grievance procedure?** Every ILS agency must have a written internal grievance procedure and review it each year.
+- **How do you train your staff, and which languages do they speak?** The rules let an ILS agency decide whether to have a written staff training plan, so it is fair to ask.
+- **Can training fit around work or school?** Westside's standard notes that ILS can go along with community college or a work program.
 
 ## How many hours, and for how long
 
-Hours are always set individually in the IPP. Under the DDS rate reform FAQ (April 2025), ILS is generally capped at up to 80 hours per month, though the Regional Center's executive director can grant exceptions in extenuating circumstances identified by the planning team. Keep in mind that 80 hours is a ceiling, not a typical starting point.
+Hours are decided person by person in the IPP. Under the DDS rate reform FAQ (April 2025), ILS is generally up to 80 hours per month, with exceptions possible from the Regional Center's executive director in extenuating circumstances identified by the planning team. That is a limit, not a typical amount.
 
-Individual Regional Center standards give a better feel for what's common—and they vary:
+Regional Center standards describe what is usual, and they differ:
 
-- **Lanterman** notes that goals can typically be reached with 16 to 30 hours of training a month over no more than about two years, while emphasizing that hours are always decided person by person and some adults need help for longer. Services are reviewed every six months. For local details, see [our guide to the Lanterman Regional Center area](/blog/supported-living-glendale-pasadena-burbank-lanterman).
-- **Westside** requires a progress check after one year and notes that support can temporarily increase during big life transitions, like moving to a new neighborhood or losing a job.
+- **Lanterman** says goals can typically be reached with 16 to 30 hours of training a month, over no more than about two years, but hours are always decided person by person, and some people may need help for longer. Services are reviewed every six months. For more on Lanterman, see [our guide to the Lanterman Regional Center area](/blog/supported-living-glendale-pasadena-burbank-lanterman).
+- **Westside** says progress must be checked after one year, and that support can increase for a while when life changes, for example after a move to a new neighborhood or the loss of a job.
 
-Disability Rights California also emphasizes that state law gives a person the right to keep receiving ILS for as long as they need it and can show a benefit.
+Disability Rights California says the law gives a person the right to get ILS for as long as they need it and can show a benefit.
 
-## When ILS starts—and what if the answer is no
+## When ILS starts, and if the answer is no
 
-While there isn't one fixed legal start deadline for ILS, the IPP must list an approximate start date for each service along with timelines for the steps needed to get it going. Your loved one (or their conservator, if they have one) signs the IPP. If you disagree with part of what's written, you can note that right on the plan, and the parts you *do* agree with can move forward anyway.
+We found no single legal deadline for ILS to start, but the IPP must give an approximate start date for each service and timelines for the steps needed to begin it. The person (or their conservator, if they have one) signs the IPP. If you disagree with part of it, you can say so on the plan, and the parts you agree with can still start.
 
-If the Regional Center turns down your request, it must either have your written agreement (such as a signed IPP) or send a written Notice of Action explaining its reasons and your appeal rights. Don't wait if you plan to appeal: you have 60 days from the day you receive the notice. And if the Regional Center is reducing or ending a service your loved one already receives and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice—and no later than the date the change takes effect.
+If the Regional Center says no to your request, it must either have your agreement in writing (such as a signed IPP) or send a written Notice of Action explaining the reasons and your appeal rights. Act quickly. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect.
 
 ## Frequently asked questions
 
-**Can my adult child get ILS while living with us?** Yes. DDS states that adults can receive ILS in a parent's home or in their own home. SLS works differently: it cannot be provided in the home of a parent or conservator.
+**Can my adult child get ILS while living with us?** Yes. DDS says ILS can be received in a parent's home or the person's own home. SLS is different: it cannot be provided in the home of a parent or conservator.
 
-**Do we need an assessment before ILS starts?** Plan on one. All three Regional Center documents we reviewed (Lanterman, Westside, and Harbor) describe an assessment. Ask your service coordinator how your Regional Center handles it.
+**Do we need an assessment before ILS starts?** Expect one. The Lanterman, Westside and Harbor documents we read all describe one. Ask your service coordinator how your Regional Center handles it.
 
-**Can ILS help with moving out?** Yes, it can. Lanterman's ILS standard lists choosing a new home and help with moving among its focus areas, and state law allows ILS to continue once the person lives in their own home.
+**Can ILS help with moving out?** It can. Lanterman's ILS standard lists choosing a new home and help with moving among its focus areas, and the law says ILS can continue once the person lives in their own home.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of both SLS and ILS. Our ILS coaching builds practical everyday skills—budgeting, cooking, transportation, and self-advocacy—and one of the groups we love working with is adults "building skills before a planned transition". Because Bism provides both SLS and ILS, your family won't have to start over with a brand-new agency if your loved one's needs grow over time.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. One of the groups we serve is adults "building skills before a planned transition". Bism provides both SLS and ILS, so you do not have to start over with a new agency if needs change.
 
-We support adults across Los Angeles County and hold our vendorization with Frank D. Lanterman Regional Center. If a different Regional Center serves your family, it just needs to agree to use our services, and we'll check on that with your service coordinator. Our deepest coverage is in Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance, and Tujunga. Our team speaks English, Spanish, and Vietnamese, and every Direct Support Professional completes onboarding in person-centered planning, positive behavior support, and trauma-informed care, followed by ongoing training.
+Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our staff speak English, Spanish and Vietnamese, and our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that.
 
-When you ask for ILS, you can name Bism right in your request as the agency you'd like to use. To get started, fill out the Request services form on bismliving.com and we'll reply within one business day.
+When you ask for ILS, you can name Bism as the agency you would like to use. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

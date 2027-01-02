@@ -3,11 +3,11 @@ number: 68
 slug: "self-determination-program-living-with-parents"
 lang: es
 title: "Autodeterminación para un adulto que vive con sus padres"
-h1: "Cómo usar el Programa de Autodeterminación mientras su hijo o hija adulto vive en casa con usted"
-description: "Conozca qué puede pagar el Programa de Autodeterminación cuando un adulto vive con sus padres en California, qué no cubre y un ejemplo realista de antes y después."
+h1: "Cómo usar el Programa de Autodeterminación mientras su hijo adulto o su hija adulta vive en casa con usted"
+description: "Qué puede pagar el Programa de Autodeterminación cuando un adulto vive con sus padres en California, qué no, y una semana inventada, antes y después."
 keyword: "programa de autodeterminación viviendo con los padres"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "68-self-determination-program-living-with-parents.md"
 internalLinks:
@@ -49,42 +49,44 @@ sources:
 datePublished: 2026-12-31
 ---
 
-Sí: un adulto que vive con sus padres y ya recibe servicios del Centro Regional [puede entrar al Programa de Autodeterminación](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf) (SDP). Su presupuesto puede cubrir personal de apoyo, actividades en la comunidad, relevo y ciertos traslados. Lo que no puede hacer es pagarle renta a usted, comprar los alimentos de la familia ni financiar arreglos generales de la casa.
+¿Vive con sus padres? Si ya es adulto y recibe servicios del Centro Regional, [puede entrar al Programa de Autodeterminación](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf) (SDP).
 
-Los Servicios de Vida con Apoyo (SLS) tradicionales funcionan de otra manera, porque no están disponibles dentro del hogar de uno de los padres. Si quiere conocer esa diferencia, lea [los servicios de vida con apoyo mientras vive con sus padres](/es/blog/sls-while-living-with-parents). Y si apenas está entendiendo cómo se arman los presupuestos y quién le paga a quién, comience por [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
+El presupuesto puede cubrir personal de apoyo, actividades en la comunidad, relevo y algunos traslados. No puede usarse para pagar renta a sus padres, comprar comida para la familia ni hacer arreglos generales en la casa.
+
+La vida con apoyo tradicional es diferente: no está disponible en el hogar de uno de los padres. Para esa pregunta, lea [los servicios de vida con apoyo mientras vive con sus padres](/es/blog/sls-while-living-with-parents). Para lo básico de los presupuestos y quién le paga a quién, consulte [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
 
 ## ¿Qué servicios funcionan en el hogar familiar?
 
-El programa solo puede adquirir servicios incluidos en una lista aprobada por el gobierno federal. [El documento de la exención del estado (waiver)](https://www.dds.ca.gov/wp-content/uploads/2026/09/Application_1915cHCBSWaiver_-CA-1166-R02-00_20260701.pdf) define cada opción, y esos detalles importan mucho cuando su ser querido vive bajo su mismo techo.
+El programa solo puede comprar servicios que están en una lista aprobada por el gobierno federal. [El documento de la exención del estado (waiver)](https://www.dds.ca.gov/wp-content/uploads/2026/09/Application_1915cHCBSWaiver_-CA-1166-R02-00_20260701.pdf) define cada uno, y algunas definiciones importan mucho cuando la persona vive con usted.
 
-| Servicio en el plan | Cómo podría verse en su casa | La regla que conviene conocer |
+| Servicio en el plan | Cómo podría ser en su casa | La regla que conviene conocer |
 |---|---|---|
-| Community Living Supports (apoyos para la vida en la comunidad) | Un trabajador acompaña a su hijo para enseñarle a preparar la cena, lavar la ropa o manejar su propia rutina de ducha | Está abierto a personas «en cualquier tipo de vivienda en la comunidad» (palabras que aquí traducimos del inglés), así que no se exige que tenga su propio apartamento. Las tareas que podrían cubrir los Servicios de Apoyo en el Hogar (IHSS) le corresponden primero a IHSS |
-| Community Integration Supports (apoyos de integración comunitaria) | Una clase de natación, un taller de arte, aprender a usar el autobús o pasar tiempo con amigos | Estas horas no pueden usarse dentro de la casa |
-| Relevo | Otra persona se queda a cargo mientras usted trabaja hasta tarde o toma un descanso | Ni el cuidador principal ni su cónyuge pueden ser el trabajador de relevo pagado. Para otros servicios, consulte más abajo «¿El programa puede pagarme a mí?» |
-| Transporte no médico | Traslados al trabajo, a actividades y a servicios en la comunidad | Primero se revisa si hay traslados gratuitos con familiares o amigos. Los viajes privados y especializados son para personas que no pueden usar el transporte público de manera segura |
-| Capacitación para cuidadores que no reciben pago | La cuota de un curso que le enseñe a apoyar a su hija con seguridad | Cubre la inscripción y las cuotas del curso, no viajes, comidas ni hoteles |
-| Apoyos de empleo | Acompañamiento para encontrar y conservar un trabajo | Debe responder a una meta laboral y solo se financia si no está disponible a través del Departamento de Rehabilitación, que mantiene una lista de espera para solicitantes nuevos desde agosto de 2026 |
+| Community Living Supports (apoyos para la vida en la comunidad) | Un trabajador le enseña a su hijo a preparar la cena, lavar la ropa o encargarse de su propia rutina de ducha | Abierto a personas «en cualquier tipo de vivienda en la comunidad» (palabras que aquí traducimos del inglés), así que no se exige que tengan su propio apartamento. Las tareas que los Servicios de Apoyo en el Hogar (IHSS) podrían cubrir le corresponden primero a IHSS |
+| Community Integration Supports (apoyos de integración comunitaria) | Una clase de natación, un estudio de arte, aprender a usar el autobús, tiempo con amigos | Estas horas no se pueden usar dentro de la casa |
+| Relevo | Otra persona se hace cargo mientras usted trabaja hasta tarde o descansa | Ni el cuidador principal ni el cónyuge del cuidador principal pueden ser el trabajador de relevo pagado. Para otros servicios, vea abajo «¿El programa puede pagarme a mí?» |
+| Transporte no médico | Viajes al trabajo, a actividades y a servicios en la comunidad | Primero se consideran los viajes gratuitos de familiares o amigos. Los viajes privados y especializados son para personas que no pueden usar el transporte público de forma segura |
+| Capacitación para cuidadores que no reciben pago | La cuota de un curso que le ayuda a apoyar a su hija de forma segura | Cubre la inscripción y las cuotas de la capacitación, no los viajes, las comidas ni los hoteles |
+| Apoyos de empleo | Ayuda para encontrar y conservar un trabajo | Tiene que responder a una meta de trabajo, y solo se paga si no está disponible por medio del Departamento de Rehabilitación, que tiene una lista de espera para solicitantes nuevos desde agosto de 2026 |
 
-Cada partida del plan también tiene que responder a una necesidad o meta del Plan del Programa Individual (IPP). «Necesitamos un descanso» y «ella quiere tener amigos de su edad» son razones completamente válidas para pedir apoyo, pero tienen que quedar escritas como necesidades en el IPP antes de que se puedan aprobar fondos.
+Cada línea del plan también tiene que responder a una necesidad o a una meta del Plan del Programa Individual (IPP). «Necesitamos un descanso» y «ella quiere amigos de su edad» son dos buenas razones para pedir ayuda. Tienen que estar escritas como necesidades antes de que alguien pueda pagarlas.
 
-Hay un servicio de la lista que normalmente no aplica cuando el adulto vive con sus padres. El pago Live-In Caregiver (cuidador que vive en el hogar) está pensado para un cuidador sin parentesco en una vivienda que el participante alquila, arrienda o posee. Un cuarto disponible en la casa de usted no cumple esa definición.
+Hay un servicio de la lista que por lo general no encaja. El pago Live-In Caregiver (cuidador que vive en el hogar) es para un cuidador sin parentesco con la persona, en una vivienda que el participante alquila o arrienda, o que es de su propiedad. Un cuarto libre en la casa de usted no corresponde a esa descripción.
 
 ## Lo que el presupuesto no cubre
 
-El estado publica [una lista de lo que se puede y no se puede pagar](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf). Para las familias que comparten vivienda, estas son las exclusiones que más aparecen:
+El estado publica [una lista de lo que se puede y no se puede pagar](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf). Para una familia que comparte una casa, estos son los puntos que suelen surgir:
 
-- **La renta, los alimentos y las comidas.** Esto incluye también la parte de los gastos del hogar que le corresponde a su hijo o hija adulto.
-- **Las reparaciones y mejoras** que no se relacionan con la discapacidad, como cambiar el techo o comprar electrodomésticos. En cambio, adaptaciones como una rampa o barras de apoyo pueden evaluarse de otro modo.
-- **El entretenimiento,** como boletos para conciertos, un televisor o materiales para pasatiempos.
+- **La renta, los alimentos y las comidas.** Eso incluye también la parte de los gastos de la casa que le toca a su hijo adulto o su hija adulta.
+- **Las reparaciones y mejoras** que no tienen nada que ver con la discapacidad, como un techo nuevo o electrodomésticos. Con una rampa o unas barras de apoyo, la respuesta puede ser distinta.
+- **El entretenimiento**, como boletos para conciertos, un televisor o materiales para pasatiempos.
 
-Al lado del presupuesto existen dos apoyos valiosos que no salen de esos fondos. El primero son los Servicios de Apoyo en el Hogar (IHSS), un programa del condado que debe utilizarse primero para las tareas de cuidado que cubre. Explicamos esa relación en [cómo IHSS y el programa comparten una semana](/es/blog/self-determination-program-and-ihss).
+Hay dos tipos de ayuda que van al lado del presupuesto y no dentro de él. Los Servicios de Apoyo en el Hogar (IHSS) son un programa del condado y se tienen que usar primero para las tareas que cubren. Lo explicamos en [cómo IHSS y el programa comparten una semana](/es/blog/self-determination-program-and-ihss).
 
-El segundo es el Apoyo Familiar Coordinado (Coordinated Family Support, CFS), un servicio del Centro Regional diseñado para adultos que viven con su familia. Puede incluir ayuda para encontrar trabajadores de respaldo y planificar los años que vienen. Si su ser querido participa en el SDP, [el estado indica](https://www.dds.ca.gov/wp-content/uploads/2023/11/2023.11.28-Coordinated-Family-Support-Services-in-the-Self-Determination-Program.pdf) que el Centro Regional paga este servicio fuera del presupuesto individual. Cuando pregunte por él, menciónelo con ese nombre.
+La otra es el Apoyo Familiar Coordinado (Coordinated Family Support, CFS), un servicio del Centro Regional para adultos que viven con su familia. Puede incluir ayuda para encontrar trabajadores de respaldo y para planificar los años que vienen. Para alguien del programa, [el estado dice](https://www.dds.ca.gov/wp-content/uploads/2023/11/2023.11.28-Coordinated-Family-Support-Services-in-the-Self-Determination-Program.pdf) que el Centro Regional lo paga fuera del presupuesto. Cuando pregunte, use ese nombre.
 
 ## Una semana inventada, antes y después
 
-Para imaginar cómo cambia el día a día, veamos un ejemplo ficticio. Luis tiene 27 años, vive con sus padres y nunca ha vivido en otro lugar. Tanto Luis como su horario y sus horas son inventados; lo importante no es la cantidad de horas, sino cómo se reorganiza la misma semana alrededor de sus intereses.
+Luis tiene 27 años, vive con sus padres y nunca ha vivido en otro lugar. Él y su semana son inventados, y las horas también. Lo importante es cómo se reparten las horas, no cuántas recibe cada persona.
 
 | Día | Antes (ejemplo inventado) | Después (ejemplo inventado) |
 |---|---|---|
@@ -97,48 +99,48 @@ Para imaginar cómo cambia el día a día, veamos un ejemplo ficticio. Luis tien
 | Domingo | Familia | Familia |
 | Horas pagadas | 29 | 29 |
 
-El total de horas pagadas no cambió, aunque el costo sí podría variar porque cada servicio tiene una tarifa distinta. Lo que cambió de verdad fue quién acompaña a Luis y qué sentido tiene ese tiempo.
+Las horas pagadas no cambiaron, aunque su costo podría cambiar, porque las tarifas son distintas. Lo que cambió es quién está con él y para qué sirve ese tiempo.
 
-Conviene mirar con calma el martes y el jueves: en ambos días hay una hora menos de cobertura que antes. Eso significa que alguien debe estar en casa durante esa hora, o el plan debe dejar claro que Luis puede quedarse solo de manera segura. Revise siempre su propio borrador buscando estos espacios antes de firmar.
+Eso sí: el martes y el jueves tienen, cada uno, una hora menos de apoyo que antes. Alguien tiene que estar en casa, o el plan tiene que decir que Luis puede estar bien sin nadie más durante esa hora. Revise esto en su propio borrador antes de firmar.
 
-## ¿Y si su hijo o hija adulto recibe muy poco ahora?
+## ¿Y si su hijo adulto o su hija adulta recibe muy poco ahora?
 
-Muchas familias que viven juntas solo han usado unas pocas horas de relevo, o ningún servicio. Como el presupuesto inicial se calcula a partir de los servicios autorizados por el Centro Regional en los últimos 12 meses, más las necesidades que el equipo del IPP haya identificado desde entonces, un historial pequeño suele arrojar una cifra inicial baja si no se actualiza primero el IPP.
+Muchas familias que viven juntas han usado solo unas cuantas horas de relevo, o nada. El presupuesto empieza con el total de los servicios que el Centro Regional autorizó en los últimos 12 meses, más los servicios necesarios que el equipo del IPP haya identificado desde entonces. Un historial pequeño por lo general significa una cantidad inicial pequeña, a menos que primero se actualice el IPP.
 
-La [directiva del estado de noviembre de 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) contempla justamente esta situación. Si en los últimos 12 meses se autorizaron menos de $2,000 en servicios, el equipo tiene que conversar sobre las necesidades no cubiertas. Antes de esa reunión, anote cómo es una semana real en su casa: cada hora en que usted acompaña o asiste, qué hace exactamente y qué le gustaría hacer a su hijo o hija adulto que hoy no logra sin apoyo. Incluya también un día difícil, no solo los días tranquilos.
+La [directiva del estado de noviembre de 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) tiene una regla para esto. Si se autorizaron menos de $2,000 en servicios en los últimos 12 meses, el equipo tiene que hablar de las necesidades no cubiertas. Antes de esa reunión, escriba cómo es una semana normal: cada hora que usted ayuda, qué hace, y qué le gustaría hacer a su hijo adulto o su hija adulta que no puede hacer sin apoyo. Incluya un día difícil, no solo los días buenos.
 
 ## Lo que cambia para ustedes como padres
 
-**El presupuesto pertenece a su hijo o hija.** La ley permite que los padres participen «cuando sea apropiado», y muchos adultos agradecen ese respaldo. Aun así, las decisiones comienzan por la persona: qué trabajador prefiere, qué clase le entusiasma y en qué horario se siente mejor.
+**El presupuesto es de su hijo o hija.** La ley permite que los padres participen «cuando sea apropiado», y muchos adultos quieren esa ayuda. De todos modos, las decisiones empiezan por la persona: qué trabajador, qué clase, qué noche.
 
-**Su casa se convierte también en un lugar de trabajo.** Conviene acordar las reglas cotidianas antes del primer turno: qué áreas de la casa se usan, dónde estacionar, cómo manejar a las mascotas, si hay cámaras, qué ocurre con las comidas y si un trabajador puede permanecer en casa cuando usted no está.
+**Su casa se convierte en un lugar de trabajo.** Decida las cosas de todos los días antes del primer turno: qué cuartos se usan, el estacionamiento, las mascotas, las cámaras, la comida, y si un trabajador puede estar ahí cuando usted no está.
 
-**Alguien tiene que llevar la organización.** La persona o alguien de confianza debe buscar proveedores, coordinar los horarios y revisar hojas de horas o facturas. Si contrata trabajadores directamente, también le tocará buscar reemplazo cuando alguien se enferme. En cambio, una agencia emplea y supervisa a su propio personal. En [Una agencia o sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers) explicamos qué se gana y qué se sacrifica en cada opción.
+**Alguien tiene que encargarse de todo.** La persona o alguien que le ayuda busca proveedores, fija el horario y revisa las hojas de horas o las facturas. Si usted contrata trabajadores directamente, también tiene que buscar quién cubra el turno cuando uno se enferma. Una agencia emplea y supervisa a su propio personal. [Una agencia o sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers) explica lo que se gana y lo que se pierde con cada opción.
 
-**Pregunte con qué frecuencia visitará el Centro Regional.** El texto de la exención menciona dos cosas distintas: una parte exige una visita presencial cada trimestre para personas que no viven con su familia, mientras otra señala que los Centros Regionales realizan reuniones presenciales trimestrales con quienes participan en el programa, sin nombrar excepciones. Pregunte a su coordinador de servicios cuál criterio aplica su centro. Además, anote en su calendario su propia revisión cada tres meses; recuerde que puede solicitar una reunión del IPP en cualquier momento.
+**Pregunte con qué frecuencia hará visitas el Centro Regional.** La exención dice dos cosas distintas. Una parte exige una revisión cara a cara cada trimestre para las personas que no viven con su familia. Otra dice que los Centros Regionales tienen reuniones cara a cara cada trimestre con las personas del programa, y no menciona ninguna excepción. Pregúntele a su coordinador de servicios cuál se aplica. Además, ponga en el calendario su propia revisión cada tres meses. Usted puede pedir una reunión del IPP en cualquier momento.
 
 ## ¿Tiene que terminar en una mudanza?
 
-No. Nada en el Programa de Autodeterminación exige un plan para mudarse de casa. Sin embargo, cuando un adulto recibe cuidado en el hogar familiar, el equipo del IPP debe conversar sobre quién asumiría ese cuidado si usted ya no pudiera hacerlo. Esa conversación debe realizarse a más tardar al cumplir los 22 años y repetirse cada año.
+No. Nada en el programa exige un plan para irse de casa. Pero cuando la persona recibe cuidado en el hogar familiar, el equipo del IPP tiene que hablar de quién se haría cargo si usted no pudiera hacerlo. Esa conversación tiene que hacerse a más tardar cuando la persona cumpla 22 años, y luego cada año.
 
-Construir una red de apoyos mientras siguen viviendo juntos hace mucho más llevadero el futuro. Y si algún día llega una mudanza, el cambio de vivienda es justamente uno de los ejemplos que da el estado de cuándo puede ajustarse un presupuesto. Puede ver ese paso en [Un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home).
+Un plan hecho en casa puede hacer más fácil ese día. Si llega una mudanza, un cambio en la situación de vivienda es uno de los propios ejemplos del estado de cuándo puede ser necesario ajustar un presupuesto. [Un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home) explica ese paso.
 
 ## Preguntas frecuentes
 
-**¿El programa puede pagarme a mí, que soy su padre o su madre?** En el Programa de Autodeterminación, a veces sí. La exención del estado permite pagar a familiares de un adulto si cumplen los requisitos para prestar ese servicio y el apoyo figura en el plan de gastos. Sin embargo, [la guía del estado](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_A.pdf) prohíbe pagar a cualquier persona legalmente responsable del participante, lo que por lo general incluye a los padres de un menor de 18 años y, en algunos casos, al cónyuge. Además, el cuidador principal no puede ser el trabajador de relevo pagado. Si usted participa en las decisiones de su hijo o hija adulto y además recibe pago, el proveedor de Servicios de Gestión Financiera (FMS) debe reportarlo como un posible conflicto de interés. Otros servicios del Centro Regional tienen sus propias reglas sobre el pago a los padres, así que consulte siempre con el FMS y con su coordinador de servicios antes de trabajar siquiera una hora.
+**¿El programa puede pagarme a mí, que soy su padre o su madre?** En el Programa de Autodeterminación, a veces. La exención del estado permite que los familiares de un adulto reciban pago si cumplen los requisitos para dar ese servicio, y el servicio tiene que estar en el plan de gastos. [La guía del estado](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_A.pdf) prohíbe pagarle a alguien que es legalmente responsable de la persona. Por lo general, eso se refiere al padre o la madre de un menor de 18 años y, a veces, al cónyuge. El cuidador principal no puede ser el trabajador de relevo pagado. Si usted ayuda a tomar las decisiones de su hijo adulto o su hija adulta y también recibe pago, el proveedor de Servicios de Gestión Financiera (FMS) tiene que informar de eso como un posible conflicto de interés. Otros servicios del Centro Regional tienen sus propias reglas sobre el pago a los padres. Pregunte al FMS y al coordinador de servicios antes de empezar a trabajar, aunque sea una sola hora.
 
-**¿Podemos conservar el programa diurno y aun así entrar?** Sí, siempre que el programa diurno acepte recibir el pago por medio del FMS, que es la entidad encargada de pagar a los proveedores desde el presupuesto. Un proveedor vendorizado del Centro Regional puede participar también en el Programa de Autodeterminación; solo asegúrese de preguntarle al programa diurno antes de armar el plan.
+**¿Podemos conservar el programa diurno y aun así entrar?** Sí, si el programa diurno acepta recibir el pago por medio del FMS de ustedes, la empresa que paga a los proveedores con el presupuesto. Un proveedor vendorizado de un Centro Regional puede ser proveedor en el Programa de Autodeterminación. Pregúntele al programa diurno antes de escribir el plan.
 
-**¿Un trabajador puede ayudar a nuestra hija en casa mientras nosotros estamos ahí?** Sí. Nada en la descripción de Community Living Supports dentro de la exención exige que los padres salgan de la casa. Lo que su Centro Regional preguntará es a qué meta del IPP responde ese tiempo, así que vincúlelo claramente a una meta, como aprender a cocinar.
+**¿Un trabajador puede ayudar a nuestra hija en casa mientras nosotros estamos ahí?** Nada en la descripción de Community Living Supports de la exención exige que los padres estén fuera. Lo que su Centro Regional va a preguntar es a qué meta del IPP sirve ese tiempo, así que relaciónelo con una, como aprender a cocinar.
 
-**¿Podemos cambiar horas de un servicio a otro si algo no funciona?** Sí, con aprobación previa. La ley permite que los participantes muevan fondos entre servicios a lo largo del año cuando el Centro Regional o el equipo del IPP está de acuerdo.
+**¿Podemos cambiar horas de un servicio a otro si algo no funciona?** Sí, con aprobación. La ley permite que los participantes pasen dinero de un servicio a otro durante el año cuando el Centro Regional o el equipo del IPP está de acuerdo.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living acompañamos a adultos en todo el Condado de Los Ángeles, incluidas personas que participan en el Programa de Autodeterminación. Entre nuestros servicios están la capacitación en habilidades para la vida diaria, los apoyos de integración comunitaria, los servicios de relevo, la asistencia personal y el apoyo con el transporte. Decidir cuáles de estos encajan en su plan corresponde siempre a su familia, al equipo del IPP y al Centro Regional.
+Bism Supported Living acompaña a adultos en todo el Condado de Los Ángeles, incluidas personas del Programa de Autodeterminación. Entre los servicios que ofrecemos están la capacitación en habilidades para la vida diaria, los apoyos de integración comunitaria, los servicios de relevo, la asistencia personal y la ayuda con el transporte. Hable con el equipo del IPP y el Centro Regional sobre qué servicios le ayudarían a alcanzar sus metas. Si quiere, invite a su familia a participar.
 
-También preferimos ser honestos cuando otra ruta puede convenirle más. Si su hijo o hija adulto ya tiene en mente a una persona de confianza que conoce bien, contratarla directamente puede funcionarle mejor que acudir a una agencia. Y si lo que más necesita ahora es alguien que coordine todos los apoyos alrededor de la familia, consulte primero con su coordinador de servicios sobre el Apoyo Familiar Coordinado.
+Puede que no seamos lo que usted necesita. Si su hijo adulto o su hija adulta quiere a una persona que ya conoce, contratar directamente a esa persona podría convenirle más que una agencia. Si lo que más necesita es alguien que coordine todo alrededor de la familia, pregúntele primero a su coordinador de servicios por el Apoyo Familiar Coordinado.
 
-Si siente que trabajar con una agencia es el paso adecuado, anote las dos o tres horas de la semana que más le cuesta cubrir. Envíenoslas mediante el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. Nuestro personal habla inglés, español y vietnamita.
+Si una agencia sí le parece bien, escriba las dos o tres horas de su semana que son más difíciles de cubrir. Envíenoslas con el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. Nuestro personal habla inglés, español y vietnamita.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

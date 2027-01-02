@@ -3,10 +3,10 @@ number: 7
 slug: "ipp-meeting-ask-for-sls-ils"
 lang: es
 title: "Su reunión del IPP: cómo pedir SLS o ILS (y qué llevar)"
-description: "¿Se prepara para una reunión del IPP con su Centro Regional? Conozca cómo pedir SLS o ILS, qué llevar, quién puede asistir y cómo pedir decisiones por escrito."
+description: "¿Se prepara para una reunión del IPP con su Centro Regional? Cómo pedir SLS o ILS, qué llevar, quién puede asistir y cómo obtener las decisiones por escrito."
 keyword: "reunión del IPP Centro Regional"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "07-ipp-meeting-ask-for-sls-ils.md"
 internalLinks:
@@ -23,93 +23,93 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Cuando su hijo o hija adulto empieza a expresar el deseo de tener más independencia, la reunión del Plan del Programa Individual (IPP) con su Centro Regional es el momento en que esa idea toma forma de plan. Es la mesa donde se dejan por escrito sus metas y donde se pueden incorporar servicios como los Servicios de Vida con Apoyo (SLS) o los Servicios de Vida Independiente (ILS).
+«Quiero vivir por mi cuenta. Necesito ayuda para hacer las compras y cocinar».
 
-Muchas familias entran a esta reunión con nervios o sin saber exactamente cómo expresar lo que necesitan. En esta guía le explicamos qué es una reunión del IPP en el Centro Regional, cómo prepararse con calma, qué conviene llevar y cómo pedir con claridad el acompañamiento que su ser querido necesita.
+Una meta y un par de ejemplos le dan al equipo del Centro Regional un punto de partida. En la reunión del Plan del Programa Individual (IPP) puede hablar de lo que quiere incluir en el plan y preguntar por los Servicios de Vida con Apoyo (SLS) o los Servicios de Vida Independiente (ILS).
 
 ## ¿Qué es un IPP?
 
-IPP son las siglas en inglés de Individual Program Plan (Plan del Programa Individual). Es un plan escrito, basado en la planificación centrada en la persona, para cualquier adulto o niño que es cliente de un Centro Regional. Allí quedan anotadas las metas de la persona, los servicios y apoyos que le acompañarán para alcanzarlas y quién cubre cada uno.
+IPP son las siglas en inglés de Individual Program Plan (Plan del Programa Individual). Es un plan escrito y centrado en la persona para un adulto o un niño que es cliente de un Centro Regional. Indica las metas de la persona, los servicios y apoyos que le ayudarán a alcanzarlas, y quién paga cada uno.
 
-«Centrado en la persona» significa que el plan parte de lo que su ser querido quiere para su propia vida. Los familiares son aliados fundamentales en esa conversación, pero la voz del adulto siempre va primero.
+«Centrado en la persona» significa que el plan se organiza alrededor de lo que la persona quiere para su propia vida. Los familiares son colaboradores importantes, pero la voz del adulto va primero.
 
-El IPP es la puerta de entrada a los servicios: tanto los SLS como los ILS se solicitan y se agregan por este medio. Si desea ver todo el recorrido completo, consulte nuestra guía sobre [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services).
+El IPP es la puerta de entrada a los servicios. Los servicios como los SLS y los ILS se agregan por medio del IPP. Para ver el panorama general, consulte nuestra guía sobre [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services).
 
-## Los plazos de la reunión del IPP y quién puede asistir
+## Los plazos de la reunión del IPP y quién asiste
 
-Tener presentes algunos plazos clave le evita esperar más de lo necesario:
+Conviene conocer algunos plazos:
 
-- Una vez que se confirma que la persona es elegible, su primer IPP debe quedar terminado dentro de los 60 días posteriores al cierre de la evaluación.
-- El IPP se revisa al menos cada 3 años, o cada año en el caso de quienes participan en la exención de servicios basados en el hogar y la comunidad (HCBS) de Medicaid.
-- Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
+- Después de que se determina que alguien es elegible, el primer IPP tiene que estar terminado dentro de los 60 días después de que termine la evaluación.
+- El IPP se revisa al menos cada 3 años, o cada año para las personas que participan en la exención de servicios basados en el hogar y la comunidad (HCBS) de Medicaid.
+- Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
 
-No hace falta esperar a la próxima revisión programada para pedir SLS o ILS. Envíele a su coordinador de servicios un correo electrónico breve solicitando una reunión del IPP para hablar del tema; además, el correo le deja un comprobante con fecha.
+No tiene que esperar a la próxima revisión programada para pedir SLS o ILS. Envíele a su coordinador de servicios un correo electrónico breve para pedir una reunión del IPP y hablar del tema. El correo electrónico le deja un registro con fecha.
 
-**¿Quién puede asistir?** Su ser querido, su coordinador de servicios y cualquier otra persona que el adulto quiera tener a su lado. Pueden ser los padres, hermanos, amigos cercanos, un maestro, un proveedor actual o un defensor. Si su familia se siente más cómoda en español o en otro idioma que no sea el inglés, tiene derecho a pedir un intérprete y una copia traducida del IPP.
+**¿Quién puede asistir?** La persona, su coordinador de servicios y cualquier otra persona que el adulto quiera invitar. Eso puede incluir a los padres, hermanos, amigos, un maestro, un proveedor actual o un defensor. Si su familia se siente más cómoda en un idioma que no sea el inglés, puede pedir un intérprete y una copia traducida del IPP.
 
 ## Cómo prepararse para su reunión del IPP
 
-Un poco de preparación convierte un deseo general en una solicitud clara y concreta con la que el equipo puede trabajar. Vale la pena reunir estos cuatro elementos antes de la cita:
+Una buena preparación convierte un deseo general en una solicitud clara y específica. Estas son cuatro cosas que conviene preparar.
 
-### 1. Una declaración de visión
+### 1. Una descripción de la vida que quiere (declaración de visión)
 
-Escriba unas cuantas frases, idealmente con las propias palabras de su ser querido, sobre la vida que desea construir. Por ejemplo: «Quiero vivir en mi propio apartamento cerca de mi trabajo, cocinar mis propias comidas y ver a mis amigos los fines de semana». Si la persona se comunica de otras maneras, incluya lo que usted sabe sobre sus gustos, elecciones y preferencias.
+Escriba unas cuantas oraciones, de preferencia con las propias palabras de la persona, sobre la vida que quiere. Por ejemplo: «Quiero vivir en mi propio apartamento cerca de mi trabajo, cocinar mis propias comidas y ver a mis amigos los fines de semana». Si la persona se comunica de otras maneras, incluya lo que sabe sobre sus decisiones y preferencias.
 
 ### 2. Un día en la vida
 
-Describa cómo es un día normal desde la mañana hasta la noche, anotando dónde hace falta apoyo, cuánto y con qué frecuencia. Piense en:
+Describa un día típico, de la mañana a la noche. Anote dónde se necesita ayuda, cuánta y con qué frecuencia. Piense en:
 
-- Despertarse, bañarse, vestirse y tomar los medicamentos
-- Las comidas, las compras del mandado y la limpieza del hogar
+- Despertarse, bañarse, vestirse y los medicamentos
+- Las comidas, las compras y la limpieza
 - Llegar al trabajo, a la escuela, a un programa diurno o a las citas
-- El manejo del dinero, las cuentas por pagar y las llamadas telefónicas
+- El dinero, las cuentas y las llamadas telefónicas
 - Las tardes, las noches y los fines de semana
-- Cualquier preocupación de seguridad o conducta que necesite acompañamiento
+- Preocupaciones de seguridad o conductas que necesitan apoyo
 
 ### 3. Una lista de los apoyos necesarios
 
-Convierta ese recorrido diario en una lista sencilla. ¿Qué tareas puede hacer su ser querido por sí solo? ¿En cuáles necesita enseñanza o práctica? ¿Para cuáles requiere apoyo directo? Verlo así ayuda a distinguir con claridad si conviene empezar con ILS (enfocados sobre todo en enseñar habilidades), con SLS (acompañamiento más directo en su propia casa, es decir, una vivienda que la persona compra o alquila y controla como suya), o con ambos a lo largo del tiempo.
+Convierta el día en la vida en una lista. ¿Qué tareas puede hacer la persona sola? ¿Cuáles hay que enseñarle? ¿Para cuáles necesita ayuda práctica? Esto muestra si conviene más ILS (sobre todo capacitación en habilidades) o SLS (más apoyo directo en el hogar propio de la persona, es decir, una vivienda que compra o alquila y controla como suya), o ambos con el tiempo.
 
 ### 4. Documentos y preguntas
 
-Lleve el IPP vigente, los informes o evaluaciones recientes y cualquier nota útil de médicos, maestros o terapeutas. Anote también sus preguntas con anticipación, porque en medio de la reunión es fácil que alguna se quede en el tintero.
+Lleve el IPP actual, los informes o evaluaciones recientes y cualquier nota de médicos, maestros o terapeutas. Escriba sus preguntas con anticipación.
 
 ## Cómo pedir SLS o ILS en la reunión
 
-A la hora de hacer la solicitud, lo mejor es hablar con claridad y sin rodeos. Por ejemplo, puede decir:
+Hable de forma directa y específica. Podría decir:
 
-- «Solicitamos Servicios de Vida con Apoyo para que (nombre de su familiar) pueda vivir en su propia casa».
+- «Solicitamos Servicios de Vida con Apoyo para que (nombre de su familiar) pueda vivir en su propio hogar».
 - «Solicitamos Servicios de Vida Independiente para desarrollar habilidades de cocina, manejo del dinero y uso del transporte público».
 
-Después, comparta la declaración de visión y la lista de apoyos. Algunos consejos prácticos para aprovechar bien la reunión:
+Después, comparta su declaración de visión y su lista de apoyos. Algunos consejos:
 
-- **Pregunte quién toma la decisión.** Si su coordinador de servicios no tiene certeza, pida que se invite a alguien con experiencia en SLS o pregunte cuándo puede esperar una respuesta.
-- **Pregunte por los siguientes pasos.** Algunos Centros Regionales piden asistir a una orientación sobre SLS, a veces incluso antes de la reunión del IPP. Averigüe si el suyo la solicita y cómo inscribirse.
-- **Mencione las agencias que le interesan.** Usted puede nombrar una agencia de SLS o de ILS que le gustaría considerar. Si la solicitud de SLS avanza, el Centro Regional organiza y paga una evaluación de SLS, que normalmente realiza la agencia que usted elija. Puede conocer más sobre [lo que pasa en la evaluación de SLS](/es/blog/sls-assessment-what-to-expect).
-- **Lleve a una persona de apoyo.** Si su ser querido utiliza la [toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making), su persona de apoyo puede acompañarle para ayudarle a expresarse y comprender las opciones.
+- **Pregunte quién toma la decisión.** Si su coordinador de servicios no lo sabe con certeza, pida que se incluya a alguien que conozca los SLS, o pregunte cuándo recibirá una respuesta.
+- **Pregunte por los siguientes pasos.** Algunos Centros Regionales exigen una orientación sobre SLS, a veces antes de la reunión del IPP. Pregunte si el suyo la exige y cómo inscribirse.
+- **Mencione las agencias que le interesan.** Puede nombrar una agencia de SLS o de ILS que le gustaría usar. Si una solicitud de SLS avanza, el Centro Regional organiza y paga una evaluación de SLS, que por lo general hace la agencia que usted elija. Conozca más sobre [lo que pasa en la evaluación de SLS](/es/blog/sls-assessment-what-to-expect).
+- **Lleve a una persona de apoyo.** Si la persona usa la [toma de decisiones con apoyo](/es/blog/turning-18-conservatorship-supported-decision-making), su persona de apoyo puede ayudarle a expresarse y a entender las opciones.
 
-## Después de la reunión: pida todo por escrito
+## Después de la reunión: pídalo por escrito
 
-Tome notas durante la conversación: los nombres de quienes participaron y lo que se acordó. Al terminar, envíele un correo breve a su coordinador de servicios resumiendo su solicitud y preguntando cuándo recibirá una decisión.
+Tome notas durante la reunión, incluidos los nombres y lo que se acordó. Después, envíele un correo electrónico breve a su coordinador de servicios con un resumen de la solicitud y pregúntele cuándo puede esperar una decisión.
 
-Cuando le llegue el IPP por escrito, léalo con calma antes de firmarlo. Quien firma el IPP es la persona (o su tutor legal, conservator, si tiene uno). Si usted no está de acuerdo con alguna parte, puede dejarlo anotado en el mismo documento, y las partes en las que sí coincide pueden ponerse en marcha igualmente. Si el equipo no logra llegar a un acuerdo en la reunión, debe programarse otra reunión dentro de los 15 días siguientes, o más adelante si usted solicita más tiempo. Siempre que no esté de acuerdo con el plan, en todo o en parte, el Centro Regional debe enviarle un aviso por escrito con sus derechos de apelación.
+Cuando reciba el IPP por escrito, léalo con cuidado antes de firmarlo. La persona, o su tutor (conservator) si tiene uno, firma el IPP. Si no está de acuerdo con una parte, puede indicarlo en el plan, y las partes con las que sí está de acuerdo pueden comenzar de todos modos. Si el equipo no llega a un acuerdo en la reunión, se tiene que realizar otra reunión dentro de 15 días, o más adelante si usted pide más tiempo. Si usted no está de acuerdo con el plan, en todo o en parte, se le enviará un aviso por escrito de sus derechos de apelación.
 
-Si el Centro Regional niega su solicitud, debe contar con su consentimiento por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito explicando los motivos y cómo apelar. Si eso ocurre, actúe sin demora: dispone de 60 días desde el día en que recibió el aviso para presentar una apelación. Y si el Centro Regional propone reducir o terminar un servicio que ya recibe y usted desea que continúe durante la apelación, esta debe enviarse o recibirse dentro de los 30 días posteriores a la recepción del aviso y a más tardar en la fecha en que el cambio entre en vigor. En nuestra guía sobre [qué hacer si le niegan los SLS](/es/blog/sls-denied-regional-center) le explicamos sus opciones con detalle.
+Si el Centro Regional le dice que no a su solicitud, tiene que contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción (NOA) por escrito que explique las razones y sus derechos de apelación. Actúe rápido. Usted tiene 60 días para apelar, a partir del día en que recibió el aviso. Si el Centro Regional va a reducir o terminar un servicio que usted ya recibe y usted quiere que continúe durante la apelación, su apelación tiene que enviarse o recibirse dentro de los 30 días después de recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor. Nuestra guía sobre [qué hacer si le niegan los SLS](/es/blog/sls-denied-regional-center) explica sus opciones.
 
 ## Preguntas frecuentes
 
-**¿Puedo pedir una reunión del IPP en cualquier momento?** Sí. Usted puede solicitar una reunión del IPP cada vez que cambien las necesidades o las metas de su ser querido. El Centro Regional tiene que celebrarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
+**¿Puedo pedir una reunión del IPP en cualquier momento?** Sí. Puede pedir una reunión del IPP cada vez que cambien las necesidades. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar.
 
-**¿Qué debo llevar a una reunión del IPP en el Centro Regional?** Lleve el IPP actual, una breve declaración de visión, la descripción de un día típico, una lista de los apoyos necesarios, los informes recientes y sus preguntas anotadas.
+**¿Qué debo llevar a una reunión del IPP en el Centro Regional?** Lleve el IPP actual, una declaración de visión, una descripción de un día típico, una lista de los apoyos necesarios, los informes recientes y sus preguntas por escrito.
 
 **¿Puedo llevar a un defensor a mi reunión del IPP?** Sí. La persona puede invitar a familiares, amigos, defensores o a cualquier otra persona de su confianza.
 
-**¿Tengo que firmar el IPP en la reunión?** No es obligatorio; puede pedir tiempo para leerlo con calma en casa. Solo tenga en cuenta que los servicios comienzan una vez firmado el plan, así que conviene no demorar su firma en las secciones con las que sí está de acuerdo. Si discrepa de alguna parte, puede dejarlo escrito en el plan para que el resto de los servicios pueda empezar.
+**¿Tengo que firmar el IPP en la reunión?** Puede pedir tiempo para leerlo primero. Tenga en cuenta que los servicios comienzan solo después de que se firma el plan, así que no retrase su firma en las partes con las que está de acuerdo. Si no está de acuerdo con una parte, puede indicarlo en el plan, y las partes con las que sí está de acuerdo pueden comenzar de todos modos.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por el Centro Regional para ofrecer SLS e ILS, y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si a su familia la atiende otro Centro Regional, basta con que ese centro acepte trabajar con nuestros servicios, y con gusto lo confirmamos junto con su coordinador de servicios. Si se está preparando para pedir SLS o ILS, nos encantará conversar con usted sobre lo que ofrecemos; además, nuestro equipo habla inglés, español y vietnamita. También puede revisar nuestras [preguntas comunes sobre SLS e ILS](/es/#faq).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si se está preparando para pedir SLS o ILS, con gusto hablamos con usted sobre los servicios que ofrecemos, y nuestro personal habla inglés, español y vietnamita. Vea las [preguntas comunes sobre SLS e ILS](/es/#faq).
 
-Cuando guste, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede comunicarse directamente con su coordinador de servicios del Centro Regional para pedir una reunión del IPP y hablar de incluir SLS o ILS.
+Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede comunicarse con su coordinador de servicios del Centro Regional para pedir una reunión del IPP sobre agregar SLS o ILS.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

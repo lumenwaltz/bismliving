@@ -2,10 +2,10 @@
 number: 36
 slug: "first-90-days-after-moving-out"
 title: "After Moving Into Supported Living: A Family Guide to the First 90 Days"
-description: "What needs attention after moving into supported living: benefits and address changes, the IHSS application, reviewing the plan, and asking for more hours."
+description: "What needs attention after moving into supported living: benefits and address changes, the IHSS application, reviewing the plan and asking for more hours."
 keyword: "after moving into supported living"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/adult-child-moving-out-family-home"
@@ -21,84 +21,84 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-The moving boxes are finally unpacked, and your adult child is sleeping in their own home. It's a huge milestone—and right after the relief settles in, most parents wonder: *Now what?*
+The first week in a new home can go by quickly. Which offices need the new address right away? What can wait until you've had time to see how the daily schedule works?
 
-Our guide to [planning the move from the family home](/blog/adult-child-moving-out-family-home) walks through the months leading up to moving day. This guide focuses on the first three months after moving into supported living: the time-sensitive paperwork that can't wait, the IHSS application, checking whether the written plan actually fits real life, and finding a steady way to stay close without taking over.
+Our guide to [planning the move from the family home](/blog/adult-child-moving-out-family-home) covers the months before. This one covers the first three months after moving into supported living: the paperwork that can't wait, the IHSS application, checking that the plan matches real life, and how to stay close without taking over.
 
 ## In the first weeks: tell Social Security and Medi-Cal about the move
 
-A move changes more than where the mail goes, so handle these two calls early:
+A move changes more than the mailing address.
 
-- **SSI.** Federal SSI rules require reporting a change of address—both the mailing address and where your loved one lives—along with any change in who lives in the household. Report it as soon as it happens. A report counts as late if it isn't made within 10 days after the end of the month of the move, and Social Security can deduct a penalty from benefits for reporting late. Help from others with rent or other shelter costs can also change the SSI amount, so ask Social Security how the move might affect benefits. Our guide to [who pays for supported living](/blog/who-pays-for-supported-living) walks through how those rules work.
-- **Medi-Cal.** If Medi-Cal comes through the county, state rules require reporting a change of address within 10 calendar days. In Los Angeles County, you can report address changes to the Department of Public Social Services at (866) 613-3777 (after choosing your language, pick option 1 for existing customers). If Medi-Cal comes automatically with SSI, notify Social Security and check with the county to see if it needs anything else from you.
+- **SSI.** Federal SSI rules require reporting a change of address, both mailing and where the person lives, and any change in who lives in the household. Report as soon as it happens. A report is late if it isn't made within 10 days after the end of the month of the move, and Social Security can take a penalty from benefits for a late report. Help from others with rent or other shelter costs can also change the SSI amount, so ask Social Security how the move could affect benefits. Our guide to [who pays for supported living](/blog/who-pays-for-supported-living) explains more.
+- **Medi-Cal.** If Medi-Cal comes through the county, state rules say to report a change of address within 10 calendar days. In Los Angeles County, the Department of Public Social Services takes address changes at (866) 613-3777 (after choosing a language, option 1 is for existing customers). If Medi-Cal comes with SSI, tell Social Security, and ask the county whether it needs anything from you.
 
-Make a quick note of the date and the name of the person you spoke with on every call—it's worth its weight in gold if a form ever gets crossed in the mail.
+Note the date and who you spoke with on each call.
 
 ## The IHSS application
 
-In-Home Supportive Services (IHSS) is a county program that can pay for help with personal care and everyday household tasks. If your loved one has Medi-Cal, state law says the SLS agency must help them apply for IHSS within five days of moving in. Regional Centers expect anyone who qualifies for IHSS to apply for it. Lanterman Regional Center's standard, for example, states that it does not pay for supportive services for someone who qualifies for IHSS but refuses to apply, unless its executive director makes an exception for extraordinary circumstances.
+In-Home Supportive Services (IHSS) is a county program that can pay for help with personal care and household tasks. If the person has Medi-Cal, state law says the SLS agency must help them apply for IHSS within five days of moving in. Regional Centers expect people who qualify for IHSS to use it. Lanterman Regional Center's standard, for example, says it does not pay for supportive services for someone who qualifies for IHSS but refuses to apply, unless its executive director makes an exception for extraordinary circumstances.
 
-In Los Angeles County, the process follows four main steps:
+In Los Angeles County, the main steps are:
 
-- **Apply.** Call (888) 944-IHSS (4477) or (213) 744-IHSS (4477) to start the application.
-- **Get the health form signed.** A doctor or other licensed health care professional completes the Health Care Certification (SOC 873). The county can't authorize services until it receives that form back. The county sets a deadline for returning it—generally 45 days from its request—so reach out to the doctor early.
-- **Complete the home visit.** A county social worker interviews your loved one at home to decide how many hours to approve.
-- **Hire a provider.** Once approved, your loved one hires their own IHSS provider and serves as that provider's employer. Providers can be family members, friends, or neighbors.
+- **Apply.** You can apply by phone at (888) 944-IHSS (4477) or (213) 744-IHSS (4477).
+- **Get the health form signed.** A doctor or other licensed health care professional fills out the Health Care Certification (SOC 873). The county can't authorize services until it gets it back. The county sets a deadline to return it, generally 45 days from its request, so ask the doctor early.
+- **Home visit.** A county social worker interviews the person at home and decides how many hours to approve.
+- **Hire a provider.** If approved, the person hires their own IHSS provider and is that provider's employer. Providers can be family members, friends or neighbors.
 
-Take a look at [how IHSS and SLS work together](/blog/ihss-and-supported-living-services) to see how the two sets of hours fit side by side.
+See [how IHSS and SLS work together](/blog/ihss-and-supported-living-services) for how the two sets of hours fit.
 
 ## Routines: give them time
 
-Even the best-planned transition rarely feels smooth in week one. A few simple habits help everyone settle in:
+The first weeks are rarely smooth. A few things tend to help:
 
-- Hold onto a few steady anchors—things like wake-up time, meals, and medication schedules.
-- Keep a running note of what's working and what isn't: missed buses, a rough night, or a chore that keeps slipping through the cracks.
-- Share those notes with the SLS agency. Small tweaks, like shifting a support worker's start time by an hour, often solve far more than a sweeping overhaul.
+- Keep a few anchors steady, such as wake-up time, meals and medications.
+- Write down what works and what doesn't: missed buses, a night that went badly, a chore that keeps slipping.
+- Share those notes with the SLS agency. Small fixes, like a new shift time, often solve more than big changes.
 
 ## Review the plan once real life starts
 
-The Individual Program Plan (IPP) must list the type and amount of services, who provides them, and an approximate start date. If you don't have a copy in hand, ask your service coordinator—the Regional Center must provide one within 45 days of a request.
+The Individual Program Plan (IPP) must list the type and amount of services, who provides them and an approximate start date. If you don't have a copy, ask your service coordinator: the Regional Center must provide one within 45 days of a request.
 
-Right around the end of the first month, sit down and compare the written plan with how days are actually going. Are staff arriving during the hours listed? Does the support line up with the hardest parts of the day?
+Around the end of the first month, compare the plan with what is happening. Are staff there at the hours listed? Does the support match the hard parts of the day?
 
-Remember too that the Regional Center must visit your loved one face to face at least every three months, at home unless the person says no. Those visits are a natural moment to bring up anything that feels off. Renewal timelines vary by Regional Center: Lanterman, for example, authorizes SLS for up to 12 months at a time and reviews it every year.
+The Regional Center must also visit the person face to face at least every three months, at home unless the person says no. These visits are a natural time to raise concerns. Timelines for renewing SLS vary: Lanterman, for example, authorizes SLS for up to 12 months at a time and reviews it each year.
 
 ## When the hours aren't right
 
-One of the strengths of supported living is that the support is meant to adjust as needs change, without your loved one having to move. If the hours feel too thin—or land at the wrong times of day—speak up and ask for an adjustment.
+Supported living is meant to change as needs change, without the person having to move. If hours are too few, or placed at the wrong times, ask for a change.
 
-You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it's urgent for your loved one's health and safety or to keep them in their home. Bring your notes with you. Whenever the plan is reviewed, the IPP team also fills out the state's SLS questionnaire to check whether services are "necessary and sufficient."
+You can ask for an IPP meeting at any time. The Regional Center must hold it within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home. Bring your notes. The IPP team also fills out the state's SLS questionnaire whenever the plan is reviewed, to check whether services are "necessary and sufficient."
 
-If IHSS hours aren't covering the need either, your loved one can ask the county for a reassessment at any time.
+If IHSS hours don't cover the need, the person can ask the county for a reassessment at any time.
 
-If the Regional Center ever reduces SLS, it must tell you why and send a written notice explaining your appeal rights. You have 60 days from the day you receive that notice to appeal. And if the Regional Center is cutting or ending a service your loved one already receives and you want it to keep going during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. See [what to do if SLS is denied or cut](/blog/sls-denied-regional-center) for the step-by-step details.
+If the Regional Center reduces SLS, it must tell you why and send a written notice of your appeal rights. You have 60 days from the day you got the notice to appeal. If the Regional Center is cutting or ending a service you already have and you want it to continue during the appeal, your appeal must be sent or received within 30 days of getting the notice, and no later than the date the change takes effect. See [what to do if SLS is denied or cut](/blog/sls-denied-regional-center).
 
 ## Staying involved while respecting their choices
 
-California law gives adults with developmental disabilities the right to make their own life choices—including where and with whom they live, their relationships, and how they spend their time—along with a right to privacy. People in supported living can shape how their home looks and feels, and they can choose and change their staff.
+California law gives people with developmental disabilities the right to make choices in their own lives, including where and with whom they live, their relationships and how they spend their time. They also have a right to privacy. People in supported living can shape how their home looks and feels, and can choose and change their staff.
 
-That doesn't push family out of the picture. It simply shifts how you show up:
+That still leaves plenty of room for family:
 
-- **Be part of the circle of support.** State rules expect SLS agencies to help build a circle of support made up mostly of unpaid people, "with appropriate family participation."
-- **Receive official meeting notices.** Your loved one can ask the Regional Center to send a designated representative—such as a parent or family member—written notice of IPP meetings and notices of action (the letters that start appeal deadlines).
-- **Ask, then step back.** Agree together on how often you'll check in and what kinds of updates your adult child wants you to hear about.
+- **Be part of the circle of support.** State rules expect SLS agencies to help build a circle of support that is mostly unpaid people, "with appropriate family participation."
+- **Get meeting notices.** The person can ask the Regional Center to send a designated representative, who may be a parent or family member, written notice of IPP meetings and notices of action (the letters that start appeal deadlines).
+- **Ask, then step back.** Agree with your adult child on how often you will check in, and what they want you to hear about.
 
-If your adult child wants a trusted partner when weighing big choices, take a look at our guide to [supported decision-making](/blog/turning-18-conservatorship-supported-decision-making).
+If your adult child wants help making decisions, see our guide to [supported decision-making](/blog/turning-18-conservatorship-supported-decision-making).
 
 ## Frequently asked questions
 
-**Who reports the new address to Social Security?** The person receiving SSI, or their representative payee if they have one. Make that call right after the move.
+**Who reports the new address to Social Security?** The person receiving SSI, or their representative payee if they have one. Do it right after the move.
 
-**Can we ask for more SLS hours in the first month?** Yes. You can request an IPP meeting at any time, and the Regional Center must hold it within 30 days—or within 7 days if it's urgent.
+**Can we ask for more SLS hours in the first month?** Yes. You can ask for an IPP meeting at any time, and it must be held within 30 days, or 7 days if it is urgent.
 
-**Can I still be involved if my adult child lives on their own?** Yes, in the ways they agree to. Your adult child can ask the Regional Center to send you written notice of IPP meetings and include you as part of their support circle.
+**Can I still be involved if my adult child lives on their own?** Yes, in the ways they agree to. The person can ask the Regional Center to send you notice of IPP meetings.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center; if your family is served by another Regional Center, that center simply needs to agree to use our services, and we'll gladly check on that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish, and Vietnamese. We provide support up to 24 hours a day whenever a person's plan calls for it, and we also offer roommate matching.
+Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. We provide support up to 24 hours a day when the person's plan calls for it, and we offer roommate matching.
 
-To get started, fill out the Request services form on bismliving.com and we'll reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

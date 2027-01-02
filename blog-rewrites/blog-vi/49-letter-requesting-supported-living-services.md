@@ -3,10 +3,10 @@ number: 49
 slug: "letter-requesting-supported-living-services"
 lang: vi
 title: "Cách xin Trung tâm khu vực dịch vụ sống có hỗ trợ bằng văn bản (kèm thư mẫu)"
-description: "Thư mẫu dễ chép để xin Trung tâm khu vực Dịch Vụ Sống Có Hỗ Trợ (SLS) hoặc dịch vụ ILS: nên ghi gì, cách gửi và Trung tâm khu vực phải làm gì sau đó."
+description: "Thư mẫu xin Trung tâm khu vực Dịch Vụ Sống Có Hỗ Trợ (SLS) hoặc dịch vụ ILS: nên ghi gì, cách gửi, và Trung tâm khu vực phải làm gì sau đó."
 keyword: "thư xin trung tâm khu vực dịch vụ sống có hỗ trợ"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "49-letter-requesting-supported-living-services.md"
 internalLinks:
@@ -23,39 +23,43 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Gia đình quý vị đã bàn bạc kỹ lưỡng, và con em quý vị, nay đã trưởng thành, mong muốn nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Bước tiếp theo là gửi yêu cầu tới Trung tâm khu vực. Gọi điện thoại vẫn được, nhưng gửi một lá thư hoặc email ngắn sẽ giúp gia đình có bằng chứng rõ ngày tháng để dễ theo dõi về sau. Bài viết này hướng dẫn những gì cần ghi, kèm một lá thư mẫu quý vị có thể chép lại và chỉnh theo hoàn cảnh nhà mình, đồng thời cho biết Trung tâm khu vực phải làm gì khi nhận được thư.
+Quý vị có thể gọi cho Trung tâm khu vực để xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Nếu gửi email hay một lá thư ngắn, quý vị sẽ có bản lưu ghi rõ mình đã xin gì và vào ngày nào.
 
-Nếu muốn nắm trọn quy trình từ đầu đến cuối, xin xem [cách nhận dịch vụ sống có hỗ trợ](/vi/blog/how-to-get-supported-living-services).
+Mẫu thư dưới đây dùng chữ «tôi» để người xin dịch vụ có thể sửa lại theo cách nói của mình.
 
-## Vì sao nên gửi yêu cầu bằng văn bản
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Mọi dịch vụ đều được chính thức đưa vào qua Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP), tức bản kế hoạch bằng văn bản ghi rõ mục tiêu, dịch vụ và sự hỗ trợ cho người đó. Disability Rights California (Quyền của Người Khuyết Tật California, DRC) lưu ý rằng khi quý vị xin một dịch vụ mới, thực chất quý vị đang đề nghị cập nhật bản IPP để thêm dịch vụ đó vào.
+Để biết toàn bộ quy trình từ đầu đến cuối, xin xem [cách nhận dịch vụ sống có hỗ trợ](/vi/blog/how-to-get-supported-living-services).
 
-Quý vị có quyền yêu cầu họp IPP bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ ngày quý vị gửi yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe, sự an toàn của người đó hay để giữ chỗ ở hiện tại. Vì thời hạn được tính ngay từ ngày nộp yêu cầu, một email hay lá thư có ghi ngày tháng giúp mốc thời gian hoàn toàn rõ ràng. Quý vị nhớ lưu lại một bản cho gia đình.
+## Vì sao nên đưa yêu cầu ra bằng văn bản
 
-## Ai nên là người gửi thư
+Các dịch vụ được thêm vào qua Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP), là bản kế hoạch bằng văn bản ghi các mục tiêu, dịch vụ và sự hỗ trợ của người đó. Disability Rights California (Quyền của Người Khuyết Tật California, DRC) lưu ý rằng khi quý vị xin một dịch vụ, thật ra quý vị đang yêu cầu thay đổi IPP để đưa dịch vụ đó vào.
 
-Dịch vụ thuộc về người lớn đó, nên yêu cầu cũng xuất phát từ họ. Luật cho phép chính người đó yêu cầu họp IPP, đồng thời cũng cho phép cha mẹ, người bảo hộ hoặc đại diện theo ủy quyền yêu cầu khi thích hợp. Disability Rights California khuyến khích nhờ người thân hoặc bạn bè phụ viết thư. Nếu con em quý vị có thể tự ký tên, cứ để người đó ký. Còn nếu quý vị viết với tư cách cha mẹ hoặc người bảo hộ, hãy ghi rõ điều đó và tập trung trình bày mong muốn của chính con em quý vị.
+Quý vị có thể yêu cầu họp IPP bất cứ lúc nào. Trung tâm khu vực phải tổ chức cuộc họp trong vòng 30 ngày kể từ khi quý vị yêu cầu, hoặc trong vòng 7 ngày nếu việc này khẩn cấp cho sức khỏe và sự an toàn của người đó, hoặc để người đó được tiếp tục ở trong nhà của mình. Số ngày này được tính từ khi yêu cầu được nộp, nên một email hay lá thư có ghi ngày sẽ cho thấy rõ thời điểm bắt đầu tính. Hãy giữ lại một bản.
 
-## Nên ghi những gì trong thư
+## Ai nên gửi thư
 
-Giữ thư gọn trong một trang, rõ ràng và cụ thể. Những ý chính cần có gồm:
+Dịch vụ là của người lớn đó, nên yêu cầu cũng là của họ. Luật cho phép người đó yêu cầu họp IPP, và cũng cho phép cha mẹ, người bảo hộ hoặc đại diện theo ủy quyền của họ yêu cầu khi thích hợp. Disability Rights California đề nghị nhờ gia đình hoặc bạn bè giúp viết thư. Nếu người thân của quý vị có thể ký tên, hãy để họ ký. Nếu quý vị viết với tư cách cha mẹ hoặc người bảo hộ, hãy ghi rõ điều đó, và viết về những gì người đó mong muốn.
 
-- **Họ tên đầy đủ và ngày sinh của người đó**, để Trung tâm khu vực tra đúng hồ sơ ngay.
-- **Tên chính xác của dịch vụ muốn xin.** Ghi rõ «Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS)» hoặc «Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS)».
-- **Lý do, bằng chính lời của người đó.** Một hoặc hai câu nói lên cuộc sống mà người đó mong muốn.
-- **Cần hỗ trợ cụ thể việc gì.** Vài ví dụ thực tế trong một ngày bình thường có sức thuyết phục hơn nhiều so với ghi chung chung «cần được hỗ trợ».
-- **Lời yêu cầu họp IPP**, và nếu khẩn cấp thì ghi rõ lý do để Trung tâm khu vực thấy vì sao áp dụng thời hạn 7 ngày.
-- **Một người có quyền quyết định tham dự cuộc họp.** Disability Rights California khuyên nên báo trước cho Trung tâm khu vực biết gia đình sẽ xin gì, và yêu cầu có mặt người có thẩm quyền nói đồng ý hay không đồng ý.
-- **Tên cơ quan, nếu gia đình đã chọn sẵn.** Luật buộc Trung tâm khu vực phải cân nhắc lựa chọn nhà cung cấp dịch vụ của chính người đó. Nếu chưa chọn được, quý vị cứ xin một danh sách cơ quan.
-- **Ngôn ngữ và hình thức họp.** Trung tâm khu vực phải giao tiếp bằng ngôn ngữ quý vị ưa dùng trong suốt quá trình lập kế hoạch và giao bản kế hoạch bằng đúng ngôn ngữ đó. Trung tâm cũng phải tổ chức họp từ xa nếu quý vị yêu cầu.
-- **Ai cần nhận giấy tờ thông báo.** Người đó có thể yêu cầu một người đại diện được chỉ định, chẳng hạn cha mẹ hoặc một người thân khác trong nhà, nhận thông báo bằng văn bản cho mọi cuộc họp IPP và mọi Thông Báo Hành Động (Notice of Action, NOA).
+## Nên ghi những gì
 
-Một điều giúp nhiều gia đình nhẹ lòng hơn: quý vị không cần có sẵn nhà ở trước khi xin dịch vụ SLS. Quý vị hoàn toàn có thể bắt đầu thủ tục trước khi tìm được chỗ ở, và dịch vụ SLS có thể bao gồm cả sự hỗ trợ chọn nhà và dọn vào ở.
+Chỉ nên viết trong một trang. Những điều cần có:
+
+- **Họ tên đầy đủ và ngày sinh của người đó**, để Trung tâm khu vực tìm được hồ sơ.
+- **Dịch vụ người đó xin, ghi rõ tên.** «Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS)» hoặc «Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS)».
+- **Lý do, bằng chính lời của người đó.** Một hoặc hai câu về cuộc sống mà họ mong muốn.
+- **Cần giúp đỡ những gì.** Vài ví dụ cụ thể trong một ngày bình thường sẽ có ích hơn câu «cần được hỗ trợ».
+- **Lời yêu cầu họp IPP**, và nếu việc này khẩn cấp thì ghi lý do, để Trung tâm khu vực thấy vì sao áp dụng thời hạn 7 ngày.
+- **Một người có quyền quyết định dự cuộc họp.** Disability Rights California đề nghị báo trước cho Trung tâm khu vực những gì quý vị sẽ xin, và yêu cầu có mặt một người có thể nói đồng ý hay không đồng ý.
+- **Một cơ quan, nếu quý vị đã nghĩ đến.** Luật đòi hỏi Trung tâm khu vực phải cân nhắc sự lựa chọn nhà cung cấp của người đó. Nếu quý vị chưa có cơ quan nào, hãy xin một danh sách.
+- **Ngôn ngữ và hình thức.** Trung tâm khu vực phải giao tiếp bằng ngôn ngữ ưa dùng trong suốt quá trình lập kế hoạch, và cung cấp bản kế hoạch bằng ngôn ngữ đó. Trung tâm cũng phải tổ chức cuộc họp từ xa nếu quý vị yêu cầu.
+- **Ai nên nhận giấy tờ.** Người đó có thể yêu cầu một người đại diện được chỉ định, chẳng hạn như cha mẹ hoặc một người khác trong gia đình, nhận thông báo bằng văn bản về mọi cuộc họp IPP và mọi Thông Báo Hành Động (Notice of Action, NOA).
+
+Quý vị không cần có nhà ở trước khi xin dịch vụ SLS. Quý vị có thể bắt đầu quy trình trước khi tìm được nhà. Dịch vụ SLS có thể gồm giúp đỡ chọn nhà và dọn vào ở.
 
 ## Thư mẫu
 
-Quý vị chỉ cần chép đoạn dưới đây vào email hoặc thư giấy, thay toàn bộ nội dung trong ngoặc đơn và xóa bớt những dòng không áp dụng.
+Hãy chép thư này vào email hoặc thư giấy và thay mọi chỗ trong ngoặc đơn. Xóa những dòng không áp dụng.
 
 > **Tiêu đề:** Yêu cầu họp IPP về Dịch Vụ Sống Có Hỗ Trợ cho (họ tên đầy đủ)
 >
@@ -89,34 +93,34 @@ Quý vị chỉ cần chép đoạn dưới đây vào email hoặc thư giấy,
 > (họ tên viết rõ, số điện thoại, email)
 > (Nếu có người giúp: Thư này được viết với sự giúp đỡ của (họ tên, mối quan hệ).)
 
-**Nếu muốn xin dịch vụ ILS thay vì SLS:** ở đoạn đầu, quý vị đổi thành «để thêm Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) vào kế hoạch của tôi», thay câu «Tôi muốn sống trong nhà riêng của mình» bằng mục tiêu riêng của con em quý vị và nêu các kỹ năng cần học, chẳng hạn: «Tôi muốn học cách đi xe buýt đến chỗ làm và lập ngân sách chi tiêu hằng tuần.» Xin nhớ rằng dịch vụ ILS có thể được cung cấp ngay khi người đó đang sống với gia đình. Để biết nên chuẩn bị giấy tờ gì, xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils).
+**Nếu xin dịch vụ ILS:** trong đoạn đầu, hãy viết «để thêm Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) vào kế hoạch của tôi», thay câu «Tôi muốn sống trong nhà riêng của mình» bằng mục tiêu riêng của người thân quý vị, và mô tả những kỹ năng cần học, ví dụ: «Tôi muốn học cách đi xe buýt đến chỗ làm và lập ngân sách chi tiêu hằng tuần.» Dịch vụ ILS có thể được cung cấp trong khi người đó sống với gia đình. Xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils) để biết nên mang theo những gì.
 
 ## Cách gửi thư
 
-- Gửi email cho điều phối viên dịch vụ hoặc gửi qua bưu điện, rồi giữ lại một bản có ghi rõ ngày gửi.
-- Nếu khoảng một tuần mà chưa thấy phản hồi, quý vị hãy gọi điện hỏi khi nào sẽ có lịch họp. Nếu vẫn không nhận được câu trả lời, xin xem [phải làm gì khi điều phối viên dịch vụ không trả lời](/vi/blog/service-coordinator-not-responding).
-- Khi có ngày họp, quý vị ghi ngay vào lịch và mời những người mà con em quý vị muốn có mặt bên cạnh. Bài viết về [mang theo người bênh vực đến cuộc họp IPP](/vi/blog/bringing-an-advocate-to-your-ipp-meeting) sẽ giúp quý vị chuẩn bị chu đáo cho người đi cùng.
+- Gửi email cho điều phối viên dịch vụ, hoặc gửi qua bưu điện, và giữ lại một bản có ghi ngày quý vị gửi.
+- Nếu khoảng một tuần mà chưa nhận được hồi âm, hãy gọi điện hỏi khi nào sẽ họp. Nếu vẫn không có câu trả lời, xin xem [phải làm gì khi điều phối viên dịch vụ không trả lời](/vi/blog/service-coordinator-not-responding).
+- Ghi ngày họp vào lịch ngay khi biết, và mời bất kỳ ai mà người đó muốn có mặt. Bài hướng dẫn của chúng tôi về [mang theo người bênh vực đến cuộc họp IPP](/vi/blog/bringing-an-advocate-to-your-ipp-meeting) có thể giúp quý vị chuẩn bị cho người sẽ đi cùng để hỗ trợ.
 
 ## Điều gì xảy ra sau khi gửi thư
 
-Tại cuộc họp, Trung tâm khu vực và con em quý vị (hoặc người bảo hộ hay người đại diện) cùng thống nhất những gì sẽ đưa vào kế hoạch. Kết thúc buổi họp, Trung tâm khu vực phải đưa cho người đó một danh sách bằng văn bản hoặc bản điện tử ghi các dịch vụ đã đồng ý, kèm theo ngày bắt đầu, tần suất, thời lượng và nhà cung cấp dịch vụ (nếu đã biết). Nếu nhóm chưa thống nhất được ngay trong cuộc họp, phải có một cuộc họp khác trong vòng 15 ngày, hoặc muộn hơn nếu quý vị xin thêm thời gian.
+Tại cuộc họp, Trung tâm khu vực và người đó (hoặc người bảo hộ hay người đại diện của họ) cùng quyết định những gì được đưa vào kế hoạch. Khi kết thúc cuộc họp, Trung tâm khu vực phải đưa cho người đó một danh sách bằng văn bản hoặc bản điện tử các dịch vụ đã thỏa thuận, kèm theo (nếu đã biết) ngày bắt đầu, mức độ thường xuyên và thời gian, và nhà cung cấp. Nếu nhóm không thể đi đến thống nhất trong cuộc họp, phải tổ chức một cuộc họp khác trong vòng 15 ngày, hoặc muộn hơn nếu quý vị xin thêm thời gian.
 
-Khi yêu cầu SLS được thông qua để tiến hành, Trung tâm khu vực sẽ sắp xếp và chi trả cho buổi đánh giá SLS, thường do chính cơ quan quý vị chọn thực hiện. Người đó (hoặc người bảo hộ, nếu có) ký tên vào IPP. Nếu có điểm nào chưa đồng ý, quý vị cứ ghi rõ trên bản kế hoạch, và những phần quý vị đồng ý vẫn có thể bắt đầu trước.
+Nếu yêu cầu SLS được tiến hành, Trung tâm khu vực sắp xếp và trả tiền cho một buổi đánh giá SLS, thường do cơ quan quý vị chọn thực hiện. Người đó (hoặc người bảo hộ của họ, nếu có) ký IPP. Nếu quý vị không đồng ý với một phần nào đó, quý vị có thể ghi rõ điều này trên bản kế hoạch, và những phần quý vị đồng ý vẫn có thể bắt đầu.
 
-Nếu Trung tâm khu vực từ chối yêu cầu của quý vị, trung tâm phải có sự đồng ý bằng văn bản của quý vị (chẳng hạn một bản IPP đã ký) hoặc gửi Thông Báo Hành Động bằng văn bản giải thích rõ lý do cùng quyền kháng cáo của quý vị. Sau khi quyết định từ chối một dịch vụ mới, Trung tâm khu vực phải gửi thông báo đó trong vòng năm ngày làm việc. Xin hành động sớm: quý vị có 60 ngày kể từ ngày nhận thông báo để kháng cáo. Bài viết về [phải làm gì nếu dịch vụ SLS bị từ chối](/vi/blog/sls-denied-regional-center) giải thích rõ các bước tiếp theo.
+Nếu Trung tâm khu vực từ chối yêu cầu của quý vị, trung tâm phải có sự đồng ý bằng văn bản của quý vị (chẳng hạn một IPP đã ký), hoặc phải gửi Thông Báo Hành Động bằng văn bản, giải thích lý do và quyền kháng cáo của quý vị. Sau khi quyết định từ chối một dịch vụ mới, Trung tâm khu vực phải gửi thông báo đó trong vòng năm ngày làm việc. Xin hành động sớm. Quý vị có 60 ngày kể từ ngày quý vị nhận được thông báo để kháng cáo. Bài hướng dẫn của chúng tôi về [phải làm gì nếu dịch vụ SLS bị từ chối](/vi/blog/sls-denied-regional-center) giải thích các lựa chọn của quý vị.
 
 ## Câu hỏi thường gặp
 
-**Yêu cầu có bắt buộc phải bằng văn bản không?** Không. Quý vị có thể gọi điện thoại hoặc nói trực tiếp. Viết ra văn bản chỉ giúp quý vị có bằng chứng rõ ngày tháng về thời điểm yêu cầu, điều rất quan trọng vì thời hạn 30 ngày và 7 ngày đều bắt đầu tính từ lúc gửi yêu cầu.
+**Yêu cầu có bắt buộc phải bằng văn bản không?** Không. Quý vị có thể yêu cầu qua điện thoại hoặc gặp trực tiếp. Viết ra chỉ đơn giản là giúp quý vị có một bằng chứng có ghi ngày về lúc quý vị yêu cầu, và điều này quan trọng vì thời hạn 30 ngày và 7 ngày được tính từ lúc yêu cầu.
 
-**Cha mẹ có thể gửi thư giúp con đã trưởng thành không?** Luật cho phép cha mẹ, người bảo hộ hoặc đại diện theo ủy quyền yêu cầu họp IPP khi thích hợp. Vì dịch vụ thuộc về chính người lớn đó, quý vị nên viết theo mong muốn của họ và, nếu có thể, để họ cùng ký tên.
+**Cha mẹ có thể gửi thư giúp con đã trưởng thành không?** Luật cho phép cha mẹ, người bảo hộ hoặc đại diện theo ủy quyền yêu cầu họp IPP khi thích hợp. Vì dịch vụ là của người lớn đó, hãy viết về những gì họ muốn, và nếu họ có thể, hãy để họ cùng ký tên.
 
-**Nếu chúng tôi chưa biết muốn chọn cơ quan nào thì sao?** Quý vị cứ xin một danh sách ngay trong thư. Sau đó gia đình có thể phỏng vấn vài nơi, thong thả chọn lựa và đổi nhà cung cấp dịch vụ nếu về sau thấy không hợp.
+**Nếu chúng tôi chưa biết muốn chọn cơ quan nào thì sao?** Hãy xin một danh sách trong thư. Quý vị có thể chọn cơ quan sau, phỏng vấn vài nơi, và đổi nhà cung cấp nếu thấy không hợp.
 
-## Bism có thể đồng hành cùng gia đình quý vị như thế nào?
+## Bism có thể giúp gì
 
-Tại Bism Supported Living, chúng tôi là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ; nếu gia đình quý vị thuộc một Trung tâm khu vực khác, trung tâm đó chỉ cần đồng ý sử dụng dịch vụ của chúng tôi, và chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Nếu quý vị muốn chọn Bism đồng hành, quý vị có thể ghi thẳng tên Bism là cơ quan mình chọn ngay trong thư, và chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Để bắt đầu, xin điền mẫu Yêu cầu dịch vụ trên bismliving.com và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Nếu quý vị muốn Bism là cơ quan cung cấp dịch vụ, quý vị có thể ghi tên Bism là cơ quan quý vị chọn trong thư. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

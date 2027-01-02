@@ -5,8 +5,8 @@ title: "Using IHSS With the Self-Determination Program"
 h1: "How IHSS and the Self-Determination Program Share One Week"
 description: "A person can have IHSS and the Self-Determination Program together. See which tasks go where, a made-up week, and an item that would be refused."
 keyword: "ihss and self determination program"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/ihss-and-supported-living-services"
@@ -62,11 +62,13 @@ image:
 datePublished: 2026-12-31
 ---
 
-Yes—an adult can have both In-Home Supportive Services (IHSS) and the Self-Determination Program (SDP) at the same time, as long as the same task isn't being paid for twice. IHSS comes first, covering the personal care and household chores the county approves. The SDP budget then steps in for the supports IHSS and other public programs don't cover, like building daily skills and getting out into the community.
+You can use IHSS and the Self-Determination Program together as long as the same task isn't paid for twice.
 
-California treats this as a rule every spending plan has to pass. Before a Regional Center certifies a plan, it has to confirm that [nothing in it is available from IHSS, Medi-Cal or another public service](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf). That's why it pays to get IHSS hours settled before you sit down to draft the spending plan.
+In-Home Supportive Services (IHSS) comes first, for the personal care and housework the county approves. The Self-Determination Program budget then pays only for help that IHSS and other public programs do not cover, such as learning skills and getting out.
 
-## Who handles what?
+The state makes this a test every plan has to pass. Before a Regional Center certifies a spending plan, it must confirm that [nothing in it is available from IHSS, Medi-Cal or another public service](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf). So sort out the IHSS hours before you write the plan.
+
+## Who does what?
 
 | | IHSS | Self-Determination Program |
 |---|---|---|
@@ -76,11 +78,11 @@ California treats this as a rule every spending plan has to pass. Before a Regio
 | Who pays the worker | The state | The FMS, from the budget |
 | Where it shows | The county's notice of approved hours | The certified spending plan |
 
-If you're newer to the county side of things, read [how IHSS works with supported living](/blog/ihss-and-supported-living-services) for the fundamentals, and check the state's [IHSS page](https://www.cdss.ca.gov/in-home-supportive-services) for eligibility details.
+For the basics of the county program, read [how IHSS works with supported living](/blog/ihss-and-supported-living-services). The state's [IHSS page](https://www.cdss.ca.gov/in-home-supportive-services) lists who qualifies.
 
-## How one week looks with both programs
+## One week with both
 
-To picture how the two schedules fit together without overlapping, let's look at a completely fictional week for a made-up 27-year-old renting an apartment. These hours are invented just to show the split—they aren't a prediction of what any real person will be approved for.
+This is a made-up week for an invented 27-year-old who rents an apartment. The hours are ours, not a guide to what anyone will be approved for.
 
 | When (made-up example) | Task | Who comes | Paid by | Hours |
 |---|---|---|---|---|
@@ -92,63 +94,63 @@ To picture how the two schedules fit together without overlapping, let's look at
 | Thursday, 5:00 to 8:00 | Bowling league and time with friends | Support worker | Program | 3 |
 | **Total** | | | | **30.5** |
 
-Here, IHSS covers 15.5 hours and the SDP budget covers 15. Because IHSS sits completely outside the SDP budget, those 15.5 hours don't eat into a single dollar of it.
+IHSS pays for 15.5 of those hours, and the program budget pays for 15. The IHSS hours sit outside the budget, so they do not use it up.
 
-Notice the job coaching line, too: it's in the spending plan only because, in this fictional scenario, the Department of Rehabilitation doesn't cover it. Just as IHSS comes first for personal care, the Department of Rehabilitation comes first for job support.
+The job coaching is on the budget only because, in this example, the Department of Rehabilitation does not cover it. That department comes first for job support, just as IHSS does for personal care.
 
-Those Monday and Wednesday evenings would be listed under [Community Living Supports](/blog/self-determination-community-living-supports) on the plan—that's the SDP category for support with home routines, everyday skills, and being part of the community.
+The Monday and Wednesday evenings would be [Community Living Supports](/blog/self-determination-community-living-supports) on the plan. That is the program's name for help with home life, skills and taking part in the community.
 
-## Where would the planning team say no?
+## Where would the team say no?
 
-Imagine the family in our made-up example tries to add a line that reads: "Support worker, every day, 7:30 to 9:00, help with shower and breakfast." Because IHSS is already paying for that exact task during that exact window, the Regional Center should turn it down. SDP rules explicitly state that this kind of support must [not duplicate another service given at the same time](https://www.dds.ca.gov/wp-content/uploads/2026/09/Application_1915cHCBSWaiver_-CA-1166-R02-00_20260701.pdf).
+Suppose the family in the same made-up example adds a line: "Support worker, every day, 7:30 to 9:00, help with shower and breakfast." IHSS already pays for that task at that time. The Regional Center should refuse the line, because the help is available from IHSS. The program's rules also say this kind of support must [not duplicate another service given at the same time](https://www.dds.ca.gov/wp-content/uploads/2026/09/Application_1915cHCBSWaiver_-CA-1166-R02-00_20260701.pdf).
 
-Now tweak the situation slightly. Say the county approved help with the shower, yet on tough mornings the person also needs a calm second person nearby, and the county didn't approve that extra support. That's something the team *can* consider, because it addresses a separate, uncovered need. Always write down the specific need first, then attach the hours.
+Now change the facts. The county approves help with the shower, but the person also needs a calm second person nearby on hard mornings, and the county did not approve that. The team can look at it, because it is a different need. Write the need down first, then the hours.
 
-Before submitting any spending plan line, run it through three quick checks:
+Three quick tests for any line in the plan:
 
-1. Does this task already appear on the county's IHSS notice? If so, remove it—or spell out clearly what gap remains.
-2. Is another paid worker already on the clock during that hour for the same task?
-3. Can you point directly to the goal in the Individual Program Plan (IPP) that this line supports?
+1. Is this task on the county's notice? If yes, take it out or explain what is left over.
+2. Is another paid worker already there at that hour for the same task?
+3. Can you point to the goal in the Individual Program Plan (IPP) that the item serves?
 
-## Will the county cut IHSS because of SDP?
+## Will the county cut IHSS because of the program?
 
-It shouldn't. California sent a directive telling counties to evaluate IHSS [as though the person got nothing from a Regional Center](https://www.cdss.ca.gov/lettersnotices/entres/getinfo/acl98/98-53.pdf). That letter dates back to 1998, and the state hearing office's [guide to the rules](https://www.cdss.ca.gov/shd/res/pdf/ParaRegs-Social-Services-IHSS-Need-Evaluation.pdf) still reiterated the same rule in 2016. County hours must reflect the county's own assessment of what your loved one needs.
+It should not. A state letter told counties to decide IHSS [as though the person got nothing from a Regional Center](https://www.cdss.ca.gov/lettersnotices/entres/getinfo/acl98/98-53.pdf). The letter is from 1998, and the state hearing office's [guide to the rules](https://www.cdss.ca.gov/shd/res/pdf/ParaRegs-Social-Services-IHSS-Need-Evaluation.pdf) still repeated the rule in 2016. The hours must be based on the county's own look at what the person needs.
 
-If a county social worker ever tells you that SDP is the reason for cutting hours, ask for that statement in writing and show them the state letter.
+If a county worker says the program is the reason for fewer hours, ask for that in writing and show them the letter.
 
-**If your IHSS hours are being cut, act before the cut takes effect.** Request a state hearing before the effective date printed on the notice; doing so generally keeps current hours running until a hearing decision comes back. Otherwise, you have 90 days from the county's action (the date on the notice). After 90 days you'll need to show good cause for filing late, and once 180 days pass the state won't accept a late request on that ground. Always double-check these deadlines with the county or the state hearing office.
+**If hours are being cut, act before the cut starts.** Ask for a state hearing before the date the cut takes effect, shown on the notice: then the current hours usually continue until the hearing decision. Otherwise you have 90 days from the county's action (the date on its notice). After 90 days you must show a good reason for the delay, and the state will not accept a late request on that ground once 180 days have passed. Confirm this with the county or the state hearing office.
 
-In the other direction, the rule works differently. When someone is newly approved for IHSS, their SDP budget *can* go down. The state specifically lists becoming eligible for another public program as an example of when a budget may be adjusted, provided the planning team agrees the same change would have happened outside SDP too.
+It works differently in the other direction. When someone is newly approved for IHSS, the program budget can go down. The state gives becoming eligible for another public service as an example of a reason to adjust a budget. The planning team has to agree that the change would have happened outside the program too.
 
-## What if approved IHSS hours aren't enough?
+## What if the IHSS hours are not enough?
 
-Walk through these steps in order:
+Take these steps in order:
 
-1. **Go back to the county.** You can request a reassessment anytime your loved one's needs change. In Los Angeles County, call the [IHSS help line](https://dpss.lacounty.gov/en/senior-and-disabled/ihss.html) at (888) 822-9622, Monday through Friday, 8AM to 5PM.
-2. **Keep a one-week log.** Jot down every moment help was needed and no paid worker was scheduled. Be sure to capture a hard day, not just the smooth ones.
-3. **Bring the notice and your log to the IPP team.** Ask to have the uncovered support documented in the IPP—the Regional Center can fund services that don't duplicate IHSS.
-4. **Update the spending plan afterward.** Our guide with [a full example of a spending plan](/blog/self-determination-spending-plan-example-adult) shows how those lines and hours fit together on paper.
+1. **Go back to the county.** You can ask for a new assessment at any time if needs have changed. In Los Angeles County, the [IHSS help line](https://dpss.lacounty.gov/en/senior-and-disabled/ihss.html) is (888) 822-9622, Monday to Friday, 8AM to 5PM.
+2. **Make a one-week log.** Note each time help was needed and nobody was paid to give it. Include a hard day, not just good ones.
+3. **Take the notice and the log to the IPP team.** Ask for the uncovered help to be written into the IPP. The Regional Center can add services that do not duplicate IHSS.
+4. **Then change the spending plan.** Our article with [a full example of a spending plan](/blog/self-determination-spending-plan-example-adult) shows how lines and hours are set out.
 
-Because every adult's situation is different, what one family receives rarely predicts what another will get. Bring questions about your loved one's specific hours straight to the county social worker and your service coordinator.
+What one family gets says little about what another will get. Take questions about a person's own hours to the county social worker and the service coordinator.
 
-## What if your loved one doesn't want IHSS?
+## What if the person does not want IHSS?
 
-No one is forced to apply—but the SDP budget won't step in to cover what IHSS would have paid for. If an adult qualifies for IHSS and chooses not to apply, the Regional Center [won't pay for that kind of help](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4689.05). The Regional Center's executive director can grant a waiver in extraordinary circumstances. If there's a serious reason—such as past safety concerns with workers—share it with your service coordinator and request that waiver in writing.
+They can say no to it, but the budget will not fill that gap. If a person qualifies for IHSS but chooses not to apply, the Regional Center [won't pay for that kind of help](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4689.05). Its executive director can waive this in extraordinary circumstances. If there is a strong reason, such as a safety problem with workers in the past, tell the service coordinator and ask for the waiver in writing.
 
 ## Frequently asked questions
 
-**Can the same person work both jobs?** We didn't find a state webpage that gives a direct yes-or-no answer, so ask both the county and your FMS in writing before anyone starts working both roles. Two guardrails are clear either way: the same hour can never appear on both timesheets, and in most cases a single IHSS provider can't work more than 66 hours a week of IHSS.
+**Can the same person work both jobs?** We did not find a state page that answers this, so ask the county and the FMS in writing before anyone starts. Two points are clear. The same hour cannot go on both timesheets. And in most cases one IHSS worker cannot work more than 66 hours a week of IHSS.
 
-**Who helps while the IHSS application is being decided?** Talk to your service coordinator. The Regional Center can pay for that care while you wait, capped at no more than the county's IHSS hourly rate.
+**Who helps while the IHSS application is being decided?** Ask the service coordinator. The Regional Center can pay for that help in the meantime, but at no more than the county's IHSS hourly rate.
 
-**Do IHSS workers go through the program's hiring steps?** No. IHSS workers enroll through the county, while workers paid from the SDP budget go through the FMS. Workers you hire directly for personal care generally need a state background check—and for a paid family member living in the same home, state guidance differs across sources, so verify directly with your FMS. For more detail, read [an agency or your own workers](/blog/self-determination-hire-agency-or-own-workers).
+**Do IHSS workers go through the program's hiring steps?** No. IHSS workers enroll with the county. Workers paid from the program budget go through the FMS. Workers the person employs directly for personal care generally need a state background check. For a paid family member who lives with the person, the state's sources differ, so ask the FMS. See [an agency or your own workers](/blog/self-determination-hire-agency-or-own-workers).
 
-**Where do we apply for IHSS in Los Angeles County?** Call (888) 944-4477. Your loved one will need a Medi-Cal determination and a health certification form signed by a licensed professional, and your Regional Center should help you with the application.
+**Where do we apply for IHSS in Los Angeles County?** Call (888) 944-4477. The person needs a Medi-Cal decision and a health certification form signed by a licensed professional. Your Regional Center should help with the application.
 
 ## How Bism can help
 
-Bism Supported Living provides everyday support to adults across Los Angeles County, both through traditional Regional Center services and within the Self-Determination Program. We support adults with daily living skills, personal assistance, money management, and community integration, and we're glad to talk through what your adult child needs alongside IHSS.
+Bism Supported Living gives day-to-day support to adults across Los Angeles County, in Regional Center services and in the Self-Determination Program. That includes daily living skills, personal assistance, money skills and community integration. We can talk through the support your adult child needs alongside IHSS.
 
-We don't set IHSS hours and can't increase them—so if the issue is the county's award, start with the county. If the gap is hours that no program is currently covering, fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+We do not decide IHSS hours, and we cannot raise them. If the problem is the county's decision, start with the county. If the problem is hours that nobody covers, use the Request services form on bismliving.com, and we will reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

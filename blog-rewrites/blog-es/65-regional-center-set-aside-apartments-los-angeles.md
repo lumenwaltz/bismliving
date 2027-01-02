@@ -4,10 +4,10 @@ slug: "regional-center-set-aside-apartments-los-angeles"
 lang: es
 title: "Apartamentos para clientes del Centro Regional, Los Ángeles"
 h1: "Apartamentos reservados para clientes de un Centro Regional en el Condado de Los Ángeles"
-description: "Algunos edificios del Condado de LA reservan apartamentos para clientes de un Centro Regional. Conozca cuáles son, cómo funcionan los referidos y qué documentos tener listos."
+description: "Edificios del Condado de LA reservan apartamentos para clientes de un Centro Regional. Vea cuáles, cómo funcionan los referidos y qué papeles tener listos."
 keyword: "apartamentos para adultos con discapacidad Los Ángeles"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "65-regional-center-set-aside-apartments-los-angeles.md"
 internalLinks:
@@ -70,23 +70,25 @@ image:
 datePublished: 2026-12-31
 ---
 
-Buscar un apartamento asequible en el Condado de Los Ángeles puede resultar agotador cuando cada sorteo público reúne miles de solicitudes. Lo que muchas familias no saben al principio es que varios edificios de vivienda asequible reservan un grupo de apartamentos exclusivamente para clientes de un Centro Regional, y la vía de entrada suele ser un referido del Centro Regional, no el sorteo abierto al público. Un mapa del estado de julio de 2026 enumera 116 apartamentos de este tipo en ocho proyectos del condado, con cuatro terminados, y un quinto también concluyó en 2026. El primer paso es sencillo: preguntarle al coordinador de servicios de su ser querido.
+Pregunte a su coordinador de servicios por los apartamentos reservados para clientes del Centro Regional en el Condado de Los Ángeles. Por lo general, para estas viviendas se necesita que el centro le remita al edificio. El sorteo público es un trámite aparte.
 
-Escribimos esta guía para las familias que ya visualizan el apoyo en casa, pero todavía necesitan un lugar donde vivir. Para el panorama completo sobre cómo buscar vivienda en el condado, consulte [los vales, los sorteos y la búsqueda en general](/es/blog/supported-living-housing-los-angeles).
+Un mapa del estado de julio de 2026 muestra 116 de estos apartamentos en ocho proyectos del condado e indica que cuatro proyectos están terminados. Un quinto también se terminó en 2026.
+
+Esta guía es para familias que ya tienen el apoyo a la vista, pero todavía no una vivienda. Para todo lo demás sobre cómo encontrar un lugar, consulte [los vales, los sorteos y la búsqueda en general](/es/blog/supported-living-housing-los-angeles).
 
 ## Dos puertas para entrar al mismo edificio
 
-Veamos el ejemplo de Lexington Gardens, un edificio nuevo en West Hollywood. Su [plan de selección de inquilinos](https://www.eahhousing.org/content/lexington-gardens-rsp) divide los apartamentos en grupos distintos. Veintitrés entraron a un sorteo público, mientras que doce están reservados para adultos con discapacidades del desarrollo y se asignan por referido de Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman).
+Tome como ejemplo Lexington Gardens, un edificio nuevo en West Hollywood. Su [plan de selección de inquilinos](https://www.eahhousing.org/content/lexington-gardens-rsp) divide los apartamentos en grupos. Veintitrés entraron en un sorteo público. Doce son para adultos con discapacidades del desarrollo, y esos se asignan por referido de Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman).
 
-Por eso, una familia que solo revisa sitios web públicos de vivienda puede pasar por alto justo la puerta pensada para ella.
+Por eso, una familia que solo revisa los sitios web de vivienda puede perderse la puerta que es para ella.
 
-La renta también funciona distinto. En Lexington Gardens, cada uno de esos 12 apartamentos reservados incluye su propio vale de vivienda vinculado a la unidad. La persona paga el 30% de sus ingresos y no necesita contar antes con un Vale de Elección de Vivienda (HCV), conocido como Sección 8. Como ese vale pertenece al apartamento, quien desee mudarse después de vivir allí al menos un año debe consultar a la agencia de vivienda, antes de avisar que entrega la unidad, sobre una ayuda de renta que pueda llevarse consigo.
+La renta también funciona de otra manera. En Lexington Gardens, cada uno de esos 12 apartamentos viene con su propio vale de vivienda. La persona paga de renta el 30% de sus ingresos, y no necesita tener ya un Vale de Elección de Vivienda (HCV), conocido como Sección 8. Ese vale pertenece al apartamento. Quien quiera mudarse después de por lo menos un año debería preguntarle a la agencia de vivienda, antes de avisar que se va, sobre una ayuda que pueda llevarse consigo.
 
-Aunque un edificio ya esté terminado y lleno, siempre vale la pena preguntar, porque los inquilinos se mudan. En Lexington Gardens, la siguiente unidad libre se asigna por la misma vía de referido. Otros edificios manejan las vacantes de otro modo: el [dueño de Teague Terrace y T. Bailey Manor](https://www.worksusa.org/find-housing/) explica que cada edificio lleva su propia lista de espera y pide llamar a la oficina de administración al 323-257-8864 para ambos. Pregunte también a su coordinador de servicios, porque esa página no aclara si los apartamentos reservados usan esa misma lista.
+Vale la pena preguntar incluso por un edificio terminado y lleno, porque la gente se muda. En Lexington Gardens, a la siguiente persona se la refiere de la misma manera. En otros edificios puede ser distinto. El [dueño de Teague Terrace y T. Bailey Manor](https://www.worksusa.org/find-housing/) dice que cada uno de sus edificios tiene su propia lista de espera, y que hay que llamar a la oficina de administración: 323-257-8864 para los dos. Pregúntele también al coordinador de servicios, porque la página no dice si los apartamentos reservados usan esa lista.
 
-## Qué edificios del condado tienen apartamentos reservados
+## Qué edificios los tienen
 
-El estado publica [un mapa de estos proyectos](https://www.dds.ca.gov/wp-content/uploads/2026/07/DDS_MultifamilyHousingDevelopmentMap_073126.pdf). Estos son los edificios del Condado de Los Ángeles que aparecen allí, con la situación que verificamos en diciembre de 2026. Tenga en cuenta que un edificio de la lista puede no tener unidades disponibles hoy.
+El estado publica [un mapa de estos proyectos](https://www.dds.ca.gov/wp-content/uploads/2026/07/DDS_MultifamilyHousingDevelopmentMap_073126.pdf). Estos son los del Condado de Los Ángeles, con lo que encontramos cuando los verificamos en diciembre de 2026. Es posible que un edificio de esta lista no tenga nada disponible.
 
 | Edificio | Centro Regional | Apartamentos reservados | Situación, verificada en diciembre de 2026 |
 |---|---|---|---|
@@ -99,28 +101,28 @@ El estado publica [un mapa de estos proyectos](https://www.dds.ca.gov/wp-content
 | Prisma Loft Apartments (Pomona) | San Gabriel/Pomona | 11 | En construcción. La página del dueño da como fecha de terminación «Winter 2026» (invierno de 2026) y dice que todavía no se aceptan solicitudes. Pregunte ahora |
 | 42nd Street Apartments (Palmdale) | North Los Angeles County (Norte del Condado de Los Ángeles) | 11 | Planeado; se prevé terminarlo en enero de 2029 |
 
-Notará que el mapa no muestra proyectos de Harbor Regional Center (Centro Regional Harbor) ni de South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles). Esto se debe a que solo incluye edificios financiados con un fondo estatal específico y no abarca todas las opciones existentes. Lanterman, por ejemplo, [también menciona](https://lanterman.org/60for60/highlights/highlight-47-licensed-and-affordable-housing/) nueve apartamentos de HOPE en el área de Pasadena y un condominio en Glendale.
+El mapa no muestra ningún proyecto de Harbor Regional Center (Centro Regional Harbor) ni de South Central Los Angeles Regional Center (Centro Regional del Centro Sur de Los Ángeles). Solo incluye edificios de apartamentos que recibieron dinero de un fondo del estado en particular, así que no está todo. Lanterman, por ejemplo, [también menciona](https://lanterman.org/60for60/highlights/highlight-47-licensed-and-affordable-housing/) nueve apartamentos de HOPE en la zona de Pasadena y un condominio en Glendale.
 
 ## Viviendas más pequeñas de organizaciones sin fines de lucro
 
-Además de los edificios grandes, organizaciones sin fines de lucro como HOPE y HOME alquilan viviendas más pequeñas en el condado a adultos con discapacidades del desarrollo. Muchas son compartidas: cada persona tiene su propio dormitorio y comparte la cocina y la sala. Antes de optar por vivienda compartida, vale la pena revisar nuestras [preguntas para un posible compañero de vivienda](/es/blog/roommates-supported-living).
+HOPE y HOME son dos de las organizaciones sin fines de lucro que alquilan viviendas en el condado a adultos con discapacidades del desarrollo. Muchas son compartidas: cada persona tiene su dormitorio y comparte la cocina y la sala. Vale la pena repasar antes nuestra lista de [preguntas para un posible compañero de vivienda](/es/blog/roommates-supported-living).
 
-- **HOPE** tiene sede en Torrance. [Alquila viviendas por el 30% de los ingresos de la persona](https://www.hope-homes.org/about-us/housing/affordable-rental-housing) y señala que el Centro Regional refiere a los residentes. Puede completar el formulario de consulta sobre vivienda en su sitio web, aunque enviarlo no garantiza un lugar.
-- **HOME** tiene sede en Culver City y colabora con los Centros Regionales Westside y South Central. La renta ronda el 30% de los ingresos, y su [página de preguntas](https://www.homeopeningdoors.org/faq) indica que la inscripción se hace por medio del Centro Regional.
+- **HOPE** tiene su sede en Torrance. [Alquila viviendas por el 30% de los ingresos de la persona](https://www.hope-homes.org/about-us/housing/affordable-rental-housing) y dice que el Centro Regional refiere a los residentes. Llene el formulario de consulta sobre vivienda en su sitio web. Una consulta no garantiza un lugar.
+- **HOME** tiene su sede en Culver City y trabaja con los Centros Regionales Westside y South Central. La renta es alrededor del 30% de los ingresos. Su [página de preguntas](https://www.homeopeningdoors.org/faq) dice que hay que inscribirse por medio del Centro Regional.
 
-Existe un tercer programa, la [Sección 811](https://www.calhfa.ca.gov/multifamily/section811/index.htm), que cubre la renta en ciertos edificios de todo el estado. Sus requisitos son muy específicos: atiende a personas de 18 a 61 años con Medi-Cal que salen de una estadía prolongada (60 días o más) en un centro de cuidado, que están sin hogar o que corren riesgo de cualquiera de las dos situaciones. Los clientes de un Centro Regional tienen un contacto estatal propio: HUD811PRA@dds.ca.gov o 916-654-1956.
+Un tercer programa, la [Sección 811](https://www.calhfa.ca.gov/multifamily/section811/index.htm), cubre la renta en ciertos edificios de todo el estado. Es para un grupo muy limitado. Atiende a personas de 18 a 61 años con Medi-Cal que están saliendo de una estadía larga (60 días o más) en un centro de cuidado, o que están sin hogar, o que están en riesgo de una estadía larga o de quedarse sin hogar. Los clientes de los Centros Regionales tienen su propio contacto en el estado: HUD811PRA@dds.ca.gov o 916-654-1956.
 
-## Cómo llega un referido del Centro Regional
+## Cómo le llega un referido
 
-Hay poca información pública sobre cómo elige cada Centro Regional a las personas, y dos casos recientes muestran cuánto puede variar el proceso.
+Encontramos poca información publicada sobre cómo los Centros Regionales eligen a las personas. Dos ejemplos muestran lo distinto que puede ser.
 
-**Westside, 2021.** Para Vista Ballona, el Centro Regional [aceptó solicitudes durante un mes](https://westsiderc.org/wp-content/uploads/2021/09/Vista-Ballona-Lottery-App-English.pdf), del 16 de septiembre al 15 de octubre. Solo podían postularse sus propios clientes adultos con algún ingreso, y después se eligieron los nombres por sorteo.
+**Westside, 2021.** Para Vista Ballona, el Centro Regional [aceptó solicitudes durante un mes](https://westsiderc.org/wp-content/uploads/2021/09/Vista-Ballona-Lottery-App-English.pdf), del 16 de septiembre al 15 de octubre. Solo podían presentar una solicitud sus propios clientes adultos con algún ingreso. Después sacó los nombres por sorteo.
 
-**Lanterman, 2025.** Antes de la apertura de Lexington Gardens, el Centro Regional [buscó una agencia](https://lanterman.org/wp-content/uploads/2025/08/Lexington-RFP-PI-edits-8-14-25.pdf) que apoyara a unas 36 personas a reunir sus documentos para los 12 apartamentos, calculando unas 20 horas de trabajo por persona.
+**Lanterman, 2025.** Antes de que abriera Lexington Gardens, el Centro Regional [buscó una agencia](https://lanterman.org/wp-content/uploads/2025/08/Lexington-RFP-PI-edits-8-14-25.pdf) que ayudara a unas 36 personas a reunir sus papeles para los 12 apartamentos. Calculaba unas 20 horas de trabajo por persona.
 
-La enseñanza práctica es clara: el plazo puede ser breve, y recibir un referido no equivale a la aprobación final. El edificio de todas formas revisa los ingresos y los antecedentes, y una agencia de vivienda puede volver a verificar el expediente antes de entregar las llaves.
+Así que el plazo puede ser corto, y tener un referido no es lo mismo que estar aprobado: el edificio de todos modos revisa los ingresos y los antecedentes, y es posible que una agencia de vivienda los revise otra vez.
 
-### Un correo electrónico que puede enviar hoy
+### Un correo electrónico para enviar ahora
 
 «Hola, (nombre del coordinador de servicios): (Nombre de la persona) quiere vivir en su propio apartamento. Por favor, díganos:
 
@@ -133,46 +135,46 @@ La enseñanza práctica es clara: el plazo puede ser breve, y recibir un referid
 
 Gracias, (su nombre), (número de teléfono)».
 
-## Qué documentos tener listos antes de que abra una unidad
+## Qué tener listo antes de que se desocupe un apartamento
 
-Reunir una carpeta desde ahora evita carreras de último minuto. Esta lista parte de los requisitos de Lexington Gardens y de lo que Westside pidió en 2021; otros edificios pueden solicitar algo más.
+Esta lista se basa en los papeles que pide Lexington Gardens y en lo que Westside pidió en 2021. Es posible que otros edificios pidan más.
 
 - Identificación con foto vigente y tarjeta del Seguro Social
 - La carta de aprobación de beneficios (award letter) más reciente de la Seguridad de Ingreso Suplementario (SSI) o del Seguro Social
 - Seis meses seguidos de estados de cuenta de la cuenta de cheques
 - El estado de cuenta más reciente de la cuenta de ahorros y de cualquier otra cuenta
 - Tres meses de talones de pago y la última declaración de impuestos, si la persona trabaja
-- Dirección actual, cuánto tiempo ha vivido allí y direcciones anteriores
-- El número de cliente de la persona en el Centro Regional: el Identificador único de cliente (UCI), de siete dígitos, que aparece en el IPP
-- Si necesita un apartamento accesible, por ejemplo con ducha a nivel del piso para entrar en silla de ruedas (roll-in shower) o con alarmas visuales
-- Los nombres de todas las personas que vivirían allí (sus ingresos también cuentan)
+- Dirección actual, cuánto tiempo ha vivido ahí y direcciones anteriores
+- El número de cliente de la persona en el Centro Regional: el Identificador único de cliente (UCI). Tiene siete dígitos y aparece en el IPP.
+- Si necesita un apartamento accesible, por ejemplo, con ducha a nivel del piso para entrar en silla de ruedas (roll-in shower) o con alarmas visuales
+- Los nombres de todas las personas que vivirían ahí. Sus ingresos también cuentan.
 - Un correo electrónico y un número de teléfono que alguien revise todos los días
-- Un plan para el depósito: en Lexington Gardens es de $500 para estos apartamentos y se puede pagar en partes, sin cargo por presentar la solicitud
+- Un plan para el depósito. En Lexington Gardens es de $500 para estos apartamentos y se puede pagar en partes. No se cobra por presentar la solicitud.
 
-Los estados de cuenta bancarios suelen tomar por sorpresa a muchas familias. Conseguir seis meses seguidos a veces exige ir en persona al banco, así que conviene empezar por ahí. Cuando aparte dinero para el depósito, recuerde que [el SSI tiene un límite de ahorros](/es/blog/who-pays-for-supported-living).
+Los estados de cuenta del banco toman por sorpresa a muchas familias. Es posible que alguien tenga que ir al banco para conseguir seis meses seguidos, así que empiece por ahí. Cuando aparte dinero para el depósito, tenga en cuenta que [el SSI tiene un límite de ahorros](/es/blog/who-pays-for-supported-living).
 
-Si un edificio rechaza la solicitud, pida siempre la decisión por escrito. El plan de Lexington Gardens garantiza una carta de rechazo y da 21 días para disputarla. Otros edificios pueden dar un plazo menor, así que revise la fecha de la carta en cuanto llegue. Ese mismo plan también permite pedir un ajuste razonable en las reglas por motivo de una discapacidad.
+Si un edificio dice que no, pida la decisión por escrito. El plan de Lexington Gardens promete una carta de rechazo y da 21 días para disputarla. Es posible que otros edificios den menos, así que busque la fecha en la carta. El plan también permite pedir un cambio en las reglas por motivo de una discapacidad.
 
-## Recuerde: el apartamento no viene con el apoyo
+## El apartamento no viene con el apoyo
 
-Un apartamento reservado le da a su ser querido un contrato de alquiler, pero no incluye automáticamente horas de apoyo en el hogar. Esas horas se solicitan por separado al Centro Regional y llevan su propia evaluación y aprobación. Aunque algunos edificios tienen una oficina de servicios en el lugar, eso no reemplaza las horas de Servicios de Vida con Apoyo (SLS).
+Con un apartamento reservado, lo que la persona recibe es un contrato de alquiler. Las horas de apoyo en el hogar son una solicitud aparte al Centro Regional, con su propia evaluación y aprobación. Algunos edificios tienen una oficina de servicios en el lugar, pero eso no es lo mismo que las horas de vida con apoyo.
 
-Lo mejor es avanzar con ambos caminos a la par. Si el apoyo empieza tarde, su ser querido puede recibir las llaves sin tener todavía quién le acompañe; si el apartamento tarda un poco más, al menos la planificación del apoyo ya estará lista. Nuestra guía sobre [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services) explica esa otra mitad. Y para ver cómo se acomoda un mes con una renta del 30% de los ingresos, revise [un ejemplo de presupuesto mensual con SSI](/es/blog/monthly-budget-on-ssi-supported-living-example).
+Avance con las dos cosas al mismo tiempo. Si el apoyo empieza tarde, la persona puede tener las llaves y a nadie que le ayude. Si el apartamento llega tarde, por lo menos la planificación ya está hecha. Nuestro artículo sobre [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services) cubre esa otra mitad. Para ver cómo queda el mes con una renta del 30% de los ingresos, mire [un ejemplo de presupuesto mensual con SSI](/es/blog/monthly-budget-on-ssi-supported-living-example).
 
 ## Preguntas frecuentes
 
-**¿Puede mi hijo adulto o hija adulta presentar una solicitud si recibe servicios de otro Centro Regional?** Probablemente no para los apartamentos asignados solo por referido, a juzgar por la única lista que pudimos revisar: la de Westside en 2021 estaba abierta únicamente para sus propios clientes. Pregunte a su coordinador de servicios a qué edificios refiere su Centro Regional. Su ser querido sí puede participar en el sorteo público de los demás apartamentos del edificio si sus ingresos cumplen los requisitos.
+**¿Puede mi hijo adulto o hija adulta presentar una solicitud si recibe servicios de otro Centro Regional?** Probablemente no para los apartamentos que se asignan por referido, a juzgar por la única lista que pudimos leer. La lista de Westside de 2021 estaba abierta solo para sus propios clientes. Pregúntele a su propio coordinador de servicios a qué edificios refiere personas su Centro Regional. Su hijo adulto o hija adulta de todos modos puede entrar en el sorteo público de los otros apartamentos de un edificio, si sus ingresos cumplen los requisitos.
 
-**¿Puede vivir ahí también un hermano, una hermana o la pareja?** A veces, sí. El formulario de Vista Ballona permitía al cliente y hasta dos personas más en un apartamento de un dormitorio, calculando la renta según los ingresos de todos. Lexington Gardens permite una o dos personas en sus estudios. Conviene confirmarlo antes de contar con esa opción.
+**¿Puede vivir ahí también un hermano, una hermana o la pareja?** A veces. El formulario de Vista Ballona permitía al cliente y hasta dos personas más en un apartamento de un dormitorio. La renta se basaba en los ingresos de todos. Lexington Gardens indica una o dos personas para sus estudios. Pregunte antes de contar con eso.
 
-**¿Inscribirse en la lista de correo de una constructora aparta un lugar?** No. La página de [Prisma Loft Apartments](https://nationalcore.org/communities/prisma-loft-apartments/) en Pomona aclara expresamente que su lista de correo no es una lista de interés ni una lista de espera.
+**¿Inscribirse en la lista de correo de una constructora aparta un lugar?** No. La página de [Prisma Loft Apartments](https://nationalcore.org/communities/prisma-loft-apartments/) en Pomona dice claramente que su lista de correo no es una lista de interés ni una lista de espera.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para brindar Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional debe aceptar usar nuestros servicios, y nosotros lo verificamos con gusto con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Preferimos ser muy transparentes sobre nuestro papel: Bism no puede inscribir a nadie en la lista de vivienda de un Centro Regional ni decidir quién recibe un apartamento. Si lo único que falta es la vivienda, su primera llamada debe ser a su coordinador de servicios. En cambio, si su ser querido también necesitará apoyo en su propia casa, podemos empezar a conversar desde hoy para que ambas mitades avancen juntas; además ofrecemos apoyo para buscar compañeros de vivienda.
+Bism no puede poner a nadie en la lista de vivienda de un Centro Regional ni elegir quién recibe un apartamento. Si lo único que falta es la vivienda, la primera llamada que conviene hacer es a su coordinador de servicios. Si la persona también va a necesitar apoyo en el hogar, podemos hablar de esa parte ahora, para que usted planifique las dos mitades al mismo tiempo. Ofrecemos búsqueda de compañeros de vivienda.
 
-Para empezar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

@@ -3,10 +3,10 @@ number: 10
 slug: "supported-living-vs-group-home"
 lang: es
 title: "Vida con apoyo o vivienda grupal: cómo decidir qué es lo mejor para su hijo adulto o hija adulta"
-description: "Compare la vida con apoyo y la vivienda grupal en California: control del hogar, renta, reglas, personal y nivel de apoyo para decidir qué conviene más a su ser querido."
+description: "Vida con apoyo o vivienda grupal: compare quién controla el hogar, renta, reglas, personal y nivel de apoyo para decidir qué conviene a su hijo o hija adultos."
 keyword: "vida con apoyo o vivienda grupal"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "10-supported-living-vs-group-home.md"
 internalLinks:
@@ -23,17 +23,17 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-Cuando un adulto con una discapacidad del desarrollo empieza a prepararse para mudarse del hogar familiar, casi siempre surgen dos caminos desde el principio: una vivienda grupal o la vida con apoyo. Las dos pueden ser muy buenas opciones y han funcionado bien para muchas familias en California. Sin embargo, están organizadas de formas muy distintas, así que la mejor elección depende de cómo es su hijo o hija y de lo que necesita para sentirse bien.
+¿Quién decide a qué hora se cena, si un amigo puede quedarse a dormir o con quién se comparte la casa?
 
-En esta guía comparamos la vida con apoyo y la vivienda grupal en palabras claras: quién controla el hogar, cómo funcionan la renta y las reglas de la casa, en qué cambia el personal y qué preguntas vale la pena conversar en familia. Nuestra intención no es hablar mal de las viviendas grupales, sino darle información transparente para que puedan decidir con tranquilidad.
+Al comparar una vivienda grupal con la vida con apoyo, pregunte por esas decisiones cotidianas, la renta, las reglas de la casa y quién estará allí para ayudar.
 
 ## La diferencia básica
 
-**Una vivienda grupal** es un hogar con licencia del estado que administra un operador. Allí viven varios adultos bajo un mismo techo, y el operador se encarga de manejar la casa y contratar al personal. Cuando se trata de adultos, el Departamento de Servicios Sociales de California otorga licencia a estos hogares como «centros residenciales para adultos» (en inglés, adult residential facilities; en las licencias del estado, el término en inglés «group home» se reserva para los hogares de niños). Los hogares para personas con mayores necesidades médicas pueden tener licencia como centros de salud, llamados centros de atención intermedia (intermediate care facilities). El Centro Regional puede financiar los servicios, y por lo general los residentes aportan una parte para alojamiento y comida con su Seguridad de Ingreso Suplementario (SSI) u otros ingresos.
+**Una vivienda grupal** es un hogar administrado por un operador que tiene una licencia del estado. Ahí viven varios adultos, y el operador administra la casa y contrata al personal. Para adultos, el Departamento de Servicios Sociales de California otorga licencia a estos hogares como «centros residenciales para adultos» (en inglés, adult residential facilities; en las licencias del estado, el término en inglés «group home» se usa para los hogares de niños). Los hogares para personas con más necesidades médicas pueden tener, en cambio, licencia como centros de salud, llamados centros de atención intermedia (intermediate care facilities). El Centro Regional puede financiar los servicios, y por lo general los residentes pagan una parte del alojamiento y la comida con la Seguridad de Ingreso Suplementario (SSI) u otros ingresos.
 
-**La vida con apoyo** (Servicios de Vida con Apoyo, o SLS) funciona al revés. El adulto vive en una casa o apartamento que compra o alquila y controla como suyo, y una agencia de SLS lleva el apoyo directamente a su puerta. La persona decide dónde vivir y con quién compartir su espacio, y el apoyo se diseña alrededor de su vida. Puede conocer más sobre [qué son los servicios de vida con apoyo](/es/blog/what-are-supported-living-services-california).
+**La vida con apoyo** (Servicios de Vida con Apoyo, o SLS) significa que el adulto vive en una vivienda que compra o alquila y controla como suya. Una agencia de SLS lleva el apoyo a esa vivienda. La persona elige dónde vive y con quién vive, y los servicios se organizan en torno a ella. Conozca más sobre [qué son los servicios de vida con apoyo](/es/blog/what-are-supported-living-services-california).
 
-Dicho de la manera más sencilla: en una vivienda grupal, la persona se muda a la casa del proveedor. En la vida con apoyo, el proveedor va a la casa de la persona.
+Dicho de forma sencilla: en una vivienda grupal, la persona se muda al hogar del proveedor. En la vida con apoyo, el proveedor va al hogar de la persona.
 
 ## Vida con apoyo o vivienda grupal: comparación lado a lado
 
@@ -48,57 +48,57 @@ Dicho de la manera más sencilla: en una vivienda grupal, la persona se muda a l
 | Si cambia el proveedor | A menudo significa mudarse | La persona puede cambiar de agencia y quedarse en su vivienda |
 | Nivel de apoyo | Depende de cuánto personal tiene el hogar, y eso puede depender del nivel de servicio aprobado para el hogar | Se basa en las necesidades de la persona según la evaluación y en la revisión del Centro Regional; puede ser de hasta 24 horas al día |
 
-Cada hogar y cada plan tienen sus propios detalles, así que tome esta tabla como una referencia general para empezar a conversar.
+Cada hogar y cada plan son distintos, así que tome esto como una guía general.
 
 ## ¿Quién controla la vida diaria?
 
-Para muchas familias, aquí está la diferencia más grande. En una vivienda grupal, la dinámica diaria ya viene organizada. Las rutinas y las reglas de la casa marcan el ritmo para todos los que viven allí. Aun así, los residentes conservan los derechos personales que protegen las reglas del estado, como recibir visitas, usar su propia ropa, guardar sus pertenencias y manejar su propio dinero. A algunas personas les da mucha tranquilidad contar con una estructura clara y estable.
+Esta suele ser la mayor diferencia. En una vivienda grupal, la estructura ya está establecida. Las rutinas y las reglas de la casa marcan el día de todas las personas que viven ahí. Los residentes conservan los derechos personales que establecen las reglas del estado, como recibir visitas, usar su propia ropa, tener sus propias cosas y manejar su propio dinero. A algunas personas una estructura fija les da tranquilidad.
 
-En la vida con apoyo, la persona tiene mucha más voz sobre su día a día: qué cenar, a qué hora acostarse, a quién invitar y cómo arreglar su espacio. El personal acompaña a la persona para que esas decisiones se hagan realidad. Esa libertad puede ser muy enriquecedora, aunque también implica tomar más decisiones y planificar un poco más desde el comienzo.
+En la vida con apoyo, la persona toma más decisiones del día a día: qué comer, a qué hora acostarse, quién la visita, cómo decorar. El personal ayuda a la persona a llevar a cabo sus decisiones. Eso puede sentirse liberador. También significa más decisiones y más planificación.
 
 ## Costos y dinero
 
-En general, las familias no tienen que pagar por los servicios del Centro Regional en ninguna de las dos opciones. Lo que cambia es cómo se cubren los gastos cotidianos de vivienda:
+En general, las familias no pagan los servicios del Centro Regional en ninguno de los dos casos. La diferencia está en los gastos de vida.
 
-- **Vivienda grupal:** por lo general, la persona paga una cantidad mensual fija por alojamiento y comida, casi siempre con su SSI. Para quienes reciben SSI, el estado fija ese monto cada año y la persona conserva una cantidad para sus gastos personales.
-- **Vida con apoyo:** la persona paga directamente su renta, comida y servicios públicos. Los gastos iniciales de mudanza, como el depósito de seguridad y los muebles, también le corresponden a la persona, aunque algunas familias eligen colaborar. El Centro Regional solo puede pagar esos gastos en casos limitados y con la aprobación de su director ejecutivo. Compartir casa con un compañero de vivienda puede aliviar bastante el presupuesto. También pueden ayudar programas como el Vale de Elección de Vivienda de la Sección 8, pero muchas listas de espera locales están cerradas o tardan años, así que encontrar vivienda asequible en Los Ángeles requiere tiempo y buena planificación.
+- **Vivienda grupal:** por lo general, la persona paga una cantidad fija por alojamiento y comida, a menudo con su SSI. Para las personas que reciben SSI, el estado fija esa cantidad cada año, y la persona se queda con una cantidad para gastos personales.
+- **Vida con apoyo:** la persona paga directamente la renta, la comida y los servicios públicos. Los gastos de mudanza, como el depósito de seguridad y los muebles, los paga la propia persona (algunas familias deciden ayudar). El Centro Regional puede pagarlos solo en casos limitados, con la aprobación de su director ejecutivo. Los compañeros de vivienda pueden ayudar con los gastos. La ayuda para vivienda, como un Vale de Elección de Vivienda de la Sección 8, también puede ayudar, pero muchas listas de espera locales están cerradas o son muy largas, así que encontrar vivienda asequible en Los Ángeles requiere planificación.
 
-Por parte del Centro Regional, los servicios tienen que ser costo-efectivos (cost-effective). Las reglas del estado indican que el costo anual de un plan de vida con apoyo, por lo general, no puede superar lo que el Centro Regional gastaría si la persona viviera en un hogar con licencia adecuado. Cuando la persona no vive en un hogar con licencia, el plan también cumple la regla si su costo está dentro del rango de lo que el Centro Regional destina a vida con apoyo para otras personas con necesidades comparables. Aun así, el costo nunca es lo único que cuenta: también deben tomarse en cuenta las necesidades y preferencias de su ser querido. El estado debía publicar una nueva definición de «costo-efectivo» (cost-effective) para agosto de 2026; pregúntele a su coordinador de servicios si ya se publicó y cómo evalúa el costo su Centro Regional hoy en día.
+Del lado del Centro Regional, los servicios tienen que ser costo-efectivos (cost-effective). Las reglas del estado dicen que el costo anual del plan de vida con apoyo de una persona, por lo general, no puede ser mayor que lo que el Centro Regional gastaría si la persona viviera en un hogar con licencia adecuado. Para alguien que no vive en un hogar con licencia, un plan también cumple la regla cuando su costo está dentro del rango de lo que el Centro Regional gasta en vida con apoyo para otras personas con necesidades comparables. El costo nunca es lo único que cuenta: también se tienen que tomar en cuenta las necesidades y las preferencias de la persona. El estado debía publicar una nueva definición de «costo-efectivo» (cost-effective) para agosto de 2026. Pregúntele a su coordinador de servicios si ya se publicó y cómo toma en cuenta el costo su Centro Regional hoy.
 
 ## «¿La vida con apoyo no es solo para personas que necesitan menos ayuda?»
 
-No. Ese es uno de los mitos más frecuentes que escuchan los padres. Según los principios de los SLS en California, a nadie se le deben negar los SLS solo por el tipo o el nivel de su discapacidad. Los SLS pueden incluir cuidado personal, coordinación médica, apoyo conductual y apoyo durante la noche.
+No. Este es un mito común. Según los principios de los SLS en California, a una persona no se le deben negar los SLS solo por el tipo o el nivel de su discapacidad. Los SLS pueden incluir ayuda con el cuidado personal, la coordinación médica, el apoyo conductual y el apoyo durante la noche.
 
-Algunas personas necesitan solo unas pocas horas de apoyo a la semana. Otras requieren acompañamiento durante gran parte del día, y algunas cuentan con personal las 24 horas. La ley señala que el apoyo debe estar disponible con la frecuencia y por el tiempo que haga falta. La cantidad de horas aprobadas depende de las necesidades de la persona según la evaluación y de la revisión del plan por parte del Centro Regional. Muchos planes combinan horas de SLS con Servicios de Apoyo en el Hogar (IHSS) y la ayuda de familiares y amigos. (Los IHSS son para personas que viven en su propia casa, no en un centro con licencia.) Puede leer más sobre la [vida con apoyo las 24 horas](/es/blog/24-hour-supported-living).
+Algunas personas necesitan unas pocas horas de apoyo a la semana. Otras necesitan apoyo durante gran parte del día, y algunas tienen personal con ellas las 24 horas. La ley dice que el apoyo debe estar disponible con la frecuencia y por el tiempo que se necesite. La cantidad de horas aprobadas depende de las necesidades de la persona según la evaluación y de la revisión del plan por parte del Centro Regional. Muchos planes combinan horas de SLS con Servicios de Apoyo en el Hogar (IHSS) y la ayuda de familiares y amigos. (Los IHSS son para personas que viven en su propio hogar, no en un centro con licencia.) Lea más sobre la [vida con apoyo las 24 horas](/es/blog/24-hour-supported-living).
 
-Al mismo tiempo, muchas personas y familias prefieren una vivienda grupal por el ambiente compartido, la compañía diaria o una logística más simple. Esa también es una decisión totalmente válida.
+Dicho esto, algunas personas y familias prefieren una vivienda grupal por su ambiente compartido, la compañía que ya ofrece o una logística más sencilla. Esa es una elección válida.
 
 ## Preguntas para hacerse en familia
 
-Tómense un momento tranquilo para conversar sobre estas preguntas y permitan que su ser querido lleve la voz cantante siempre que pueda:
+Conversen juntos sobre estas preguntas, y dejen que su ser querido tome la iniciativa cuando pueda:
 
-1. **¿Qué desea la persona?** ¿Ha expresado ganas de tener su propio espacio, o disfruta más vivir en una casa con varias personas?
-2. **¿Cómo maneja los cambios y las decisiones cotidianas?** ¿Se siente más a gusto con rutinas ya establecidas, o prefiere organizar su propio día?
-3. **¿Con quién le gustaría vivir?** ¿Sola, con un compañero de vivienda elegido por ella o en una casa compartida con varias personas?
-4. **¿Qué apoyo necesita y en qué momentos?** Piensen en las mañanas, las tardes, las noches, la salud y la seguridad.
-5. **¿Puede la persona (con su compañero de vivienda, si decide tener uno) cubrir los gastos de vida?** Revisen con realismo el SSI u otros ingresos, la renta en su zona y los gastos iniciales de mudanza.
-6. **¿Qué papel quiere tener la familia?** ¿En qué aspectos desean seguir participando de cerca y cuáles necesitan confiar a un equipo de apoyo?
-7. **¿Qué pasa si la primera opción no funciona bien?** En la vida con apoyo, la persona normalmente puede cambiar de agencia y seguir viviendo en su misma casa. En una vivienda grupal, cambiar de proveedor suele significar tener que mudarse.
+1. **¿Qué quiere la persona?** ¿Ha dicho que quiere tener su propio lugar, o le gusta vivir en grupo?
+2. **¿Cómo maneja los cambios y las decisiones?** ¿Le va mejor con rutinas fijas o con control sobre su día?
+3. **¿Con quién quiere vivir?** ¿Sola, con un compañero de vivienda que elija o con varias personas?
+4. **¿Qué apoyo necesita y cuándo?** Piensen en las mañanas, las noches, la salud y la seguridad.
+5. **¿Puede la persona (con su compañero de vivienda, si lo tiene) cubrir los gastos de vida?** Revisen el SSI u otros ingresos, la renta y los gastos de mudanza.
+6. **¿Cuál será el papel de la familia?** ¿Qué apoyo quieren seguir dando y qué necesitan dejar en otras manos?
+7. **¿Qué pasa si no funciona?** En la vida con apoyo, la persona normalmente puede cambiar de agencia y quedarse en su vivienda. En una vivienda grupal, un cambio a menudo significa mudarse.
 
-Si todavía no están seguros, no hace falta decidir de un día para otro. Pueden empezar con un paso intermedio, como los Servicios de Vida Independiente (ILS) mientras su hijo o hija todavía vive en la casa familiar. Nuestras guías sobre las [señales de que su ser querido está listo](/es/blog/ready-for-supported-living) y sobre [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home) pueden orientarles en este proceso.
+Si su familia todavía está decidiendo, pruebe primero con pasos pequeños, como los Servicios de Vida Independiente (ILS) mientras la persona vive en casa. Consulte nuestras guías sobre las [señales de que su ser querido está listo](/es/blog/ready-for-supported-living) y sobre [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home).
 
 ## Preguntas frecuentes
 
-**¿Cuál es la diferencia entre la vida con apoyo y una vivienda grupal?** En una vivienda grupal, la persona vive en un hogar con licencia estatal administrado por un operador. En la vida con apoyo, la persona vive en su propia casa o apartamento, comprado o alquilado, y una agencia le lleva el apoyo directamente a su hogar.
+**¿Cuál es la diferencia entre la vida con apoyo y una vivienda grupal?** En una vivienda grupal, la persona vive en un hogar con licencia administrado por un operador. En la vida con apoyo, la persona vive en su propia vivienda, comprada o alquilada, y una agencia le lleva el apoyo.
 
-**¿La vida con apoyo es posible para alguien con muchas necesidades de apoyo?** Sí. No se le deben negar los SLS a ninguna persona solo por el tipo o el nivel de su discapacidad. El apoyo puede ser de hasta 24 horas al día, según las necesidades evaluadas de la persona y la revisión del plan por parte del Centro Regional.
+**¿La vida con apoyo es posible para alguien con muchas necesidades de apoyo?** Sí. No se le deben negar los SLS a nadie solo por el tipo o el nivel de su discapacidad. El apoyo puede ser de hasta 24 horas al día, según las necesidades de la persona de acuerdo con la evaluación y la revisión del plan por parte del Centro Regional.
 
-**¿Puede mi hijo adulto o hija adulta probar la vida con apoyo después de vivir en una vivienda grupal?** Sí. Hable con su coordinador de servicios sobre solicitar SLS en una reunión del Plan del Programa Individual (IPP).
+**¿Puede mi hijo adulto o hija adulta probar la vida con apoyo después de vivir en una vivienda grupal?** Sí. Hable con su coordinador de servicios sobre pedir SLS en una reunión del Plan del Programa Individual (IPP).
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS, y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese centro tiene que aceptar usar nuestros servicios, y nosotros nos encargaremos de confirmarlo con su coordinador de servicios. Nuestros SLS brindan apoyo personalizado (hasta 24 horas al día, según el plan de cada persona) directamente en su propia casa, incluyendo apoyo en la vida diaria, coordinación conductual y médica, acceso a la comunidad y búsqueda de compañeros de vivienda. ¿Tiene más dudas? Consulte las [preguntas frecuentes de Bism](/es/#faq).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros SLS ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Nuestros SLS incluyen apoyo en la vida diaria, coordinación conductual y médica, acceso a la comunidad y búsqueda de compañeros de vivienda. ¿Tiene preguntas? Consulte las [preguntas frecuentes de Bism](/es/#faq).
 
-Cuando desee conversar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar con su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
+Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar con su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

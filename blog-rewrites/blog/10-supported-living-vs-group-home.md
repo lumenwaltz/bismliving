@@ -2,10 +2,10 @@
 number: 10
 slug: "supported-living-vs-group-home"
 title: "Supported Living vs. a Group Home: How to Decide What's Right for Your Adult Child"
-description: "Compare supported living vs group home living in California—home control, rent, house rules, staffing, and support levels—to see what fits your adult child best."
+description: "Supported living vs group home: compare who controls the home, rent, house rules, staffing and support levels to decide what fits your adult child best."
 keyword: "supported living vs group home"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/what-are-supported-living-services-california"
@@ -21,17 +21,17 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-When an adult with a developmental disability is getting ready to move out of the family home, two options usually come up right away: a group home or supported living. Both can be wonderful choices, and both have helped thousands of families in California. They're built around very different ideas of home, though, so the right fit really comes down to who your adult child is and what helps them thrive.
+Who decides when to have dinner, whether a friend can stay over or who else lives in the house?
 
-Below, we'll compare supported living vs group home living in plain terms—who controls the home, how rent and house rules work, how staffing differs, and a few practical questions to talk through together. Our goal isn't to knock group homes. It's simply to give your family clear, honest information so you can decide with confidence.
+If you're weighing a group home and supported living, ask about those daily choices along with rent, house rules and who will be there to help.
 
 ## The basic difference
 
-**A group home** is a licensed residence run by an operator. Several adults live under one roof, and the operator manages the household and hires the staff. For adults, the California Department of Social Services licenses these residences as "adult residential facilities" (in state licensing, "group home" is actually the term used for children's homes). Homes for adults with heavier medical needs may instead be licensed as health facilities called intermediate care facilities. The Regional Center can fund the services, while residents generally pay toward room and board out of SSI or other income.
+**A group home** is a home run by an operator who holds a state license. Several adults live there, and the operator runs the household and hires the staff. For adults, homes like this are licensed by the California Department of Social Services as "adult residential facilities" (in state licensing, "group home" is the name used for children's homes). Homes for people with more medical needs may be licensed as health facilities instead, called intermediate care facilities. The Regional Center can fund the services, and residents generally pay toward room and board from SSI or other income.
 
-**Supported living** (Supported Living Services, or SLS) flips that setup around. Your adult child lives in a home they own or rent and control as their own, and an SLS agency brings support right to their door. They decide where to live and who—if anyone—to share their home with, and the support plan is shaped around their life. You can read more about [what supported living services are](/blog/what-are-supported-living-services-california).
+**Supported living** (Supported Living Services, or SLS) means the adult lives in a home they own or rent and control as their own. An SLS agency brings support into that home. The person chooses where they live and who they live with, and services are built around them. Learn more about [what supported living services are](/blog/what-are-supported-living-services-california).
 
-The simplest way to picture it: in a group home, your child moves into the provider's home. In supported living, the provider comes to your child's home.
+Put simply: in a group home, the person moves into the provider's home. In supported living, the provider comes to the person's home.
 
 ## Supported living vs group home: side by side
 
@@ -46,57 +46,57 @@ The simplest way to picture it: in a group home, your child moves into the provi
 | If the provider changes | Often means moving | Person can change agencies and stay in their home |
 | Support level | Set by the home's staffing, which can depend on the level of service the home is approved for | Based on the person's assessed needs and the Regional Center's review; can be up to 24 hours a day |
 
-Every home and every plan is a little different, so treat this table as a helpful starting point rather than a rigid checklist.
+Every home and plan is different, so treat this as a general guide.
 
 ## Who controls daily life?
 
-For many families, this is where the two paths feel most different. In a group home, the daily rhythm is already built in. The home's routines and house rules shape the day for everyone living there. Residents still keep personal rights protected under state rules—like welcoming visitors, wearing their own clothes, keeping their own belongings, and handling their own money. For someone who feels grounded by predictable structure, that shared routine can be a real comfort.
+This is often the biggest difference. In a group home, the structure is already in place. The home's routines and house rules shape the day for everyone who lives there. Residents still keep personal rights under state rules, such as having visitors, wearing their own clothes, keeping their own things and handling their own money. Some people find a set structure comforting.
 
-In supported living, your adult child has much more say over everyday life: what's for dinner, when to turn in for the night, who comes over, and how to decorate their space. Staff are there to help turn those choices into reality. That kind of freedom can be deeply rewarding, though it also asks for more day-to-day decision-making and planning up front.
+In supported living, the person makes more of the everyday choices: what to eat, when to go to bed, who visits, how to decorate. Staff help the person carry out their choices. That can feel freeing. It also means more decisions and more planning.
 
 ## Cost and money
 
-In general, families don't pay out of pocket for Regional Center services in either setting. Where the two options differ is how everyday living expenses are handled:
+In general, families don't pay for Regional Center services in either setting. The difference is in living costs.
 
-- **Group home:** Residents usually pay a set monthly amount toward room and board, most often from SSI. For adults receiving SSI, the state sets that room-and-board rate each year, and the resident keeps a personal spending allowance.
-- **Supported living:** The adult pays rent, groceries, and utilities directly. Move-in costs like a security deposit and basic furniture are also the person's own responsibility, though some families choose to pitch in. A Regional Center can only cover move-in costs in limited situations, and it takes the executive director's approval. Splitting a place with a roommate can make the math easier. Housing programs like a Section 8 Housing Choice Voucher can help too, though many local waiting lists are closed or stretch for years—so finding an affordable place in Los Angeles takes patience and early planning.
+- **Group home:** the person usually pays a set amount toward room and board, often from SSI. For people on SSI, the state sets that amount each year, and the person keeps a personal allowance.
+- **Supported living:** the person pays rent, food and utilities directly. Move-in costs, like a security deposit and furniture, are the person's own costs (some families choose to help). The Regional Center can pay them only in limited cases, with its executive director's approval. Roommates can help with costs. Housing help such as a Section 8 Housing Choice Voucher can too, but many local waiting lists are closed or very long, so finding affordable housing in Los Angeles takes planning.
 
-On the Regional Center's side, services also have to be cost-effective. Under state rules, the yearly cost of a supported living plan generally can't be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who isn't currently living in a licensed home, a plan also meets the rule if its cost falls within the range the Regional Center spends on supported living for other adults with comparable needs. Even so, cost is never the only thing that counts—your child's needs and preferences have to be weighed as well. The state was due to release a new definition of "cost-effective" by August 2026, so ask your service coordinator whether that update is out and how your Regional Center looks at cost today.
+On the Regional Center side, services must be cost-effective. State rules say the yearly cost of a person's supported living plan generally cannot be more than what the Regional Center would spend if the person lived in a suitable licensed home. For someone who is not living in a licensed home, a plan also meets the rule when its cost is within the range of what the Regional Center spends on supported living for other people with comparable needs. Cost is never the only thing that counts: the person's needs and preferences must be weighed too. The state was due to issue a new definition of "cost-effective" by August 2026. Ask your service coordinator whether it has been issued and how your Regional Center weighs cost today.
 
 ## "Isn't supported living only for people who need less help?"
 
-No—that's one of the most common myths parents hear. Under California's SLS principles, no one should be turned away from SLS just because of the type or level of their disability. Supported living can include personal care, medical coordination, behavior support, and overnight care.
+No. This is a common myth. Under California's SLS principles, a person shouldn't be denied SLS just because of the type or level of their disability. SLS can include help with personal care, medical coordination, behavior support and overnight support.
 
-Some adults do well with just a few hours of support a week. Others need help through most of the day, and some have staff with them around the clock. California law states that support should be available as often and for as long as it's needed. How many hours get approved comes down to the person's assessed needs and the Regional Center's review of the plan. Many plans blend SLS hours with county In-Home Supportive Services (IHSS) and help from family and friends. (IHSS is specifically for people living in their own home, not in a licensed facility.) You can learn more in our guide to [24-hour supported living](/blog/24-hour-supported-living).
+Some people need a few hours of support each week. Others need support for much of the day, and some have staff with them around the clock. The law says support should be available as often and for as long as it is needed. How many hours are approved depends on the person's assessed needs and on the Regional Center's review of the plan. Many plans combine SLS hours with In-Home Supportive Services (IHSS) and help from family and friends. (IHSS is for people living in their own home, not in a licensed facility.) Read more about [24-hour supported living](/blog/24-hour-supported-living).
 
-At the same time, plenty of adults and families genuinely prefer a group home for its shared household, built-in company, or simpler logistics. That's a completely valid choice, too.
+That said, some people and families prefer a group home for its shared setting, built-in companionship or simpler logistics. That is a valid choice.
 
 ## Questions to ask yourselves
 
-Set aside some quiet time to talk through these together, and let your loved one take the lead wherever they can:
+Talk through these together, and let your loved one lead where they can:
 
-1. **What does your adult child want?** Have they told you they dream of having their own place, or do they light up around a lively group household?
-2. **How do they handle change and everyday choices?** Do they thrive with set routines, or do they feel happiest calling the shots on their own schedule?
-3. **Who do they want to live with?** On their own, with a roommate they chose, or in a house with several peers?
-4. **What kind of support do they need, and when?** Walk through mornings, evenings, overnight hours, health needs, and safety.
-5. **Can your adult child (with a roommate, if they choose one) cover living expenses?** Take a realistic look at SSI or other income, local rents, and move-in costs.
-6. **What do you want the family's role to look like?** Which parts of their care do you want to stay hands-on with, and which parts do you need a team to carry?
-7. **What happens if something isn't working?** In supported living, the person can usually switch agencies and stay right where they live. In a group home, changing providers often means packing up and moving.
+1. **What does the person want?** Have they said they want their own place, or do they enjoy living with a group?
+2. **How do they handle change and choice?** Do they do best with set routines or with control over their day?
+3. **Who do they want to live with?** Alone, with a chosen roommate, or with several people?
+4. **What support do they need, and when?** Think about mornings, nights, health and safety.
+5. **Can the person (with a roommate, if any) cover living costs?** Look at SSI or other income, rent and move-in costs.
+6. **What will family's role be?** What support do you want to keep giving, and what do you need to hand off?
+7. **What happens if it doesn't work?** In supported living, the person can usually change agencies and stay home. In a group home, a change often means moving.
 
-If your family isn't quite sure yet, you don't have to decide overnight. Trying a smaller step first—like Independent Living Services (ILS) while your adult child still lives at home—can give everyone breathing room. Our guides on [signs your loved one is ready](/blog/ready-for-supported-living) and [planning a move from the family home](/blog/adult-child-moving-out-family-home) are great places to keep exploring.
+If your family is still deciding, try small steps first, such as Independent Living Services (ILS) while the person lives at home. See our guides on [signs your loved one is ready](/blog/ready-for-supported-living) and [planning a move from the family home](/blog/adult-child-moving-out-family-home).
 
 ## Frequently asked questions
 
-**What is the difference between supported living and a group home?** In a group home, the person lives in a state-licensed residence run by an operator. In supported living, the person lives in a home they own or rent themselves, and an agency brings support right into that home.
+**What is the difference between supported living and a group home?** In a group home, the person lives in a licensed home run by an operator. In supported living, the person lives in their own owned or rented home and an agency brings support to them.
 
-**Can someone with high support needs live in supported living?** Yes. No one should be denied SLS simply because of the type or level of their disability. Support can go up to 24 hours a day, depending on the person's assessed needs and the Regional Center's review of the plan.
+**Can someone with high support needs live in supported living?** Yes. SLS shouldn't be denied just because of the type or level of disability. Support can be up to 24 hours a day, based on the person's assessed needs and the Regional Center's review of the plan.
 
-**Can my adult child try supported living after living in a group home?** Yes. Reach out to your service coordinator to talk about requesting SLS at an Individual Program Plan (IPP) meeting.
+**Can my adult child try supported living after living in a group home?** Yes. Talk with your service coordinator about requesting SLS at an IPP meeting.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS, supporting adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center; if a different Regional Center serves your family, it simply has to agree to use our services, and we'll check on that with your service coordinator. Our SLS offers personalized support—up to 24 hours a day, depending on the person's plan—right in their own home, covering daily living support, behavioral and medical coordination, community access, and roommate matching. Still have questions? Browse [Bism's FAQ](/#faq).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our SLS includes daily living support, behavioral and medical coordination, community access and roommate matching. Have questions? See [Bism's FAQ](/#faq).
 
-When you're ready to talk, fill out the Request services form on bismliving.com and we'll reply within one business day. You can also bring up adding SLS or ILS to your IPP with your Regional Center service coordinator.
+Use the Request services form on bismliving.com and we'll reply within one business day. You can also talk to your Regional Center service coordinator about adding SLS or ILS to your IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

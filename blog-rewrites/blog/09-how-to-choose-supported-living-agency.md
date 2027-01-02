@@ -2,10 +2,10 @@
 number: 9
 slug: "how-to-choose-supported-living-agency"
 title: "How to Choose a Supported Living Agency: 15 Questions to Ask Before You Decide"
-description: "Choosing a supported living agency in California? Use these 15 questions to compare SLS providers, spot red flags, and find a team your family trusts."
+description: "Learn how to choose a supported living agency in California. Use these 15 questions to compare SLS providers, spot red flags and find the right fit."
 keyword: "how to choose a supported living agency"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 internalLinks:
   - href: "/blog/how-to-get-supported-living-services"
@@ -21,92 +21,92 @@ internalLinks:
 datePublished: 2026-12-10
 ---
 
-The agency you pick won't just be a name on Regional Center paperwork—they'll be woven into your loved one's everyday life, sometimes for years. Their staff may help with meals, money, medications, and getting around town. Taking your time to compare agencies before saying yes is one of the smartest things your family can do.
+If a staff member calls in sick, who comes instead? How much say will you have in who comes into your home?
 
-If you're wondering how to choose a supported living agency, this guide gives you 15 practical questions to ask, a handful of red flags to watch for, and a quick reminder of your rights. Bring this list to every interview, and make sure the person who will receive services is right there in the conversation.
+Take these 15 questions to each supported living agency you interview. Let the person who'll be getting support choose which ones to ask first.
 
 ## Before you start: you have a choice
 
-In California, the adult receiving Supported Living Services (SLS) gets to choose their provider. The Regional Center also has to agree to pay for the agency, taking factors like quality and cost into account. Your Regional Center service coordinator can give you a list of vendored SLS agencies, and you're free to interview as many as you'd like—or suggest an agency you've heard good things about.
+In California, the person receiving Supported Living Services (SLS) gets to choose their provider. The Regional Center also has to agree to pay for the agency, and it looks at things like quality and cost when it does. Your Regional Center service coordinator can give you a list of vendored SLS agencies, and you can interview as many as you like. You can also name an agency you've heard good things about.
 
-Most families choose an agency after requesting SLS in the IPP and before the assessment starts. The Regional Center arranges and pays for [the SLS assessment](/blog/sls-assessment-what-to-expect), which is usually carried out by the agency you pick. To see how every piece fits together, read our [steps to getting SLS](/blog/how-to-get-supported-living-services).
+Choosing the agency usually happens after you've asked for SLS in your IPP and before the assessment. The Regional Center arranges and pays for [the SLS assessment](/blog/sls-assessment-what-to-expect), which is usually done by the agency you choose. For the full timeline, see our [steps to getting SLS](/blog/how-to-get-supported-living-services).
 
 ## 15 questions to ask a supported living agency
 
 ### Getting started
 
-**1. How soon could you start the assessment, and how soon could services begin?** Timelines vary from agency to agency. Look for a clear, honest estimate rather than a rushed promise.
+**1. How soon could you start the assessment, and how soon could services begin?** Timelines vary. A clear, honest answer is better than a fast promise.
 
-**2. Which Regional Centers do you work with?** An agency that already knows your Regional Center's paperwork and expectations can save your family a lot of back-and-forth. Read more about [supported living in Los Angeles County](/blog/supported-living-services-los-angeles-county).
+**2. Which Regional Centers do you work with?** An agency that knows your Regional Center's process can help things go more smoothly. Learn more about [supported living in Los Angeles County](/blog/supported-living-services-los-angeles-county).
 
-**3. Do you help with finding housing and moving in?** SLS can include help choosing a home, finding housemates, and furnishing the place. Ask what that support actually looks like in practice. If your loved one wants a roommate, ask how [roommate matching](/blog/roommates-supported-living) works—two SLS clients who live together will usually use the same SLS agency.
+**3. Do you help with finding housing and moving in?** SLS can include help choosing a home, choosing housemates and furnishing. Ask what that looks like in practice. If a roommate is wanted, ask how [roommate matching](/blog/roommates-supported-living) works. Two SLS users who live together will usually have the same SLS agency.
 
 ### Staff
 
-**4. How do you hire and train staff?** Ask specifically about training in person-centered planning, positive behavior support, and trauma-informed care, and whether training continues after onboarding.
+**4. How do you hire and train staff?** Ask about training in person-centered planning, positive behavior support and trauma-informed care, and whether training is ongoing.
 
-**5. Can the person help choose their staff?** Your loved one deserves a real voice in who comes into their home every day. Ask what happens when a staff member and a client simply don't click.
+**5. Can the person help choose their staff?** The person should have a real say in who supports them. Ask what happens if a staff member isn't a good match.
 
-**6. How long do your staff usually stay?** Constant turnover shakes up trust and routines. Ask what the agency actually does to keep good people around over time.
+**6. How long do your staff usually stay?** Staff turnover affects trust and routines. Ask what the agency does to keep staff over time.
 
-**7. What languages do your staff speak?** Everyday support goes much more smoothly when both your loved one and your family can talk comfortably with staff.
+**7. What languages do your staff speak?** Support works best when the person and family can communicate easily.
 
-**8. How many people does each supervisor or manager oversee?** Smaller caseloads often mean quicker responses and closer attention. Ask who your main point of contact will be.
+**8. How many people does each supervisor or manager oversee?** A smaller caseload can mean more attention. Ask who your main contact will be.
 
 ### Safety and backup
 
-**9. Who do we call at night or on weekends?** Ask them to walk you through their actual on-call setup, not just hand you a general office number.
+**9. Who do we call at night or on weekends?** Ask for the specific on-call process, not just a general phone number.
 
-**10. What happens if a staff member calls in sick?** Find out how open shifts get covered so your loved one isn't left stranded without support.
+**10. What happens if a staff member calls in sick?** Ask how shifts are covered so the person isn't left without help.
 
-**11. How do you handle emergencies?** Ask specifically about medical emergencies, behavioral crises, and disasters like earthquakes or fires. Every solid SLS plan should include real emergency prep.
+**11. How do you handle emergencies?** Ask about medical emergencies, behavior crises, and disasters such as earthquakes or fires. An SLS plan should include emergency preparation.
 
 ### Daily life and community
 
-**12. How do you support community life?** Good SLS is about far more than chores and errands. Ask how staff help with friendships, work goals, hobbies, and getting out into the neighborhood.
+**12. How do you support community life?** SLS is about more than chores. Ask how staff help with friendships, work goals, hobbies and getting around.
 
-**13. How do you involve the person in decisions about their own life?** Listen closely to whether the agency talks naturally about the person's choices—or mostly about rules and compliance.
+**13. How do you involve the person in decisions about their own life?** Listen for whether the agency talks about the person's choices or only about rules.
 
 ### Communication and track record
 
-**14. How do you communicate with families?** Ask how often you'll hear from the team and how they balance keeping family in the loop while honoring your adult child's privacy and independence.
+**14. How do you communicate with families?** Ask how often you'll hear from the agency and how they balance family updates with the adult's privacy and choices.
 
-**15. Have you ever stopped services for someone, and why? Can we speak with references?** Most agencies have policies on when they end services, and a candid, thoughtful answer tells you a lot about how they handle tough patches. Talking with a couple of current family references helps too.
+**15. Have you ever stopped services for someone, and why? Can we speak with references?** Many agencies have rules for when they stop services. A thoughtful, honest answer tells you a lot. References from other families can help, too.
 
 ## Red flags to watch for
 
-Trust your gut during these conversations. Pause and look closer if an agency:
+Trust your instincts. Be careful if an agency:
 
-- Talks over your loved one instead of speaking directly to the person who will receive services
+- Talks to you but not to the person who will receive services
 - Can't clearly explain its backup or on-call plan
-- Promises a specific number of support hours before an assessment has even happened
-- Wants to act as the person's landlord or hold a financial stake in their home (an SLS agency generally shouldn't—see below)
-- Seems to go through frequent staff turnover and brushes off questions about why
-- Pressures you to sign on right away
-- Gives vague answers when you ask about staff training
+- Promises a specific number of hours before any assessment
+- Wants to be the person's landlord or have a money stake in the home (an SLS agency generally should not; see below)
+- Seems to have frequent staff changes and can't explain why
+- Pressures you to sign up quickly
+- Gives vague answers about training
 
-As a general rule, an SLS agency shouldn't be the person's landlord or have a financial stake in their home. Keeping housing and support separate means your loved one can change agencies without risking their lease. State rules allow an exception only if the agency explains the reason in writing to the Regional Center, shows it's genuinely better for the person, and the person understands and agrees. Some Regional Centers—including North Los Angeles County Regional Center—don't allow that exception at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## What if you choose an agency and it doesn't work out?
 
-You're never locked in. You have the right to switch your SLS provider, ask for different staff, or even request a new service coordinator if you need one.
+You aren't locked in. You can change your SLS provider, and you can ask for different staff. You can also ask for a new service coordinator if you need one.
 
-If something feels off, start by bringing your concerns straight to the agency. If things still don't improve, talk with your service coordinator about your options, including transitioning to a new provider. Keep dated notes along the way, and put important requests in writing.
+If things aren't working, start by raising concerns with the agency directly. If that doesn't help, talk to your service coordinator about your options, including moving to a new provider. Keep notes with dates, and put important requests in writing.
 
 ## Frequently asked questions
 
-**Can I choose any supported living agency I want?** In general, you can pick from agencies vendored to provide SLS, as long as your Regional Center agrees to pay for the one you choose. You can also use an agency vendored by a different Regional Center if your Regional Center agrees. Ask your service coordinator for a provider list—and whether an agency you like can serve your family.
+**Can I choose any supported living agency I want?** In general, you can choose among agencies vendored to provide SLS, and the Regional Center has to agree to pay for the one you pick. An agency vendored by a different Regional Center can be used if your Regional Center agrees. Ask your service coordinator for a list and whether an agency you like can serve you.
 
-**How many agencies should we interview?** There's no magic number, though talking with two or three gives you a solid sense of how different teams work.
+**How many agencies should we interview?** There's no set number, but talking with two or three helps you compare.
 
-**Does the person with a disability get a say?** Absolutely. SLS is built around the person's own choices, including who supports them.
+**Does the person with a disability get a say?** Yes. SLS is built around the person's choices, including who supports them.
 
-**Can we switch agencies later?** Yes. If the fit isn't right, you can change providers.
+**Can we switch agencies later?** Yes. You can change providers if the fit isn't right.
 
 ## How Bism can help
 
-At Bism Supported Living, we're a Regional Center vendored provider of SLS and ILS supporting adults across Los Angeles County. We hold our vendorization with Frank D. Lanterman Regional Center; if your family is served by a different Regional Center, that center simply needs to agree to use our services, and we'll gladly check on that with your service coordinator. Every Direct Support Professional (DSP) on our team completes onboarding in person-centered planning, positive behavior support, and trauma-informed care, followed by ongoing training. Our staff speak English, Spanish, and Vietnamese, and we grow intentionally and slowly so DSPs stay long enough to genuinely know the people they support. Bring us your hardest questions—we welcome them. Learn more about [Bism's SLS and ILS services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese. We grow slowly so DSPs stay long enough to know the people they support. We'd welcome your questions. Learn more about [Bism's SLS and ILS services](/#services).
 
-Whenever you're ready, fill out the Request services form on bismliving.com and we'll reply within one business day. You can also reach out directly to your Regional Center service coordinator about adding SLS or ILS to your IPP.
+Use the Request services form on bismliving.com and we'll reply within one business day. You can also talk to your Regional Center service coordinator about adding SLS or ILS to your IPP.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

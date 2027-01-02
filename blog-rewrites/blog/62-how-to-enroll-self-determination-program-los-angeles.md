@@ -3,10 +3,10 @@ number: 62
 slug: "how-to-enroll-self-determination-program-los-angeles"
 title: "How to Enroll in the Self-Determination Program in LA"
 h1: "How to Enroll in the Self-Determination Program in Los Angeles, Counting Back From Day One"
-description: "Step-by-step guide to joining the Self-Determination Program in Los Angeles County, who handles each step, and a realistic timeline counted back from day one."
+description: "The steps to join the Self-Determination Program in Los Angeles County, who does each one, and a timeline that counts back from the start date."
 keyword: "how to enroll in self determination program california"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 internalLinks:
   - href: "/blog/self-determination-program-vs-supported-living"
@@ -69,25 +69,27 @@ image:
 datePublished: 2026-12-31
 ---
 
-Joining the Self-Determination Program (SDP) comes down to four main steps: complete a two-part state orientation, work with your Regional Center on a budget and a spending plan, and sign up with a payment company. There isn't one uniform calendar across every Regional Center yet, which is why families often feel stuck guessing how long it all takes. As a benchmark, [North Los Angeles County Regional Center's timeline](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) places the budget meeting 12 weeks ahead of your start date.
+To join the Self-Determination Program (SDP), complete the state's two-part orientation, work with the Regional Center on your budget and spending plan, and sign up with a company to handle payments.
 
-Still deciding if SDP is right for your family? Start by reading [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
+Timing varies. [North Los Angeles County Regional Center's timeline](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) puts the budget meeting 12 weeks before the start date.
+
+Still weighing it? Start with [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
 ## Before you pick a date: the orientation
 
-Everything starts here—nobody can enroll without completing the orientation. The [State Council on Developmental Disabilities](https://scdd.ca.gov/sdp-orientation/) hosts it online in two parts, each lasting two hours, with Part A first. When we checked in December 2026, sessions ran every month in English and Spanish, and families could request Vietnamese and other languages. Check the Council's page for upcoming dates.
+Nobody can enroll without it. The [State Council on Developmental Disabilities](https://scdd.ca.gov/sdp-orientation/) runs the orientation online, in two parts of two hours each. Part A comes first. When we checked in December 2026, sessions ran monthly in English and Spanish, and you could ask for Vietnamese and other languages. Check the Council's page for dates.
 
-Keep your loved one's Unique Client Identifier (UCI) number handy. The State Council asks for it before issuing certificates, and once your details are confirmed, certificates typically arrive within two weeks.
+Have the person's Unique Client Identifier (UCI) number ready. The State Council asks for it before sending the certificates. The Council says certificates are typically sent within two weeks once the details are confirmed.
 
-Already took an earlier orientation? If you finished it before April 1, 2026, it still counts.
+An older orientation still counts if it was finished before April 1, 2026.
 
-If your loved one doesn't have Medi-Cal yet, ask about it now. Program participants agree to apply if they may qualify, and the Regional Center is required to help if needed. That said, someone who doesn't qualify for Medi-Cal can still join SDP.
+If the person does not have Medi-Cal, ask about it now. People in the program agree to apply if they may qualify, and the Regional Center must help if needed. Someone who does not qualify for Medi-Cal can still join.
 
-Once both certificates land in your inbox, send them to your service coordinator. At that point, the coordinator must give you three things: the most recent Individual Program Plan (IPP), information about help during the changeover, and the steps to get the budget started.
+Send both certificates to the service coordinator. The coordinator must then give you three things: the latest Individual Program Plan (IPP), information about help during the changeover, and the steps to start the budget.
 
 ## The timeline, counted back from the start date
 
-Los Angeles County is served by seven Regional Centers. In December 2026, we reviewed the enrollment pages of five of them: North Los Angeles County, Harbor, Westside, Lanterman, and San Gabriel/Pomona. Out of those five, only North Los Angeles County published week-by-week timing (in a handout posted that month), while Harbor listed a single deadline. To make the sequence easier to picture, the second column uses made-up dates built around an invented start date of June 1, 2027—no Regional Center has promised to move this fast.
+Los Angeles County has seven Regional Centers. In December 2026 we read the enrollment pages of five: North Los Angeles County, Harbor, Westside, Lanterman and San Gabriel/Pomona. Of those, only North Los Angeles County gives week-by-week timing, in a sheet posted that month. Harbor gives one deadline. The dates in the second column are made up, using an invented start date of June 1, 2027. No center has promised to move this fast.
 
 | Count back | Made-up example date | What has to happen | Who acts | Whose timing |
 |---|---|---|---|---|
@@ -103,44 +105,42 @@ Los Angeles County is served by seven Regional Centers. In December 2026, we rev
 | Day before | May 31 | Last day of the old services | Everyone | State orientation |
 | Start | June 1 | Spending plan begins | Everyone | State orientation |
 
-One small quirk on North LA's sheet is worth clarifying early: it lists the spending plan as due "by the 15th of the month prior" *and* "6 weeks before." Those often fall on different days, so ask which deadline your coordinator uses.
+One detail in North LA's sheet deserves a question. It says the spending plan is due "by the 15th of the month prior" and also "6 weeks before." Those can be different days, so ask which one applies.
 
-Also keep room in your calendar in case the team doesn't reach agreement at the first meeting. Under state law, a follow-up meeting must be held within 15 days unless the person asks for a later date or the team agrees to one. That rule applies at every Regional Center, so pad your timeline if you expect back-and-forth over hours.
+If the team does not agree at the meeting, state law says another meeting must be held within 15 days, unless the person asks for a later date or the team agrees to one. That is true at every Regional Center, so build the time in if you expect a disagreement about hours.
 
-That payment company is called a Financial Management Service, or FMS. Every participant uses one to handle billing and payroll, and the Regional Center pays for it separately.
+The payment company is called a financial management service, or FMS. Every participant has one, and the Regional Center pays for it.
 
 ## What the other Los Angeles centers publish
 
-Across the rest of the county, the steps look very similar—just shuffled into slightly different orders:
+The steps are nearly the same, in a different order.
 
-- **Harbor:** [its enrollment page](https://www.harborrc.org/services/self-determination-program-sdp/) puts picking an FMS third, before the budget is built. Harbor's team then reviews your spending plan and sends back an approved copy.
-- **Westside:** [its one-page sheet](https://westsiderc.org/wp-content/uploads/2026/05/SDP-Enrollment.pdf) has you pick an FMS—and an independent facilitator, if you want one—as step two. A person-centered plan comes next, and the coordinator uses it to build the budget. No timeframes are listed.
-- **Lanterman:** [its page](https://lanterman.org/client-and-family-services/self-determination-program/sdp-eligibility-and-enrollment/) says to let your service coordinator know, complete the orientation, and turn in your certificate so planning can begin. No timeframes are listed. You can send questions to selfdetermination@lanterman.org.
-- **San Gabriel/Pomona:** when we checked, its page still described the older single two-hour orientation. Be sure to take both parts.
-- **South Central:** when we checked, [its page](https://sclarc.org/self-determination-program.php) still stated it accepts only its own orientation. However, [the state's instruction](https://www.dds.ca.gov/wp-content/uploads/2026/03/D-2026-Self-DeterminationProgram-002.pdf) makes clear that since April 1, 2026, only the State Council's orientation counts. If any center tells you otherwise, check with the state at SDP@dds.ca.gov.
-- **Eastern Los Angeles:** we haven't compared its written steps. Ask your service coordinator directly, or email SDP@elarc.org.
+- **Harbor:** [its enrollment page](https://www.harborrc.org/services/self-determination-program-sdp/) lists choosing the FMS third, ahead of the budget. Harbor's team then reviews the spending plan and sends back an approved copy.
+- **Westside:** [its one-page sheet](https://westsiderc.org/wp-content/uploads/2026/05/SDP-Enrollment.pdf) has you choose an FMS, and a facilitator if you want one, second. A person-centered plan comes next. The coordinator uses that plan to build the budget. No times are given.
+- **Lanterman:** [its page](https://lanterman.org/client-and-family-services/self-determination-program/sdp-eligibility-and-enrollment/) says to tell your service coordinator, take the orientation and hand over the certificate, which starts the planning. No times are given. Questions can go to selfdetermination@lanterman.org.
+- **San Gabriel/Pomona:** its page still described the older single two-hour orientation when we checked. You need both parts.
+- **South Central:** [its page](https://sclarc.org/self-determination-program.php) still said it accepts only its own orientation when we checked. The [state's instruction](https://www.dds.ca.gov/wp-content/uploads/2026/03/D-2026-Self-DeterminationProgram-002.pdf) says that since April 1, 2026, only the State Council's orientation counts. If a center tells you otherwise, ask the state at SDP@dds.ca.gov.
+- **Eastern Los Angeles:** we have not compared its steps. Ask your service coordinator, or write to SDP@elarc.org.
 
-One helpful reminder from the state's own orientation: a separate person-centered plan is optional. If a center's checklist shows it as a step, ask whether you can move forward without one.
+The state's own orientation says a separate person-centered plan is optional. If a center's sheet shows it as a step, ask whether you can go ahead without one.
 
-[State law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8) also requires statewide procedures—complete with timelines—by March 1, 2027, covering enrollment, budgets, spending plans, the FMS, and transition help. If you're reading this after March 1, 2027, ask your service coordinator for that new statewide timeline first.
+[State law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8) requires statewide procedures, with timelines, by March 1, 2027. They must cover enrollment, budgets, spending plans, the FMS and help during the changeover. If you are reading this after that date, ask your service coordinator for the new state timeline first.
 
 ## Where the weeks get lost
 
-Even with the best intentions, enrollment tends to stall in four predictable spots:
+**The meeting request.** Put it in writing and keep the date. The Regional Center must hold an IPP meeting within 30 days of your request, or within 7 days if it is urgent for the person's health and safety or to keep them in their home. If your messages go unanswered, see [what to do when a service coordinator does not answer](/blog/service-coordinator-not-responding).
 
-**The meeting request.** Always put it in writing and save the date you sent it. The Regional Center must hold an IPP meeting within 30 days of your request, or within 7 days if it's urgent for your loved one's health and safety or to keep them in their home. If your calls and emails aren't getting answered, read [what to do when a service coordinator does not answer](/blog/service-coordinator-not-responding).
+**Needs that are not in the IPP.** The budget grows out of the IPP. Raise a change in needs at the 12-week meeting, not after the draft arrives. [How the budget is calculated](/blog/self-determination-budget-how-calculated) explains what goes into it.
 
-**Needs that aren't in the IPP.** Your budget is built straight from the IPP. If your loved one's needs have changed, speak up at the 12-week meeting—don't wait until the draft budget lands on your desk. See [how the budget is calculated](/blog/self-determination-budget-how-calculated) to understand every line that goes in.
+**Background checks.** If you plan to hire your own workers for personal care, they need clearance before their first shift. [The state says](https://www.dds.ca.gov/initiatives/sdp/background-checks/) the fingerprint step can take from 1 to 90 days. That can outlast the whole 12-week countdown, so find those workers early.
 
-**Background checks.** If you plan to hire your own workers for personal care, they have to be cleared before their very first shift. [The state notes](https://www.dds.ca.gov/initiatives/sdp/background-checks/) that fingerprinting alone can take anywhere from 1 to 90 days—longer than the entire 12-week countdown—so line up those workers early.
-
-**Providers contacted too late.** On North LA's timeline, workers and agencies are enrolled during the final four weeks, which means you should start reaching out to agencies right around the time you request the IPP meeting. There's also a slight difference in state materials: the state's 2024 guidance allows estimated costs and lets the spending plan list the *type* of provider, while its 2026 orientation says the plan must show *who* will provide each service. Ask your Regional Center which format it accepts.
+**Providers contacted too late.** On North LA's sheet, workers and providers are enrolled in the last four weeks. So start talking to agencies around the time you ask for the IPP meeting. The state's 2024 guidance allows an estimated cost and says the plan can name the type of provider. Its 2026 orientation says the plan must show who will provide each service. Ask your center what it accepts.
 
 ## Free help while you set up
 
-You don't have to piece all of this together on your own. After you finish orientation, the Regional Center can fund pre-enrollment help that doesn't come out of your future SDP budget. [State guidance](https://www.dds.ca.gov/wp-content/uploads/2024/07/Initial_PCP_and_Preenrollment_Transition_Supports.pdf) allows up to $1,000 for a person-centered plan and up to 40 hours of coaching to get enrolled. Additional support can be approved case by case—for instance, when a family's primary language isn't English or when there isn't anyone nearby to lend a hand.
+After the orientation, the Regional Center can pay for help that does not come out of the future budget. [State guidance](https://www.dds.ca.gov/wp-content/uploads/2024/07/Initial_PCP_and_Preenrollment_Transition_Supports.pdf) allows up to $1,000 for a person-centered plan and up to 40 hours of coaching to enroll. More can be approved case by case, for example when the family's main language is not English or when there is no one close by to help.
 
-Ask for these supports right when you send in your orientation certificates.
+Ask for it when you hand in the certificates.
 
 ## A message you can send today
 
@@ -154,24 +154,24 @@ Ask for these supports right when you send in your orientation certificates.
 >
 > Thank you, (your name and phone number)
 
-If your loved one makes their own decisions, the email should come from them directly, or state clearly that they agree.
+If the person makes their own decisions, the message should come from them, or say that they agree.
 
 ## Frequently asked questions
 
-**Do services stop while we are enrolling?** No. According to the state's orientation, the services in your current IPP keep running throughout the changeover and only end the day before your agreed SDP start date. If you're moving over from SLS, see [switching from supported living](/blog/switch-from-supported-living-to-self-determination).
+**Do services stop while we are enrolling?** No. The state's orientation says the services in the current IPP continue during the changeover. They stop the day before the agreed start date. See [switching from supported living](/blog/switch-from-supported-living-to-self-determination) if that applies.
 
-**Can the Regional Center say no, or make us join?** State law says a Regional Center can't require anyone to join SDP—and can't forbid them from joining—as a condition of receiving other services. Your loved one does need to meet the program's rules, including receiving Regional Center services and not living in a licensed long-term health care facility. Someone living in one of those facilities who is expected to move out within 90 days can ask to begin planning ahead of time.
+**Can the Regional Center say no, or make us join?** The law says a Regional Center cannot require or prohibit joining as a condition of other services. The person does have to meet the program's rules, such as receiving Regional Center services and not living in a licensed long-term health care facility. Someone in such a facility who is expected to move out within 90 days can ask for planning to start.
 
-**What if we change our minds after starting?** Your loved one can leave SDP at any time, and the Regional Center has to make sure there is no gap in services. Keep in mind that someone who leaves by choice can't re-enroll for at least 12 months, and will need to meet the entry rules again and have the planning team's approval to come back.
+**What if we change our minds after starting?** The person can leave at any time, and the Regional Center must make sure there is no gap in services. Someone who leaves by choice cannot return for at least 12 months, and then needs to meet the entry rules again and have the planning team's approval.
 
-**What if we move to another part of Los Angeles County?** Moving into another Regional Center's service area won't kick your loved one out of SDP, as long as they remain eligible. Just be sure to let both Regional Centers know before you move.
+**What if we move to another part of Los Angeles County?** A participant can stay in the program after moving to a different Regional Center's area, as long as they are still eligible. Tell both centers before the move.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS, and we also support adults participating in the Self-Determination Program across Los Angeles County. We don't enroll families in SDP or set budgets—that stays strictly between your family and the Regional Center.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS, and we also work with people in the Self-Determination Program across Los Angeles County. We do not enroll people or set budgets; that is between the family and the Regional Center.
 
-Where we step in is the provider side of your timeline. We're happy to start planning alongside you well before your budget and spending plan are finalized, with paid support through SDP beginning on your official start date. Still deciding whether to work with an agency or hire independently? Take a look at [an agency or your own workers](/blog/self-determination-hire-agency-or-own-workers) first. Our staff speak English, Spanish, and Vietnamese.
+Where we fit is the provider part of the timeline. Bism can start planning with you before your budget and spending plan are approved. Paid support through the program begins on the person's start date. If you would rather employ workers yourself, compare [an agency or your own workers](/blog/self-determination-hire-agency-or-own-workers) first. Our staff speak English, Spanish and Vietnamese.
 
-Once your IPP meeting is on the calendar, fill out the Request services form on bismliving.com and we'll get back to you within one business day.
+When you have an IPP meeting date, use the Request services form on bismliving.com. We will reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

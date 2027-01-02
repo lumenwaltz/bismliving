@@ -3,10 +3,10 @@ number: 2
 slug: "sls-vs-ils-difference"
 lang: es
 title: "SLS frente a ILS: ¿cuál es la diferencia y cuál le conviene?"
-description: "SLS o ILS en California: descubra en qué se diferencian los Servicios de Vida con Apoyo y de Vida Independiente, dónde se puede vivir con cada uno y cuál se ajusta mejor."
+description: "SLS o ILS: vea en qué se diferencian los servicios de vida con apoyo y de vida independiente en California, dónde puede vivir con cada uno y cuál le conviene."
 keyword: "diferencia entre SLS e ILS"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 2
 translatedFrom: "02-sls-vs-ils-difference.md"
 internalLinks:
@@ -23,13 +23,13 @@ internalLinks:
 datePublished: 2026-12-17
 ---
 
-En una reunión del Centro Regional, es muy fácil escuchar dos nombres que suenan casi iguales y salir preguntándose si significan lo mismo: Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Los dos son financiados por el Centro Regional y los dos acompañan a adultos con discapacidades del desarrollo para que lleven una vida más independiente. Entonces, ¿en qué se diferencian realmente?
+Piense en la hora de la cena. ¿La persona quiere aprender a preparar su plato favorito? ¿Necesita que alguien le ayude a cocinar casi todas las noches?
 
-En esta guía comparamos los SLS y los ILS lado a lado. Verá en qué tipo de vivienda puede vivir su ser querido con cada servicio, cuánto acompañamiento suele brindar cada uno y cómo muchas familias utilizan los ILS como un primer paso tranquilo hacia la vida con apoyo.
+El Centro Regional financia tanto los Servicios de Vida Independiente (ILS) como los Servicios de Vida con Apoyo (SLS) para adultos con discapacidades del desarrollo. Los ILS se centran en aprender y mantener habilidades. Los SLS pueden incluir apoyo continuo en el hogar.
 
 ## SLS e ILS de un vistazo
 
-Aquí tiene un resumen sencillo para comparar ambas opciones. Recuerde que cada Centro Regional puede manejar algunos detalles de forma distinta, así que siempre conviene confirmarlo con su coordinador de servicios.
+Aquí tiene una comparación sencilla. Los detalles pueden variar según el Centro Regional, así que consulte con su coordinador de servicios.
 
 |  | ILS (Servicios de Vida Independiente) | SLS (Servicios de Vida con Apoyo) |
 |---|---|---|
@@ -41,7 +41,7 @@ Aquí tiene un resumen sencillo para comparar ambas opciones. Recuerde que cada 
 
 ## Qué son los ILS: aprender habilidades para la vida diaria
 
-Los ILS se centran sobre todo en la capacitación práctica para el día a día. Un miembro del equipo de apoyo acompaña a su ser querido para que aprenda las habilidades necesarias para vivir con mayor independencia, o para que conserve las que ya domina. Entre las áreas más habituales se encuentran:
+Los ILS son sobre todo capacitación. Un trabajador de apoyo le enseña a la persona las habilidades que necesita para vivir por su cuenta, o le ayuda a mantener las habilidades que ya tiene. Algunas áreas comunes de los ILS son:
 
 - Cocinar y planificar comidas
 - Limpiar y lavar la ropa
@@ -52,65 +52,61 @@ Los ILS se centran sobre todo en la capacitación práctica para el día a día.
 - Manejar la salud y las citas médicas
 - Hablar por sí mismo (autodefensa)
 
-Según las preguntas frecuentes del Departamento de Servicios de Desarrollo (DDS) sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS suelen tener un límite de hasta 80 horas al mes. Sin embargo, el director ejecutivo del Centro Regional puede aprobar excepciones en circunstancias especiales identificadas por el equipo de planificación. Si desea ver ejemplos concretos de cómo funciona este aprendizaje en la práctica, lea nuestra guía sobre [lo que enseñan los ILS](/es/blog/independent-living-skills-training).
+Según las preguntas frecuentes del Departamento de Servicios de Desarrollo (DDS) sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS son, por lo general, de hasta 80 horas al mes. El director ejecutivo del Centro Regional puede aprobar excepciones en circunstancias especiales identificadas por el equipo de planificación. Para ver ejemplos reales de estas habilidades en la práctica, lea nuestra guía sobre [lo que enseñan los ILS](/es/blog/independent-living-skills-training).
 
 ## Qué son los SLS: apoyo para vivir en su propio hogar
 
-Los SLS están diseñados para adultos de 18 años o más que viven en una casa o apartamento que alquilan o compran. A diferencia de los ILS, suelen ofrecer un acompañamiento mucho más directo. En vez de limitarse a enseñar cómo hacer una tarea, el personal de apoyo puede acompañar a la persona y realizarla junto con ella, todos los días si hace falta.
+Los SLS son para adultos de 18 años o más que viven en una vivienda de la que son dueños o que alquilan. Por lo general ofrecen más ayuda directa que los ILS. En lugar de solo enseñar una tarea, un trabajador de apoyo puede ayudar a la persona a hacerla, todos los días si es necesario.
 
-Los SLS pueden abarcar el cuidado personal, cocinar, limpiar, pagar las cuentas, la atención médica, la planificación para emergencias, las actividades de la comunidad y las metas de trabajo. También acompañan el proceso de mudanza: buscar vivienda, elegir compañeros de vivienda si lo desea y amueblar el espacio. Además, el apoyo continúa todo el tiempo que la persona lo necesite y se va ajustando a medida que cambia su vida. Para conocer todos los detalles, consulte [nuestra guía en lenguaje sencillo sobre los SLS](/es/blog/what-are-supported-living-services-california).
+Los SLS pueden incluir ayuda con el cuidado personal, cocinar, limpiar, pagar las cuentas, la atención médica, la planificación para emergencias, las actividades de la comunidad y las metas de trabajo. También pueden cubrir la mudanza misma, como elegir una vivienda, elegir compañeros de vivienda y amueblar el espacio. El apoyo dura el tiempo que la persona lo necesite y cambia a medida que cambian sus necesidades. Para ver el panorama completo, consulte [nuestra guía en lenguaje sencillo sobre los SLS](/es/blog/what-are-supported-living-services-california).
 
 ## Dónde puede vivir: la mayor diferencia entre SLS e ILS
 
-Para la mayoría de las familias, el lugar donde vive la persona marca la diferencia más clara:
+- **ILS** se puede recibir mientras la persona vive en el hogar de uno de los padres *o* en su propio lugar.
+- **SLS** es solo para una vivienda de la que la persona es dueña o que alquila. No se puede brindar en el hogar de uno de los padres ni de un tutor (conservator).
 
-- **ILS** se puede recibir mientras la persona vive en casa de uno de los padres *o* en su propia casa.
-- **SLS** es únicamente para una vivienda que la persona alquila o compra. No se puede ofrecer en el hogar de uno de los padres ni en el de un tutor legal (conservator).
-
-Por eso, si su hijo o hija adulto todavía vive con usted y aún no está listo para mudarse, los ILS suelen ser el mejor punto de partida. Tenga en cuenta una regla importante: si su hijo o hija tiene entre 18 y 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, salvo que el equipo de planificación determine que la escuela no puede cubrir esa necesidad o conceda una exención. En cambio, si su ser querido ya vive en su propia casa o apartamento, o está por mudarse, los SLS suelen encajar mucho mejor.
+Por eso, si su hijo adulto o su hija adulta todavía vive con usted y no está listo o lista para mudarse, los ILS suelen ser el servicio por el que conviene preguntar. Si su hijo adulto o su hija adulta tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención. Si su ser querido se está mudando a su propio apartamento o casa, o ya vive en uno, los SLS pueden ser la mejor opción.
 
 ## Usar los ILS como un paso hacia la vida con apoyo
 
-No hace falta elegir un servicio para toda la vida. Muchas familias empiezan con los ILS y pasan a los SLS más adelante, a su propio ritmo.
+Algunas familias no eligen un solo servicio para siempre. Usan primero los ILS y después pasan a los SLS.
 
-Mientras su hijo o hija adulto sigue viviendo en casa, los ILS le permiten practicar cómo preparar comidas sencillas, usar el autobús y llevar un presupuesto pequeño. Poco a poco va ganando seguridad. Cuando llega el momento en que decide que quiere su propio lugar, la familia solicita SLS para acompañar la mudanza y la rutina diaria después de instalarse.
+Mientras su hijo adulto o su hija adulta todavía vive en casa, los ILS le ayudan a practicar cómo preparar comidas sencillas, tomar el autobús y manejar un presupuesto pequeño. Con el tiempo, gana confianza. Cuando decide que quiere su propio lugar, la familia pide SLS para apoyar la mudanza y la vida después de ella.
 
-Eso sí, los ILS nunca son un requisito previo para recibir SLS. Nadie tiene que pasar una prueba de habilidades ni «graduarse» de los ILS para acceder a la vida con apoyo, y «estar listo» no es un examen que el Centro Regional decida por su cuenta. Si se pregunta si su ser querido ya podría dar ese paso, nuestro artículo sobre [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) puede orientarle.
+Sin embargo, los ILS no son un requisito para recibir SLS. Una persona no tiene que aprobar una prueba de habilidades ni «graduarse» de los ILS para recibir vida con apoyo. «Estar listo» no es una prueba que el Centro Regional fije por su cuenta. Si se pregunta si su ser querido podría mudarse ahora, nuestro artículo sobre [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) puede ayudarle.
 
 ## Los límites no siempre son claros
 
-En la vida cotidiana, la frontera entre SLS e ILS no siempre es tajante. Algunas personas viven en su propio apartamento y solo necesitan unas horas de capacitación en habilidades, así que les basta con los ILS. Otras necesitan apoyo práctico todos los días, y en ese caso los SLS son la opción adecuada. Además, cada Centro Regional puede aplicar estos servicios con pequeños matices.
+En la vida real, la diferencia entre SLS e ILS puede ser borrosa. Algunas personas viven en su propio lugar y solo necesitan unas pocas horas de capacitación en habilidades, así que les conviene ILS. Otras necesitan ayuda práctica todos los días, así que les conviene SLS. Además, los Centros Regionales pueden manejar estos servicios de maneras un poco distintas.
 
-Lo más tranquilizador es que el plan puede cambiar. Estos servicios quedan registrados en el Plan del Programa Individual (IPP) de la persona, y usted puede solicitar una reunión del IPP en cualquier momento. El Centro Regional tiene la obligación de realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si se trata de una urgencia relacionada con la salud, la seguridad o la permanencia de la persona en su hogar. Cuando cambian las necesidades, el IPP puede pasar de ILS a SLS o ajustar las horas.
+La buena noticia es que su plan puede cambiar. Los servicios aparecen en el Plan del Programa Individual (IPP) de la persona. Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar. A medida que cambian las necesidades, el IPP puede pasar de ILS a SLS, o ajustar las horas.
 
 ## Preguntas que le ayudan a decidir
 
-Comience por escuchar primero a su ser querido y dejar que su voz marque el camino:
+Deje que la voz de su ser querido marque el camino.
 
 1. ¿Dónde le gustaría vivir dentro de uno o dos años?
-2. ¿Necesita sobre todo *aprender* habilidades, o necesita a alguien que le *acompañe* de manera regular para hacer las tareas?
-3. ¿Qué tareas le resultan más difíciles en este momento: cocinar, el dinero, trasladarse, la salud o el cuidado personal?
-4. ¿Quién le apoya ya (familia, amigos, IHSS, es decir, Servicios de Apoyo en el Hogar) y qué necesidades siguen sin cubrirse?
-5. ¿Cómo se sentiría si primero probara ganar independencia paso a paso?
+2. ¿Necesita sobre todo *aprender* habilidades, o necesita que alguien le *ayude* con tareas de forma regular?
+3. ¿Qué tareas le resultan difíciles ahora: cocinar, el dinero, moverse de un lugar a otro, la salud o el cuidado personal?
+4. ¿Quién le ayuda ya (familia, amigos, IHSS, es decir, Servicios de Apoyo en el Hogar), y qué necesidades quedan sin cubrir?
+5. ¿Cómo se sentiría si primero probara tener más independencia en pasos pequeños?
 
-Lleve estas respuestas a la conversación con su coordinador de servicios. Cuando esté listo para avanzar, nuestra guía sobre [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services) explica qué sigue paso a paso.
+Lleve sus respuestas a su coordinador de servicios. Nuestra guía sobre [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services) explica los siguientes pasos.
 
 ## Preguntas frecuentes
 
-**¿Puedo recibir ILS si vivo con mis padres?** Sí. Los ILS se pueden brindar tanto en la casa de uno de los padres como en su propia vivienda. (Tenga en cuenta que mientras un adulto joven de 18 a 22 años siga siendo elegible para educación especial y no tenga diploma ni certificado de terminación de estudios, por lo general el Centro Regional solo paga los ILS si el equipo de planificación decide que la escuela no puede cubrir esa necesidad o concede una exención.) Los SLS, en cambio, no se pueden brindar en el hogar de uno de los padres ni en el de un tutor.
+**¿Puedo recibir ILS si vivo con mis padres?** Sí. Los ILS se pueden brindar en el hogar de uno de los padres o en su propio lugar. (Mientras un adulto joven de 18 a 22 años siga siendo elegible para educación especial y no tenga diploma ni certificado de terminación de estudios, por lo general el Centro Regional paga los ILS solo si el equipo de planificación decide que la escuela no puede satisfacer esa necesidad o si el equipo concede una exención.) Los SLS no se pueden brindar en el hogar de uno de los padres ni de un tutor.
 
-**¿Cuántas horas de ILS puedo recibir?** Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS suelen ser de hasta 80 horas al mes, con posibilidad de excepciones aprobadas por el director ejecutivo del Centro Regional en circunstancias especiales identificadas por el equipo de planificación.
+**¿Cuántas horas de ILS puedo recibir?** Según las preguntas frecuentes del DDS sobre la reforma de tarifas (abril de 2025) y las descripciones de los códigos de servicio del estado (enero de 2026), los ILS son, por lo general, de hasta 80 horas al mes, con posibles excepciones del director ejecutivo del Centro Regional en circunstancias especiales identificadas por el equipo de planificación.
 
-**¿Hay que hacer ILS antes de SLS?** No. Algunas personas empiezan con los ILS, pero no es obligatorio. A nadie se le deben negar los SLS solo por el tipo o el grado de su discapacidad.
+**¿Hay que hacer ILS antes de SLS?** No. Algunas personas usan primero los ILS, pero no es obligatorio. A una persona no se le deben negar los SLS solo por el tipo o el nivel de su discapacidad.
 
-**¿Mi IPP puede cambiar de ILS a SLS más adelante?** Sí. Usted puede pedir una reunión del IPP en cualquier momento para ajustar los servicios conforme cambien las necesidades y la situación de vivienda.
+**¿Mi IPP puede cambiar de ILS a SLS más adelante?** Sí. Usted puede pedir una reunión del IPP en cualquier momento para hablar sobre cambiar los servicios a medida que cambian las necesidades y la situación de vivienda.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living ofrecemos tanto SLS como ILS para adultos neurodivergentes en todo el Condado de Los Ángeles, para que su familia no tenga que empezar de cero con otra agencia si las necesidades cambian. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman); si a su familia la atiende otro Centro Regional, basta con que ese centro acepte utilizar nuestros servicios, y con gusto lo confirmamos junto con su coordinador de servicios.
+Bism ofrece tanto SLS como ILS para adultos neurodivergentes, así que no tiene que empezar de nuevo con otra agencia si las necesidades cambian. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Nuestros SLS ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Nuestros ILS acompañan el aprendizaje de habilidades esenciales para vivir con mayor independencia (presupuesto, cocina, transporte y autodefensa), mientras que nuestros SLS brindan apoyo personalizado, hasta 24 horas al día según el plan de la persona, directamente en su propia casa. Puede conocer más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 
-Cuando desee conversar con nosotros, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar directamente con su coordinador de servicios del Centro Regional sobre incluir SLS o ILS en su IPP.
-
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

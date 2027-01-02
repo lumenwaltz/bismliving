@@ -4,10 +4,10 @@ slug: "self-determination-budget-how-calculated"
 lang: es
 title: "¿Cómo se calcula el presupuesto de autodeterminación?"
 h1: "Cómo se calcula, línea por línea, el presupuesto del Programa de Autodeterminación en California"
-description: "Conozca cómo calcula el Centro Regional un presupuesto del Programa de Autodeterminación: qué se suma, qué se resta y un ejemplo completo con números inventados."
+description: "Cómo calcula el Centro Regional un presupuesto de autodeterminación: qué se suma, qué se resta y un ejemplo completo con números inventados."
 keyword: "presupuesto individual programa de autodeterminación"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "61-self-determination-budget-how-calculated.md"
 internalLinks:
@@ -53,36 +53,38 @@ image:
 datePublished: 2026-12-31
 ---
 
-Cuando una familia empieza a escuchar sobre el Programa de Autodeterminación (SDP), casi siempre surge la misma primera pregunta: ¿de dónde sale exactamente el monto del presupuesto? Para alguien que ya recibe servicios del Centro Regional, el cálculo arranca con todo lo que el Centro Regional autorizó durante los últimos 12 meses. A esa cifra se le suman los servicios necesarios que el equipo de planificación ya acordó pero que aún no tienen autorización, y luego se restan los gastos de una sola vez y lo que se paga fuera del programa.
+Si la agencia faltó a varias visitas, ¿qué horas cuentan para el presupuesto del Programa de Autodeterminación (SDP)? Si lleva un año completo recibiendo servicios, empiece por el total que el Centro Regional **autorizó** durante los últimos 12 meses.
 
-Esa es la fórmula cuando su ser querido cuenta al menos con 12 meses de historial de servicios. Si no tiene ese historial, el Centro Regional arma el presupuesto sumando los servicios que la persona necesita, normalmente con la tarifa promedio que paga por cada uno. Además, si en esos 12 meses se autorizaron menos de $2,000, el equipo de planificación debe conversar sobre las necesidades que no están cubiertas. ¿Apenas está conociendo este programa? Empiece por nuestra guía sobre [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
+El centro suma los servicios necesarios que el equipo de planificación ya acordó y que aún no se han autorizado. Luego resta los gastos de una sola vez y lo que paga fuera del programa.
+
+Si lleva menos de 12 meses recibiendo servicios, el Centro Regional suma los servicios que la persona necesita, por lo general según el promedio que paga por cada uno. Si se autorizaron menos de $2,000 en los 12 meses, el equipo de planificación también tiene que hablar de las necesidades no cubiertas. ¿Todo esto es nuevo para usted? Empiece por [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
 
 ## Las cuatro partes de la cuenta
 
-Esta fórmula proviene directamente de [la ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8), y una [directiva del estado del 25 de noviembre de 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) indica a todos los Centros Regionales que deben aplicarla. Ambas estaban vigentes cuando las verificamos el 24 de diciembre de 2026.
+La fórmula está en [la ley del estado](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8). Una [directiva del estado del 25 de noviembre de 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) ordena que todos los Centros Regionales la usen. Las dos estaban vigentes cuando lo verificamos el 24 de diciembre de 2026.
 
-| Paso | Qué se incluye | Qué conviene pedir |
+| Paso | Qué se incluye | Qué pedir |
 |---|---|---|
-| Inicio | Todos los servicios autorizados en los últimos 12 meses | La lista completa de autorizaciones, con horas, tarifas y fechas |
-| Sumar | Los servicios que el equipo acordó que su ser querido necesita y que todavía no tienen autorización | La sección del Plan del Programa Individual (IPP) donde aparecen |
-| Restar | Los servicios que el Centro Regional paga fuera del programa | Qué partidas específicas se están descontando |
-| Restar | Los gastos de una sola vez, como un equipo que se compra una sola vez | Por qué cada artículo no volverá a necesitarse |
+| Inicio | Todos los servicios autorizados en los 12 meses más recientes | La lista de autorizaciones, con horas, tarifas y fechas |
+| Sumar | Los servicios que el equipo acordó que la persona necesita y que todavía no tienen autorización | La parte del Plan del Programa Individual (IPP) que los menciona |
+| Restar | Los servicios que el Centro Regional paga fuera del programa | Cuáles son |
+| Restar | Los gastos de una sola vez, como un aparato que se compra una sola vez | Por qué cada uno no se va a necesitar otra vez |
 
-El estado mantiene [una lista de lo que se paga fuera del programa](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf), donde aparecen por ejemplo los copagos del seguro. Sacarlos del presupuesto de autodeterminación no significa perder esos beneficios; simplemente se cubren con otros fondos.
+El estado tiene [una lista de lo que se paga fuera del programa](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf). Los copagos del seguro están en ella. La persona no pierde esos servicios. Se pagan con otros fondos.
 
 ## Por qué «autorizado» importa más que «gastado»
 
-Una autorización es la aprobación por escrito del Centro Regional para pagar un servicio (nuestra guía sobre la [autorización de compra de servicios](/es/blog/regional-center-purchase-of-service-authorization) explica cómo funciona). En la práctica, muchas veces quedan horas aprobadas sin usar porque a la agencia le faltó personal o porque su ser querido estuvo enfermo. Aunque esas horas nunca se hayan trabajado, sí fueron autorizadas, y por eso corresponden a la cifra inicial.
+Una autorización es la aprobación del Centro Regional para pagar un servicio. Nuestra guía sobre la [autorización de compra de servicios](/es/blog/regional-center-purchase-of-service-authorization) explica cómo funciona. A veces hay horas aprobadas que nadie llega a trabajar, porque a la agencia le falta personal o porque la persona está enferma. Esas horas de todos modos se autorizaron, así que deben estar en la cifra inicial.
 
-Conviene revisar este punto con lupa, porque el propio formulario puede confundir. El [formulario del presupuesto](https://www.dds.ca.gov/wp-content/uploads/2023/11/Individual_Budget_Calculation_Certification_Tool_11.22.2023.docx) del estado, con fecha de noviembre de 2023, todavía abre preguntando cuánto se *gastó*, ya que se elaboró antes del cambio legal de 2025 que fijó como punto de partida lo *autorizado*. Luego incluye una segunda tabla para volver a sumar los servicios que se pagaron por menos de 12 meses, con ejemplos como un inicio a mitad del año, una enfermedad larga o la falta de un proveedor disponible.
+Vale la pena revisar esto, porque los documentos pueden empezar en otro punto. El [formulario del presupuesto](https://www.dds.ca.gov/wp-content/uploads/2023/11/Individual_Budget_Calculation_Certification_Tool_11.22.2023.docx) del estado, con fecha de noviembre de 2023, comienza con cuánto se *gastó*. El formulario es anterior al cambio de la ley de 2025, que ahora parte de lo que se autorizó. Una segunda tabla vuelve a sumar los servicios que se pagaron durante menos de 12 meses. Sus ejemplos incluyen un servicio que empezó a mitad del año, una enfermedad larga y un proveedor que no estaba disponible.
 
-Si alguien deja esa segunda tabla en blanco por descuido, el presupuesto final sale demasiado bajo. Pida verla siempre, aunque nadie en la reunión la mencione.
+Si esa segunda tabla se deja en blanco por error, el presupuesto sale demasiado bajo. Así que pida verla, aunque nadie la mencione.
 
-## Un ejemplo paso a paso con números inventados
+## Un ejemplo con números inventados
 
-Para ver cómo funciona la aritmética en la práctica, veamos un caso totalmente ficticio. Daniel no es una persona real y estas tarifas son inventadas; no sirven para calcular ni predecir cuál debería ser el presupuesto de su familia.
+Estos números son inventados y solo sirven para mostrar las cuentas. Daniel no es una persona real, y las tarifas no son tarifas reales. No dicen nada sobre cuál debería ser el presupuesto de usted.
 
-Imaginemos que Daniel tiene 27 años y alquila su propio apartamento. Durante todo el año estuvo autorizado para recibir asistencia personal y Servicios de Vida Independiente (ILS). Sin embargo, su agencia de ILS se quedó sin personal durante cuatro meses, así que en realidad solo recibió ocho meses de visitas. El Centro Regional también pagó una rampa y algunos copagos del seguro. En su última reunión, el equipo acordó que necesita diez horas adicionales al mes para participar en actividades de la comunidad.
+Daniel tiene 27 años y alquila un apartamento. Tuvo autorización para recibir asistencia personal y Servicios de Vida Independiente (ILS) todo el año. Su agencia de ILS no tuvo personal durante cuatro meses, así que solo recibió ocho meses de ILS. El Centro Regional también pagó una rampa y algunos copagos del seguro. En su última reunión, el equipo acordó que necesita diez horas más al mes para salir y participar en la comunidad.
 
 | Línea (todas las cifras son inventadas) | Cuenta | Cantidad |
 |---|---|---|
@@ -96,57 +98,57 @@ Imaginemos que Daniel tiene 27 años y alquila su propio apartamento. Durante to
 | Restar: rampa, gasto de una sola vez | | - $3,000 |
 | **Presupuesto anual (inventado)** | | **$45,600** |
 
-Fíjese bien en la línea de los ILS. Por la falta de personal de la agencia, Daniel solo recibió $8,000 en servicios y dejó de recibir $4,000. Si alguien hubiera contado únicamente lo que se entregó en vez de lo autorizado, su presupuesto habría bajado a $41,600, es decir, $4,000 menos por horas que el Centro Regional ya había aprobado.
+Ahora mire la línea de los ILS. Daniel recibió $8,000 de esa cantidad y le faltaron $4,000. Si alguien hubiera contado solo lo que se le dio, su presupuesto sería de $41,600. Eso es $4,000 menos, por horas que el Centro Regional ya había aprobado.
 
-Usamos exactamente estos mismos $45,600 en nuestro [ejemplo de plan de gastos](/es/blog/self-determination-spending-plan-example-adult) para mostrar cómo se traduce un presupuesto anual en apoyos concretos.
+Usamos los mismos $45,600 en nuestro [ejemplo de plan de gastos](/es/blog/self-determination-spending-plan-example-adult), que muestra cómo se podrían gastar.
 
-## ¿Qué puede hacer que el presupuesto suba o baje?
+## ¿Qué puede hacer que la cifra suba o baje?
 
-Una vez que existe una cifra base, el equipo de planificación todavía puede ajustarla hacia arriba o hacia abajo, siempre que se cumplan dos condiciones: que hayan cambiado las necesidades, las circunstancias o los recursos de la persona, y que el Centro Regional hubiera aplicado ese mismo cambio en los servicios tradicionales. El motivo específico del ajuste debe quedar anotado en el IPP.
+El equipo de planificación puede ajustar el resultado, hacia arriba o hacia abajo. Se tienen que cumplir dos cosas. Que las necesidades, las circunstancias o los recursos de la persona hayan cambiado. Y que el Centro Regional hubiera hecho el mismo cambio en los servicios tradicionales. El equipo tiene que escribir el motivo específico en el IPP.
 
-El estado señala algunos casos frecuentes en los que corresponde hacer un ajuste:
+El estado da estos ejemplos:
 
-- cambió recientemente la situación de vivienda de la persona
-- un servicio que recibía antes ya no hace falta
-- un servicio del IPP no se utilizó por una enfermedad o por falta de proveedores
-- la persona ahora califica para otro programa público que cubre esa necesidad
+- la situación de vivienda de la persona cambió hace poco
+- un servicio que recibía antes ya no se necesita
+- un servicio del IPP no se usó por una enfermedad o por falta de proveedores
+- la persona ahora califica para otro programa público que cubre la necesidad
 
-Las tarifas también pueden mover la cifra. De acuerdo con [una carta del estado de 2022](https://www.dds.ca.gov/wp-content/uploads/2022/09/Self_Determination_Program_Adjustments_to_Individual_Budget_09152022.pdf) que sigue vigente, el presupuesto se puede ajustar cuando aumenta el salario mínimo de California o cuando sube o baja la tarifa de alguno de los servicios incluidos en la cuenta.
+Las tarifas también pueden influir. Según [una carta del estado de 2022](https://www.dds.ca.gov/wp-content/uploads/2022/09/Self_Determination_Program_Adjustments_to_Individual_Budget_09152022.pdf) que sigue vigente, un presupuesto se puede ajustar cuando sube el salario mínimo del estado. Lo mismo pasa cuando sube o baja la tarifa de un servicio que se usó en la cuenta.
 
-Hay un par de costos del programa que funcionan de otra manera y no aumentan el presupuesto. El presupuesto no sube para pagar a un facilitador independiente (el apoyo opcional que orienta a las familias dentro del SDP). En cambio, el proveedor de Servicios de Gestión Financiera (FMS), encargado de los pagos y la nómina, no sale de su presupuesto: el Centro Regional cubre el costo completo del FMS por separado.
+Algunos costos no aumentan el presupuesto. El presupuesto no crece para cubrir a un facilitador independiente, el ayudante opcional que le orienta durante el programa. El proveedor de Servicios de Gestión Financiera (FMS), que paga las cuentas, va aparte. El Centro Regional paga el costo completo del FMS, fuera del presupuesto de la persona.
 
-## Cinco cosas que conviene revisar antes de firmar
+## Revise esto antes de firmar
 
-Aunque el Centro Regional hace la cuenta y certifica el presupuesto, usted no tiene por qué aceptar el total sin revisarlo. Tómese el tiempo de repasar línea por línea:
+El Centro Regional hace la cuenta y la certifica. De todos modos, usted puede revisarla línea por línea:
 
-1. **Pida la lista completa de los 12 meses.** Solicite a su coordinador de servicios todas las autorizaciones y verifique que no falte ningún servicio.
-2. **Compare las horas con el IPP.** Busque servicios aprobados que comenzaron tarde, se dieron solo en parte o nunca llegaron a prestarse.
-3. **Revise las necesidades recién acordadas.** Si el equipo ya aprobó un apoyo adicional, debe aparecer en su propia línea.
+1. **Consiga la lista de los 12 meses.** Pídale a su coordinador de servicios todas las autorizaciones y revise que no falte ningún servicio.
+2. **Compare las horas con el IPP.** Busque servicios que se aprobaron pero que se dieron tarde, solo en parte o nunca.
+3. **Busque las necesidades nuevas.** Si el equipo acordó algo, debería tener su propia línea.
 4. **Cuestione las restas.** Un gasto que se repite cada año no es un gasto de una sola vez.
-5. **Confirme las tarifas aplicadas.** Pregunte exactamente qué tarifa se usó en cada servicio y a partir de qué fecha.
+5. **Pregunte qué tarifa se usó** para cada servicio, y desde qué fecha.
 
-Siempre que haga estas preguntas, pida las respuestas por escrito para tener un respaldo claro.
+Pida las respuestas por escrito.
 
-## ¿Qué hacer si sigue pensando que la cifra está mal?
+## Si todavía piensa que la cifra está mal
 
-No firme el presupuesto como aceptado si las cuentas no le cuadran. Dígale a su coordinador de servicios con qué línea específica no está de acuerdo y solicite la decisión del Centro Regional por escrito en un Aviso de acción (NOA). Su ser querido tiene exactamente el mismo derecho a apelar que cualquier otro cliente del Centro Regional.
+No firme el presupuesto como si estuviera de acuerdo. Dígale a su coordinador de servicios con qué línea no está de acuerdo y pida la decisión del Centro Regional en un Aviso de acción (NOA) por escrito. La persona tiene el mismo derecho a apelar que cualquier otro cliente del Centro Regional.
 
-Usted dispone de 60 días a partir de la fecha en que recibe el aviso para presentar una apelación. Si el Centro Regional planea reducir o terminar un servicio que ya recibe y usted desea que continúe mientras se resuelve la apelación, deberá enviarla o entregarla dentro de los 30 días posteriores a recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor. Si busca respaldo para atravesar ese proceso, consulte nuestra guía sobre [ayuda gratuita de defensa en el Condado de Los Ángeles](/es/blog/free-advocacy-help-los-angeles-county).
+Usted tiene 60 días para apelar, a partir del día en que recibió el aviso. Si el Centro Regional va a reducir o terminar un servicio que usted ya recibe y usted quiere que continúe durante la apelación, su apelación tiene que enviarse o recibirse dentro de los 30 días después de recibir el aviso, y a más tardar en la fecha en que el cambio entre en vigor. Puede obtener [ayuda gratuita de defensa en el Condado de Los Ángeles](/es/blog/free-advocacy-help-los-angeles-county).
 
 ## Preguntas frecuentes
 
-**¿IHSS cuenta dentro del presupuesto de autodeterminación?** No. Los Servicios de Apoyo en el Hogar (IHSS) son un programa público independiente. [La orientación del estado](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf) aclara que los participantes recurren primero a programas genéricos como IHSS y que su costo no forma parte del presupuesto individual del SDP.
+**¿IHSS cuenta en el presupuesto de autodeterminación?** No. Los Servicios de Apoyo en el Hogar (IHSS) son un programa público aparte. [La orientación del estado](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf) dice que los participantes usan primero programas como este, y que el costo de esos programas no forma parte del presupuesto individual.
 
-**¿Se puede volver a calcular el presupuesto a mitad del año?** Sí, siempre que cambien las necesidades, las circunstancias o los recursos de la persona. De lo contrario, la ley indica que el presupuesto se calcula como máximo una vez en cualquier período de 12 meses, y el equipo lo revisa cada año.
+**¿Se puede volver a calcular el presupuesto a mitad del año?** Sí, si cambian las necesidades, las circunstancias o los recursos. Si no, la ley dice que se calcula no más de una vez en cualquier período de 12 meses. El equipo lo revisa cada año.
 
-**¿Recibiremos más dinero por entrar al programa?** No por el simple hecho de inscribirse. El monto debe reflejar lo que el Centro Regional habría financiado en servicios tradicionales. Lo que sí cambia de fondo es el grado de flexibilidad y decisión que tiene la persona sobre cómo usar esos fondos.
+**¿Recibiremos más dinero por entrar al programa?** No por el solo hecho de entrar. La cantidad tiene que basarse en lo que el Centro Regional habría pagado en servicios tradicionales. Lo que cambia es cuánto puede decidir la persona sobre cómo se gasta.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-Preferimos ser claros desde el principio sobre lo que podemos y no podemos hacer aquí: en Bism no calculamos presupuestos, no los aprobamos ni podemos adelantar cuál será el suyo. Eso corresponde exclusivamente al Centro Regional, y si los números no le parecen correctos, la primera persona a quien acudir es su coordinador de servicios.
+Bism no puede calcular un presupuesto, aprobarlo ni decirle cuál será el suyo. Eso le corresponde al Centro Regional. Si las cifras parecen estar mal, la primera persona a quien preguntar es su coordinador de servicios.
 
-Donde sí podemos acompañarle es en el apoyo del día a día. En Bism Supported Living somos un proveedor vendorizado por el Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) e ILS en todo el Condado de Los Ángeles, y también acompañamos a adultos que participan en el Programa de Autodeterminación. Con gusto empezamos a planificar junto con usted incluso antes de que se aprueben oficialmente su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita.
+En lo que sí podemos ayudar es en el apoyo mismo. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita.
 
-Cuando quiera conversar sobre cómo organizar el apoyo, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

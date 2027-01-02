@@ -3,10 +3,10 @@ number: 49
 slug: "letter-requesting-supported-living-services"
 lang: es
 title: "Cómo pedirle por escrito los servicios de vida con apoyo a su Centro Regional (con una carta de ejemplo)"
-description: "Carta de ejemplo lista para usar para pedirle SLS o ILS a su Centro Regional: qué incluir, cómo enviarla y qué debe hacer el Centro Regional después."
+description: "Carta de ejemplo para pedirle SLS o ILS a su Centro Regional: qué incluir, cómo enviarla y qué tiene que hacer el Centro Regional después."
 keyword: "carta al centro regional para pedir vida con apoyo"
-checked: true
-bismConfirmed: true
+checked: false
+bismConfirmed: false
 version: 1
 translatedFrom: "49-letter-requesting-supported-living-services.md"
 internalLinks:
@@ -23,39 +23,41 @@ internalLinks:
 datePublished: 2026-12-24
 ---
 
-Ya lo conversaron en familia, y su hijo o hija adulto desea recibir Servicios de Vida con Apoyo (SLS) o Servicios de Vida Independiente (ILS). El siguiente paso es comunicárselo al Centro Regional. Aunque una llamada telefónica es válida, enviar una carta o un correo electrónico breve le deja un respaldo claro y con fecha al que puede volver más adelante. En esta guía le explicamos qué incluir, le compartimos una carta de ejemplo que puede copiar y adaptar, y le contamos qué tiene que hacer el Centro Regional en cuanto la reciba.
+Puede pedir Servicios de Vida con Apoyo (SLS) o Servicios de Vida Independiente (ILS) por teléfono al Centro Regional. Con un correo electrónico o una carta breve queda constancia de lo que pidió y cuándo.
 
-Si quiere ver el recorrido completo de principio a fin, consulte [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services).
+El modelo de abajo está escrito en primera persona para que quien solicite los servicios pueda adaptarlo con sus propias palabras.
+
+Para ver todo el proceso de principio a fin, consulte [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services).
 
 ## Por qué hacer la solicitud por escrito
 
-Los servicios se añaden oficialmente por medio del Plan del Programa Individual (IPP), el documento escrito donde quedan registradas las metas, los servicios y los apoyos de su ser querido. Como señala Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad), cuando usted pide un servicio, en realidad está solicitando que se actualice el IPP para incluirlo.
+Los servicios se agregan por medio del Plan del Programa Individual (IPP), el plan escrito que indica las metas, los servicios y los apoyos de la persona. Disability Rights California (organización sin fines de lucro que defiende legalmente los derechos de las personas con discapacidad) señala que, cuando usted pide un servicio, en realidad está pidiendo que se cambie el IPP para incluirlo.
 
-Usted tiene derecho a pedir una reunión del IPP en cualquier momento. El Centro Regional debe realizarla dentro de los 30 días posteriores a su solicitud, o dentro de 7 días si existe urgencia por la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar. Como esos días empiezan a contarse en el momento en que presenta la solicitud, un correo electrónico o una carta con fecha deja bien claro el punto de partida. Asegúrese de guardar una copia.
+Usted puede pedir una reunión del IPP en cualquier momento. El Centro Regional tiene que realizarla dentro de los 30 días después de su solicitud, o dentro de 7 días si es urgente para la salud y la seguridad de la persona o para que pueda seguir viviendo en su hogar. Esos días se cuentan desde que se presenta la solicitud, así que un correo electrónico o una carta con fecha deja claro el punto de partida. Guarde una copia.
 
 ## Quién debe enviarla
 
-Los servicios pertenecen al adulto, así que la solicitud es suya. La ley permite que la propia persona pida una reunión del IPP, y también permite que la soliciten sus padres, su tutor (conservator) o su representante autorizado cuando corresponda. Disability Rights California aconseja pedir ayuda a familiares o amigos para redactar la carta. Si su ser querido puede firmarla, deje que la firme. Y si usted escribe como padre, madre o tutor, indíquelo con claridad y centre la carta en lo que su ser querido desea.
+Los servicios son del adulto, así que la solicitud es suya. La ley le permite a la persona pedir una reunión del IPP, y también permite que la pidan sus padres, su tutor (conservator) o su representante autorizado cuando sea apropiado. Disability Rights California sugiere pedirles a familiares o amigos que ayuden a escribir la carta. Si su ser querido puede firmarla, deje que la firme. Si usted escribe como padre, madre o tutor, dígalo, y escriba sobre lo que quiere la persona.
 
 ## Qué incluir
 
-Procure que no pase de una página, con un tono claro y directo. Esto es lo esencial:
+Que no pase de una página. Lo esencial:
 
-- **El nombre completo y la fecha de nacimiento de la persona**, para que el Centro Regional ubique el expediente sin demora.
-- **El servicio exacto que pide, por su nombre.** «Servicios de Vida con Apoyo (SLS)» o «Servicios de Vida Independiente (ILS)».
-- **El motivo, con las propias palabras de la persona.** Una o dos oraciones que describan la vida que desea llevar.
-- **Qué apoyo necesita en el día a día.** Unos cuantos ejemplos concretos de una jornada normal ayudan mucho más que poner simplemente «necesita apoyo».
-- **La solicitud de una reunión del IPP** y, si es urgente, la razón, para que el Centro Regional sepa por qué aplica el plazo de 7 días.
-- **Alguien con autoridad para decidir en la reunión.** Disability Rights California sugiere avisar con anticipación al Centro Regional qué va a pedir y solicitar que asista alguien que pueda aprobar o denegar la solicitud.
-- **Una agencia, si ya tiene una en mente.** La ley exige que el Centro Regional tome en cuenta el proveedor que la persona elija. Si todavía no ha escogido uno, pida una lista de agencias.
-- **Idioma y formato de la reunión.** El Centro Regional tiene la obligación de comunicarse en el idioma preferido durante toda la planificación y de entregar el plan en ese mismo idioma. También debe realizar la reunión de forma remota si usted lo pide.
+- **El nombre completo y la fecha de nacimiento de la persona**, para que el Centro Regional pueda encontrar su expediente.
+- **Lo que pide, por su nombre.** «Servicios de Vida con Apoyo (SLS)» o «Servicios de Vida Independiente (ILS)».
+- **Por qué, con las propias palabras de la persona.** Una o dos oraciones sobre la vida que quiere.
+- **Qué ayuda necesita.** Unos cuantos ejemplos concretos de un día normal sirven más que «necesita apoyo».
+- **Una solicitud de reunión del IPP** y, si es urgente, el motivo, para que el Centro Regional vea por qué se aplica el plazo de 7 días.
+- **Alguien que pueda decidir en la reunión.** Disability Rights California sugiere decirle al Centro Regional con anticipación lo que usted va a pedir, y pedir que esté presente alguien que pueda decir que sí o que no.
+- **Una agencia, si ya tiene una en mente.** La ley exige que el Centro Regional tome en cuenta el proveedor que la persona elija. Si todavía no tiene una, pida una lista.
+- **Idioma y formato.** El Centro Regional tiene que comunicarse en el idioma preferido durante la planificación y entregar el plan en ese idioma. También tiene que hacer la reunión a distancia si usted lo pide.
 - **Quién debe recibir los documentos.** La persona puede pedir que un representante designado, como uno de los padres u otro familiar, reciba un aviso por escrito de cada reunión del IPP y de cada Aviso de acción (NOA).
 
-Algo que suele dar mucha tranquilidad a las familias: no necesita tener una vivienda antes de pedir SLS. Puede iniciar el proceso antes de encontrar apartamento o casa, y los SLS pueden incluir acompañamiento para elegir un hogar y mudarse.
+No necesita tener vivienda antes de pedir SLS. Puede empezar el proceso antes de encontrar una vivienda. Los SLS pueden incluir ayuda para elegir una vivienda y mudarse.
 
 ## Carta de ejemplo
 
-Copie este texto en un correo electrónico o en una carta y reemplace todo lo que aparece entre paréntesis. Borre las líneas que no apliquen a su situación.
+Cópiela en un correo electrónico o en una carta y reemplace todo lo que está entre paréntesis. Borre las líneas que no apliquen.
 
 > **Asunto:** Solicitud de una reunión del IPP sobre Servicios de Vida con Apoyo para (nombre completo)
 >
@@ -89,34 +91,34 @@ Copie este texto en un correo electrónico o en una carta y reemplace todo lo qu
 > (nombre en letra de molde, teléfono, correo electrónico)
 > (Si alguien ayudó: Escrita con la ayuda de (nombre, parentesco).)
 
-**¿Quiere pedir ILS en su lugar?** En el primer párrafo, pida «agregar Servicios de Vida Independiente (ILS) a mi plan», reemplace «Quiero vivir en mi propio hogar» por la meta de su ser querido expresada con sus propias palabras, y describa las habilidades que desea aprender, por ejemplo: «Quiero aprender a tomar el autobús para ir al trabajo y a hacer un presupuesto semanal». Recuerde que los ILS se pueden recibir mientras la persona vive con su familia. Consulte [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) para saber qué llevar.
+**Para pedir ILS:** en el primer párrafo, pida «agregar Servicios de Vida Independiente (ILS) a mi plan», reemplace «Quiero vivir en mi propio hogar» por la meta de su ser querido con sus propias palabras, y describa las habilidades que quiere aprender, por ejemplo: «Quiero aprender a tomar el autobús para ir al trabajo y a hacer un presupuesto semanal». Los ILS se pueden brindar mientras la persona vive con su familia. Consulte [cómo prepararse para su reunión del IPP](/es/blog/ipp-meeting-ask-for-sls-ils) para saber qué llevar.
 
 ## Cómo enviarla
 
-- Envíela por correo electrónico a su coordinador de servicios (o por correo postal) y guarde una copia con la fecha de envío.
-- Si pasa aproximadamente una semana sin respuesta, llame para preguntar cuándo se programará la reunión. Si aun así no logra que le respondan, revise [qué hacer cuando su coordinador de servicios no responde](/es/blog/service-coordinator-not-responding).
-- Anote la fecha en su calendario en cuanto se la confirmen e invite a quienes su ser querido quiera tener a su lado. Nuestra guía sobre [cómo llevar a un defensor a su reunión del IPP](/es/blog/bringing-an-advocate-to-your-ipp-meeting) puede ayudarle a preparar a una persona de apoyo.
+- Envíela por correo electrónico a su coordinador de servicios, o por correo postal, y guarde una copia con la fecha en que la envió.
+- Si no ha recibido respuesta en más o menos una semana, llame y pregunte cuándo será la reunión. Si aun así no consigue una respuesta, consulte [qué hacer cuando su coordinador de servicios no responde](/es/blog/service-coordinator-not-responding).
+- Anote la fecha de la reunión en su calendario en cuanto la tenga, e invite a quien la persona quiera que esté. Nuestra guía sobre [cómo llevar a un defensor a su reunión del IPP](/es/blog/bringing-an-advocate-to-your-ipp-meeting) puede ayudarle a preparar a una persona de apoyo.
 
 ## Qué pasa después de enviarla
 
-En la reunión, el Centro Regional y la persona (o su tutor o representante) deciden juntos qué se incorpora al plan. Al terminar la reunión, el Centro Regional debe entregar a la persona una lista, por escrito o en formato electrónico, de los servicios acordados junto con la fecha de inicio, la frecuencia, la duración y el proveedor, si ya se conocen. Si el equipo no llega a un acuerdo en ese momento, debe realizarse otra reunión dentro de 15 días, o más adelante si usted pide más tiempo.
+En la reunión, el Centro Regional y la persona (o su tutor o su representante) deciden juntos qué se incluye en el plan. Al final de la reunión, el Centro Regional tiene que darle a la persona una lista, por escrito o en formato electrónico, de los servicios acordados y, si se saben, la fecha de inicio, con qué frecuencia y por cuánto tiempo, y el proveedor. Si el equipo no llega a un acuerdo en la reunión, se tiene que realizar otra reunión dentro de 15 días, o más adelante si usted pide más tiempo.
 
-Cuando una solicitud de SLS avanza, el Centro Regional organiza y paga una evaluación de SLS, que suele realizar la agencia que usted eligió. La persona (o su tutor, si tiene uno) firma el IPP. Si usted no está de acuerdo con una parte del documento, puede anotarlo en el mismo plan, y las partes con las que sí coincide pueden empezar de todas formas.
+Si una solicitud de SLS sigue adelante, el Centro Regional organiza y paga una evaluación de SLS, que por lo general hace la agencia que usted elija. La persona (o su tutor, si tiene uno) firma el IPP. Si no está de acuerdo con una parte, puede indicarlo en el plan, y las partes con las que sí está de acuerdo pueden comenzar de todos modos.
 
-Si el Centro Regional niega su solicitud, debe contar con su consentimiento por escrito (como un IPP firmado) o enviarle un Aviso de acción por escrito que explique los motivos y sus derechos de apelación. Una vez que decide negar un servicio nuevo, tiene cinco días hábiles para enviar ese aviso. Actúe pronto: usted tiene 60 días a partir del día en que recibe el aviso para apelar. Nuestra guía sobre [qué hacer si le niegan los SLS](/es/blog/sls-denied-regional-center) explica con claridad sus opciones.
+Si el Centro Regional le dice que no a su solicitud, tiene que contar con su acuerdo por escrito (como un IPP firmado) o enviarle un Aviso de acción por escrito que explique las razones y sus derechos de apelación. Después de decidir negar un servicio nuevo, tiene que enviar ese aviso dentro de cinco días hábiles. Actúe rápido. Usted tiene 60 días para apelar, a partir del día en que recibió el aviso. Nuestra guía sobre [qué hacer si le niegan los SLS](/es/blog/sls-denied-regional-center) explica sus opciones.
 
 ## Preguntas frecuentes
 
-**¿La solicitud tiene que ser por escrito?** No, puede hacerla por teléfono o en persona. Ponerla por escrito simplemente le da un comprobante con fecha de cuándo hizo el pedido, lo cual importa porque los plazos de 30 días y de 7 días empiezan a correr desde esa solicitud.
+**¿La solicitud tiene que ser por escrito?** No. Puede pedirlo por teléfono o en persona. Hacerlo por escrito simplemente le da un registro con fecha de cuándo lo pidió, y eso importa porque los plazos de 30 días y de 7 días se cuentan desde la solicitud.
 
-**¿Uno de los padres puede enviar la carta en nombre de su hijo o hija adulto?** La ley permite que los padres, un tutor o un representante autorizado pidan una reunión del IPP cuando sea apropiado. Como los servicios pertenecen al adulto, escriba sobre lo que desea la persona y, si puede, pídale que también firme.
+**¿Uno de los padres puede enviar la carta en nombre de su hijo adulto o su hija adulta?** La ley permite que los padres, un tutor o un representante autorizado pidan una reunión del IPP cuando sea apropiado. Como los servicios son del adulto, escriba sobre lo que quiere la persona y, si puede, pídale que también firme.
 
-**¿Y si todavía no sabemos qué agencia queremos?** Pida una lista en la misma carta. Luego podrá entrevistar a varias agencias, elegir con calma y cambiar de proveedor más adelante si no resulta la mejor opción.
+**¿Y si todavía no sabemos qué agencia queremos?** Pida una lista en la carta. Puede elegir una agencia más adelante, entrevistar a varias y cambiar de proveedor si no funciona.
 
-## Cómo acompañamos a las familias en Bism
+## Cómo puede ayudar Bism
 
-En Bism Supported Living somos un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS, y acompañamos a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman); si a su familia la atiende otro Centro Regional, solo hace falta que ese centro acepte usar nuestros servicios, y nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
-Si desea que Bism sea su agencia, puede incluir el nombre de Bism directamente en su carta como la agencia elegida, y podemos iniciar la evaluación tan pronto como el Centro Regional la autorice. Para empezar, complete el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Si quiere que Bism sea la agencia, puede nombrar a Bism en la carta como la agencia que eligió. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
-*Este artículo ofrece información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
+*Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*
