@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/sls-denied-regional-center"
     text: "phải làm gì nếu dịch vụ SLS bị từ chối hoặc bị cắt giảm"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Có những gia đình được nói rằng hành vi của người thân mình là «quá sức» đối với sống có hỗ trợ. Có những gia đình khác đã thấy con em mình phải rời một nơi ở sau vài tháng khó khăn, và tự hỏi liệu một ngôi nhà riêng có còn là điều có thể.
+Nếu sau một lần khủng hoảng, người thân của quý vị đã phải dọn đi, có lẽ gia đình muốn biết lần này sẽ khác trước ra sao. Ai nhận ra những dấu hiệu ban đầu khi người đó cần giúp? Dù ngày hay đêm, nhân viên có thể gọi cho ai?
 
 Bài hướng dẫn này nói về việc ai soạn từng phần của kế hoạch, các dịch vụ khủng hoảng ở Quận Los Angeles, các số điện thoại mà các nguồn chính thức đưa ra, và những câu nên hỏi một cơ quan. Bài viết không đưa ra lời khuyên lâm sàng, y tế hay về hành vi: những lời khuyên đó đến từ chính bác sĩ và các chuyên viên về hành vi của người đó.
 
@@ -114,10 +115,10 @@ Nếu nhu cầu đã thay đổi, quý vị có thể yêu cầu họp IPP bất
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận.
 
-Hãy cho chúng tôi biết về người thân của quý vị, kể cả sự hỗ trợ họ cần và mọi kế hoạch đã có. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Hãy cho chúng tôi biết về người thân của quý vị, kể cả sự hỗ trợ họ cần và mọi kế hoạch đã có. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

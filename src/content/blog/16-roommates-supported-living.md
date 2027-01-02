@@ -19,11 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "our supported living services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Many families start thinking about a supported living roommate for one simple reason: rent in Los Angeles is high. Others hope a housemate will bring friendship. Some adults want a place all to themselves, and that is fine too.
-
-If you or your adult child is moving into Supported Living Services (SLS), this guide covers whether a roommate is required, the pros and cons, how matching works, what to ask a possible housemate, and what to do if things stop working.
+You don't need a roommate to receive Supported Living Services (SLS). Sharing rent can help in Los Angeles, but sharing a home also means sorting out everyday questions. How quiet do you like it at night? How often do friends come over?
 
 ## Is a roommate required in supported living?
 
@@ -62,7 +61,7 @@ Bism offers roommate matching as part of its SLS services.
 
 This part surprises some families. Even when two people share a home, each person has their own Individual Program Plan (IPP) and their own SLS support plan. Support hours come from each person's own assessed needs. Two SLS users who live together will usually have the same SLS agency, and shared chores like cooking and laundry may be split between their hours. If one roommate needs more help, that does not reduce the other roommate's say in their own life.
 
-The home belongs to the people who live there: a home they own or rent and control as their own. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+The home belongs to the people who live there: a home they own or rent and control as their own. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Compatibility questions to ask before moving in
 
@@ -115,7 +114,7 @@ If you have concerns about the agency's role, remember that you can change your 
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale. Roommate matching is part of [our supported living services](/#services). Our staff speak English, Spanish and Vietnamese.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale. Roommate matching is part of [our supported living services](/#services). Our staff speak English, Spanish and Vietnamese.
 
 To talk about supported living or roommate matching, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to your IPP.
 

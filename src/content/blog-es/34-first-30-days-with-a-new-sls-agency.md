@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-El plan está aprobado, la agencia ya está elegida y la mudanza está cerca. Comenzar con una agencia de vida con apoyo es emocionante, y el primer mes también puede traer incertidumbre. ¿Quién viene y cuándo? ¿A quién llama usted de noche? ¿Qué debería estar listo desde antes?
+Antes del primer turno, pida nombres y horarios. ¿Quién vendrá, a qué hora y a quién puede llamar si nadie llega? Guarde esos datos donde pueda encontrarlos de noche.
 
 No encontramos ninguna regla que fije un plan de 30 días para una nueva agencia de Servicios de Vida con Apoyo (SLS). Lo que sí establecen las reglas del estado y los propios estándares de los Centros Regionales son algunas obligaciones con fechas, y un conjunto de derechos que importan más en las primeras semanas. Esta guía los pone en orden, junto con lo que la familia puede pedir y las señales de alerta ante las que conviene actuar.
 
@@ -48,7 +49,7 @@ Algunos puntos prácticos:
 
 - El número al que se puede llamar a cualquier hora, y quién contesta
 - Qué hacer en caso de incendio, terremoto o emergencia médica
-- Dónde se guardan la información médica y los contactos de emergencia
+- Dónde se guardan la información médica y los contactos de emergencia dentro de la casa
 
 ## De la segunda a la cuarta semana: la adaptación
 
@@ -99,10 +100,10 @@ Si más adelante el Centro Regional reduce o termina los servicios, consulte [qu
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

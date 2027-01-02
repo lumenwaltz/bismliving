@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/blog/who-pays-for-supported-living"
     text: "ai trả tiền cho sống có hỗ trợ"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Những gia đình không chọn nhà tập thể có thể nghe Trung tâm khu vực nói đến hai lựa chọn khác. Ở lựa chọn thứ nhất, con em quý vị sống với một gia đình khác, trong nhà của gia đình đó. Ở lựa chọn thứ hai, con em quý vị sống trong nhà riêng của mình, và có người đến tận nhà để hỗ trợ.
+Quý vị muốn ở chung với một gia đình khác hay muốn nhân viên đến giúp tại nhà riêng?
 
-Lựa chọn thứ nhất là nhà gia đình dành cho người lớn (adult family home), được sắp xếp qua một Cơ Quan Nhà Gia Đình (Family Home Agency). Lựa chọn thứ hai là sống có hỗ trợ. Cả hai đều là hình thức sống tại nhà, và cả hai đều được lên kế hoạch qua Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP). Bài hướng dẫn này so sánh hai lựa chọn cạnh nhau. Bài viết không khuyên chọn bên nào: lựa chọn đúng tùy thuộc vào từng người.
+Cơ Quan Nhà Gia Đình (Family Home Agency) thu xếp cho quý vị đến sống với một gia đình khác trong mô hình nhà gia đình dành cho người lớn (adult family home). Với dịch vụ sống có hỗ trợ, nhân viên đến căn nhà quý vị thuê hoặc sở hữu. Quý vị có thể bàn về cả hai cách trong buổi họp Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan, hoặc IPP).
 
 ## Nhà gia đình dành cho người lớn là gì
 
@@ -86,8 +87,8 @@ Với nhà gia đình dành cho người lớn, quy định của tiểu bang gh
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ, và chúng tôi giúp tìm người ở chung phù hợp. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ, và chúng tôi giúp tìm người ở chung phù hợp. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

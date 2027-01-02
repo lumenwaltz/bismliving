@@ -49,9 +49,14 @@ sources:
     url: "https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Hãy chọn mô hình FMS trước, rồi gọi cho ít nhất hai công ty có phục vụ Trung tâm khu vực của quý vị và hỏi mỗi nơi cùng những câu hỏi như nhau. Công ty hợp nhất là nơi đang nhận người mới, trả được cho mọi khoản trong bản kế hoạch nháp của quý vị, trả tiền theo một lịch mà quý vị xem được, và có người trả lời khi quý vị gọi. Sau này quý vị vẫn có thể đổi công ty.
+Chọn mô hình FMS trước, rồi gọi cho ít nhất hai công ty làm việc với Trung tâm khu vực của quý vị. Hãy hỏi mỗi nơi cùng những câu sau.
+
+Công ty có đang nhận khách mới không? Có chi trả được tất cả các khoản trong bản dự thảo kế hoạch của tôi không? Tôi có thể xem lịch trả tiền không? Nếu ngân phiếu có vấn đề thì tôi liên lạc với ai?
+
+Sau này quý vị vẫn có thể đổi công ty.
 
 FMS là viết tắt của financial management service, tức là Dịch Vụ Quản Lý Tài Chính. Đây là công ty dùng ngân sách để trả tiền cho các nhà cung cấp trong Chương Trình Tự Quyết (Self-Determination Program, SDP), và [mọi người trong chương trình đều phải có một FMS](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). Trong một [cuộc thăm dò năm 2025 của Trung tâm Khu vực Harbor (Harbor Regional Center)](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf), chỉ có 56 phần trăm số người hài lòng khi làm việc với FMS của mình, là điểm thấp nhất trong các mục được hỏi. Cuộc thăm dò đó chỉ có 52 người trả lời, tất cả thuộc cùng một trung tâm.
 

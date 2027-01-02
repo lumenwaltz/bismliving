@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/#faq"
     text: "phần Câu hỏi thường gặp của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Khi một người lớn khuyết tật phát triển dọn ra khỏi nhà gia đình, có hai lựa chọn thường được nhắc đến trước tiên: nhà tập thể hoặc sống có hỗ trợ. Cả hai đều có thể là lựa chọn tốt. Tuy vậy, hai cách này được tổ chức rất khác nhau, và điều gì phù hợp còn tùy vào từng người.
+Ai quyết định giờ ăn tối, chuyện bạn bè ở lại qua đêm hay việc ở chung với ai?
 
-Bài hướng dẫn này so sánh sống có hỗ trợ với sống trong nhà tập thể (group home) bằng lời lẽ dễ hiểu. Quý vị sẽ biết ai làm chủ ngôi nhà, tiền thuê nhà và nội quy ra sao, nhân viên khác nhau thế nào, và một số câu hỏi để cả gia đình cùng bàn. Mục đích của chúng tôi không phải là chê nhà tập thể, mà là giúp quý vị chọn lựa với thông tin rõ ràng.
+Khi cân nhắc giữa nhà tập thể (group home) và sống có hỗ trợ, quý vị nên hỏi về những chuyện thường ngày đó, tiền thuê nhà, nội quy và ai sẽ có mặt để phụ giúp.
 
 ## Khác biệt cơ bản
 
@@ -97,7 +98,7 @@ Nếu gia đình quý vị vẫn đang cân nhắc, hãy thử những bước n
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Dịch Vụ Sống Có Hỗ Trợ (SLS) của chúng tôi mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Dịch vụ SLS của chúng tôi gồm hỗ trợ sinh hoạt hằng ngày, phối hợp về hành vi và y tế, hòa nhập cộng đồng và tìm người ở chung phù hợp. Quý vị có câu hỏi? Xin xem [phần Câu hỏi thường gặp của Bism](/vi/#faq).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Dịch Vụ Sống Có Hỗ Trợ (SLS) của chúng tôi mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Dịch vụ SLS của chúng tôi gồm hỗ trợ sinh hoạt hằng ngày, phối hợp về hành vi và y tế, hòa nhập cộng đồng và tìm người ở chung phù hợp. Quý vị có câu hỏi? Xin xem [phần Câu hỏi thường gặp của Bism](/vi/#faq).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể trao đổi với điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP của quý vị.
 

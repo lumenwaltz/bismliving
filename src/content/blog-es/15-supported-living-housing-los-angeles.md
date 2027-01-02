@@ -21,13 +21,12 @@ internalLinks:
   - href: "/es/#faq"
     text: "preguntas frecuentes de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Encontrar un lugar para vivir suele ser la parte más difícil de la vida con apoyo. Puede que ya cuente con el Centro Regional y que ya haya elegido una agencia, y aun así sentirse estancado en una pregunta: ¿dónde va a vivir realmente mi hijo adulto o hija adulta?
+Es posible que ya haya elegido una agencia y todavía esté buscando dónde vivir en Los Ángeles. Empiece por calcular cuánto puede pagar de renta al mes después de apartar dinero para comida, servicios básicos y transporte.
 
-Si usted está buscando vivienda para adultos con discapacidades del desarrollo en Los Ángeles, no es la única familia en esta situación, y no está haciendo nada mal. Rentar en LA es caro. Pero hay opciones reales, y un plan claro hace que la búsqueda sea menos abrumadora.
-
-Esta guía cubre cómo funciona la vivienda en la vida con apoyo, una mirada honesta a los presupuestos, la Sección 8 y la vivienda asequible, los compañeros de vivienda y una lista para elegir una vivienda segura.
+Con esa cifra en mente, considere si le conviene compartir vivienda, solicitar una vivienda asequible o buscar listas de espera abiertas para la Sección 8.
 
 ## Empiece por lo básico: la vivienda es de la persona
 
@@ -130,7 +129,7 @@ Sobre todo, pregúntele a su hijo adulto o hija adulta cómo se siente en ese lu
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestros SLS incluyen ayuda para buscar compañeros de vivienda. Encuentre más respuestas en las [preguntas frecuentes de Bism](/es/#faq).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestros SLS incluyen ayuda para buscar compañeros de vivienda. Encuentre más respuestas en las [preguntas frecuentes de Bism](/es/#faq).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS o ILS al Plan del Programa Individual (IPP).
 

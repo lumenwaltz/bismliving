@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si su hijo, hija, hermano o hermana ya es adulto y tiene una discapacidad del desarrollo, quizás ha oído las palabras «vida con apoyo» en una reunión del Centro Regional y se ha preguntado qué significan en realidad. Tal vez es su ser querido quien pregunta: «¿Cuándo puedo tener mi propio lugar?».
+«¿Cuándo podré tener mi propio lugar?»
 
-Los Servicios de Vida con Apoyo en California (a menudo llamados SLS) giran en torno a esa misma pregunta. Los SLS ayudan a adultos con discapacidades del desarrollo a vivir en un hogar propio (una vivienda que la persona compra o alquila y controla como suya), con un apoyo que se ajusta a su vida. Esta guía explica qué son los SLS, qué pueden incluir, para quién son, cómo se pagan y cómo empezar.
+En California, los Servicios de Vida con Apoyo (SLS) permiten que los adultos con discapacidades del desarrollo vivan en una casa o apartamento que alquilan o que les pertenece. Una persona puede necesitar ayuda para pagar las cuentas a tiempo. Otra puede necesitar que alguien se quede por la noche.
 
 ## ¿Qué son los servicios de vida con apoyo en California?
 
@@ -103,7 +104,7 @@ Con frecuencia, este proceso tarda varios meses, así que empezar temprano ayuda
 
 **¿Las familias pagan los servicios de vida con apoyo en California?** Por lo general, no. Los servicios del Centro Regional normalmente no tienen costo para la familia, aunque el Centro Regional puede preguntar por el seguro u otros recursos. La persona sí paga sus propios gastos de vida, como la renta y la comida.
 
-**¿Mi hijo o hija adulto puede recibir SLS mientras vive conmigo?** Por lo general, no. Los SLS son para una vivienda de la que la persona es dueña o que alquila, no para el hogar de uno de los padres o de un tutor. Si su hijo o hija adulto vive con usted, los Servicios de Vida Independiente (ILS) pueden ser un buen punto de partida. Si su hijo o hija adulto tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención.
+**¿Mi hijo adulto o mi hija adulta puede recibir SLS mientras vive conmigo?** Por lo general, no. Los SLS son para una vivienda de la que la persona es dueña o que alquila, no para el hogar de uno de los padres o de un tutor. Si su hijo adulto o su hija adulta vive con usted, los Servicios de Vida Independiente (ILS) pueden ser un buen punto de partida. Si su hijo adulto o su hija adulta tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención.
 
 **¿Una persona tiene que ser de «alto funcionamiento» para recibir SLS?** No. A una persona no se le deben negar los SLS solo por el tipo o el nivel de su discapacidad. El apoyo se basa en lo que la persona necesita.
 
@@ -111,7 +112,7 @@ Con frecuencia, este proceso tarda varios meses, así que empezar temprano ayuda
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS a adultos neurodivergentes. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Crecemos despacio para que los DSP se queden el tiempo suficiente para conocer de verdad a las personas que apoyan. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS a adultos neurodivergentes. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Crecemos despacio para que los DSP se queden el tiempo suficiente para conocer de verdad a las personas que apoyan. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
 Cuando quiera hablar con nosotros, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS a su IPP.
 

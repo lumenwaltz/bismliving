@@ -67,11 +67,16 @@ image:
   width: 1200
   height: 1144
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
+
+Trả tiền nhà xong, mỗi tháng còn bao nhiêu để đi chợ, trả tiền điện thoại và thỉnh thoảng đi ăn ngoài?
 
 Một người lớn chỉ có thu nhập duy nhất là Thu nhập An sinh Bổ sung (Supplemental Security Income, SSI) thường không thể thuê một căn studio theo giá thị trường ở Los Angeles. Trong năm 2027, mức trả đầy đủ cho một người lớn khuyết tật sống riêng là $1,268.94 một tháng, và một căn studio thường đắt hơn số đó. Tiền SSI có thể đủ sống nếu ở chung nhà với người khác, có phiếu trợ giúp nhà ở (voucher), hoặc thuê được một căn hộ giá thấp. Tiền trả cho nhân viên hỗ trợ là một khoản riêng, không lấy từ tiền SSI.
 
 Điểm cuối cùng đó làm câu hỏi khác đi. Quý vị không hỏi liệu SSI có trả nổi tiền thuê nhà và tiền chăm sóc hay không. Quý vị đang hỏi liệu SSI có trả nổi tiền thuê nhà, tiền ăn, điện thoại và một chút niềm vui trong đời sống hay không. Các ngân sách dưới đây dành cho một người lớn đang nhận dịch vụ của Trung tâm khu vực.
+
+Các ví dụ ngân sách dưới đây dành cho người lớn đang nhận dịch vụ của Trung tâm khu vực.
 
 ## Con số mà mọi thứ bắt đầu từ đó
 
@@ -155,8 +160,8 @@ Trang này không thể cho quý vị biết điều gì là đúng cho phúc l�
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS), và phục vụ người lớn khắp Quận Los Angeles. Chúng tôi không trả tiền thuê nhà, và không thể đưa ai lên trước trong danh sách chờ nhà ở. Chúng tôi giúp tìm người ở chung phù hợp, và điều này quan trọng nếu trong ba ngân sách mẫu, nhà ở chung là cách phù hợp. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nếu quý vị vẫn đang tìm chỗ ở, xin bắt đầu với bài [tìm nhà ở tại Los Angeles](/vi/blog/supported-living-housing-los-angeles).
+Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nếu quý vị vẫn đang tìm chỗ ở, xin bắt đầu với bài [tìm nhà ở tại Los Angeles](/vi/blog/supported-living-housing-los-angeles).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

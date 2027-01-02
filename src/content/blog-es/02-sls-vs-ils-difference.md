@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-En una reunión del Centro Regional, es posible que escuche dos términos que suenan casi iguales: Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Ambos ayudan a adultos con discapacidades del desarrollo a vivir con más independencia. Ambos los financia el Centro Regional. Entonces, ¿cuál es la verdadera diferencia?
+Piense en la hora de la cena. ¿La persona quiere aprender a preparar su plato favorito? ¿Necesita que alguien le ayude a cocinar casi todas las noches?
 
-Esta guía compara SLS e ILS lado a lado. Usted sabrá dónde puede vivir una persona con cada servicio, cuánta ayuda suele ofrecer cada uno y cómo algunas familias usan los ILS como un primer paso hacia la vida con apoyo.
+El Centro Regional financia tanto los Servicios de Vida Independiente (ILS) como los Servicios de Vida con Apoyo (SLS) para adultos con discapacidades del desarrollo. Los ILS se centran en aprender y mantener habilidades. Los SLS pueden incluir apoyo continuo en el hogar.
 
 ## SLS e ILS de un vistazo
 
@@ -65,13 +66,13 @@ Los SLS pueden incluir ayuda con el cuidado personal, cocinar, limpiar, pagar la
 - **ILS** se puede recibir mientras la persona vive en el hogar de uno de los padres *o* en su propio lugar.
 - **SLS** es solo para una vivienda de la que la persona es dueña o que alquila. No se puede brindar en el hogar de uno de los padres ni de un tutor (conservator).
 
-Por eso, si su hijo o hija adulto todavía vive con usted y no está listo o lista para mudarse, los ILS suelen ser el servicio por el que conviene preguntar. Si su hijo o hija adulto tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención. Si su ser querido se está mudando a su propio apartamento o casa, o ya vive en uno, los SLS pueden ser la mejor opción.
+Por eso, si su hijo adulto o su hija adulta todavía vive con usted y no está listo o lista para mudarse, los ILS suelen ser el servicio por el que conviene preguntar. Si su hijo adulto o su hija adulta tiene de 18 a 22 años y sigue siendo elegible para educación especial, sin diploma ni certificado de terminación de estudios (certificate of completion), por lo general el Centro Regional no puede pagar los ILS, a menos que el equipo de planificación decida que la escuela no puede satisfacer esa necesidad o conceda una exención. Si su ser querido se está mudando a su propio apartamento o casa, o ya vive en uno, los SLS pueden ser la mejor opción.
 
 ## Usar los ILS como un paso hacia la vida con apoyo
 
 Algunas familias no eligen un solo servicio para siempre. Usan primero los ILS y después pasan a los SLS.
 
-Mientras su hijo o hija adulto todavía vive en casa, los ILS le ayudan a practicar cómo preparar comidas sencillas, tomar el autobús y manejar un presupuesto pequeño. Con el tiempo, gana confianza. Cuando decide que quiere su propio lugar, la familia pide SLS para apoyar la mudanza y la vida después de ella.
+Mientras su hijo adulto o su hija adulta todavía vive en casa, los ILS le ayudan a practicar cómo preparar comidas sencillas, tomar el autobús y manejar un presupuesto pequeño. Con el tiempo, gana confianza. Cuando decide que quiere su propio lugar, la familia pide SLS para apoyar la mudanza y la vida después de ella.
 
 Sin embargo, los ILS no son un requisito para recibir SLS. Una persona no tiene que aprobar una prueba de habilidades ni «graduarse» de los ILS para recibir vida con apoyo. «Estar listo» no es una prueba que el Centro Regional fije por su cuenta. Si se pregunta si su ser querido podría mudarse ahora, nuestro artículo sobre [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) puede ayudarle.
 
@@ -85,7 +86,7 @@ La buena noticia es que su plan puede cambiar. Los servicios aparecen en el Plan
 
 Deje que la voz de su ser querido marque el camino.
 
-1. ¿Dónde quiere vivir dentro de uno o dos años?
+1. ¿Dónde le gustaría vivir dentro de uno o dos años?
 2. ¿Necesita sobre todo *aprender* habilidades, o necesita que alguien le *ayude* con tareas de forma regular?
 3. ¿Qué tareas le resultan difíciles ahora: cocinar, el dinero, moverse de un lugar a otro, la salud o el cuidado personal?
 4. ¿Quién le ayuda ya (familia, amigos, IHSS, es decir, Servicios de Apoyo en el Hogar), y qué necesidades quedan sin cubrir?
@@ -105,7 +106,7 @@ Lleve sus respuestas a su coordinador de servicios. Nuestra guía sobre [cómo o
 
 ## Cómo puede ayudar Bism
 
-Bism ofrece tanto SLS como ILS para adultos neurodivergentes, así que no tiene que empezar de nuevo con otra agencia si las necesidades cambian. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Nuestros SLS ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Bism ofrece tanto SLS como ILS para adultos neurodivergentes, así que no tiene que empezar de nuevo con otra agencia si las necesidades cambian. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Nuestros SLS ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 

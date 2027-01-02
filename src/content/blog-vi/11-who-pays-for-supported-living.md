@@ -21,13 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Khi các gia đình lần đầu nghe về sống có hỗ trợ, một trong những câu hỏi đầu tiên là về tiền bạc. Ai trả tiền cho sống có hỗ trợ? Quý vị có phải trả tiền nhân viên không? Còn tiền thuê nhà, tiền chợ và hóa đơn điện thì sao?
+Ai trả lương cho nhân viên? Còn tiền thuê nhà thì ai lo?
 
-Câu trả lời ngắn gọn là sống có hỗ trợ có hai phần, và mỗi phần được trả theo một cách khác nhau. Bản thân sự hỗ trợ (những nhân viên giúp việc sinh hoạt hằng ngày) thường do Trung tâm khu vực (Regional Center) chi trả. Chi phí sống trong căn nhà (tiền thuê nhà, tiền ăn, tiền điện, nước, ga) thường do chính người lớn đó trả, nhiều khi bằng tiền Thu nhập An sinh Bổ sung (SSI) hoặc thu nhập khác.
-
-Bài hướng dẫn này đi qua cả hai phần. Quý vị cũng sẽ biết thêm về chi phí dọn vào nhà, Dịch Vụ Hỗ Trợ Tại Nhà (In-Home Supportive Services, IHSS), Section 8, và vài lời khuyên thật lòng về cách tính ngân sách khi sống ở Quận Los Angeles.
+Khi một người ra ở riêng và nhận dịch vụ sống có hỗ trợ, Trung tâm khu vực thường chi trả cho nhân viên phụ giúp việc hằng ngày. Người đó thường dùng tiền Thu nhập An sinh Bổ sung (SSI) hoặc nguồn thu nhập khác để trả tiền nhà, tiền chợ, điện, nước và ga. Gia đình nên tính trước các khoản này rồi hãy ký hợp đồng thuê nhà.
 
 ## Hai phần riêng biệt: dịch vụ và chi phí sinh hoạt
 
@@ -104,7 +103,7 @@ Hãy bắt đầu để dành sớm nếu có thể. Xin nhớ rằng SSI có gi
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale. Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Văn phòng của chúng tôi ở Glendale. Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Quý vị sẵn sàng trò chuyện? Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP.
 

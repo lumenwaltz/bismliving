@@ -2,7 +2,7 @@
 number: 45
 slug: "supported-living-in-family-owned-home-or-adu"
 lang: es
-title: "¿Puede mi hijo o hija adulto recibir servicios de vida con apoyo en una vivienda que es nuestra o en una ADU?"
+title: "¿Puede mi hijo adulto o mi hija adulta recibir servicios de vida con apoyo en una vivienda que es nuestra o en una ADU?"
 description: "¿Puede un adulto recibir vida con apoyo en una vivienda de la familia, un dúplex o una ADU? La regla, casos dudosos y trampas de renta, SSI y Sección 8."
 keyword: "vida con apoyo en una vivienda de los padres"
 checked: true
@@ -23,11 +23,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Las rentas en Los Ángeles son altas, y algunas familias ya son dueñas de algo: un condominio que alquilan, la otra mitad de un dúplex o una unidad de vivienda accesoria (ADU) en el patio de atrás. Por eso preguntan: ¿puede nuestro hijo o hija adulto vivir ahí y aun así recibir Servicios de Vida con Apoyo (SLS)?
+«Mi familia tiene un dúplex. ¿Podría alquilar la otra vivienda y recibir Servicios de Vida con Apoyo (SLS)?» La misma pregunta surge cuando la familia tiene un condominio o una vivienda adicional (ADU) en el patio.
 
-La respuesta puede ser sí. Pero hay una regla que importa más que las demás, algunas situaciones son dudosas y las reglas sobre el dinero pueden tomar a las familias por sorpresa. Esta guía explica cada punto.
+A veces sí. Primero conviene aclarar quién vive en esa vivienda, quién la eligió y quién decide lo que ocurre allí. El edificio puede pertenecer a la familia y la persona adulta puede alquilar una vivienda separada en él.
 
 ## La regla que más importa
 
@@ -36,10 +37,10 @@ Las reglas del estado definen el «hogar» de SLS como una casa, un apartamento 
 Fíjese de qué trata la regla: de quién vive en el hogar y de quién lo controla. No dice quién tiene que ser dueño del edificio. Por eso, una vivienda que es de la familia puede cumplir la regla, siempre que:
 
 - no viva ahí ninguno de los padres ni el tutor,
-- su hijo o hija adulto la haya elegido y viva ahí como su hogar principal, y
-- su hijo o hija adulto la alquile, o bien sea dueño de ella, y la controle como suya.
+- su hijo adulto o su hija adulta la haya elegido y viva ahí como su hogar principal, y
+- su hijo adulto o su hija adulta la alquile, o bien sea dueño de ella, y la controle como suya.
 
-Los Centros Regionales repiten la parte sobre los padres en sus propios documentos. El formulario de North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC), por ejemplo, pide a las familias que firmen que el hogar «no puede ser el lugar de residencia de mi(s) padre(s) o tutor(es)». Si, en cambio, su hijo o hija adulto va a vivir con usted, vea nuestra guía sobre [SLS mientras vive con sus padres](/es/blog/sls-while-living-with-parents).
+Los Centros Regionales repiten la parte sobre los padres en sus propios documentos. El formulario de North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC), por ejemplo, pide a las familias que firmen que el hogar «no puede ser el lugar de residencia de mi(s) padre(s) o tutor(es)». Si, en cambio, su hijo adulto o su hija adulta va a vivir con usted, vea nuestra guía sobre [SLS mientras vive con sus padres](/es/blog/sls-while-living-with-parents).
 
 ## Casos claros y casos dudosos
 
@@ -51,7 +52,7 @@ Los Centros Regionales repiten la parte sobre los padres en sus propios document
 
 Una decisión de una audiencia del estado de 2016, sobre un Centro Regional fuera del Condado de Los Ángeles, muestra cómo se discute el tema. Un miembro del personal del Centro Regional había dicho que un hombre no podía recibir SLS en su propio hogar si estaba en la propiedad de sus padres. El juez escribió que eso «va en contra» de la definición de hogar del estado, y que el hecho de que su madre se quedara a dormir como su trabajadora de Servicios de Apoyo en el Hogar (IHSS) no significaba que ella viviera ahí. El juez no ordenó SLS en ese caso; la decisión ordenó otros servicios y una evaluación de SLS. Una decisión de audiencia resuelve el caso de una sola persona. Pregúntele a su coordinador de servicios cómo interpreta la regla su Centro Regional antes de construir o alquilar una unidad pensando en los SLS, y pida la respuesta por escrito.
 
-## El hogar tiene que ser realmente de su hijo o hija adulto
+## El hogar tiene que ser realmente de su hijo adulto o su hija adulta
 
 La regla no se trata solo de direcciones. La ley estatal dice que las personas en vida con apoyo «tendrán control sobre el entorno dentro de su propio hogar», y las reglas de SLS del estado incluyen entre los derechos de la persona controlar el carácter y el aspecto del hogar.
 
@@ -59,10 +60,10 @@ En una vivienda que es de la familia, eso puede ser lo más difícil. Háblenlo 
 
 - **Reglas de la casa.** ¿Quién decide sobre las visitas, las mascotas, los invitados que se quedan a dormir, las comidas y la hora de dormir? En los SLS, decide la persona (junto con sus compañeros de vivienda, si los tiene).
 - **Llaves y entrada.** ¿Cuándo va a entrar la familia, y va a tocar la puerta?
-- **Reparaciones.** ¿Quién llama al plomero, y cómo pide las reparaciones su hijo o hija adulto?
-- **Los papeles.** Ayude a su hijo o hija adulto a revisar y firmar el contrato de alquiler de su nuevo hogar. Si tiene un tutor con poder sobre los contratos, es posible que el tutor tenga que firmar.
+- **Reparaciones.** ¿Quién llama al plomero, y cómo pide las reparaciones su hijo adulto o su hija adulta?
+- **Los papeles.** Ayude a su hijo adulto o su hija adulta a revisar y firmar el contrato de alquiler de su nuevo hogar. Si tiene un tutor con poder sobre los contratos, es posible que el tutor tenga que firmar.
 
-Los SLS cubren la ayuda para elegir un hogar y mudarse a él, y para encontrar compañeros de vivienda. Si su hijo o hija adulto quiere un compañero de vivienda, dos personas que reciben SLS y comparten un hogar por lo general tendrán la misma agencia de SLS. Vea [cómo funciona la búsqueda de compañeros de vivienda](/es/blog/roommates-supported-living).
+Los SLS cubren la ayuda para elegir un hogar y mudarse a él, y para encontrar compañeros de vivienda. Si su hijo adulto o su hija adulta quiere un compañero de vivienda, dos personas que reciben SLS y comparten un hogar por lo general tendrán la misma agencia de SLS. Vea [cómo funciona la búsqueda de compañeros de vivienda](/es/blog/roommates-supported-living).
 
 ## Renta, SSI y Sección 8
 
@@ -84,23 +85,23 @@ Lleve estas preguntas a su coordinador de servicios, y a la reunión del IPP si 
 
 1. ¿Nuestro Centro Regional acepta los SLS en una unidad que es de la familia donde no vive ninguno de los padres?
 2. Si es una ADU o la otra mitad de un dúplex, ¿cómo interpreta «el lugar de residencia de uno de los padres»?
-3. ¿Cuánto va a pagar de renta nuestro hijo o hija adulto, y nos ha dicho el Seguro Social cómo cuenta esa renta?
+3. ¿Cuánto va a pagar de renta nuestro hijo adulto o nuestra hija adulta, y nos ha dicho el Seguro Social cómo cuenta esa renta?
 4. ¿Quién más va a vivir en el hogar, y también necesita SLS?
 
 ## Preguntas frecuentes
 
-**¿Puede mi hijo o hija adulto recibir SLS en un condominio o un apartamento que es nuestro?** Puede cumplir la regla si ahí no vive ninguno de los padres ni el tutor, y su hijo o hija adulto lo alquila y lo controla como su propio hogar. Pregúntele a su coordinador de servicios cómo aplica la regla su Centro Regional.
+**¿Puede mi hijo adulto o mi hija adulta recibir SLS en un condominio o un apartamento que es nuestro?** Puede cumplir la regla si ahí no vive ninguno de los padres ni el tutor, y su hijo adulto o su hija adulta lo alquila y lo controla como su propio hogar. Pregúntele a su coordinador de servicios cómo aplica la regla su Centro Regional.
 
-**¿Puede mi hijo o hija adulto recibir SLS en una ADU detrás de nuestra casa?** Depende de cómo interprete la regla su Centro Regional para una unidad en el mismo terreno que el hogar de uno de los padres. Pregunte antes de construirla o alquilarla pensando en los SLS.
+**¿Puede mi hijo adulto o mi hija adulta recibir SLS en una ADU detrás de nuestra casa?** Depende de cómo interprete la regla su Centro Regional para una unidad en el mismo terreno que el hogar de uno de los padres. Pregunte antes de construirla o alquilarla pensando en los SLS.
 
-**¿Podemos cobrarle renta a nuestro hijo o hija adulto?** Sí. En la vida con apoyo, la persona paga renta. Si la renta es menor que la normal del mercado, el SSI puede bajar, así que pregúntele al Seguro Social antes de acordar la cantidad.
+**¿Podemos cobrarle renta a nuestro hijo adulto o nuestra hija adulta?** Sí. En la vida con apoyo, la persona paga renta. Si la renta es menor que la normal del mercado, el SSI puede bajar, así que pregúntele al Seguro Social antes de acordar la cantidad.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Nuestro apoyo se brinda en el propio hogar de la persona, hasta 24 horas al día cuando el plan de la persona lo requiere. Si su hijo o hija adulto quiere compartir la vivienda, ofrecemos búsqueda de compañeros de vivienda. Nuestro personal habla inglés, español y vietnamita, y nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
+Nuestro apoyo se brinda en el propio hogar de la persona, hasta 24 horas al día cuando el plan de la persona lo requiere. Si su hijo adulto o su hija adulta quiere compartir la vivienda, ofrecemos búsqueda de compañeros de vivienda. Nuestro personal habla inglés, español y vietnamita, y nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

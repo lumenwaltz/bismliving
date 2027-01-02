@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/sls-denied-regional-center"
     text: "qué hacer si le niegan o le reducen los SLS"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-A algunas familias les dicen que la conducta de su ser querido es «demasiado» para la vida con apoyo. Otras han visto cómo su ser querido perdió el lugar donde vivía después de unos meses difíciles, y se preguntan si todavía es posible un hogar propio.
+Si una crisis obligó a la persona a dejar su vivienda anterior, es razonable preguntar qué cambiaría esta vez. ¿Quién sabe reconocer las primeras señales de que necesita ayuda? ¿A quién puede llamar el personal de día o de noche?
 
 Esta guía explica quién escribe cada parte del plan, los servicios de crisis en el Condado de Los Ángeles, los números que dan las fuentes oficiales y qué preguntarle a una agencia. No da consejos clínicos, médicos ni conductuales: esos vienen de los propios médicos y profesionales de la conducta de la persona.
 
@@ -114,10 +115,10 @@ Si las necesidades cambiaron, usted puede pedir una reunión del IPP en cualquie
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, y nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Cuéntenos sobre su ser querido, incluido el apoyo que necesita y cualquier plan que ya exista. Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Cuéntenos sobre su ser querido, incluido el apoyo que necesita y cualquier plan que ya exista. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

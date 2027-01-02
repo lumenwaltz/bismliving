@@ -52,9 +52,12 @@ linkFrom:
   - slug: "self-determination-hire-agency-or-own-workers"
     change: "Before 'Frequently asked questions', add: 'Hiring is only one part of the choice; the [pros and cons of the program](/blog/self-determination-program-pros-and-cons) covers the rest.'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-The biggest gain in California's Self-Determination Program is choice: the person decides who helps and what the budget buys. The biggest cost is work: finding people, checking timesheets and keeping to a budget that joining does not increase. Most participants in a state survey would recommend it, though paperwork was the top complaint in its discussion groups.
+How much control do you want over hiring, and who will check the timesheets? In California's Self-Determination Program (SDP), you choose who helps you and how to spend your budget within program rules. Finding people and keeping track of spending takes time, and joining doesn't increase the budget.
+
+Most participants in a state survey would recommend it, though paperwork was the top complaint in its discussion groups.
 
 This article does not tell you to join or stay out. The program is open to people who already get Regional Center services and do not live in a licensed long-term health care facility. If the program is new to you, start with [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
@@ -149,7 +152,7 @@ If you have good answers, look at [the steps to enroll in Los Angeles](/blog/how
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS). We support adults across Los Angeles County, and we also work with people in the Self-Determination Program. We offer support under both routes, so weigh our view with that in mind. For traditional services, we are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS). We support adults across Los Angeles County, and we also work with people in the Self-Determination Program. We offer support under both routes, so weigh our view with that in mind. For traditional services, we are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 If your main need is someone to handle the paperwork of the program, we are not the right call. Ask your service coordinator about a facilitator and an FMS. If you want to talk through day-to-day support at home under either route, use the Request services form on bismliving.com. We reply within one business day.
 

@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/ready-for-supported-living"
     text: "người thân của quý vị đã sẵn sàng sống có hỗ trợ chưa"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-«Con gái tôi sống một mình có an toàn không?» Với nhiều cha mẹ, câu hỏi đó là lý do khiến việc dọn ra ở riêng cứ bị hoãn lại.
+«Ra ở riêng có an toàn không?» Quý vị có thể bắt đầu bằng cách hỏi cơ quan cung cấp dịch vụ xem nếu tối nay nhân viên đến giờ mà chưa tới thì ai sẽ giúp mình.
 
 Không ngôi nhà nào hoàn toàn không có rủi ro, và không quy định hay cơ quan nào có thể hứa rằng sẽ không có chuyện gì xảy ra. Điều mà các quy định của California làm được là đặt ra cách lên kế hoạch cho các rủi ro, ai kiểm tra kế hoạch, và điều gì phải xảy ra khi có chuyện không hay. Bài hướng dẫn này đi qua những biện pháp bảo vệ đó để quý vị có thể đánh giá một kế hoạch qua các chi tiết của nó.
 
@@ -112,10 +113,10 @@ Những tháng đầu sau khi dọn ra là lúc một kế hoạch được th�
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận.
 
-Nếu những lo lắng về sự an toàn là điều khiến gia đình quý vị còn chần chừ, xin mang những lo lắng đó đến với chúng tôi cùng với các câu hỏi của quý vị. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Nếu những lo lắng về sự an toàn là điều khiến gia đình quý vị còn chần chừ, xin mang những lo lắng đó đến với chúng tôi cùng với các câu hỏi của quý vị. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

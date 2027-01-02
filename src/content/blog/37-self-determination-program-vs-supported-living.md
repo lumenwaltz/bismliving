@@ -19,9 +19,12 @@ internalLinks:
   - href: "/blog/free-advocacy-help-los-angeles-county"
     text: "free advocacy help in Los Angeles County"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-If your adult son or daughter wants to live in their own home, you may hear two options at the Regional Center: supported living through a vendored agency, and the Self-Determination Program (SDP). Both can pay for help at home. They differ in who holds the budget, who picks and pays the workers, and how much the family manages. This guide explains each one without recommending either.
+Who hires the people who come to your home? Who makes sure they get paid?
+
+You can get help at home through a supported living agency vendored by the Regional Center or through the Self-Determination Program (SDP). The two options differ in who manages the budget, chooses staff and handles payroll.
 
 ## Two ways to get Regional Center services
 
@@ -86,10 +89,10 @@ If a person leaves SDP, the Regional Center must write a new IPP with no gap in 
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 For people in the Self-Determination Program: Bism now also works with program participants across Los Angeles County. What we provide: Supported Living Services (SLS); Independent Living Services (ILS); personal assistance; respite services; community integration supports; transportation assistance; employment and education support; social and recreational activities; daily living skills training; money management and budgeting; and housing navigation and assistance. We can start planning with you before the Regional Center certifies (signs off on) the budget and spending plan. If you are in the program, please tell us which financial management service (FMS) you use.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

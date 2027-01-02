@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/#faq"
     text: "phần Câu hỏi thường gặp của chúng tôi"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Nhiều gia đình hỏi cùng một câu khi lần đầu nghe về dịch vụ sống có hỗ trợ: «Liệu con tôi có hội đủ điều kiện không?» Đó là một câu hỏi chính đáng. Các quy định có thể khó hiểu, và không ai muốn hy vọng rồi thất vọng.
+«Con tôi có đủ điều kiện để được hỗ trợ khi ra ở riêng không?»
 
-Bài hướng dẫn này giải thích bằng lời lẽ dễ hiểu ai hội đủ điều kiện nhận dịch vụ sống có hỗ trợ ở California. Điều kiện hội đủ gồm hai lớp. Thứ nhất, người đó cần hội đủ điều kiện nhận dịch vụ của Trung tâm khu vực. Thứ hai, người đó cần đáp ứng vài quy định riêng của Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Chúng tôi cũng sẽ nói về cách nộp đơn nếu người thân của quý vị chưa là khách hàng của Trung tâm khu vực.
+Ở California, trước hết cần xem người đó có hội đủ điều kiện nhận dịch vụ của Trung tâm khu vực hay không. Kế đến là các điều kiện riêng của Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Nếu gia đình chưa từng nộp đơn cho Trung tâm khu vực, phần dưới có hướng dẫn cách nộp.
 
 ## Hai lớp điều kiện hội đủ
 
@@ -128,7 +129,7 @@ Một chữ «không» không phải lúc nào cũng là câu trả lời cuối
 
 ## Bism có thể giúp gì
 
-Bism là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn từ 18 tuổi trở lên. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nếu quý vị chưa rõ người thân của mình đang ở bước nào, chúng tôi sẵn lòng cùng quý vị trao đổi. [Phần Câu hỏi thường gặp của chúng tôi](/vi/#faq) giải đáp thêm nhiều thắc mắc khác.
+Bism là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS) cho người lớn từ 18 tuổi trở lên. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nếu quý vị chưa rõ người thân của mình đang ở bước nào, chúng tôi sẵn lòng cùng quý vị trao đổi. [Phần Câu hỏi thường gặp của chúng tôi](/vi/#faq) giải đáp thêm nhiều thắc mắc khác.
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Nếu người thân của quý vị đã là khách hàng của Trung tâm khu vực, quý vị cũng có thể hỏi điều phối viên dịch vụ về việc thêm dịch vụ SLS vào IPP.
 

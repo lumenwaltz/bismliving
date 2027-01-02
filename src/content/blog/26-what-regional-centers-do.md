@@ -19,9 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-If your family member has a developmental disability, someone will soon tell you to "call the Regional Center." Then come the new words: service coordinator, IPP, vendor, generic resources. This guide explains them in plain language.
+"Call the Regional Center." It's common advice when someone in the family has a developmental disability. What can the center do, and what should you ask on that first call?
 
 ## What a Regional Center is
 
@@ -106,10 +107,10 @@ The Regional Center will ask for copies of any health coverage cards at assessme
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

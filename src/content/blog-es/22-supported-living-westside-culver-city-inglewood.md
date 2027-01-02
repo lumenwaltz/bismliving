@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/supported-living-housing-los-angeles"
     text: "cómo encontrar vivienda para la vida con apoyo en Los Ángeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si su familia vive en Culver City, Inglewood, Santa Monica o lugares cercanos como Hawthorne y El Segundo, lo más probable es que su Centro Regional sea Westside Regional Center (Centro Regional Westside, WRC). Esta guía reúne detalles locales que verificamos en diciembre de 2026. Para ver el panorama general, lea nuestro resumen sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
+Si su familia vive en Culver City, Inglewood, Santa Monica o lugares cercanos como Hawthorne y El Segundo, lo más probable es que su Centro Regional sea Westside Regional Center (Centro Regional Westside, WRC).
+
+Aquí encontrará los datos de contacto y las pautas de servicio de Westside que verificamos en diciembre de 2026. Si tiene dudas sobre a qué centro llamar, consulte nuestra guía sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
 
 *Bism es una agencia independiente. Esta guía no fue escrita ni respaldada por Westside Regional Center (Centro Regional Westside).*
 
@@ -80,14 +83,14 @@ El estándar de transporte de Westside dice que pagará pases de autobús para l
 
 **¿Es posible la vida con apoyo con grandes necesidades de apoyo?** El estándar de Westside dice que funciona sin importar la gravedad de las necesidades de apoyo, y que en algunos casos se pueden ofrecer cuidado y supervisión las 24 horas. Sus pautas también preguntan si se pueden encontrar los apoyos necesarios para mantener a salvo a la persona. Lo que se paga depende del plan de la persona.
 
-**¿Puede mi hijo o hija adulto recibir ILS mientras vive con nosotros?** Sí. El estándar de ILS de Westside lo permite en un hogar familiar, si la persona tiene oportunidades reales de usar ahí las habilidades.
+**¿Puede mi hijo adulto o mi hija adulta recibir ILS mientras vive con nosotros?** Sí. El estándar de ILS de Westside lo permite en un hogar familiar, si la persona tiene oportunidades reales de usar ahí las habilidades.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestro personal habla inglés, español y vietnamita, y ofrecemos búsqueda de compañeros de vivienda. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

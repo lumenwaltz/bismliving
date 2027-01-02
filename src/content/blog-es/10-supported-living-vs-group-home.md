@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#faq"
     text: "preguntas frecuentes de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Cuando un adulto con una discapacidad del desarrollo se muda del hogar familiar, a menudo surgen primero dos opciones: una vivienda grupal o la vida con apoyo. Las dos pueden ser buenas opciones. Sin embargo, funcionan de manera muy distinta, y la opción adecuada depende de la persona.
+¿Quién decide a qué hora se cena, si un amigo puede quedarse a dormir o con quién se comparte la casa?
 
-Esta guía compara la vida con apoyo y la vivienda grupal en palabras sencillas. Verá quién controla la vivienda, cómo funcionan la renta y las reglas, en qué se diferencia el personal y algunas preguntas para conversar en familia. Nuestro objetivo no es criticar las viviendas grupales. Es ayudarle a elegir con información clara.
+Al comparar una vivienda grupal con la vida con apoyo, pregunte por esas decisiones cotidianas, la renta, las reglas de la casa y quién estará allí para ayudar.
 
 ## La diferencia básica
 
@@ -97,7 +98,7 @@ Si su familia todavía está decidiendo, pruebe primero con pasos pequeños, com
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros SLS ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Nuestros SLS incluyen apoyo en la vida diaria, coordinación conductual y médica, acceso a la comunidad y búsqueda de compañeros de vivienda. ¿Tiene preguntas? Consulte las [preguntas frecuentes de Bism](/es/#faq).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros SLS ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Nuestros SLS incluyen apoyo en la vida diaria, coordinación conductual y médica, acceso a la comunidad y búsqueda de compañeros de vivienda. ¿Tiene preguntas? Consulte las [preguntas frecuentes de Bism](/es/#faq).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede hablar con su coordinador de servicios del Centro Regional sobre agregar SLS o ILS a su IPP.
 

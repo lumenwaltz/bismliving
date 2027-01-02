@@ -21,11 +21,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Rents in Los Angeles are high, and some families already own something: a condo they rent out, the other half of a duplex, or an ADU in the backyard. So they ask: can our adult child live there and still get Supported Living Services (SLS)?
+"Our family owns a duplex. Could I rent the other half and get Supported Living Services (SLS)?" Families ask the same question about a condo or a backyard ADU.
 
-The answer can be yes. But one rule matters most, a few situations are gray, and money rules can catch families out. This guide walks through each.
+Sometimes. Start with who lives in the unit, who chose it and who controls it. A family can own the building while the adult rents a separate home there.
 
 ## The rule that matters most
 
@@ -72,7 +73,7 @@ Rent and household costs are the person's own. The person pays rent, food and ut
 
 ## Family as landlord, agency as support
 
-The landlord rule in SLS is about the agency. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all. See [red flags to watch for in a provider](/blog/red-flags-supported-living-provider).
+The landlord rule in SLS is about the agency. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all. See [red flags to watch for in a provider](/blog/red-flags-supported-living-provider).
 
 We found no state SLS rule that stops a relative who does not live in the home from being the landlord. Keep the two roles apart, though. A relative can be the person's paid SLS provider only in limited cases decided through the IPP, for example when this would not replace unpaid family support and is at least as cost-effective as any other option. If that relative also owns the home, the rule on a provider's money stake in the home would apply as well.
 
@@ -95,10 +96,10 @@ Bring these questions to your service coordinator, and to the IPP meeting if you
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Our support is delivered in the person's own home, up to 24 hours a day when the person's plan calls for it. If your adult child wants to share the home, we offer roommate matching. Our staff speak English, Spanish and Vietnamese, and our office is at 201 N Brand Blvd, Suite 200, in Glendale. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

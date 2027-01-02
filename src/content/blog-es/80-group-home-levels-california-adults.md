@@ -67,9 +67,12 @@ image:
   width: 1200
   height: 1032
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Los niveles de las viviendas grupales (en inglés, group homes; muchas familias dicen «casa hogar») en California indican cuánto personal tiene aprobado un hogar, no qué tan bueno es. Desde el 1 de enero de 2025, los niveles van del 2 al 7. Para cuatro personas que están en casa todo el día, todos los días, la tabla del estado da 168 horas de personal por semana en el Nivel 2 y 312 en el Nivel 6.
+¿Es mejor una vivienda grupal de Nivel 6 que una de Nivel 2? En California, el nivel de una vivienda grupal (group home o «casa hogar») indica cuánto personal tiene aprobado. No califica la calidad de la atención.
+
+Desde el 1 de enero de 2025, los niveles van del 2 al 7. Para cuatro personas que están en casa todo el día, todos los días, la tabla del estado da 168 horas de personal por semana en el Nivel 2 y 312 en el Nivel 6.
 
 Muchos sitios web todavía describen el sistema anterior, con niveles como 4C y 4I. Si un hogar o un coordinador de servicios usa uno de esos nombres, la segunda tabla de esta página muestra en qué se convirtió.
 
@@ -196,7 +199,7 @@ En cualquier caso, anote qué nivel aparece en el plan. El tema puede volver a s
 
 Bism no administra viviendas grupales. Para obtener una lista de hogares del nivel adecuado, pregúntele a su coordinador de servicios.
 
-Si su ser querido prefiere tener su propio lugar, ese es nuestro trabajo. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Si su ser querido prefiere tener su propio lugar, ese es nuestro trabajo. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Para hablar del tema, use el formulario «Solicitar servicios» en bismliving.com y díganos el nivel que aparece en el plan actual, si lo hay. Le responderemos en un día hábil.
 

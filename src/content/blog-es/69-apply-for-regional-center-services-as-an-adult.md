@@ -58,11 +58,14 @@ image:
   width: 1200
   height: 1159
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Sí, un adulto puede solicitar los servicios de un Centro Regional a cualquier edad. La discapacidad tiene que haber empezado antes de los 18 años, pero el diagnóstico puede llegar después. Llame, escriba un correo electrónico o llene el formulario del Centro Regional que atiende la dirección de la persona, y pida la admisión (intake), que es el primer paso para que el centro revise el caso. Lo difícil suele ser conseguir pruebas de la infancia, así que empiece a buscar los expedientes ahora.
+Puede solicitar servicios de un Centro Regional de California a cualquier edad. La discapacidad debe haber comenzado antes de los 18 años. El diagnóstico puede llegar después.
 
-También tiene que ser una condición que califique: discapacidad intelectual, parálisis cerebral, epilepsia, autismo, o una condición estrechamente relacionada con la discapacidad intelectual o que necesite un tratamiento similar. Se tiene que esperar que continúe, y tiene que limitar gravemente al menos tres de siete áreas de la vida diaria. Aquí están [todos los requisitos de elegibilidad](/es/blog/who-qualifies-for-supported-living-services).
+Para pedir la admisión, llame al centro que le corresponde, escriba un correo electrónico o llene su formulario. Mientras espera, empiece a buscar documentos de la infancia.
+
+La discapacidad también debe estar entre las condiciones que dan derecho a los servicios: discapacidad intelectual, parálisis cerebral, epilepsia, autismo, o una condición estrechamente relacionada con la discapacidad intelectual o que necesite un tratamiento similar. Se tiene que esperar que continúe, y tiene que limitar gravemente al menos tres de siete áreas de la vida diaria. Aquí están [todos los requisitos de elegibilidad](/es/blog/who-qualifies-for-supported-living-services).
 
 Esta guía es para adultos que nunca fueron clientes, y para los familiares que los ayudan.
 
@@ -75,7 +78,7 @@ No espere a tener un expediente perfecto. El primer plazo se cuenta desde el dí
 
 [La guía del estado](https://www.dds.ca.gov/wp-content/uploads/2025/02/Guide_to_Californias_Regional_Center_Services_System.pdf) dice que no se necesita un diagnóstico para hacer la solicitud. La evaluación no tiene costo. Cualquier persona puede hacer el referido, incluido el propio adulto.
 
-**Qué decir por teléfono:**
+**Qué puede decir por teléfono:**
 
 «Llamo para pedir la admisión (intake) de un adulto de (edad) años que nunca ha sido cliente de un Centro Regional. La discapacidad empezó en la infancia. Por favor, anote hoy, (fecha), como la fecha de nuestra solicitud. ¿Qué necesitan de nosotros, y quién nos va a devolver la llamada?».
 
@@ -165,8 +168,8 @@ Un «no» tampoco es para toda la vida. El estado dice que una persona puede vol
 
 Bism no puede presentar la solicitud por usted ni influir en quién resulta elegible. Nuestros servicios empiezan después de que la persona es cliente de un Centro Regional y el apoyo está en su plan. Hasta entonces, el equipo de admisión del Centro Regional y un defensor gratuito son las personas indicadas.
 
-Una vez que se determina que alguien es elegible, el primer plan tiene que terminarse dentro de los 60 días después de que termine la evaluación. Ese es el momento de preguntar por los [servicios de vida independiente](/es/blog/how-to-get-independent-living-services) o por la vida con apoyo. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Una vez que se determina que alguien es elegible, el primer plan tiene que terminarse dentro de los 60 días después de que termine la evaluación. Ese es el momento de preguntar por los [servicios de vida independiente](/es/blog/how-to-get-independent-living-services) o por la vida con apoyo. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS), y acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

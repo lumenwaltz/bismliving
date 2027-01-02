@@ -19,9 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Maybe your adult child wants to take the bus alone, pay for their own groceries, or call the doctor without you on the line. Maybe you are wondering what happens when you are not there to help. Independent living skills training for adults, known as ILS, is a Regional Center service built for exactly these goals.
+Taking the bus to work might start with learning where to get off. With Independent Living Services (ILS), an adult can practice that trip with a staff member until the route feels familiar.
 
 This guide explains what ILS teaches, with real-life examples. You will also learn how many hours are usually available, where ILS can happen, how goals go into the Individual Program Plan (IPP), and how ILS can be a step toward Supported Living Services (SLS).
 
@@ -42,8 +43,8 @@ ILS covers the everyday tasks of adult life. Training is based on the person's o
 - Knowing what money comes in each month (like SSI or a paycheck)
 - Making a simple budget for rent, food and fun
 - Paying bills on time
-- Using a debit card or bank app safely
-- Spotting scams and saying no to people asking for money
+- Using a debit card or banking app safely
+- Spotting scams and saying no when someone asks for money
 
 ### Transportation and getting around
 
@@ -129,7 +130,7 @@ ILS is not a required "test" before SLS, though. SLS should not be denied just b
 
 ## How Bism can help
 
-Bism provides ILS for adults. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga, and our staff speak English, Spanish and Vietnamese. Learn more about [Bism's ILS services](/#services).
+Bism provides ILS for adults. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga, and our staff speak English, Spanish and Vietnamese. Learn more about [Bism's ILS services](/#services).
 
 Ready to talk? Use the Request services form on bismliving.com and we will reply within one business day, or ask your Regional Center service coordinator about adding ILS to your IPP.
 

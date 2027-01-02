@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/updating-your-sls-plan-as-needs-change"
     text: "updating an SLS plan as needs change"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-An Individual Program Plan (IPP) meeting can feel like you are outnumbered. The service coordinator knows the system; you know the person. A friend, relative or advocate at your side can help you speak up and remember what was agreed.
+It can be hard to explain what you need, listen to the answers and take notes all at once. At an Individual Program Plan (IPP) meeting, a friend, relative or advocate can help you ask questions or write down what everyone agreed to.
 
 This guide covers who can come, interpreters, recording, advocacy offices and what to do if the meeting goes badly. For what to bring and how to ask for SLS or ILS, see [how to prepare for your IPP meeting](/blog/ipp-meeting-ask-for-sls-ils).
 
@@ -93,8 +94,8 @@ Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) exp
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

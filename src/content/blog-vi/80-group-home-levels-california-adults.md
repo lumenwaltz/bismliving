@@ -67,9 +67,12 @@ image:
   width: 1200
   height: 1032
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Cấp độ của nhà tập thể ở California cho biết một nhà được chấp thuận có bao nhiêu nhân viên, không cho biết nhà đó tốt đến đâu. Từ ngày 1 tháng 1 năm 2025, các cấp độ đi từ 2 đến 7. Với bốn người ở nhà cả ngày, mỗi ngày, bảng của tiểu bang ghi 168 giờ nhân viên mỗi tuần ở Cấp độ 2 và 312 giờ ở Cấp độ 6.
+Nhà tập thể Cấp độ 6 có tốt hơn nhà Cấp độ 2 không? Ở California, cấp độ cho biết số giờ làm việc của nhân viên được chấp thuận cho căn nhà đó. Con số này không cho biết chất lượng chăm sóc.
+
+Từ ngày 1 tháng 1 năm 2025, các cấp độ đi từ 2 đến 7. Với bốn người ở nhà cả ngày, mỗi ngày, bảng của tiểu bang ghi 168 giờ nhân viên mỗi tuần ở Cấp độ 2 và 312 giờ ở Cấp độ 6.
 
 Nhiều trang web vẫn còn mô tả hệ thống cũ, với những cấp độ như 4C và 4I. Nếu một nhà hoặc một điều phối viên dịch vụ dùng những tên đó, bảng thứ hai bên dưới cho biết nay là cấp độ nào.
 
@@ -196,7 +199,7 @@ Dù chọn nơi nào, hãy ghi lại cấp độ được nêu trong kế hoạc
 
 Bism không điều hành nhà tập thể. Để có danh sách những nhà ở đúng cấp độ, hãy hỏi điều phối viên dịch vụ của quý vị.
 
-Nếu người thân của quý vị muốn ở riêng thay vì ở nhà tập thể, đó là công việc của chúng tôi. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Nếu người thân của quý vị muốn ở riêng thay vì ở nhà tập thể, đó là công việc của chúng tôi. Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, ngay tại nhà riêng của người được hỗ trợ. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Để bàn thêm, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com và cho chúng tôi biết cấp độ ghi trong kế hoạch hiện tại, nếu có. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 

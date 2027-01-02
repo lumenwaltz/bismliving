@@ -25,9 +25,12 @@ internalLinks:
   - href: "/blog/self-determination-24-hour-support"
     text: "24-hour support in the program"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-When an adult in the Self-Determination Program plans to move out of the family home, the spending plan is where the support for that move gets paid for. Help with the apartment search, support at home after the move and some equipment can all go in it. Rent cannot. And nothing in the plan can be paid until the Regional Center has certified it.
+The Self-Determination Program (SDP) can help you pay someone to look for an apartment with you. You'll still need a separate way to pay the rent.
+
+Your spending plan can also include help at home after the move and some equipment. The Regional Center must certify the plan before any of those payments can start.
 
 This guide covers what to include, what to leave out and how to change the plan when the move comes. For the emotional and practical side of moving out, see [planning your adult child's move](/blog/adult-child-moving-out-family-home). For the program basics, see [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
@@ -91,7 +94,7 @@ Every plan differs. This is only a way to organize your notes before you meet. F
 4. Transportation or technology, if other programs do not cover them: (item and estimate).
 5. Total: must not be more than the budget.
 
-Who provides each service is your choice. [An agency or your own workers](/blog/self-determination-hire-agency-or-own-workers) compares the routes. For Section 8 and the housing search itself, see [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles).
+As the participant, you choose who provides each service from among qualified providers. You can ask family to help you decide. [An agency or your own workers](/blog/self-determination-hire-agency-or-own-workers) compares the routes. For Section 8 and the housing search itself, see [finding housing in Los Angeles](/blog/supported-living-housing-los-angeles).
 
 ## Frequently asked questions
 
@@ -105,8 +108,8 @@ Who provides each service is your choice. [An agency or your own workers](/blog/
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Our services include supported living, independent living services, daily living skills training, money management and budgeting, community integration supports, transportation assistance, and housing navigation and assistance, among others. Roommate matching is offered. Support is available up to 24 hours a day when the person's plan calls for it, delivered in the person's own home.
 
-Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -54,9 +54,12 @@ image:
   width: 1200
   height: 1465
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Sí, una persona puede tener los dos, siempre que ninguna tarea se pague dos veces. Los Servicios de Apoyo en el Hogar (IHSS) van primero, para el cuidado personal y las tareas de la casa que aprueba el condado. Después, el presupuesto del Programa de Autodeterminación (SDP) paga solo la ayuda que IHSS y otros programas públicos no cubren, como aprender habilidades y salir a la comunidad.
+Puede usar IHSS y el Programa de Autodeterminación a la vez, siempre que no se pague dos veces por la misma tarea.
+
+Los Servicios de Apoyo en el Hogar (IHSS) van primero, para el cuidado personal y las tareas de la casa que aprueba el condado. Después, el presupuesto del Programa de Autodeterminación (SDP) paga solo la ayuda que IHSS y otros programas públicos no cubren, como aprender habilidades y salir a la comunidad.
 
 El estado exige que todos los planes cumplan con esto. Antes de certificar un plan de gastos, el Centro Regional tiene que confirmar que [nada de lo que incluye está disponible por medio de IHSS, Medi-Cal u otro servicio público](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf). Así que resuelva las horas de IHSS antes de escribir el plan.
 
@@ -141,7 +144,7 @@ Puede decir que no, pero el presupuesto no va a llenar ese hueco. Si una persona
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living da apoyo diario a adultos en todo el Condado de Los Ángeles, tanto en los servicios del Centro Regional como en el Programa de Autodeterminación. Eso incluye habilidades para la vida diaria, asistencia personal, manejo del dinero e integración comunitaria. Podemos hablar con usted sobre el apoyo que su hijo o hija adulto necesita además de IHSS.
+Bism Supported Living da apoyo diario a adultos en todo el Condado de Los Ángeles, tanto en los servicios del Centro Regional como en el Programa de Autodeterminación. Eso incluye habilidades para la vida diaria, asistencia personal, manejo del dinero e integración comunitaria. Podemos hablar con usted sobre el apoyo que su hijo adulto o su hija adulta necesita además de IHSS.
 
 No decidimos las horas de IHSS, y no podemos aumentarlas. Si el problema es la decisión del condado, empiece por el condado. Si el problema son las horas sin cubrir, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
 

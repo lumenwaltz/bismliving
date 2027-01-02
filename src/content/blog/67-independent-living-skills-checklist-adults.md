@@ -54,9 +54,12 @@ image:
   width: 1200
   height: 1061
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-This independent living skills checklist covers 40 everyday tasks in eight groups, from cooking to emergencies. Mark each one in one of three ways: does it alone, needs teaching, or needs someone there. "Needs teaching" points to skills training. "Needs someone there" points to hands-on support.
+Can you make dinner on your own? Would a few practice sessions help, or would you like someone there each time?
+
+Use those questions as you work through the 40 everyday tasks in this checklist. The eight groups cover everything from cooking to handling an emergency.
 
 It is for an adult with a developmental disability in California and the people who know them well. You can print this page or copy the tables. We wrote it as a family worksheet. It is not a state form, it has no score, and it does not replace a Regional Center assessment.
 
@@ -68,7 +71,7 @@ Let the adult answer first, in their own way: talking, pointing, pictures or a d
 - **Needs teaching** means they can do part of it, or do it with a reminder, and could learn more with practice.
 - **Needs someone there** means that without a person present it would not happen, or would not be safe.
 
-Mark what happened in the last month, not what happened once on a good day. If your adult child has never had the chance to try, write "not tried" beside the task. Many adults have never been handed the stove or the bank card, and that tells you nothing about what they can learn.
+Mark what happened in the last month, not what happened once on a good day. If your adult child has never had the chance to try, write "not tried" beside the task. If someone else has always done the cooking, you may need to try making a meal together to see which steps need practice.
 
 Skip any line that does not matter to the person.
 
@@ -210,7 +213,7 @@ Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Our
 
 If most of your marks are "needs someone there" and your adult child lives with you, start with the county IHSS office and your service coordinator. SLS is not the service for a parent's home.
 
-Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese.
+Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese.
 
 Once you have circled your three tasks, use the Request services form on bismliving.com and tell us what they are. We will reply within one business day.
 

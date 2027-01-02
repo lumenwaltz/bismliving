@@ -23,11 +23,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS e ILS de Bism"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Una vez que los Servicios de Vida con Apoyo (SLS) están en el Plan del Programa Individual (IPP), la siguiente pregunta es quién los va a brindar. Muchas familias empiezan buscando «una lista de agencias de vida con apoyo». No existe una sola lista. Cada Centro Regional tiene la suya, y son muy distintas entre sí.
+Una vez que los Servicios de Vida con Apoyo (SLS) figuran en su Plan del Programa Individual (IPP), ¿dónde puede encontrar una agencia? Empiece con la lista de su Centro Regional.
 
-Esta guía muestra dónde publica su lista cada Centro Regional del Condado de Los Ángeles, cómo leerla y cómo pasar de una lista larga a una sola opción.
+Cada centro del Condado de Los Ángeles publica su propia lista. Aquí le indicamos dónde buscarla y cómo elegir a qué agencias llamar.
 
 ## Empiece por el Centro Regional correcto
 
@@ -98,10 +99,10 @@ La elección no es permanente. La persona puede elegir y cambiar de agencia de S
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism sirve a adultos en todo el Condado de Los Ángeles y recibe consultas de clientes de cualquier Centro Regional de California. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism sirve a adultos en todo el Condado de Los Ángeles y recibe consultas de clientes de cualquier Centro Regional de California. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Si estamos en su lista corta, háganos las mismas preguntas que les hace a todas las demás. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita. Conozca más sobre los [servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

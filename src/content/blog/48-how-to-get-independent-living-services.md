@@ -21,9 +21,12 @@ internalLinks:
   - href: "/blog/adult-services-after-special-education-ends"
     text: "what changes when special education ends"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Your adult son or daughter wants to cook dinner, ride the bus alone or keep track of their own money, and someone has suggested Independent Living Services (ILS). This guide walks through how to get independent living services through a California Regional Center, one step at a time, and how to choose the agency that provides it. For the skills ILS covers, with examples, see [what ILS teaches](/blog/independent-living-skills-training).
+"I want to learn to cook dinner on my own. Can we talk about Independent Living Services (ILS)?"
+
+You can start with a request like that when you call your Regional Center. Below are the steps for requesting ILS and choosing an agency. For more examples, see [what ILS teaches](/blog/independent-living-skills-training).
 
 ## What ILS is
 
@@ -104,8 +107,8 @@ If the Regional Center says no to your request, it must either have your agreeme
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Our ILS teaches the skills needed to live more independently: budgeting, cooking, transportation and self-advocacy. One of the groups we serve is adults "building skills before a planned transition". Bism provides both SLS and ILS, so you do not have to start over with a new agency if needs change.
 
-Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our staff speak English, Spanish and Vietnamese, and our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that.
+Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our staff speak English, Spanish and Vietnamese, and our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that.
 
-When you ask for ILS, you can name Bism as the agency you would like to use. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+When you ask for ILS, you can name Bism as the agency you would like to use. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

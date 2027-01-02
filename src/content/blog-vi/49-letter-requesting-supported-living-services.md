@@ -21,9 +21,14 @@ internalLinks:
   - href: "/vi/blog/service-coordinator-not-responding"
     text: "phải làm gì khi điều phối viên dịch vụ không trả lời"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Gia đình quý vị đã bàn bạc kỹ, và con em quý vị, nay đã trưởng thành, muốn nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập». Bước tiếp theo là báo cho Trung tâm khu vực biết. Gọi điện thoại cũng được, nhưng một lá thư hay một email ngắn sẽ dễ dẫn chứng lại về sau. Bài hướng dẫn này giải thích nên ghi gì trong thư, đưa ra một thư mẫu quý vị có thể chép lại, và cho biết Trung tâm khu vực phải làm gì khi nhận được thư.
+Quý vị có thể gọi cho Trung tâm khu vực để xin Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Nếu gửi email hay một lá thư ngắn, quý vị sẽ có bản lưu ghi rõ mình đã xin gì và vào ngày nào.
+
+Mẫu thư dưới đây dùng chữ «tôi» để người xin dịch vụ có thể sửa lại theo cách nói của mình.
+
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Để biết toàn bộ quy trình từ đầu đến cuối, xin xem [cách nhận dịch vụ sống có hỗ trợ](/vi/blog/how-to-get-supported-living-services).
 
@@ -115,8 +120,8 @@ Nếu Trung tâm khu vực từ chối yêu cầu của quý vị, trung tâm ph
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Nếu quý vị muốn Bism là cơ quan cung cấp dịch vụ, quý vị có thể ghi tên Bism là cơ quan quý vị chọn trong thư. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Nếu quý vị muốn Bism là cơ quan cung cấp dịch vụ, quý vị có thể ghi tên Bism là cơ quan quý vị chọn trong thư. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

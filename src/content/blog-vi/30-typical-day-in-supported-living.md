@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Các gia đình thường hỏi một ngày sẽ ra sao khi người thân của họ dọn về nơi ở riêng với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS). Câu trả lời thật lòng là không có một ngày tiêu chuẩn nào cả. Các quy định của California được xây dựng để chính người đó sắp đặt nếp sinh hoạt, và sự hỗ trợ được sắp xếp xoay quanh nếp sinh hoạt đó.
+«Dọn ra ở riêng rồi, một ngày bình thường của tôi sẽ ra sao?»
+
+Với Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS), quý vị tự sắp xếp giờ giấc sinh hoạt. Nhân viên đến vào lúc nào và phụ những việc gì còn tùy quý vị muốn làm gì trong ngày và cần hỗ trợ ra sao.
 
 Bài hướng dẫn này giải thích những gì định hình một ngày trong sống có hỗ trợ, rồi đi qua ba ví dụ ở các mức hỗ trợ khác nhau. Các ví dụ chỉ để minh họa, được ghép lại từ những loại giúp đỡ mà quy định của tiểu bang liệt kê. Đó không phải là người thật, và cũng không phải lịch làm việc của bất kỳ cơ quan nào. Số giờ trong các ví dụ không phải là căn cứ để biết Trung tâm khu vực sẽ chấp thuận bao nhiêu.
 
@@ -99,8 +102,8 @@ Trung tâm Khu vực North Los Angeles County đề nghị các gia đình hỏi
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles, với sự hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến. Mỗi ngày được sắp theo con người, không theo thời khóa biểu. Có ngày yên ắng và đều đặn. Có ngày là đi ra cộng đồng, đi làm, đi học hoặc thăm gia đình. Việc của chúng tôi là hỗ trợ, không phải chỉ đạo.
 
-Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

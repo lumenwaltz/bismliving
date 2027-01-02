@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Los Angeles County is huge. It stretches from the beach to the high desert and includes dozens of cities. So when your family starts looking into supported living services in Los Angeles, one of the first questions is simple: who do we even talk to?
+Which Regional Center should you call about supported living in Los Angeles County? Have your street address handy.
 
-The answer depends on where you live. LA County is served by 7 different Regional Centers, each covering its own part of the county. The areas follow county health districts, not city lines, and some zip codes are split between two or even three Regional Centers. This guide maps out those Regional Centers, explains how the process is the same everywhere but local policies can differ, gives an honest look at housing in LA, and shares tips for choosing a provider who knows your Regional Center.
+The county has seven Regional Centers. Their boundaries follow county health districts, and a single ZIP code can cover parts of two or even three centers' service areas.
 
 ## What supported living services are
 
@@ -79,7 +80,7 @@ Families in LA often look at options like these:
 - **Applying for a HUD Section 8 Housing Choice Voucher.** SLS users can apply, but many local waiting lists are closed or very long. When we checked in December 2026, the Section 8 waiting lists of Los Angeles County and Pasadena were closed to new sign-ups. Glendale's and Burbank's housing pages also list theirs as closed (Glendale's since 2001). Sign up for notices so you can apply as soon as a list opens, and ask your service coordinator and your SLS agency which housing lists are open now.
 - **Affordable housing programs** run by local housing authorities in the county and in some cities.
 
-One protective rule to remember: an SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all. For a full guide, see [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles).
+One protective rule to remember: an SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all. For a full guide, see [finding housing for supported living in Los Angeles](/blog/supported-living-housing-los-angeles).
 
 ## Choosing a supported living provider in Los Angeles
 
@@ -105,7 +106,7 @@ Our list of [questions to ask a supported living agency](/blog/how-to-choose-sup
 
 ## How Bism can help
 
-Bism provides SLS and ILS for neurodivergent adults. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale, and our staff speak English, Spanish and Vietnamese. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Learn more about [Bism's SLS and ILS services](/#services).
+Bism provides SLS and ILS for neurodivergent adults. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale, and our staff speak English, Spanish and Vietnamese. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Learn more about [Bism's SLS and ILS services](/#services).
 
 Use the Request services form on bismliving.com and we will reply within one business day. You can also talk to your Regional Center service coordinator about adding SLS or ILS to your IPP.
 

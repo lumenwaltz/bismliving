@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/#faq"
     text: "phần Câu hỏi thường gặp của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Nghe một tiếng «không» sau nhiều tháng chuẩn bị là điều khó khăn. Nếu yêu cầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) của quý vị bị từ chối, hoặc số giờ hiện có đang bị cắt giảm, quý vị có thể cảm thấy bế tắc. Nhưng quý vị không hề bế tắc. Khi Trung tâm khu vực từ chối dịch vụ SLS, luật California cho quý vị những bước rõ ràng để đặt câu hỏi, bổ sung thông tin và kháng cáo.
+Sau bao tháng chuẩn bị, nghe câu trả lời «không» thật khó. Nếu Trung tâm khu vực từ chối yêu cầu nhận Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) hoặc dự tính giảm số giờ hỗ trợ, quý vị nhớ giữ lại thông báo và ghi ngày nhận được.
 
-Bài hướng dẫn này giải thích những lý do thường gặp khiến yêu cầu dịch vụ SLS bị từ chối, những điều Trung tâm khu vực phải cho quý vị biết bằng văn bản, các thời hạn quan trọng, và nơi tìm trợ giúp miễn phí. Mục đích không phải là gây tranh cãi. Mục đích là bảo đảm nhóm lập kế hoạch nhìn thấy đầy đủ mọi việc.
+Thời hạn nộp đơn kháng cáo và thời hạn để được tiếp tục nhận dịch vụ trong lúc chờ giải quyết kháng cáo khác nhau. Dưới đây là hai thời hạn đó và những nơi quý vị có thể nhờ giúp miễn phí.
 
 ## Trước hết, hãy lấy quyết định bằng văn bản
 
@@ -131,7 +132,7 @@ Nếu việc ra quyết định là một phần của vấn đề, bài viết 
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Chúng tôi trao đổi cởi mở với gia đình và người thân, không bao giờ làm sau lưng họ. Chúng tôi không phải là luật sư và không đưa ra lời khuyên pháp lý; để được giúp kháng cáo, xin liên lạc OCRA hoặc Disability Rights California. Xem [phần Câu hỏi thường gặp của Bism](/vi/#faq) để biết thêm.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Chúng tôi trao đổi cởi mở với gia đình và người thân, không bao giờ làm sau lưng họ. Chúng tôi không phải là luật sư và không đưa ra lời khuyên pháp lý; để được giúp kháng cáo, xin liên lạc OCRA hoặc Disability Rights California. Xem [phần Câu hỏi thường gặp của Bism](/vi/#faq) để biết thêm.
 
 Để bắt đầu trò chuyện, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể hỏi điều phối viên dịch vụ ở Trung tâm khu vực về các bước tiếp theo để thêm dịch vụ SLS vào IPP của quý vị.
 

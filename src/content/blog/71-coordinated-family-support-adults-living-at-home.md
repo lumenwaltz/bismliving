@@ -60,9 +60,12 @@ image:
   width: 1200
   height: 1101
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Coordinated Family Support (CFS) is a California service for adults 18 and older who are Regional Center clients and live with their family. A worker helps the adult and the family find services, organize appointments and backup help, plan for the future and build skills at home. You ask for it through the service coordinator.
+If you live with family and need help arranging appointments, finding services or making a backup plan, ask your service coordinator about Coordinated Family Support (CFS).
+
+In California, CFS is for Regional Center clients age 18 and older who live with family. A worker can also help you practice skills at home and plan for the future.
 
 It was created after [families told the state](https://www.dds.ca.gov/wp-content/uploads/2023/06/CFS-Fact-Sheet-Individual-Family-3.2023-English.pdf) there was too little for adults who choose to stay in the family home. If you make every call, fill in every form and have no substitute, this is the service to know about. Not a client yet? Start with [applying as an adult](/blog/apply-for-regional-center-services-as-an-adult).
 
@@ -158,7 +161,7 @@ Your service coordinator is the first call for Coordinated Family Support, which
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. ILS can start while your adult child lives with you: ours teaches budgeting, cooking, transportation and self-advocacy. If your adult child wants their own home later, we also provide SLS.
 
-Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese.
+Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese.
 
 If skills or a future move are on your list, use the Request services form on bismliving.com and tell us which. We will reply within one business day.
 

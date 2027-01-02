@@ -61,9 +61,12 @@ image:
   width: 1200
   height: 1927
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Để tham gia, quý vị hoàn tất buổi định hướng gồm hai phần của tiểu bang, rồi cùng Trung tâm khu vực lập ngân sách và kế hoạch chi tiêu, và đăng ký với một công ty lo việc chi trả. Hiện chưa có một lịch trình chung cho mọi trung tâm. [Lịch trình của Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center)](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) đặt cuộc họp về ngân sách vào 12 tuần trước ngày bắt đầu.
+Để tham gia Chương Trình Tự Quyết (Self-Determination Program, SDP), quý vị cần dự đủ hai phần định hướng của tiểu bang, cùng Trung tâm khu vực lập ngân sách và kế hoạch chi tiêu, rồi ghi danh với một công ty lo việc chi trả.
+
+Thời gian mỗi nơi mỗi khác. Theo [Lịch trình của Trung tâm Khu vực North Los Angeles County (North Los Angeles County Regional Center)](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf), buổi họp bàn về ngân sách diễn ra 12 tuần trước ngày bắt đầu.
 
 Quý vị còn đang cân nhắc? Xin bắt đầu với bài [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
 

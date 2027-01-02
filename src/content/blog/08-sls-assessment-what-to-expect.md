@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "our supported living services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Your family has asked the Regional Center for Supported Living Services (SLS), and now you hear the next step is an "SLS assessment." What does that mean? Is it a test your loved one has to pass?
+Do you have to pass a test to get Supported Living Services (SLS)? No. During an assessment, the agency gets to know you and asks what help you'd need in your own home.
 
-The short answer is no. An SLS assessment is a process of getting to know the person and figuring out what support they need to live in their own home. This guide walks you through who does the assessment, what happens during it, how support hours are worked out, and how your family can help it go well.
+It helps to describe an ordinary day, including the things someone else does for you now.
 
 ## Where the SLS assessment fits in the process
 
@@ -112,7 +113,7 @@ If the Regional Center disagrees with part of the plan or wants fewer hours, it 
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We coordinate openly with families and loved ones, never around them. We support, we don't steer. We can start the assessment as soon as the Regional Center authorizes it. Learn about [our supported living services](/#services).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We coordinate openly with families and loved ones, never around them. We support, we don't steer. We can start the assessment as soon as the Regional Center authorizes it. Learn about [our supported living services](/#services).
 
 If you are ready for an SLS assessment, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to your IPP.
 

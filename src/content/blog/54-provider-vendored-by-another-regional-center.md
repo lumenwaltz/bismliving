@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/self-determination-community-living-supports"
     text: "supported living in the Self-Determination Program"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-You have found a supported living agency you like. Then you learn it is "vendored" with a different Regional Center from the one that serves your loved one. Can you still use it?
+"We found an agency we'd like to work with, but it's vendored with a different Regional Center. Can we still choose it?"
 
 Often you can, but your own Regional Center has to agree to use and pay for that agency. A state law that took effect in July 2026 also adds a new rule for agencies, and more guidance is due by March 1, 2028. This guide explains how it works today, what changed, and the steps to take.
 
@@ -79,10 +80,10 @@ The program has its own steps. The Regional Center certifies a spending plan. Tr
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Bism now also works with people in the Self-Determination Program, across Los Angeles County. If your family is considering the program, Bism can start planning with you before your budget and spending plan are approved. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

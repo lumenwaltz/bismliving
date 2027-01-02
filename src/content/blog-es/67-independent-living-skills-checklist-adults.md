@@ -48,9 +48,12 @@ image:
   width: 1200
   height: 1176
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Esta lista de habilidades para la vida independiente reúne 40 tareas de todos los días en ocho grupos, desde cocinar hasta las emergencias. Marque cada tarea con una de estas tres respuestas: la hace por su cuenta, necesita que le enseñen o necesita a alguien presente. «Necesita que le enseñen» apunta a la capacitación en habilidades. «Necesita a alguien presente» apunta al apoyo directo con las tareas.
+¿Puede preparar la cena por su cuenta? ¿Le serviría practicar con alguien o necesita que una persona esté presente cada vez que cocina?
+
+Piense en esas preguntas al repasar las 40 tareas de esta lista. Están divididas en ocho grupos, desde la cocina hasta las emergencias.
 
 Es para un adulto con una discapacidad del desarrollo en California y para las personas que lo conocen bien. Puede imprimir esta página o copiar las tablas. La escribimos como una hoja de trabajo para la familia. No es un formulario del estado, no da una puntuación y no reemplaza la evaluación de un Centro Regional.
 
@@ -62,7 +65,7 @@ Deje que el adulto responda primero, a su manera: hablando, señalando, con imá
 - **Necesita que le enseñen** significa que puede hacer una parte, o hacerla con un recordatorio, y que podría aprender más con la práctica.
 - **Necesita a alguien presente** significa que, sin una persona ahí, la tarea no se haría o no sería segura.
 
-Marque lo que pasó en el último mes, no lo que pasó una sola vez en un buen día. Si su hijo o hija adulto nunca ha tenido la oportunidad de intentarlo, escriba «no ha probado» junto a la tarea. A muchos adultos nunca se les ha dejado usar la estufa ni la tarjeta del banco, y eso no le dice nada sobre lo que pueden aprender.
+Marque lo que pasó en el último mes, no lo que pasó una sola vez en un buen día. Si su hijo adulto o su hija adulta nunca ha tenido la oportunidad de intentarlo, escriba «no ha probado» junto a la tarea. Si siempre ha cocinado otra persona, preparar una comida juntos puede ayudarles a ver qué pasos conviene practicar.
 
 Sáltese cualquier línea que no le importe a la persona.
 
@@ -192,7 +195,7 @@ El Centro Regional hace su propia evaluación. La ley del estado dice que las ev
 
 ## Preguntas frecuentes
 
-**¿Mi hijo o hija adulto tiene que aprobar una lista de habilidades antes de mudarse?** No. A una persona no se le deberían negar los SLS solo por el tipo o el nivel de su discapacidad. Las habilidades se pueden aprender después de la mudanza, con el apoyo ya en marcha. Nuestro artículo sobre las [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) trata esa pregunta.
+**¿Mi hijo adulto o mi hija adulta tiene que aprobar una lista de habilidades antes de mudarse?** No. A una persona no se le deberían negar los SLS solo por el tipo o el nivel de su discapacidad. Las habilidades se pueden aprender después de la mudanza, con el apoyo ya en marcha. Nuestro artículo sobre las [señales de que un ser querido está listo para la vida con apoyo](/es/blog/ready-for-supported-living) trata esa pregunta.
 
 **¿Cada cuánto deberíamos volver a llenarla?** No hay ninguna regla para una hoja de trabajo familiar. Hacerlo antes de cada reunión de planificación es una buena costumbre. Si los ILS ya empezaron, dos veces al año tiene sentido, porque [las reglas del estado exigen que la agencia](https://www.law.cornell.edu/regulations/california/17-CCR-56720) revise el progreso por lo menos dos veces al año. Así pueden comparar sus notas.
 
@@ -202,9 +205,9 @@ El Centro Regional hace su propia evaluación. La ley del estado dice que las ev
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Bism ofrece tanto SLS como ILS, así que no tiene que empezar de nuevo con otra agencia si las necesidades cambian.
 
-Si la mayoría de sus marcas son «necesita a alguien presente» y su hijo o hija adulto vive con usted, empiece con la oficina de IHSS del condado y con su coordinador de servicios. Los SLS no son el servicio para el hogar de uno de los padres.
+Si la mayoría de sus marcas son «necesita a alguien presente» y su hijo adulto o su hija adulta vive con usted, empiece con la oficina de IHSS del condado y con su coordinador de servicios. Los SLS no son el servicio para el hogar de uno de los padres.
 
-Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
 Cuando hayan encerrado en un círculo sus tres tareas, use el formulario «Solicitar servicios» en bismliving.com y díganos cuáles son. Le responderemos en un día hábil.
 

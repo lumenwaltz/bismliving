@@ -51,11 +51,14 @@ image:
   width: 1200
   height: 969
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Para alguien que ya recibe servicios, el presupuesto del Programa de Autodeterminación (SDP) empieza con el total de los servicios que el Centro Regional autorizó en los últimos 12 meses. El Centro Regional suma los servicios necesarios que el equipo de planificación ya acordó pero que todavía no están autorizados. Luego resta los gastos de una sola vez y todo lo que paga fuera del programa.
+Si la agencia faltó a varias visitas, ¿qué horas cuentan para el presupuesto del Programa de Autodeterminación (SDP)? Si lleva un año completo recibiendo servicios, empiece por el total que el Centro Regional **autorizó** durante los últimos 12 meses.
 
-Esta es la cuenta para alguien que tiene por lo menos 12 meses de servicios. Sin ese historial, el Centro Regional suma los servicios que la persona necesita, por lo general según el promedio que paga por cada uno. Si se autorizaron menos de $2,000 en los 12 meses, el equipo de planificación también tiene que hablar de las necesidades no cubiertas. ¿Todo esto es nuevo para usted? Empiece por [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
+El centro suma los servicios necesarios que el equipo de planificación ya acordó y que aún no se han autorizado. Luego resta los gastos de una sola vez y lo que paga fuera del programa.
+
+Si lleva menos de 12 meses recibiendo servicios, el Centro Regional suma los servicios que la persona necesita, por lo general según el promedio que paga por cada uno. Si se autorizaron menos de $2,000 en los 12 meses, el equipo de planificación también tiene que hablar de las necesidades no cubiertas. ¿Todo esto es nuevo para usted? Empiece por [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
 
 ## Las cuatro partes de la cuenta
 
@@ -147,6 +150,6 @@ Bism no puede calcular un presupuesto, aprobarlo ni decirle cuál será el suyo.
 
 En lo que sí podemos ayudar es en el apoyo mismo. Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

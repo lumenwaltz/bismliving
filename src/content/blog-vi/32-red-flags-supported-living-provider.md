@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/blog/how-to-switch-sls-providers"
     text: "cách đổi nhà cung cấp dịch vụ SLS"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Bài [15 câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency) của chúng tôi giúp quý vị trước khi chọn. Bài hướng dẫn này giúp quý vị nhận ra những dấu hiệu cảnh báo, trước hoặc sau khi dịch vụ bắt đầu, và biết cách hành động.
+Một cơ quan đề nghị cho quý vị thuê căn hộ. Một nơi khác lại nói quý vị phải có người ở chung. Trước khi nhận lời, quý vị nên hỏi gì?
+
+Khi đi gặp cơ quan, quý vị có thể mang theo danh sách [15 câu nên hỏi một cơ quan cung cấp dịch vụ sống có hỗ trợ](/vi/blog/how-to-choose-supported-living-agency). Ngay cả khi đã bắt đầu nhận dịch vụ, quý vị vẫn nên để ý bảy dấu hiệu dưới đây.
 
 Mỗi dấu hiệu đáng lo đều gắn với một quy định hoặc một quyền ở California. Một dấu hiệu đáng lo là lý do để đặt câu hỏi, không phải bằng chứng là có sai phạm.
 
@@ -97,10 +100,10 @@ Nếu không còn tin tưởng, người đó có thể đổi cơ quan. Xin xem
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

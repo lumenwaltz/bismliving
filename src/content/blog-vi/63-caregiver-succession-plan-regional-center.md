@@ -45,9 +45,12 @@ sources:
     url: "https://www.law.cornell.edu/cfr/text/20/416.650"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Kế hoạch về người sẽ chăm sóc sau này (caregiver succession plan) ghi rõ ai sẽ hỗ trợ con em quý vị, và con em quý vị có thể sống ở đâu, khi quý vị không còn chăm sóc được nữa. Khi một khách hàng được chăm sóc trong nhà gia đình, Trung tâm khu vực phải nêu việc này ra không muộn hơn sinh nhật thứ 22 của người đó, và mỗi năm sau đó. Người lớn đó, hoặc người đại diện của họ, quyết định có lập kế hoạch bằng văn bản hay không.
+Sau này nếu quý vị không còn chăm sóc con được nữa, ai sẽ phụ giúp con và con muốn sống ở đâu? Kế hoạch về người sẽ chăm sóc sau này (caregiver succession plan) ghi lại những điều đó.
+
+Khi một khách hàng được chăm sóc trong nhà gia đình, Trung tâm khu vực phải nêu việc này ra không muộn hơn sinh nhật thứ 22 của người đó, và mỗi năm sau đó. Người lớn đó, hoặc người đại diện của họ, quyết định có lập kế hoạch bằng văn bản hay không.
 
 Bài này dành cho những cha mẹ vẫn còn lo được và muốn tận dụng tốt cuộc trao đổi hằng năm đó. Nếu khủng hoảng đã xảy ra rồi, xin đọc bài [phải làm gì khi cha mẹ không còn chăm sóc được nữa](/vi/blog/when-parents-can-no-longer-provide-care) thay cho bài này.
 
@@ -164,10 +167,10 @@ Sau đó hãy thử kế hoạch. Trước hết, hãy chỉ cho người dự p
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, kể cả những người chuyển từ nhà gia đình ra ở riêng. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, kể cả những người chuyển từ nhà gia đình ra ở riêng. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Bism không đưa ra lời khuyên pháp lý. Nếu con em quý vị sẽ dọn vào nhà riêng của một người thân, sống có hỗ trợ có thể không phù hợp, nên hãy hỏi điều phối viên dịch vụ xem những dịch vụ nào phù hợp. Nếu một ngôi nhà riêng của mình là một trong những lựa chọn trên tờ mẫu, quý vị có thể hỏi chúng tôi về dịch vụ SLS. Bài hướng dẫn của chúng tôi về [chuẩn bị cho việc dọn ra khỏi nhà gia đình](/vi/blog/adult-child-moving-out-family-home) trình bày các bước thường gặp.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

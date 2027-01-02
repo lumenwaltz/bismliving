@@ -19,9 +19,12 @@ internalLinks:
   - href: "/blog/ipp-meeting-ask-for-sls-ils"
     text: "preparing for an IPP meeting"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Sometimes a supported living agency stops being the right fit. Staff keep changing, calls go unanswered, or the person simply wants something different. Families often worry that changing agencies means moving out. It usually doesn't. This guide explains the right to change, the steps, and how to protect the home and avoid a gap in support.
+"If I change supported living agencies, will I have to move?" Usually, you can stay in your home.
+
+Before you set a date for the switch, ask who will cover the last shift with your current agency and the first one with the new agency.
 
 ## You have the right to change your SLS agency
 
@@ -48,7 +51,7 @@ How long this takes varies. Ask your service coordinator what to expect at your 
 
 ## What happens to the home?
 
-An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 SLS is for adults living in a home they own or rent and control as their own. State law makes rent and household costs the responsibility of the person and any roommate. North Los Angeles County Regional Center puts it plainly: housing is separate from services so people "do not have to move if their needs, their services, or their service agency changes."
 
@@ -88,10 +91,10 @@ Ask your service coordinator to put the last day, the start day and any handover
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 We can start the assessment as soon as the Regional Center authorizes it. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese. We offer roommate matching, and support up to 24 hours a day when the person's plan calls for it.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

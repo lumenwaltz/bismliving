@@ -60,9 +60,12 @@ image:
   width: 1200
   height: 1465
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Yes, a person can have both, as long as no task is paid for twice. In-Home Supportive Services (IHSS) comes first, for the personal care and housework the county approves. The Self-Determination Program budget then pays only for help that IHSS and other public programs do not cover, such as learning skills and getting out.
+You can use IHSS and the Self-Determination Program together as long as the same task isn't paid for twice.
+
+In-Home Supportive Services (IHSS) comes first, for the personal care and housework the county approves. The Self-Determination Program budget then pays only for help that IHSS and other public programs do not cover, such as learning skills and getting out.
 
 The state makes this a test every plan has to pass. Before a Regional Center certifies a spending plan, it must confirm that [nothing in it is available from IHSS, Medi-Cal or another public service](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf). So sort out the IHSS hours before you write the plan.
 

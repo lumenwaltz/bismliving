@@ -64,11 +64,18 @@ image:
   width: 1200
   height: 1188
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Supported living is help that comes to an adult with a developmental disability in a home they own or rent. Supportive housing is a low-cost apartment linked to services, often for people who have been homeless. Assisted living is a licensed care home, mostly for people 60 and over. In California, the Regional Center arranges the first one.
+Three similar names can lead you to very different places.
 
-The names are easy to mix up, and the wrong one costs time. You can end up calling assisted living homes about a 27-year-old, or on a housing list that was never meant for your family. If your adult child has a Regional Center case, this page should save you a few of those calls.
+Supported living is help that comes to an adult with a developmental disability in a home they own or rent.
+
+Supportive housing is a low-cost apartment linked to services, often for people who have been homeless.
+
+Assisted living is a licensed care home, mostly for people 60 and over.
+
+In California, the Regional Center arranges supported living.
 
 ## The three side by side
 
@@ -141,8 +148,8 @@ Supported living and assisted living generally don't mix. SLS is built for a hom
 
 Bism Supported Living is a Regional Center vendored provider of SLS, the first column of the table, and of ILS, which is training in daily living skills. Assisted living homes and supportive housing buildings are not on our list of services. If one of those is what the person wants, the first calls above will get you further than we can.
 
-If supported living sounds right, Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. For the money side, read [who pays for what](/blog/who-pays-for-supported-living).
+If supported living sounds right, Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. For the money side, read [who pays for what](/blog/who-pays-for-supported-living).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -45,9 +45,12 @@ sources:
     url: "https://www.law.cornell.edu/cfr/text/20/416.650"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Un plan de sucesión de los cuidadores (caregiver succession plan) dice quién apoyará a su hijo o hija, y dónde podría vivir, cuando usted ya no pueda hacerlo. Cuando un cliente recibe cuidado en el hogar familiar, el Centro Regional tiene que hablar de este tema a más tardar cuando la persona cumpla 22 años, y luego cada año. El adulto, o su representante, decide si se escribe un plan.
+Si usted ya no pudiera cuidar a su hijo adulto o a su hija adulta, ¿quién le ayudaría y dónde le gustaría vivir? Un plan de sucesión de los cuidadores (caregiver succession plan) deja las respuestas por escrito.
+
+Cuando un cliente recibe cuidado en el hogar familiar, el Centro Regional tiene que hablar de este tema a más tardar cuando la persona cumpla 22 años, y luego cada año. El adulto, o su representante, decide si se escribe un plan.
 
 Esta guía es para padres y madres que todavía pueden con el cuidado y quieren aprovechar bien esa conversación anual. Si la crisis ya llegó, lea mejor [qué hacer cuando uno de los padres ya no puede cuidar](/es/blog/when-parents-can-no-longer-provide-care).
 
@@ -164,10 +167,10 @@ Después, pongan a prueba el plan. Primero, muéstrele a la persona de respaldo 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, incluidas personas que se mudan del hogar familiar al propio. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, incluidas personas que se mudan del hogar familiar al propio. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
 No damos asesoramiento legal. Si su hijo o hija se va a mudar a la casa de un familiar, es posible que la vida con apoyo no sea el servicio adecuado, así que pregúntele a su coordinador de servicios cuáles sí lo son. Si un hogar propio es una de las opciones del formulario, puede preguntarnos sobre los SLS. Nuestra guía sobre [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home) muestra los pasos habituales.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

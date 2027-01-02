@@ -37,9 +37,12 @@ internalLinks:
   - href: "/es/blog/ipp-meeting-ask-for-sls-ils"
     text: "cómo prepararse para su reunión del IPP"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Una buena meta de habilidades para la vida independiente dice qué va a hacer la persona, con qué frecuencia, con cuánta ayuda y para cuándo. «Aprender a cocinar» es demasiado vago para comprobarlo. «Para el 30 de junio, voy a cocinar dos cenas por semana, con el personal en el cuarto de al lado» lo puede comprobar cualquiera.
+«Para el 30 de junio, voy a cocinar dos cenas por semana, con el personal en el cuarto de al lado».
+
+Así puede saber cómo va avanzando. Al escribir su meta, indique qué quiere hacer, con qué frecuencia, cuánta ayuda necesitará y para qué fecha.
 
 Los 20 ejemplos de abajo son para adultos que reciben Servicios de Vida Independiente (ILS) de un Centro Regional de California, o que están por pedirlos. Los ILS son capacitación en habilidades de todos los días, en casa y en la comunidad; aquí puede ver [qué enseñan los ILS](/es/blog/independent-living-skills-training). La mayoría de las listas de metas en internet están escritas para planes escolares, con puntuaciones y número de intentos. Los adultos necesitan metas que encajen en una semana normal.
 
@@ -104,7 +107,7 @@ Póngase de acuerdo con todo el equipo antes de que alguien intente una meta sob
 | 19. Estar a salvo en casa. | Para el 30 de abril, cada vez que suene la alarma de humo, voy a llegar a nuestro punto de reunión en tres minutos o menos, sin que nadie me diga que salga. | Un simulacro al mes con el tiempo medido, tres seguidos |
 | 20. Conservar la independencia. | Durante los próximos seis meses, voy a seguir lavando mi propia ropa todas las semanas, y el personal va a preguntarme cómo voy una vez al mes. | Semanas en que no lo hice; si son dos seguidas, hablamos |
 
-La número 20 es distinta a propósito. Los ILS pueden ayudar a una persona a conservar una habilidad, además de aprender una nueva. Si su hijo o hija adulto hace algo bien solo porque alguien le pregunta cómo va, dígalo en la meta. De lo contrario, ese seguimiento puede parecer innecesario en la próxima revisión.
+La número 20 es distinta a propósito. Los ILS pueden ayudar a una persona a conservar una habilidad, además de aprender una nueva. Si su hijo adulto o su hija adulta hace algo bien solo porque alguien le pregunta cómo va, dígalo en la meta. De lo contrario, ese seguimiento puede parecer innecesario en la próxima revisión.
 
 ## Escriba la suya en una oración
 
@@ -146,7 +149,7 @@ Esta página trata solo de los ILS. Para el trabajo, la salud, las amistades y d
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) e ILS. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Bism acompaña a adultos en todo el Condado de Los Ángeles, y nuestro personal habla inglés, español y vietnamita.
 
-Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Si su hijo o hija adulto ya tiene una agencia de ILS que le gusta, usted no nos necesita para mejorar las metas. Llévele esta página a esa agencia.
+Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Si su hijo adulto o su hija adulta ya tiene una agencia de ILS que le gusta, usted no nos necesita para mejorar las metas. Llévele esta página a esa agencia.
 
 Si está buscando una agencia, elija una meta de las tablas y cámbiela para que se ajuste. Después use el formulario «Solicitar servicios» en bismliving.com y péguela ahí. Le responderemos en un día hábil.
 

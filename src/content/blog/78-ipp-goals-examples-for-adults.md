@@ -42,9 +42,12 @@ linkFrom:
   - slug: "bringing-an-advocate-to-your-ipp-meeting"
     sentence: "Add to the preparation steps: 'Bring two or three [goals in the person's own words](/blog/ipp-goals-examples-for-adults).'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-A good IPP goal for an adult names something the person wants in their own life, a first step with a date, and who will help. "By March, I will eat with my sister every Sunday, and my brother will drive me" is a goal. "Will receive 40 hours of support" is a service. Write the goal first.
+"By March, I will eat with my sister every Sunday, and my brother will drive me."
+
+That IPP goal tells the team what matters to you, when you'll start and who will help. Write that part first. A phrase like "40 hours of support" belongs in the list of services.
 
 This page is for adults who are Regional Center clients and the people helping them. IPP means Individual Program Plan. [State law](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) says its goals must rest on the person's needs, preferences and life choices. The steps need a time limit and a way to see progress.
 
@@ -175,8 +178,8 @@ The goal is still theirs. Watch for a month what they move toward and what they 
 
 Many of these goals need no agency, only a cousin, a class or the county.
 
-For support at home, Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS), for adults across Los Angeles County. Our direct support staff complete onboarding in person-centered planning, and we speak English, Spanish and Vietnamese. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+For support at home, Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS), for adults across Los Angeles County. Our direct support staff complete onboarding in person-centered planning, and we speak English, Spanish and Vietnamese. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-See [how to prepare and what to say](/blog/ipp-meeting-ask-for-sls-ils) at the meeting. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+See [how to prepare and what to say](/blog/ipp-meeting-ask-for-sls-ils) at the meeting. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

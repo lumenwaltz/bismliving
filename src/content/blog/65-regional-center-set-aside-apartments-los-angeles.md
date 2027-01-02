@@ -74,9 +74,12 @@ image:
   width: 1200
   height: 1415
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Some affordable buildings in Los Angeles County hold apartments for Regional Center clients. The way in is usually a referral from the Regional Center, not the building's public lottery. A state map from July 2026 lists 116 of these apartments in eight county projects and shows four projects as finished. A fifth was also finished in 2026. Start by asking the person's service coordinator.
+Ask your service coordinator about apartments reserved for Regional Center clients in Los Angeles County. For these units, you usually need a referral from the center. Entering the building's public lottery is a separate process.
+
+A state map from July 2026 lists 116 of these apartments in eight county projects and shows four projects as finished. A fifth was also finished in 2026.
 
 This is for families who have support in view but no home for it yet. For everything else about finding a place, see [vouchers, lotteries and the general search](/blog/supported-living-housing-los-angeles).
 
@@ -175,10 +178,10 @@ Run the two side by side. If support starts late, the person may have keys and n
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS, and supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS, and supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 Bism cannot put anyone on a Regional Center's housing list or choose who gets an apartment. If a home is the only thing missing, your service coordinator is the right first call. If the person will also need support at home, we can talk through that part now, so you can plan both halves side by side. Roommate matching is offered.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

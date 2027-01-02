@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/service-coordinator-not-responding"
     text: "qué hacer cuando su coordinador de servicios no responde"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Ya lo hablaron en familia, y su hijo o hija adulto quiere Servicios de Vida con Apoyo (SLS) o Servicios de Vida Independiente (ILS). El siguiente paso es decírselo al Centro Regional. Una llamada sirve, pero una carta o un correo electrónico corto es más fácil de mostrar más adelante. Esta guía explica qué poner, le da un ejemplo que puede copiar y dice qué tiene que hacer el Centro Regional cuando lo reciba.
+Puede pedir Servicios de Vida con Apoyo (SLS) o Servicios de Vida Independiente (ILS) por teléfono al Centro Regional. Con un correo electrónico o una carta breve queda constancia de lo que pidió y cuándo.
+
+El modelo de abajo está escrito en primera persona para que quien solicite los servicios pueda adaptarlo con sus propias palabras.
 
 Para ver todo el proceso de principio a fin, consulte [cómo obtener servicios de vida con apoyo](/es/blog/how-to-get-supported-living-services).
 
@@ -109,14 +112,14 @@ Si el Centro Regional le dice que no a su solicitud, tiene que contar con su acu
 
 **¿La solicitud tiene que ser por escrito?** No. Puede pedirlo por teléfono o en persona. Hacerlo por escrito simplemente le da un registro con fecha de cuándo lo pidió, y eso importa porque los plazos de 30 días y de 7 días se cuentan desde la solicitud.
 
-**¿Uno de los padres puede enviar la carta en nombre de su hijo o hija adulto?** La ley permite que los padres, un tutor o un representante autorizado pidan una reunión del IPP cuando sea apropiado. Como los servicios son del adulto, escriba sobre lo que quiere la persona y, si puede, pídale que también firme.
+**¿Uno de los padres puede enviar la carta en nombre de su hijo adulto o su hija adulta?** La ley permite que los padres, un tutor o un representante autorizado pidan una reunión del IPP cuando sea apropiado. Como los servicios son del adulto, escriba sobre lo que quiere la persona y, si puede, pídale que también firme.
 
 **¿Y si todavía no sabemos qué agencia queremos?** Pida una lista en la carta. Puede elegir una agencia más adelante, entrevistar a varias y cambiar de proveedor si no funciona.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita.
 
-Si quiere que Bism sea la agencia, puede nombrar a Bism en la carta como la agencia que eligió. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Si quiere que Bism sea la agencia, puede nombrar a Bism en la carta como la agencia que eligió. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

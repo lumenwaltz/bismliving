@@ -19,9 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Families often ask what a day will look like once their loved one moves into a place of their own with Supported Living Services (SLS). The honest answer is that there is no standard day. California's rules are built so that the person sets the routine and the support fits around it.
+"What will an ordinary Tuesday look like once I move in?"
+
+With Supported Living Services (SLS), you set your own routine. When staff come by and what they help with will depend on how you like to spend your day and what support you need.
 
 This guide explains what shapes a day in supported living, then walks through three examples at different levels of support. The examples are illustrations, put together from the kinds of help the state's rules list. They are not real people, and they are not any agency's schedule. The hours in them are not a guide to what a Regional Center will approve.
 
@@ -97,8 +100,8 @@ North Los Angeles County Regional Center suggests families ask agencies question
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, with support up to 24 hours a day when the person's plan calls for it. Every day is shaped around the person, not a schedule. Some days are quiet and routine. Others involve community outings, work, classes, or visits with family. Our role is to support — not to direct.
 
-We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's SLS and ILS services](/#services).
+We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese. We can start the assessment as soon as the Regional Center authorizes it. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -72,9 +72,12 @@ image:
   width: 1200
   height: 952
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Group home levels in California tell you how much staffing a home is approved for, not how good it is. Since January 1, 2025, the levels run from 2 to 7. For four people who are home all day, every day, the state's table gives 168 staff hours a week at Level 2 and 312 at Level 6.
+Is a Level 6 group home better than a Level 2 home? The numbers tell you how much staffing California has approved for the home. They don't rate the quality of care.
+
+Since January 1, 2025, the levels run from 2 to 7. For four people who are home all day, every day, the state's table gives 168 staff hours a week at Level 2 and 312 at Level 6.
 
 Many websites still describe the old system, with levels such as 4C and 4I. If a home or a service coordinator uses one of those names, the second table below shows what it became.
 
@@ -201,7 +204,7 @@ Either way, write down which level the plan names. It can come up again when a R
 
 Bism does not run group homes. For a list of homes at the right level, ask your service coordinator.
 
-If your loved one would rather have their own place, that is our work. Bism Supported Living is a Regional Center vendored provider of SLS and ILS. We offer support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+If your loved one would rather have their own place, that is our work. Bism Supported Living is a Regional Center vendored provider of SLS and ILS. We offer support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 To talk it through, use the Request services form on bismliving.com and tell us the level in the current plan, if there is one. We will reply within one business day.
 

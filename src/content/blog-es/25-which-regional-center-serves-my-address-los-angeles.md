@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "los servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-En la mayor parte de California, un Centro Regional atiende un condado entero o un grupo de condados. El Condado de Los Ángeles es distinto. Siete Centros Regionales se lo reparten, y los límites entre ellos no siguen los límites de las ciudades. Dos casas en el mismo código postal pueden pertenecer a Centros Regionales distintos.
+Dos familias con el mismo código postal pueden tener Centros Regionales distintos. En el Condado de Los Ángeles hay siete y sus zonas no coinciden con los límites de las ciudades. Para saber cuál le corresponde, empiece con su dirección completa.
 
 Esta guía explica cómo se trazan las áreas, la herramienta de búsqueda del estado, los códigos postales divididos, las mudanzas y qué hacer cuando dos Centros Regionales no se ponen de acuerdo. ¿Apenas está conociendo el sistema? Empiece por [lo que hace un Centro Regional](/es/blog/what-regional-centers-do).
 
@@ -101,10 +102,10 @@ En la práctica:
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestro personal habla inglés, español y vietnamita. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

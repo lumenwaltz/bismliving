@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "los servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Una vez que empieza la vida con apoyo, la persona que su familia probablemente verá más es el Profesional de Apoyo Directo (DSP): el miembro del personal que va al hogar y ayuda con las tareas del plan. Las reglas de California sobre los Servicios de Vida con Apoyo (SLS) llaman a estos trabajadores «personal de servicio directo» (direct service staff).
+El Profesional de Apoyo Directo (DSP) va a su casa para ayudarle con las tareas de su plan. Las normas de California sobre los Servicios de Vida con Apoyo (SLS) usan el término «personal de servicio directo» (direct service staff).
 
 Esta guía explica lo que incluye este trabajo, lo que no incluye, qué reglas de capacitación se aplican y dónde, y cómo pueden trabajar las familias con el personal. Para lo básico, empiece con nuestra guía sobre [los servicios de vida con apoyo en California](/es/blog/what-are-supported-living-services-california).
 
@@ -67,7 +68,7 @@ Las reglas de SLS incluyen «encontrar servicios médicos adecuados y hacer las 
 | Capacitación anual de SLS | El mismo personal de SLS | Por lo menos una vez al año, sobre la práctica de los SLS y cómo la agencia cumple las metas del IPP. |
 | DSP University | Voluntaria | Gratuita y en línea. El DDS la lanzó el 6 de mayo de 2026. Se planea que tenga tres niveles de unas 48 horas cada uno; parte del primer nivel estaba disponible en el lanzamiento. Abierta a los DSP en entornos comunitarios que trabajan para un proveedor de servicios de un Centro Regional. |
 
-Un hogar de vida con apoyo, según la propia definición de las reglas, no es un centro de cuidado con licencia. La regla de las 70 horas está escrita para los centros con licencia; para los SLS, las reglas exigen la orientación y la capacitación anual de la agencia. El Centro Regional puede eximir de estas a una agencia que atiende no más de un hogar si la calidad no se verá afectada.
+Un hogar de vida con apoyo, según la propia definición de las reglas, no es un centro de cuidado con licencia. La regla de las 70 horas se aplica a los centros con licencia. El personal de SLS debe asistir a la orientación dentro de las dos primeras semanas de trabajo y recibir capacitación al menos una vez al año. El Centro Regional puede eximir de estas a una agencia que atiende no más de un hogar si la calidad no se verá afectada.
 
 El personal de SLS también tiene que poder dar primeros auxilios y RCP (CPR) «según la necesidad» de la persona que apoya, y tener cualquier licencia que el trabajo exija por ley.
 
@@ -97,10 +98,10 @@ Si sospecha abuso o negligencia de un adulto mayor o de un adulto dependiente en
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

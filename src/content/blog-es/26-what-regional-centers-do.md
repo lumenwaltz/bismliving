@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "los servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si un familiar suyo tiene una discapacidad del desarrollo, pronto alguien le dirá que «llame al Centro Regional». Luego vienen las palabras nuevas: coordinador de servicios, IPP, proveedor (vendor), recursos genéricos. Esta guía las explica en lenguaje sencillo.
+«Llame al Centro Regional». Es un consejo que suelen escuchar las familias cuando alguien tiene una discapacidad del desarrollo. ¿Qué puede hacer el centro y qué conviene preguntar en esa primera llamada?
 
 ## Qué es un Centro Regional
 
@@ -108,10 +109,10 @@ El Centro Regional le pedirá copias de las tarjetas de cobertura médica de la 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

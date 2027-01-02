@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/ipp-meeting-ask-for-sls-ils"
     text: "cómo prepararse para una reunión del IPP"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-A veces una agencia de Servicios de Vida con Apoyo (SLS) deja de ser la adecuada. El personal cambia una y otra vez, nadie contesta las llamadas, o la persona simplemente quiere algo distinto. Muchas familias temen que cambiar de agencia signifique mudarse. Por lo general, no es así. Esta guía explica el derecho a cambiar, los pasos que hay que seguir y cómo proteger la vivienda y evitar un periodo sin apoyo.
+«Si cambio de agencia de vida con apoyo, ¿tendré que mudarme?» Por lo general, puede quedarse en su casa.
+
+Antes de fijar la fecha del cambio, pregunte quién cubrirá el último turno de la agencia actual y el primero de la nueva.
 
 ## Usted tiene derecho a cambiar de agencia de SLS
 
@@ -82,7 +85,7 @@ Pídale a su coordinador de servicios que ponga por escrito el último día, el 
 
 ## Preguntas frecuentes
 
-**¿Mi hijo o hija adulto tendrá que mudarse si cambiamos de agencia de SLS?** Por lo general, no. Cuando el contrato de alquiler está a nombre de la persona y la agencia no tiene ningún interés en la vivienda, la vivienda sigue siendo la misma.
+**¿Mi hijo adulto o mi hija adulta tendrá que mudarse si cambiamos de agencia de SLS?** Por lo general, no. Cuando el contrato de alquiler está a nombre de la persona y la agencia no tiene ningún interés en la vivienda, la vivienda sigue siendo la misma.
 
 **¿Necesitamos una nueva evaluación de SLS?** Por lo general, sí. La nueva agencia hace su propia evaluación para conocer a la persona y escribir su plan de apoyo, y usted le pide al Centro Regional que la financie.
 
@@ -90,10 +93,10 @@ Pídale a su coordinador de servicios que ponga por escrito el último día, el 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita. Ofrecemos búsqueda de compañeros de vivienda, y apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

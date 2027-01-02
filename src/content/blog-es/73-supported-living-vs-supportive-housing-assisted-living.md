@@ -58,11 +58,18 @@ image:
   width: 1200
   height: 1188
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-La vida con apoyo (supported living) es ayuda que un adulto con una discapacidad del desarrollo recibe en un hogar del que es dueño o que alquila. La vivienda de apoyo (supportive housing) es un apartamento de bajo costo vinculado a servicios, a menudo para personas que han estado sin hogar. La vida asistida (assisted living) es un hogar de cuidado con licencia, sobre todo para personas de 60 años o más. En California, el Centro Regional organiza la primera.
+Estos tres nombres se parecen. Para distinguirlos, fíjese en dónde vive la persona y quién la apoya.
 
-Es fácil confundir los nombres, y equivocarse de nombre cuesta tiempo. Usted puede terminar llamando a hogares de vida asistida (assisted living) para alguien de 27 años, o en una lista de vivienda que nunca fue para su familia. Si su hijo o hija adulto tiene un caso en el Centro Regional, esta página debería ahorrarle algunas de esas llamadas.
+La vida con apoyo (supported living) es ayuda que un adulto con una discapacidad del desarrollo recibe en un hogar del que es dueño o que alquila.
+
+La vivienda de apoyo (supportive housing) es un apartamento de bajo costo vinculado a servicios, a menudo para personas que han estado sin hogar.
+
+La vida asistida (assisted living) es un hogar de cuidado con licencia, sobre todo para personas de 60 años o más.
+
+En California, el Centro Regional organiza los servicios de vida con apoyo.
 
 ## Las tres opciones, lado a lado
 
@@ -135,8 +142,8 @@ La vida con apoyo (supported living) y la vida asistida (assisted living), por l
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS, la primera columna de la tabla, y Servicios de Vida Independiente (ILS), que son capacitación en habilidades para la vida diaria. Los hogares de vida asistida (assisted living) y los edificios de vivienda de apoyo (supportive housing) no están en nuestra lista de servicios. Si la persona quiere una de esas dos opciones, las primeras llamadas que aparecen arriba le servirán más que nosotros.
 
-Si la vida con apoyo (supported living) le parece lo adecuado, Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Para la parte del dinero, lea [quién paga la vida con apoyo](/es/blog/who-pays-for-supported-living).
+Si la vida con apoyo (supported living) le parece lo adecuado, Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Para la parte del dinero, lea [quién paga la vida con apoyo](/es/blog/who-pays-for-supported-living).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

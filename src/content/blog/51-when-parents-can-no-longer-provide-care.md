@@ -19,9 +19,12 @@ internalLinks:
   - href: "/blog/adult-child-moving-out-family-home"
     text: "planning a move from the family home"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-A parent has died, gone into the hospital, or simply cannot manage the daily care any more. The adult they cared for still needs help with meals, medicine or getting through the day, and it may fall to a brother, sister, aunt or family friend to figure out what happens next. If you are asking what happens to an adult with a disability when a parent dies or can no longer help, this guide is for that moment. It covers the first calls to make, what the Regional Center can do quickly, the longer-term living options, and how families can plan before a crisis comes.
+When a parent dies, goes into the hospital or can no longer provide daily care, some decisions can't wait. Who can be there tonight? Who knows the person's routine, including meals and medications?
+
+This guide covers the first calls to make, what to ask the Regional Center for and how to plan for a more permanent arrangement.
 
 It does not cover wills, trusts or benefits after a death. For those, talk to a lawyer or a benefits adviser.
 
@@ -96,8 +99,8 @@ If you are a parent reading this before a crisis, a few steps can make a hand-ov
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism's SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Among the adults we serve are people "transitioning from a family home to their own" and people "navigating complex needs with 24-hour care". Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that.
 
-Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese. If the person chooses Bism, we can start the assessment as soon as the Regional Center authorizes it.
+Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese. If the person chooses Bism, we can start the assessment as soon as the Regional Center authorizes it.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

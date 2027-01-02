@@ -3,7 +3,7 @@ number: 68
 slug: "self-determination-program-living-with-parents"
 lang: es
 title: "Autodeterminación para un adulto que vive con sus padres"
-h1: "Cómo usar el Programa de Autodeterminación mientras su hijo o hija adulto vive en casa con usted"
+h1: "Cómo usar el Programa de Autodeterminación mientras su hijo adulto o su hija adulta vive en casa con usted"
 description: "Qué puede pagar el Programa de Autodeterminación cuando un adulto vive con sus padres en California, qué no, y una semana inventada, antes y después."
 keyword: "programa de autodeterminación viviendo con los padres"
 checked: true
@@ -47,9 +47,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Sí, un adulto que vive con sus padres y ya recibe servicios del Centro Regional [puede entrar al Programa de Autodeterminación](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf) (SDP). El presupuesto puede pagar personal de apoyo, tiempo en la comunidad, relevo y algunos viajes. No puede pagarle renta a usted, comprar los alimentos de la familia ni pagar trabajos generales en la casa.
+¿Vive con sus padres? Si ya es adulto y recibe servicios del Centro Regional, [puede entrar al Programa de Autodeterminación](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-A-04.2026.pdf) (SDP).
+
+El presupuesto puede cubrir personal de apoyo, actividades en la comunidad, relevo y algunos traslados. No puede usarse para pagar renta a sus padres, comprar comida para la familia ni hacer arreglos generales en la casa.
 
 La vida con apoyo tradicional es diferente: no está disponible en el hogar de uno de los padres. Para esa pregunta, lea [los servicios de vida con apoyo mientras vive con sus padres](/es/blog/sls-while-living-with-parents). Para lo básico de los presupuestos y quién le paga a quién, consulte [cómo funciona el programa](/es/blog/self-determination-program-vs-supported-living).
 
@@ -74,7 +77,7 @@ Hay un servicio de la lista que por lo general no encaja. El pago Live-In Caregi
 
 El estado publica [una lista de lo que se puede y no se puede pagar](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_B.pdf). Para una familia que comparte una casa, estos son los puntos que suelen surgir:
 
-- **La renta, los alimentos y las comidas.** Eso incluye también la parte de los gastos de la casa que le toca a su hijo o hija adulto.
+- **La renta, los alimentos y las comidas.** Eso incluye también la parte de los gastos de la casa que le toca a su hijo adulto o su hija adulta.
 - **Las reparaciones y mejoras** que no tienen nada que ver con la discapacidad, como un techo nuevo o electrodomésticos. Con una rampa o unas barras de apoyo, la respuesta puede ser distinta.
 - **El entretenimiento**, como boletos para conciertos, un televisor o materiales para pasatiempos.
 
@@ -101,11 +104,11 @@ Las horas pagadas no cambiaron, aunque su costo podría cambiar, porque las tari
 
 Eso sí: el martes y el jueves tienen, cada uno, una hora menos de apoyo que antes. Alguien tiene que estar en casa, o el plan tiene que decir que Luis puede estar bien sin nadie más durante esa hora. Revise esto en su propio borrador antes de firmar.
 
-## ¿Y si su hijo o hija adulto recibe muy poco ahora?
+## ¿Y si su hijo adulto o su hija adulta recibe muy poco ahora?
 
 Muchas familias que viven juntas han usado solo unas cuantas horas de relevo, o nada. El presupuesto empieza con el total de los servicios que el Centro Regional autorizó en los últimos 12 meses, más los servicios necesarios que el equipo del IPP haya identificado desde entonces. Un historial pequeño por lo general significa una cantidad inicial pequeña, a menos que primero se actualice el IPP.
 
-La [directiva del estado de noviembre de 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) tiene una regla para esto. Si se autorizaron menos de $2,000 en servicios en los últimos 12 meses, el equipo tiene que hablar de las necesidades no cubiertas. Antes de esa reunión, escriba cómo es una semana normal: cada hora que usted ayuda, qué hace, y qué le gustaría hacer a su hijo o hija adulto que no puede hacer sin apoyo. Incluya un día difícil, no solo los días buenos.
+La [directiva del estado de noviembre de 2025](https://www.dds.ca.gov/wp-content/uploads/2025/11/D-2025-Self-DeterminationProgram-003.pdf) tiene una regla para esto. Si se autorizaron menos de $2,000 en servicios en los últimos 12 meses, el equipo tiene que hablar de las necesidades no cubiertas. Antes de esa reunión, escriba cómo es una semana normal: cada hora que usted ayuda, qué hace, y qué le gustaría hacer a su hijo adulto o su hija adulta que no puede hacer sin apoyo. Incluya un día difícil, no solo los días buenos.
 
 ## Lo que cambia para ustedes como padres
 
@@ -125,7 +128,7 @@ Un plan hecho en casa puede hacer más fácil ese día. Si llega una mudanza, un
 
 ## Preguntas frecuentes
 
-**¿El programa puede pagarme a mí, que soy su padre o su madre?** En el Programa de Autodeterminación, a veces. La exención del estado permite que los familiares de un adulto reciban pago si cumplen los requisitos para dar ese servicio, y el servicio tiene que estar en el plan de gastos. [La guía del estado](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_A.pdf) prohíbe pagarle a alguien que es legalmente responsable de la persona. Por lo general, eso se refiere al padre o la madre de un menor de 18 años y, a veces, al cónyuge. El cuidador principal no puede ser el trabajador de relevo pagado. Si usted ayuda a tomar las decisiones de su hijo o hija adulto y también recibe pago, el proveedor de Servicios de Gestión Financiera (FMS) tiene que informar de eso como un posible conflicto de interés. Otros servicios del Centro Regional tienen sus propias reglas sobre el pago a los padres. Pregunte al FMS y al coordinador de servicios antes de empezar a trabajar, aunque sea una sola hora.
+**¿El programa puede pagarme a mí, que soy su padre o su madre?** En el Programa de Autodeterminación, a veces. La exención del estado permite que los familiares de un adulto reciban pago si cumplen los requisitos para dar ese servicio, y el servicio tiene que estar en el plan de gastos. [La guía del estado](https://www.dds.ca.gov/wp-content/uploads/2024/07/SDP_Updated_Goods_and_Services_Enclosure_A.pdf) prohíbe pagarle a alguien que es legalmente responsable de la persona. Por lo general, eso se refiere al padre o la madre de un menor de 18 años y, a veces, al cónyuge. El cuidador principal no puede ser el trabajador de relevo pagado. Si usted ayuda a tomar las decisiones de su hijo adulto o su hija adulta y también recibe pago, el proveedor de Servicios de Gestión Financiera (FMS) tiene que informar de eso como un posible conflicto de interés. Otros servicios del Centro Regional tienen sus propias reglas sobre el pago a los padres. Pregunte al FMS y al coordinador de servicios antes de empezar a trabajar, aunque sea una sola hora.
 
 **¿Podemos conservar el programa diurno y aun así entrar?** Sí, si el programa diurno acepta recibir el pago por medio del FMS de ustedes, la empresa que paga a los proveedores con el presupuesto. Un proveedor vendorizado de un Centro Regional puede ser proveedor en el Programa de Autodeterminación. Pregúntele al programa diurno antes de escribir el plan.
 
@@ -135,9 +138,9 @@ Un plan hecho en casa puede hacer más fácil ese día. Si llega una mudanza, un
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living acompaña a adultos en todo el Condado de Los Ángeles, incluidas personas del Programa de Autodeterminación. Entre los servicios que ofrecemos están la capacitación en habilidades para la vida diaria, los apoyos de integración comunitaria, los servicios de relevo, la asistencia personal y la ayuda con el transporte. Cuáles de estos servicios encajan en su plan lo deciden su familia, el equipo del IPP y el Centro Regional.
+Bism Supported Living acompaña a adultos en todo el Condado de Los Ángeles, incluidas personas del Programa de Autodeterminación. Entre los servicios que ofrecemos están la capacitación en habilidades para la vida diaria, los apoyos de integración comunitaria, los servicios de relevo, la asistencia personal y la ayuda con el transporte. Hable con el equipo del IPP y el Centro Regional sobre qué servicios le ayudarían a alcanzar sus metas. Si quiere, invite a su familia a participar.
 
-Puede que no seamos lo que usted necesita. Si su hijo o hija adulto quiere a una persona que ya conoce, contratar directamente a esa persona podría convenirle más que una agencia. Si lo que más necesita es alguien que coordine todo alrededor de la familia, pregúntele primero a su coordinador de servicios por el Apoyo Familiar Coordinado.
+Puede que no seamos lo que usted necesita. Si su hijo adulto o su hija adulta quiere a una persona que ya conoce, contratar directamente a esa persona podría convenirle más que una agencia. Si lo que más necesita es alguien que coordine todo alrededor de la familia, pregúntele primero a su coordinador de servicios por el Apoyo Familiar Coordinado.
 
 Si una agencia sí le parece bien, escriba las dos o tres horas de su semana que son más difíciles de cubrir. Envíenoslas con el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. Nuestro personal habla inglés, español y vietnamita.
 

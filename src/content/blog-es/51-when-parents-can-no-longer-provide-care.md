@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/adult-child-moving-out-family-home"
     text: "cómo planificar la mudanza del hogar familiar"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Uno de los padres falleció, está en el hospital o simplemente ya no puede con el cuidado diario. El adulto al que cuidaba todavía necesita ayuda con las comidas, las medicinas o para pasar el día, y puede que le toque a un hermano, una hermana, una tía o un amigo de la familia averiguar qué sigue. Si usted se pregunta qué pasa con un adulto con discapacidad cuando uno de sus padres muere o ya no puede ayudar, esta guía es para ese momento. Explica las primeras llamadas que hay que hacer, lo que el Centro Regional puede hacer rápido, las opciones de vivienda a largo plazo y cómo pueden planificar las familias antes de que llegue una crisis.
+Cuando un padre o una madre fallece, queda hospitalizado o ya no puede hacerse cargo del cuidado diario, hay decisiones que no pueden esperar. ¿Quién puede acompañar a la persona esta noche? ¿Quién conoce sus horarios de comida y de medicamentos?
+
+Aquí explicamos a quién llamar primero, qué pedir al Centro Regional y cómo organizar el apoyo a largo plazo.
 
 No trata sobre testamentos, fideicomisos ni beneficios después de un fallecimiento. Para esos temas, hable con un abogado o con un consejero de beneficios.
 
@@ -98,8 +101,8 @@ Si usted es padre o madre y está leyendo esto antes de una crisis, unos pocos p
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Los SLS de Bism ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Entre los adultos a los que acompañamos hay personas que buscan «pasar del hogar familiar al propio» y personas que necesitan «manejar necesidades complejas con atención las 24 horas». Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después.
 
-Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita. Si la persona elige a Bism, podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
+Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita. Si la persona elige a Bism, podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

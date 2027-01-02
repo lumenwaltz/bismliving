@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#faq"
     text: "common questions about SLS and ILS"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-If your adult son or daughter wants more independence, the IPP meeting with your regional center is where that conversation becomes a plan. It is the meeting where goals are written down and services like Supported Living Services (SLS) or Independent Living Services (ILS) can be added.
+"I want to move out. I need help shopping and cooking."
 
-Many families walk into this meeting unsure what to say. This guide explains what an IPP meeting at the regional center is, how to prepare, what to bring, and how to ask clearly for the support your loved one needs.
+A goal and a few details like these give the Regional Center team a place to start. At your Individual Program Plan (IPP) meeting, you can talk about what to put in the plan and ask about Supported Living Services (SLS) or Independent Living Services (ILS).
 
 ## What is an IPP?
 
@@ -106,7 +107,7 @@ If the Regional Center says no to your request, it must either have your agreeme
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. If you are getting ready to ask for SLS or ILS, we are glad to talk through the services we offer, and our staff speak English, Spanish and Vietnamese. See [common questions about SLS and ILS](/#faq).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. If you are getting ready to ask for SLS or ILS, we are glad to talk through the services we offer, and our staff speak English, Spanish and Vietnamese. See [common questions about SLS and ILS](/#faq).
 
 Use the Request services form on bismliving.com and we will reply within one business day. You can also contact your Regional Center service coordinator to ask for an IPP meeting about adding SLS or ILS.
 

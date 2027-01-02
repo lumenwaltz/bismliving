@@ -19,11 +19,12 @@ internalLinks:
   - href: "/#faq"
     text: "Bism's FAQ"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Hearing "no" after months of planning is hard. If your request for Supported Living Services was turned down, or your current hours are being cut, you may feel stuck. You are not. When SLS is denied by a Regional Center, California law gives you clear steps to ask questions, share more information and appeal.
+Hearing "no" after months of planning is hard. If the Regional Center denies a request for Supported Living Services (SLS) or plans to cut your hours, keep the written notice and note the day you received it.
 
-This guide explains the most common reasons SLS requests are denied, what the Regional Center has to tell you in writing, the deadlines that matter, and where to find free help. The goal is not a fight. It is to make sure the planning team has the full picture.
+There are different deadlines for filing an appeal and for keeping your current services during the appeal. We explain both below, along with where to get free help.
 
 ## First, get the decision in writing
 
@@ -129,7 +130,7 @@ If decision-making is part of the issue, our article on [supported decision-maki
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. We coordinate openly with families and loved ones, never around them. We are not lawyers and do not give legal advice; for help with an appeal, contact OCRA or Disability Rights California. See [Bism's FAQ](/#faq) for more.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. We coordinate openly with families and loved ones, never around them. We are not lawyers and do not give legal advice; for help with an appeal, contact OCRA or Disability Rights California. See [Bism's FAQ](/#faq) for more.
 
 To start a conversation, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about next steps for adding SLS to your IPP.
 

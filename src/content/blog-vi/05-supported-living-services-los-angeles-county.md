@@ -21,11 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Quận Los Angeles rất rộng. Quận trải dài từ bờ biển đến vùng sa mạc trên cao và gồm hàng chục thành phố. Vì vậy, khi gia đình quý vị bắt đầu tìm hiểu về dịch vụ sống có hỗ trợ ở Los Angeles, một trong những câu hỏi đầu tiên rất đơn giản: chúng tôi phải nói chuyện với ai?
+Muốn hỏi về dịch vụ sống có hỗ trợ ở Quận Los Angeles, quý vị nên gọi cho Trung tâm khu vực nào? Khi gọi, quý vị nhớ chuẩn bị sẵn số nhà và tên đường.
 
-Câu trả lời tùy vào nơi quý vị sống. Quận LA được 7 Trung tâm khu vực khác nhau phục vụ, mỗi trung tâm phụ trách một phần riêng của quận. Ranh giới đi theo các khu y tế (health districts) của quận, không theo ranh giới thành phố, và một số mã zip bị chia giữa hai hoặc thậm chí ba Trung tâm khu vực. Bài hướng dẫn này vẽ ra bản đồ các Trung tâm khu vực đó, giải thích rằng quy trình ở đâu cũng giống nhau nhưng chính sách địa phương có thể khác, nhìn thẳng vào chuyện nhà ở tại LA, và chia sẻ mẹo chọn một nhà cung cấp hiểu rõ Trung tâm khu vực của quý vị.
+Quận có 7 Trung tâm khu vực, mỗi trung tâm phụ trách một địa bàn theo ranh giới các khu y tế (health districts). Cùng một mã ZIP có thể thuộc địa bàn của hai hoặc thậm chí ba trung tâm.
 
 ## Dịch vụ sống có hỗ trợ là gì
 
@@ -107,7 +108,7 @@ Danh sách [những câu nên hỏi một cơ quan cung cấp dịch vụ sống
 
 ## Bism có thể giúp gì
 
-Bism cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khuyết tật phát triển. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Văn phòng của chúng tôi ở Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
+Bism cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khuyết tật phát triển. Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Văn phòng của chúng tôi ở Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
 Xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc. Quý vị cũng có thể nói chuyện với điều phối viên dịch vụ ở Trung tâm khu vực về việc thêm dịch vụ SLS hoặc ILS vào IPP của quý vị.
 

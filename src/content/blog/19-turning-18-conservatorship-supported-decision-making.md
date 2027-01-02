@@ -19,9 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's supported living and ILS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-The 18th birthday is a big moment for any family. When your child has a developmental disability, it can also bring a wave of questions. Who signs medical forms now? Do we need a conservatorship? How does supported decision making in California work?
+Once your child turns 18, who signs the forms at the doctor's office? What if they want help understanding their options before they sign? These are good questions to bring up when discussing supported decision-making and conservatorship in California.
 
 This guide gives you a plain-language overview. You will learn what changes at 18, the basics of limited conservatorship, the less restrictive options California asks courts to consider, and how these choices connect to adult services like Supported Living Services (SLS) and Independent Living Services (ILS). This is general information only. It does not tell you which choice is right for your family. For advice on your own situation, talk with an attorney or a free advocacy office (see "Where to get help" below).
 
@@ -133,7 +134,7 @@ Many families start thinking about these questions in the teen years. A rough gu
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS for adults 18 and older, with an office in Glendale. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We do not give legal advice. Learn more about [Bism's supported living and ILS services](/#services).
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS for adults 18 and older, with an office in Glendale. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We do not give legal advice. Learn more about [Bism's supported living and ILS services](/#services).
 
 If your family is planning for adult services, use the Request services form on bismliving.com and we will reply within one business day. You can also ask your Regional Center service coordinator about adding ILS or SLS to the IPP.
 

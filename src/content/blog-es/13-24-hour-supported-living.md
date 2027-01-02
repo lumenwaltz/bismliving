@@ -21,13 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de SLS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Algunos adultos necesitan a alguien cerca a todas horas. Tal vez su hijo tiene convulsiones por la noche. Tal vez su hija tiene necesidades de seguridad que no terminan cuando se pone el sol. Si es así, quizá le han dicho que vivir en su propio hogar (una vivienda que la persona compra o alquila y controla como suya) simplemente no es posible.
+¿Puede una persona vivir en su propio hogar si también necesita ayuda de noche?
 
-Esa no es toda la historia. En California, la vida con apoyo las 24 horas es posible. Los Servicios de Vida con Apoyo (SLS) se pueden planificar para cubrir todo el día y toda la noche cuando las necesidades de la persona, según la evaluación, lo requieren.
-
-Esta guía explica cómo funciona el apoyo las 24 horas en casa, cómo se organiza por lo general, cómo puede ser el apoyo nocturno y qué puede hacer si el Centro Regional dice que no.
+Sí. En California, los Servicios de Vida con Apoyo (SLS) pueden cubrir las 24 horas si la evaluación indica que la persona lo necesita. Pregunte a la agencia qué haría el personal del turno de noche si la persona necesitara ayuda a las dos de la mañana.
 
 ## ¿Está permitida la vida con apoyo las 24 horas en California?
 
@@ -104,7 +103,7 @@ Una apelación puede incluir una reunión informal, una mediación y una audienc
 
 ## Cómo puede ayudar Bism
 
-Los SLS de Bism ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Crecemos despacio para que los DSP se queden el tiempo suficiente para conocer de verdad a las personas que apoyan. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. Conozca más sobre los [servicios de SLS de Bism](/es/#services).
+Los SLS de Bism ofrecen apoyo personalizado —hasta 24 horas al día— en el propio hogar de la persona. Las horas dependen del plan de la persona. Nuestros Profesionales de Apoyo Directo (DSP) completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Crecemos despacio para que los DSP se queden el tiempo suficiente para conocer de verdad a las personas que apoyan. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra oficina está en Glendale. Conozca más sobre los [servicios de SLS de Bism](/es/#services).
 
 Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS al IPP.
 

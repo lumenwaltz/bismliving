@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/blog/who-pays-for-supported-living"
     text: "quién paga la vida con apoyo"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Las familias que descartan una vivienda grupal pueden oír hablar de otras dos opciones por medio del Centro Regional. En una, su hijo o hija adulto vive con otra familia, en el hogar de esa familia. En la otra, su hijo o hija adulto vive en un hogar propio, y el apoyo llega hasta ahí.
+¿Preferiría vivir con otra familia o que el personal fuera a su propia casa?
 
-La primera es un hogar familiar para adultos (adult family home), que se organiza por medio de una agencia de hogares familiares (Family Home Agency). La segunda es la vida con apoyo. Las dos se basan en un hogar, y las dos se planifican por medio del Plan del Programa Individual (IPP). Esta guía las compara lado a lado. No recomienda ninguna de las dos: la opción correcta depende de la persona.
+Una agencia de hogares familiares (Family Home Agency) organiza la convivencia con otra familia en un hogar familiar para adultos (adult family home). Con la vida con apoyo, el personal va a la vivienda que usted alquila o que le pertenece. Puede hablar de ambas opciones en la reunión del Plan del Programa Individual (IPP).
 
 ## Qué es un hogar familiar para adultos
 
@@ -80,14 +81,14 @@ Para un hogar familiar para adultos, las reglas del estado dicen que el Centro R
 
 **¿Un hogar familiar para adultos es lo mismo que una vivienda grupal?** No. Es la residencia propia de una familia, con hasta dos adultos, y la supervisan el DDS, el Centro Regional y la agencia de hogares familiares, no una agencia que otorga licencias. Sobre las viviendas grupales, vea [vida con apoyo o vivienda grupal](/es/blog/supported-living-vs-group-home).
 
-**¿Mi hijo o hija adulto puede pasar más adelante de un hogar familiar para adultos a la vida con apoyo?** La persona puede terminar su estadía en un hogar familiar en cualquier momento. Que después reciba SLS o no se decide por medio del IPP, así que pida una reunión del IPP para planificar la mudanza y los pasos de los SLS.
+**¿Mi hijo adulto o mi hija adulta puede pasar más adelante de un hogar familiar para adultos a la vida con apoyo?** La persona puede terminar su estadía en un hogar familiar en cualquier momento. Que después reciba SLS o no se decide por medio del IPP, así que pida una reunión del IPP para planificar la mudanza y los pasos de los SLS.
 
-**¿El padre o la madre puede ser el proveedor del hogar familiar para adultos donde vive su hijo o hija adulto?** Por lo general, no. Las reglas del estado no permiten que una persona viva en un hogar familiar a cargo de un pariente, y el padre o la madre cuenta como pariente. El Centro Regional puede hacer una excepción solo en casos muy limitados, así que pregúntele a su coordinador de servicios.
+**¿El padre o la madre puede ser el proveedor del hogar familiar para adultos donde vive su hijo adulto o su hija adulta?** Por lo general, no. Las reglas del estado no permiten que una persona viva en un hogar familiar a cargo de un pariente, y el padre o la madre cuenta como pariente. El Centro Regional puede hacer una excepción solo en casos muy limitados, así que pregúntele a su coordinador de servicios.
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona, y búsqueda de compañeros de vivienda. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Ofrecemos apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona, y búsqueda de compañeros de vivienda. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

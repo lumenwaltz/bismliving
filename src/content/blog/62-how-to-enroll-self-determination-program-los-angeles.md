@@ -67,9 +67,12 @@ image:
   width: 1200
   height: 1869
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-To join, you finish a two-part state orientation, then work with the Regional Center on a budget and a spending plan, and sign up with a payment company. There is no single timeline for every center yet. [North Los Angeles County Regional Center's timeline](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) puts the budget meeting 12 weeks before the start date.
+To join the Self-Determination Program (SDP), complete the state's two-part orientation, work with the Regional Center on your budget and spending plan, and sign up with a company to handle payments.
+
+Timing varies. [North Los Angeles County Regional Center's timeline](https://www.nlacrc.org/wp-content/uploads/2026/12/sdp-inital-timeline-one-page-overview.pdf) puts the budget meeting 12 weeks before the start date.
 
 Still weighing it? Start with [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
@@ -103,7 +106,7 @@ Los Angeles County has seven Regional Centers. In December 2026 we read the enro
 | Day before | May 31 | Last day of the old services | Everyone | State orientation |
 | Start | June 1 | Spending plan begins | Everyone | State orientation |
 
-One detail in North LA's sheet deserves a question. It says the spending plan is due "by the 15th of the month prior" and also "6 weeks before." Those can be different days, so ask which one applies. 
+One detail in North LA's sheet deserves a question. It says the spending plan is due "by the 15th of the month prior" and also "6 weeks before." Those can be different days, so ask which one applies.
 
 If the team does not agree at the meeting, state law says another meeting must be held within 15 days, unless the person asks for a later date or the team agrees to one. That is true at every Regional Center, so build the time in if you expect a disagreement about hours.
 

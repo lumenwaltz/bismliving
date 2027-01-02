@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "los servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Las familias suelen preguntar cómo será un día cuando su ser querido se mude a un lugar propio con Servicios de Vida con Apoyo (SLS). La respuesta honesta es que no hay un día estándar. Las reglas de California están hechas para que la persona fije su rutina y el apoyo se adapte a ella.
+«¿Cómo será un martes cualquiera cuando ya viva en mi casa?»
+
+Con los Servicios de Vida con Apoyo (SLS), usted elige su rutina. El horario y las tareas del personal dependen de cómo quiera pasar el día y del apoyo que necesite.
 
 Esta guía explica qué da forma a un día en la vida con apoyo y luego presenta tres ejemplos con distintos niveles de apoyo. Los ejemplos son ilustraciones, armadas a partir de los tipos de ayuda que indican las reglas del estado. No son personas reales ni son el horario de ninguna agencia. Las horas que aparecen en ellos no indican lo que un Centro Regional aprobará.
 
@@ -99,8 +102,8 @@ NLACRC sugiere que las familias les hagan a las agencias preguntas como estas:
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles, con apoyo de hasta 24 horas al día cuando el plan de la persona lo requiere. Cada día se organiza alrededor de la persona, no de un horario. Algunos días son tranquilos y rutinarios. Otros incluyen salidas a la comunidad, trabajo, clases o visitas con la familia. Nuestro papel es apoyar, no dirigir.
 
-Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
+Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

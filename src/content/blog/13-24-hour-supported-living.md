@@ -19,13 +19,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS services"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Some adults need someone nearby at all hours. Maybe your son has seizures at night. Maybe your daughter has safety needs that don't stop when the sun goes down. If so, you may have been told that living in their own home just isn't possible.
+Can someone live in their own home if they need help overnight, too?
 
-That isn't the full picture. In California, 24 hour supported living is possible. Supported Living Services (SLS) can be planned to cover the whole day and night when a person's assessed needs call for it.
-
-This guide explains how round-the-clock support at home works, how it's usually put together, what overnight support can look like, and what you can do if the Regional Center says no.
+Yes. In California, Supported Living Services (SLS) can cover all 24 hours when the person's assessed needs call for it. One question to ask the agency is what overnight staff would do if the person needed help at 2 a.m.
 
 ## Is 24-hour supported living allowed in California?
 
@@ -102,7 +101,7 @@ Appeals can include an informal meeting, mediation and a fair hearing. Free help
 
 ## How Bism can help
 
-Bism's SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our office is in Glendale. Learn more about [Bism's SLS services](/#services).
+Bism's SLS offers personalized support, up to 24 hours a day, delivered in the person's own home. The hours depend on the person's plan. Our Direct Support Professionals (DSPs) complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. We grow slowly so DSPs stay long enough to know the people they support. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our office is in Glendale. Learn more about [Bism's SLS services](/#services).
 
 Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS to the IPP.
 

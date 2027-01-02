@@ -25,9 +25,10 @@ internalLinks:
   - href: "/blog/free-advocacy-help-los-angeles-county"
     text: "free advocacy help in Los Angeles County"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-If your adult child already has Supported Living Services (SLS), the Self-Determination Program can look like a big jump. In practice it is a planned switch with one key date. The state's orientation sets the rule: Traditional Regional Center services stop the day before the program start date, and services on the spending plan begin on the start date.
+When switching from Supported Living Services (SLS) to the Self-Determination Program (SDP), mark two days on your calendar. According to the state orientation, traditional Regional Center services end the day before your program start date. Services in your spending plan begin on the start date.
 
 So the goal is simple to state: have everything ready so the last day of SLS and the first day of the new plan meet. This guide walks through how. For what the program is and how it differs from SLS, see [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
@@ -113,8 +114,8 @@ If you need an IPP meeting to plan the move back, ask for it in writing. The Reg
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program, so we can talk with you about both routes.
 
-Bism can start planning with you before your budget and spending plan are approved. Services paid through the program begin on the person's start date. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. We can start the assessment as soon as the Regional Center authorizes it. Our staff speak English, Spanish and Vietnamese.
+Bism can start planning with you before your budget and spending plan are approved. Services paid through the program begin on the person's start date. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. We can start the assessment as soon as the Regional Center authorizes it. Our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

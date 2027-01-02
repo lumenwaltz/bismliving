@@ -23,9 +23,10 @@ internalLinks:
   - href: "/blog/self-determination-24-hour-support"
     text: "24-hour support in the program"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-If your adult son or daughter is in the Self-Determination Program, or thinking about joining, you may look for "Supported Living Services" on the list of things the budget can buy and not find it. The service exists under another name: **Community Living Supports**.
+If you can't find Supported Living Services (SLS) on the Self-Determination Program (SDP) list, try looking under **Community Living Supports** for help at home.
 
 This guide explains what Community Living Supports covers, who can provide it and how to write it into a spending plan. For the basics of the program itself, see [how the Self-Determination Program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
@@ -119,8 +120,8 @@ Community Living Supports can sit next to other services in the same plan, such 
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Our services include supported living, independent living services, personal assistance, respite services, community integration supports, transportation assistance, employment and education support, social and recreational activities, daily living skills training, money management and budgeting, and housing navigation and assistance. Which of these fit your spending plan is for you, your IPP team and your Regional Center to decide.
 
-Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

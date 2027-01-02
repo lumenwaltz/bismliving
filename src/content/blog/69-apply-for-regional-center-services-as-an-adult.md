@@ -63,11 +63,14 @@ image:
   width: 1200
   height: 1102
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Yes, an adult can apply to a Regional Center at any age. The disability must have begun before 18, but the diagnosis itself can come later. Call, email or fill in the form of the center that serves the person's address, and ask for intake. The hard part is usually proof from childhood, so start looking for records now.
+An adult can apply to a California Regional Center at any age. The disability must have begun before age 18. The diagnosis can come later.
 
-It must also be a qualifying condition: intellectual disability, cerebral palsy, epilepsy, autism, or a condition closely related to intellectual disability or needing similar treatment. It must be expected to continue, and seriously limit at least three of seven areas of daily life. Here is [the full eligibility test](/blog/who-qualifies-for-supported-living-services).
+Call, email or use the local center's form to ask for intake. Start looking for childhood records while you wait.
+
+The disability must also be a qualifying condition: intellectual disability, cerebral palsy, epilepsy, autism, or a condition closely related to intellectual disability or needing similar treatment. It must be expected to continue, and seriously limit at least three of seven areas of daily life. Here is [the full eligibility test](/blog/who-qualifies-for-supported-living-services).
 
 This guide is for adults who were never clients, and for the relatives helping them.
 
@@ -80,7 +83,7 @@ Do not wait for a perfect file. The first deadline counts from the day you ask. 
 
 [The state's guide](https://www.dds.ca.gov/wp-content/uploads/2025/02/Guide_to_Californias_Regional_Center_Services_System.pdf) says no diagnosis is needed to ask. There is no charge for the assessment. Anyone can make the referral, including the adult.
 
-**What to say on the phone:**
+**What you can say on the phone:**
 
 "I am asking for intake for an adult aged (age) who has never been a Regional Center client. The disability began in childhood. Please record today, (date), as the date of our request. What do you need from us, and who will call us back?"
 
@@ -170,8 +173,8 @@ A "no" is also not for life. The state says a person can apply again, for exampl
 
 Bism cannot apply for you or influence who is found eligible. Our services start after a person is a Regional Center client and the support is in their plan. Until then, the center's intake team and a free advocate are the right people.
 
-Once someone is found eligible, the first plan must be finished within 60 days after the assessment ends. That is the time to ask about [independent living services](/blog/how-to-get-independent-living-services) or supported living. Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS), and supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. Our staff speak English, Spanish and Vietnamese.
+Once someone is found eligible, the first plan must be finished within 60 days after the assessment ends. That is the time to ask about [independent living services](/blog/how-to-get-independent-living-services) or supported living. Bism Supported Living is a Regional Center vendored provider of Supported Living Services (SLS) and Independent Living Services (ILS), and supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. Our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -62,9 +62,12 @@ linkFrom:
   - slug: "self-determination-spending-plan-own-home"
     change: "After 'The state says its list is not complete, so ask before you count on any item.', add: 'Our table shows [what the funds can pay for](/blog/what-can-self-determination-pay-for) beyond the move.'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Self-Determination funds can pay for support at home, time in the community, respite, some transportation, technology and changes to a home that a disability calls for. Each purchase must meet a goal in the person's plan. The funds cannot pay for the person's own rent or food, a car or entertainment.
+When you're considering a purchase with Self-Determination Program (SDP) funds, start by asking which goal in your plan it would help you reach. Every purchase has to meet a goal.
+
+Funding can cover help at home, time in the community, respite, some transportation, technology and home changes needed because of a disability. It can't cover personal rent or groceries, a car or entertainment.
 
 The lists below come from the state Department of Developmental Services (DDS) and were checked on December 24, 2026. They are written with an adult in mind, and no list can promise that an item will be approved.
 
@@ -144,6 +147,6 @@ A support agency covers only part of the list above: the daily support, communit
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Our services include personal assistance, respite services, community integration supports, transportation assistance, daily living skills training, money management and budgeting, and housing navigation and assistance. Which of these fit your spending plan is for you, your IPP team and your Regional Center to decide.
 
-Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese. To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese. Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

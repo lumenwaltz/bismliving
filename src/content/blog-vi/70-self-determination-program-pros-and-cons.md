@@ -47,9 +47,12 @@ sources:
     url: "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4685.8"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Điều được lợi nhiều nhất trong Chương Trình Tự Quyết (Self-Determination Program, SDP) của California là quyền lựa chọn: chính người tham gia quyết định ai giúp mình và ngân sách mua những gì. Cái giá lớn nhất là có thêm nhiều việc phải lo: tìm người, kiểm tra bảng chấm công và giữ chi tiêu trong một ngân sách không tăng thêm chỉ vì tham gia chương trình. Phần lớn những người tham gia trong một cuộc khảo sát toàn tiểu bang sẽ giới thiệu chương trình cho người khác, dù giấy tờ là điều bị than phiền nhiều nhất trong các nhóm thảo luận của cuộc khảo sát đó.
+Quý vị muốn tự lo đến đâu trong việc thuê người? Ai sẽ kiểm tra bảng chấm công? Trong Chương Trình Tự Quyết (Self-Determination Program, SDP) của California, quý vị chọn người hỗ trợ và cách dùng ngân sách theo quy định của chương trình. Tìm người và theo dõi chi tiêu cũng mất thời gian, và ngân sách không tăng thêm chỉ vì quý vị tham gia.
+
+Phần lớn những người tham gia trong một cuộc khảo sát toàn tiểu bang sẽ giới thiệu chương trình cho người khác, dù giấy tờ là điều bị than phiền nhiều nhất trong các nhóm thảo luận của cuộc khảo sát đó.
 
 Bài này không khuyên quý vị nên tham gia hay nên đứng ngoài. Chương trình dành cho những người đang nhận dịch vụ của Trung tâm khu vực và không sống trong một cơ sở chăm sóc sức khỏe dài hạn được cấp phép. Nếu quý vị mới nghe đến chương trình, hãy bắt đầu với bài [chương trình này khác với sống có hỗ trợ như thế nào](/vi/blog/self-determination-program-vs-supported-living).
 
@@ -144,7 +147,7 @@ Nếu quý vị có câu trả lời tốt, hãy xem [các bước ghi danh tạ
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Chúng tôi phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Chúng tôi cung cấp sự hỗ trợ theo cả hai cách, nên xin quý vị nhớ điều đó khi cân nhắc ý kiến của chúng tôi. Đối với các dịch vụ truyền thống, chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Chúng tôi phục vụ người lớn khắp Quận Los Angeles, và chúng tôi cũng đồng hành cùng những người tham gia Chương Trình Tự Quyết. Chúng tôi cung cấp sự hỗ trợ theo cả hai cách, nên xin quý vị nhớ điều đó khi cân nhắc ý kiến của chúng tôi. Đối với các dịch vụ truyền thống, chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
 Nếu điều quý vị cần nhất là có người lo giấy tờ của chương trình, chúng tôi không phải là nơi phù hợp. Hãy hỏi điều phối viên dịch vụ về Người Hướng Dẫn Độc Lập và FMS. Nếu quý vị muốn trao đổi về sự hỗ trợ hằng ngày tại nhà theo một trong hai cách, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 

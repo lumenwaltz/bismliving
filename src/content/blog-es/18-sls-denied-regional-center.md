@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#faq"
     text: "preguntas frecuentes de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Escuchar un «no» después de meses de planificación es difícil. Si su solicitud de Servicios de Vida con Apoyo (SLS) fue rechazada, o le están reduciendo las horas que ya tiene, quizás sienta que no hay salida. Sí la hay. Cuando un Centro Regional niega los SLS, la ley de California le da pasos claros para hacer preguntas, compartir más información y apelar.
+Después de meses de preparativos, cuesta escuchar un «no». Si el Centro Regional rechaza su solicitud de Servicios de Vida con Apoyo (SLS) o piensa reducir sus horas, guarde el aviso escrito y anote la fecha en que lo recibió.
 
-Esta guía explica las razones más comunes por las que se niegan las solicitudes de SLS, qué tiene que informarle por escrito el Centro Regional, los plazos que importan y dónde encontrar ayuda gratuita. La meta no es pelear. Es asegurarse de que el equipo de planificación tenga el panorama completo.
+El plazo para apelar y el plazo para mantener sus servicios durante la apelación son distintos. A continuación explicamos ambos y dónde conseguir ayuda gratuita.
 
 ## Primero, obtenga la decisión por escrito
 
@@ -131,7 +132,7 @@ Si la toma de decisiones es parte del problema, nuestro artículo sobre [la toma
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. No somos abogados y no damos asesoramiento legal; para recibir ayuda con una apelación, comuníquese con OCRA o con Disability Rights California. Vea las [preguntas frecuentes de Bism](/es/#faq) para más información.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. No somos abogados y no damos asesoramiento legal; para recibir ayuda con una apelación, comuníquese con OCRA o con Disability Rights California. Vea las [preguntas frecuentes de Bism](/es/#faq) para más información.
 
 Para iniciar una conversación, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre los siguientes pasos para agregar SLS a su IPP.
 

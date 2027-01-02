@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "los servicios de SLS e ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si su hijo o hija con autismo quiere un hogar propio, California tiene un servicio pensado para eso. Los Servicios de Vida con Apoyo (SLS) ayudan a un adulto a vivir en un hogar que alquila o del que es dueño, con un apoyo organizado alrededor de la persona.
+¿Qué haría que la persona se sintiera a gusto en su nuevo apartamento? Para un adulto autista, podría ser una cocina tranquila o saber de antemano quién vendrá a casa. En California, los Servicios de Vida con Apoyo (SLS) pueden ayudarle a organizar su vida diaria en una vivienda propia o alquilada.
 
 Esta guía sobre la vida con apoyo para adultos con autismo explica quién califica, cómo se adapta el apoyo, los servicios conductuales, los compañeros de vivienda y qué preguntarle a una agencia. Es información general, no consejo clínico.
 
@@ -97,8 +98,8 @@ Además de nuestra lista general de [preguntas para hacerle a una agencia de vid
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Servimos a adultos (18 años o más) que son clientes de un Centro Regional de California — personas neurodivergentes, incluidas aquellas dentro del espectro autista y con discapacidad intelectual o del desarrollo.
 
-Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Ofrecemos búsqueda de compañeros de vivienda. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
+Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Ofrecemos búsqueda de compañeros de vivienda. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca más sobre [los servicios de SLS e ILS de Bism](/es/#services).
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

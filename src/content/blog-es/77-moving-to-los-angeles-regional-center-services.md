@@ -55,9 +55,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2025/02/Guide_to_Californias_Regional_Center_Services_System.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Depende de si la persona viene de otro condado de California o de otro estado. Dentro de California, la elegibilidad para el Centro Regional se conserva con la mudanza. Los servicios de su plan se tienen que autorizar, si están disponibles, mientras se escribe un nuevo plan. Desde otro estado, los servicios no la siguen. La persona presenta su solicitud en California como cliente nuevo, así que prepárese para una interrupción en el apoyo y reúna los expedientes antes de irse.
+¿Se muda a Los Ángeles desde **otro condado de California**? Conserva su elegibilidad para el Centro Regional. Mientras se prepara el nuevo plan, se deben autorizar los servicios del plan actual si están disponibles.
+
+¿Viene de **otro estado**? Tendrá que presentar una solicitud en California como cliente nuevo. Reúna los expedientes antes de mudarse y haga planes por si pasa un tiempo sin apoyo.
 
 ## Qué se conserva con la mudanza y qué no
 
@@ -143,10 +146,10 @@ Después, pregúntele a ese Centro Regional qué agencias de vida con apoyo est�
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y nuestro personal habla inglés, español y vietnamita. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y nuestro personal habla inglés, español y vietnamita. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Si viene de otro condado de California, su coordinador de servicios dirige la transferencia. Cuando sepa la dirección probable, pregúntele al nuevo Centro Regional qué agencias puede usar, y si Bism podría ser una de ellas. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Si viene de otro estado, el Centro Regional es lo primero. No podemos empezar hasta que la persona sea declarada elegible y el apoyo esté en su plan.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

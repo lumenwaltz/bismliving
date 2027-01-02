@@ -37,9 +37,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2024/04/Monicas_Sample_IPP_Document_04252024.pdf"
     read: 2026-12-24
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Một mục tiêu tốt về kỹ năng sống độc lập cho biết người đó sẽ làm gì, bao lâu một lần, với mức giúp đỡ nào, và chậm nhất là khi nào. «Học nấu ăn» quá mơ hồ, không kiểm tra được. «Chậm nhất là ngày 30 tháng 6, mỗi tuần tôi sẽ nấu hai bữa tối, có nhân viên hỗ trợ ở phòng bên cạnh» thì ai cũng kiểm tra được.
+«Chậm nhất là ngày 30 tháng 6, mỗi tuần tôi sẽ nấu hai bữa tối, có nhân viên hỗ trợ ở phòng bên cạnh.»
+
+Viết cụ thể như vậy, quý vị dễ theo dõi tiến bộ của mình. Khi ghi mục tiêu, hãy nêu việc mình muốn làm, bao lâu làm một lần, cần giúp đến mức nào và muốn làm được từ khi nào.
 
 20 ví dụ dưới đây dành cho người lớn đang nhận Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) qua một Trung tâm khu vực ở California, hoặc sắp xin dịch vụ này. Dịch vụ ILS là việc huấn luyện các kỹ năng hằng ngày, ở nhà và ngoài phố; xin xem [dịch vụ ILS dạy những gì](/vi/blog/independent-living-skills-training). Phần lớn các danh sách mục tiêu trên mạng được viết cho kế hoạch ở trường học, với điểm số và số lần làm thử. Người lớn cần những mục tiêu hợp với một tuần bình thường. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
@@ -146,7 +149,7 @@ Trang này chỉ nói về dịch vụ ILS. Về việc làm, sức khỏe, bạ
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Dịch Vụ Sinh Hoạt Độc Lập (ILS) của chúng tôi dạy những kỹ năng cần thiết để sống tự lập hơn — chi tiêu, nấu ăn, đi lại và tự bênh vực cho mình. Bism phục vụ người lớn khắp Quận Los Angeles, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt.
 
-Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nếu con em quý vị đã có một cơ quan ILS mà họ thích, quý vị không cần đến chúng tôi để viết mục tiêu tốt hơn. Hãy mang trang này đến cơ quan đó.
+Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nếu con em quý vị đã có một cơ quan ILS mà họ thích, quý vị không cần đến chúng tôi để viết mục tiêu tốt hơn. Hãy mang trang này đến cơ quan đó.
 
 Nếu quý vị đang tìm một cơ quan, hãy chọn một mục tiêu trong các bảng và sửa lại cho hợp với người đó. Sau đó, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com và dán mục tiêu đó vào. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 

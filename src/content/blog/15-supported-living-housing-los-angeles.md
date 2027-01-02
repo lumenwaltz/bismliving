@@ -19,13 +19,12 @@ internalLinks:
   - href: "/#faq"
     text: "Bism's FAQ"
 datePublished: 2026-12-10
+dateModified: 2027-01-01
 ---
 
-Finding a place to live is often the hardest part of supported living. You may already have the Regional Center on board and an agency picked out, and still feel stuck on one question: where will my adult child actually live?
+You can have an agency lined up and still be looking for a place you can afford in Los Angeles. Start with a monthly rent budget that leaves room for groceries, utilities and transportation.
 
-If you're searching for housing for adults with developmental disabilities in Los Angeles, you're not alone, and you're not doing anything wrong. LA is an expensive place to rent. But there are real options, and a clear plan makes the search less overwhelming.
-
-This guide covers how housing works in supported living, an honest look at budgets, Section 8 and affordable housing, roommates, and a checklist for choosing a safe home.
+Then compare the options, including sharing a home, applying for affordable housing and looking for Section 8 waiting lists that are open.
 
 ## Start with the basics: the home belongs to the person
 
@@ -36,7 +35,7 @@ A few rules to know:
 - **The home can't be a parent's or conservator's home.** SLS is for the person's own place.
 - **Housing and services are separate.** The person pays rent, food and utilities, usually with SSI or other income. The Regional Center usually funds the support.
 - **SLS can help with the search.** SLS can include help choosing a home and moving in. Ask your service coordinator whether the agency can start helping with the search before the move.
-- **An SLS agency should not be the person's landlord or have a money stake in their home.** That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+- **An SLS agency should not be the person's landlord or have a financial interest in their home.** That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 ## Being honest about budgets: SSI and LA rents
 
@@ -122,13 +121,13 @@ Most of all, ask your adult child how the place feels. It's their home.
 
 **Can someone in supported living get Section 8?** People who receive SLS may qualify for a HUD Housing Choice Voucher. But many local waiting lists in LA County are closed, so sign up for notices and apply as soon as a list opens.
 
-**Can my adult child live in a home owned by their SLS agency?** Usually not. An SLS agency should not be the person's landlord or have a money stake in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
+**Can my adult child live in a home owned by their SLS agency?** Usually not. An SLS agency should not be the person's landlord or have a financial interest in their home. That way the person can change agencies without losing their home. State rules allow an exception only if the agency explains it in writing to the Regional Center and shows it is better for the person, who understands and agrees. Some Regional Centers, such as North Los Angeles County Regional Center, do not allow it at all.
 
 **When should we start looking for housing?** As early as you can. Sign up for housing list notices well ahead, and begin the active search a few months before you hope to move. Our guide to [planning the move from the family home](/blog/adult-child-moving-out-family-home) has a full timeline.
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our SLS support includes help with roommate matching. Find more answers in [Bism's FAQ](/#faq).
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator. The places where we are deepest are Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance and Tujunga. Our SLS support includes help with roommate matching. Find more answers in [Bism's FAQ](/#faq).
 
 Use the Request services form on bismliving.com, and we'll reply within one business day. You can also ask your Regional Center service coordinator about adding SLS or ILS to the IPP.
 

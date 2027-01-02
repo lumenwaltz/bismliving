@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/#services"
     text: "servicios de ILS de Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Quizás su hijo o hija adulto quiere tomar el autobús solo, pagar sus propias compras del supermercado o llamar al médico sin que usted esté en la línea. Quizás usted se pregunta qué pasará cuando no esté ahí para ayudar. La capacitación en habilidades para la vida independiente para adultos, conocida como ILS (Servicios de Vida Independiente), es un servicio del Centro Regional creado justamente para estas metas.
+Para ir al trabajo en autobús, el primer paso puede ser aprender en qué parada bajarse. Con los Servicios de Vida Independiente (ILS), la persona puede practicar el recorrido con un miembro del personal hasta que le resulte familiar.
 
 Esta guía explica qué enseñan los ILS, con ejemplos de la vida real. También sabrá cuántas horas suele haber disponibles, dónde se pueden recibir los ILS, cómo se incluyen las metas en el Plan del Programa Individual (IPP) y cómo los ILS pueden ser un paso hacia los Servicios de Vida con Apoyo (SLS).
 
@@ -44,8 +45,8 @@ Los ILS cubren las tareas diarias de la vida adulta. La capacitación se basa en
 - Saber cuánto dinero entra cada mes (como la Seguridad de Ingreso Suplementario, SSI, o un sueldo)
 - Hacer un presupuesto sencillo para la renta, la comida y la diversión
 - Pagar las cuentas a tiempo
-- Usar una tarjeta de débito o la aplicación del banco de forma segura
-- Reconocer estafas y decir que no a las personas que piden dinero
+- Usar una tarjeta de débito o la aplicación del banco de manera segura
+- Identificar estafas y decir que no cuando alguien pide dinero
 
 ### Transporte y cómo moverse
 
@@ -127,11 +128,11 @@ Sin embargo, los ILS no son una «prueba» obligatoria antes de los SLS. A una p
 
 **¿Hay que pagar por los servicios de ILS?** Por lo general, los servicios del Centro Regional no tienen costo para la familia. Es posible que el Centro Regional pregunte primero por el seguro médico u otros recursos.
 
-**¿Cómo consigo ILS para mi hijo o hija adulto?** Dígale a su coordinador de servicios que quiere ILS y pida una reunión del IPP. También puede pedir una lista de agencias de ILS o nombrar una que le gustaría usar; el Centro Regional tiene que tomar en cuenta el proveedor que usted elija.
+**¿Cómo consigo ILS para mi hijo adulto o mi hija adulta?** Dígale a su coordinador de servicios que quiere ILS y pida una reunión del IPP. También puede pedir una lista de agencias de ILS o nombrar una que le gustaría usar; el Centro Regional tiene que tomar en cuenta el proveedor que usted elija.
 
 ## Cómo puede ayudar Bism
 
-Bism ofrece ILS para adultos. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga, y nuestro personal habla inglés, español y vietnamita. Conozca más sobre los [servicios de ILS de Bism](/es/#services).
+Bism ofrece ILS para adultos. Nuestros ILS enseñan las habilidades necesarias para vivir con mayor independencia: presupuesto, cocina, transporte y autodefensa. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga, y nuestro personal habla inglés, español y vietnamita. Conozca más sobre los [servicios de ILS de Bism](/es/#services).
 
 ¿Quiere hablar con nosotros? Use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil, o pregúntele a su coordinador de servicios del Centro Regional sobre agregar ILS a su IPP.
 

@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Kế hoạch đã được chấp thuận, cơ quan đã được chọn và ngày dọn nhà đã gần kề. Bắt đầu với một cơ quan cung cấp dịch vụ sống có hỗ trợ là chuyện đáng mừng, nhưng tháng đầu tiên cũng có thể khiến quý vị thấy chưa chắc chắn. Ai đến, vào lúc nào? Ban đêm thì gọi cho ai? Những gì lẽ ra phải sẵn sàng rồi?
+Trước ca đầu tiên, quý vị nên hỏi rõ ai sẽ đến, đến lúc mấy giờ và nếu không thấy ai đến thì gọi cho ai. Ghi lại để ban đêm cần đến là có ngay.
 
 Chúng tôi không tìm thấy quy định nào đặt ra một kế hoạch 30 ngày cho một cơ quan Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) mới. Điều mà các quy định của tiểu bang và tiêu chuẩn riêng của các Trung tâm khu vực có đặt ra là một vài nghĩa vụ có kèm ngày tháng, và một số quyền quan trọng nhất trong những tuần đầu. Bài hướng dẫn này sắp xếp chúng theo thứ tự, kèm theo những gì gia đình có thể yêu cầu và những dấu hiệu đáng lo cần hành động. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
@@ -48,7 +49,7 @@ Vài điểm thực tế:
 
 - Số điện thoại để gọi bất cứ giờ nào, và ai sẽ trả lời
 - Phải làm gì khi có hỏa hoạn, động đất hoặc cấp cứu y tế
-- Thông tin y tế và danh sách người liên lạc khi khẩn cấp được để ở đâu
+- Hồ sơ y tế và danh sách người liên lạc khẩn cấp được đặt ở đâu trong nhà
 
 ## Tuần thứ hai đến tuần thứ tư: dần ổn định
 
@@ -99,10 +100,10 @@ Nếu sau này Trung tâm khu vực cắt giảm hoặc chấm dứt dịch vụ
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

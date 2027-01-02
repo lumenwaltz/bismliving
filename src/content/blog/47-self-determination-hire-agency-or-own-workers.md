@@ -25,9 +25,12 @@ internalLinks:
   - href: "/blog/self-determination-24-hour-support"
     text: "24-hour support in the program"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-In the Self-Determination Program, the person (with family help, if they want it) decides who provides their support. The law describes the choices: buy services from providers or local businesses, hire your own support workers, or arrange something unique with community resources. For help at home, the two main routes are an agency that employs the staff, or workers you hire yourself. A plan can mix the two.
+In the Self-Determination Program (SDP), you choose who supports you. You can ask family to help you decide.
+
+For help at home, you can work with an agency that employs the staff, hire your own workers or combine the two. The program also allows other arrangements with local businesses and community resources.
 
 Neither is right for everyone. This guide sets out what each route asks of you, so you can decide. For the program basics, see [how the program compares with supported living](/blog/self-determination-program-vs-supported-living).
 
@@ -122,8 +125,8 @@ For a fuller list, see our [questions to ask a supported living agency](/blog/ho
 
 Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Our Direct Support Professionals complete onboarding in person-centered planning, positive behavior support and trauma-informed care, with ongoing training after that. Our staff speak English, Spanish and Vietnamese.
 
-Our services include supported living, independent living services, personal assistance, respite services, community integration supports, transportation assistance, employment and education support, social and recreational activities, daily living skills training, money management and budgeting, and housing navigation and assistance. Bism can start planning with you before your budget and spending plan are approved. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Our services include supported living, independent living services, personal assistance, respite services, community integration supports, transportation assistance, employment and education support, social and recreational activities, daily living skills training, money management and budgeting, and housing navigation and assistance. Bism can start planning with you before your budget and spending plan are approved. For traditional services: we are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -57,9 +57,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2025/02/Offices_of_the_Ombudperson_Report_20250130.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Los fondos del Programa de Autodeterminación (SDP) pueden pagar apoyo en el hogar, tiempo en la comunidad, relevo, algunos viajes, tecnología y cambios en la vivienda que una discapacidad haga necesarios. Cada compra tiene que responder a una meta del plan de la persona. Los fondos no pueden pagar la renta ni la comida de la propia persona, un carro ni entretenimiento.
+Antes de hacer una compra con fondos del Programa de Autodeterminación (SDP), pregúntese qué meta de su plan le ayudaría a lograr. Cada compra debe responder a una meta.
+
+Los fondos pueden cubrir apoyo en casa, actividades en la comunidad, relevo, ciertos traslados, tecnología y adaptaciones de la vivienda necesarias por una discapacidad. No cubren la renta ni la comida de la persona, un automóvil ni el entretenimiento.
 
 Las listas de abajo vienen del Departamento de Servicios de Desarrollo (DDS) del estado, y las verificamos el 24 de diciembre de 2026. Están escritas pensando en un adulto, y ninguna lista puede prometer que algo se va a aprobar.
 
@@ -131,7 +134,7 @@ Hay ayuda que nunca toca el presupuesto, como los copagos del seguro médico. Pr
 
 **¿Podemos comprar algo nosotros mismos y que nos devuelvan el dinero?** No. [La orientación del estado](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf) dice que el FMS no puede reembolsarle. El FMS les paga directamente a los proveedores, así que espere hasta que el plan esté aprobado.
 
-**¿Se le puede pagar a uno de los padres por apoyar a su hijo o hija adulto?** A veces, en este programa. Los familiares de un adulto pueden recibir pago si cumplen los requisitos para dar ese servicio y si el servicio está en el plan de gastos. El relevo es una excepción: no se le puede pagar por el relevo al cuidador principal ni al cónyuge del cuidador principal. Si usted también ayuda a tomar las decisiones de la persona, el FMS tiene que informar de un posible conflicto de interés. Un informe del estado de 2025 aclaró que un tutor (conservator) [puede ser proveedor de servicios](https://www.dds.ca.gov/wp-content/uploads/2025/02/Offices_of_the_Ombudperson_Report_20250130.pdf), aunque los Centros Regionales y las empresas FMS todavía pueden aplicarlo de distinta manera. Pregunte al FMS y al coordinador de servicios antes de empezar a trabajar, aunque sea una sola hora.
+**¿Se le puede pagar a uno de los padres por apoyar a su hijo adulto o su hija adulta?** A veces, en este programa. Los familiares de un adulto pueden recibir pago si cumplen los requisitos para dar ese servicio y si el servicio está en el plan de gastos. El relevo es una excepción: no se le puede pagar por el relevo al cuidador principal ni al cónyuge del cuidador principal. Si usted también ayuda a tomar las decisiones de la persona, el FMS tiene que informar de un posible conflicto de interés. Un informe del estado de 2025 aclaró que un tutor (conservator) [puede ser proveedor de servicios](https://www.dds.ca.gov/wp-content/uploads/2025/02/Offices_of_the_Ombudperson_Report_20250130.pdf), aunque los Centros Regionales y las empresas FMS todavía pueden aplicarlo de distinta manera. Pregunte al FMS y al coordinador de servicios antes de empezar a trabajar, aunque sea una sola hora.
 
 ## Cómo puede ayudar Bism
 
@@ -139,6 +142,6 @@ Una agencia de apoyo cubre solo una parte de la lista de arriba: las filas de ap
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Nuestros servicios incluyen asistencia personal, servicios de relevo, apoyos de integración comunitaria, ayuda con el transporte, capacitación en habilidades para la vida diaria, manejo del dinero y presupuesto, y orientación y asistencia en temas de vivienda. Cuáles de estos servicios encajan en su plan de gastos lo deciden usted, su equipo del IPP y su Centro Regional.
 
-Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita. Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita. Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

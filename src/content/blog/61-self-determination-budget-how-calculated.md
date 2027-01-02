@@ -57,11 +57,14 @@ image:
   width: 1200
   height: 969
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-For someone already getting services, a Self-Determination budget starts with the total the Regional Center authorized over the last 12 months. The Regional Center adds needed services the planning team has agreed on but not yet authorized. Then it subtracts one-time costs and anything it pays for outside the program.
+Which hours count toward a Self-Determination Program (SDP) budget if an agency missed some visits? For someone with a full year of services, start with what the Regional Center **authorized** over the last 12 months.
 
-This is the sum for someone who has at least 12 months of services. Without that history, the Regional Center adds up the services the person needs, usually at the average it pays for each. If less than $2,000 was authorized in the 12 months, the planning team must also discuss needs that are not being met. New to all of this? Begin with [how the program works](/blog/self-determination-program-vs-supported-living).
+The center adds needed services the planning team agreed on but hasn't authorized yet. It then subtracts one-time costs and anything it pays for outside the program.
+
+If you have less than 12 months of service history, the Regional Center adds up the services the person needs, usually at the average it pays for each. If less than $2,000 was authorized in the 12 months, the planning team must also discuss needs that are not being met. New to all of this? Begin with [how the program works](/blog/self-determination-program-vs-supported-living).
 
 ## The four parts of the sum
 
@@ -153,6 +156,6 @@ Bism cannot calculate a budget, approve one or tell you what yours will be. That
 
 Where we can help is the support itself. Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, and we also work with people in the Self-Determination Program. Bism can start planning with you before your budget and spending plan are approved. Our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

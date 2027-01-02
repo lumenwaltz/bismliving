@@ -37,9 +37,12 @@ sources:
     url: "https://www.dds.ca.gov/wp-content/uploads/2024/12/C-2024-CaseManagement-002_AttachmentC-IndividualProgramPlan_Guide_for_RegionalCenters.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Một mục tiêu IPP tốt cho người lớn nêu ra điều người đó muốn trong chính cuộc sống của mình, bước đầu tiên có ghi ngày, và ai sẽ giúp. «Chậm nhất là vào tháng 3, mỗi Chủ Nhật tôi sẽ ăn cơm với chị tôi, và anh tôi sẽ chở tôi đi» là một mục tiêu. «Sẽ nhận 40 giờ hỗ trợ» là một dịch vụ. Hãy viết mục tiêu trước.
+«Chậm nhất là vào tháng 3, mỗi Chủ Nhật tôi sẽ ăn cơm với chị tôi, và anh tôi sẽ chở tôi đi.»
+
+Đọc mục tiêu IPP này, cả nhóm biết quý vị muốn làm gì, khi nào bắt đầu và ai sẽ phụ giúp. Hãy ghi mục tiêu trước. Những chi tiết như «40 giờ hỗ trợ» thì ghi vào phần dịch vụ.
 
 Trang này dành cho người lớn là khách hàng của Trung tâm khu vực và những người giúp họ. IPP là Kế Hoạch Chương Trình Cá Nhân (Individual Program Plan). [Luật tiểu bang](https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=WIC&sectionNum=4646.5.) ghi rằng các mục tiêu trong đó phải dựa trên nhu cầu, sở thích và những lựa chọn cho cuộc sống của người đó. Các bước cần có thời hạn và có cách để thấy sự tiến bộ.
 
@@ -170,8 +173,8 @@ Mục tiêu vẫn là của người đó. Trong một tháng, hãy quan sát xe
 
 Nhiều mục tiêu trong số này không cần đến cơ quan nào, chỉ cần một người anh em họ, một lớp học hoặc quận.
 
-Về sự hỗ trợ tại nhà, Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khắp Quận Los Angeles. Nhân viên hỗ trợ trực tiếp của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, và chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
+Về sự hỗ trợ tại nhà, Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS) cho người lớn khắp Quận Los Angeles. Nhân viên hỗ trợ trực tiếp của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, và chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống»; ILS còn được gọi là «dịch vụ sống tự lập» hoặc «dịch vụ sống độc lập».
 
-Xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils) và nên nói gì trong cuộc họp. Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Xin xem [cách chuẩn bị cho cuộc họp IPP](/vi/blog/ipp-meeting-ask-for-sls-ils) và nên nói gì trong cuộc họp. Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

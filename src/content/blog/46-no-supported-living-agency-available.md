@@ -21,11 +21,12 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-You did the hard part. Supported Living Services (SLS) is in your loved one's Individual Program Plan (IPP). Then the service coordinator calls back: no agency is available, or none can take your loved one right now.
+Your Individual Program Plan (IPP) includes Supported Living Services (SLS), but every agency you've called says it has no openings.
 
-That is a real problem, but it is not the end of the road. The Regional Center still has work to do, and so can you. Here is what you can do in the meantime. For the full timeline of getting SLS, see [how long it takes to start SLS](/blog/how-long-to-start-supported-living-services).
+Ask your service coordinator which agencies the Regional Center has contacted and what help is available while you wait. For the usual steps and timing, see [how long it takes to start SLS](/blog/how-long-to-start-supported-living-services).
 
 ## First, find out what "no agency" means
 
@@ -94,10 +95,10 @@ You can get help at any stage:
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism serves adults across Los Angeles County and welcomes inquiries from clients of any California Regional Center. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism serves adults across Los Angeles County and welcomes inquiries from clients of any California Regional Center. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 If you have been told no agency is available, ask us whether we can help. We can start the assessment as soon as the Regional Center authorizes it. We offer support up to 24 hours a day when the person's plan calls for it, delivered in the person's own home, and our staff speak English, Spanish and Vietnamese. Bism now also works with people in the Self-Determination Program across Los Angeles County. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

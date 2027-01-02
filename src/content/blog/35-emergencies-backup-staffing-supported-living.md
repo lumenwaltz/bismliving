@@ -17,9 +17,10 @@ internalLinks:
   - href: "/blog/ipp-meeting-ask-for-sls-ils"
     text: "preparing for an IPP meeting"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-A staff member calls in sick at 6 a.m. The power goes out in a storm. Families worry most about moments like these.
+At 6 a.m., the support worker calls in sick. Who's covering the shift? If a storm knocks out the power, how will you reach them? A backup plan should answer both questions.
 
 This guide covers what California's rules require of a supported living agency for emergencies, what belongs in an emergency plan, what to do when a shift isn't covered, and how to prepare for disasters in Los Angeles County.
 
@@ -101,10 +102,10 @@ The report must list any family members the agency has told, but the rule does n
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 We provide support up to 24 hours a day when the person's plan calls for it. Our office is at 201 N Brand Blvd, Suite 200, in Glendale, and our staff speak English, Spanish and Vietnamese.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

@@ -19,9 +19,10 @@ internalLinks:
   - href: "/blog/free-advocacy-help-los-angeles-county"
     text: "free advocacy help in Los Angeles County"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-The support plan that worked last year may not fit today. A new job, a health change, less help from family or a hard few months can all change how much help a person needs at home. Sometimes the change goes the other way: new skills mean less support is needed.
+A new job might mean you need help getting ready earlier in the morning. Learning to take the bus on your own might free up time you used to spend practicing the route. In either case, it's worth looking at your support plan again.
 
 Supported Living Services (SLS) are built for this: California's rules say supports should change as a person's needs change, without the person having to move. Here is how plans are reviewed and changed.
 
@@ -87,8 +88,8 @@ Our guide on [what to do if SLS is denied](/blog/sls-denied-regional-center) exp
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, with support up to 24 hours a day when the person's plan calls for it. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County, with support up to 24 hours a day when the person's plan calls for it. We are vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

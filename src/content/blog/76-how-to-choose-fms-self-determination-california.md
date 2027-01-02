@@ -54,9 +54,14 @@ linkFrom:
   - slug: "self-determination-program-vs-supported-living"
     change: "At the end of the 'Financial management services (FMS)' paragraph, add: 'See [the questions to ask one](/blog/how-to-choose-fms-self-determination-california).'"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Pick the FMS model first, then call at least two companies that serve your Regional Center and ask each the same questions. The best fit takes new people now, can pay for everything in your draft plan, pays on a schedule you can see and has a person who answers. You can change companies later.
+Choose your financial management service (FMS) model, then call at least two companies that serve your Regional Center. Ask each the same questions.
+
+Are you taking new clients? Can you pay for everything in my draft plan? Can I see your payment schedule? Who answers if there's a problem with a check?
+
+You can change companies later.
 
 FMS stands for financial management service. It is the company that pays providers from the budget in the Self-Determination Program, and [everyone in the program must have one](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). In a [2025 Harbor Regional Center survey](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf), only 56 percent of people were satisfied with working with theirs, the lowest score on the list. That survey had just 52 replies, all from one center.
 
@@ -131,7 +136,7 @@ A company can normally change its figure once a year. A rise does not by itself 
 
 Every FMS is being checked against the new standards. The state's [status sheet of December 4, 2026](https://www.dds.ca.gov/wp-content/uploads/2026/12/SDP_FMS_VendorSubmissionStatus.pdf) listed 37 companies. Of those, 32 had sent in their documents and 5 had not. Six were under review, and none was shown as finished.
 
-Reviews go in groups of at least six, up to 45 calendar days for each group. So "not started" says nothing bad about a company. 
+Reviews go in groups of at least six, up to 45 calendar days for each group. So "not started" says nothing bad about a company.
 
 "Not submitted" is a real warning. The documents were due by November 28, 2026. San Diego Regional Center, which runs the review, treats a company that missed that date as not meeting the standards. The company gets 30 days from the written notice to correct that, and can then lose its approval. If you are already with such a company, your Regional Center must write to you and help you find another if you want to change.
 

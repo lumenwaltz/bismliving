@@ -27,9 +27,12 @@ internalLinks:
   - href: "/es/blog/self-determination-24-hour-support"
     text: "el apoyo las 24 horas en el programa"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Cuando un adulto del Programa de Autodeterminación (SDP) planea mudarse del hogar familiar, el plan de gastos es donde se paga el apoyo para esa mudanza. La ayuda para buscar apartamento, el apoyo en el hogar después de la mudanza y algunos equipos pueden ir en él. La renta no. Y nada del plan se puede pagar hasta que el Centro Regional lo haya certificado.
+El Programa de Autodeterminación (SDP) puede cubrir el costo de que alguien le ayude a buscar apartamento. La renta corre por su cuenta.
+
+Su plan de gastos también puede incluir apoyo en casa después de la mudanza y ciertos equipos. El Centro Regional tiene que certificar el plan antes de que se pueda pagar cualquiera de esos gastos.
 
 Esta guía explica qué incluir, qué dejar fuera y cómo cambiar el plan cuando llegue la mudanza. Para el lado emocional y práctico de la mudanza, consulte [cómo planificar la mudanza del hogar familiar](/es/blog/adult-child-moving-out-family-home). Para lo básico del programa, consulte [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
@@ -73,13 +76,13 @@ La ley del estado permite que el Centro Regional ayude con la renta o con los ga
 
 Los gastos de mudanza, como el depósito de seguridad y los muebles, los paga la propia persona (algunas familias deciden ayudar).
 
-La exención sí incluye un servicio llamado Transition/Set Up Expenses (gastos de transición/configuración, código 337). Cubre depósitos, muebles esenciales, costos del traslado y la conexión de los servicios públicos. Pero el estado lo define para personas «que pasan de una institución a su propio hogar en la comunidad». Una mudanza desde la casa de los padres no se describe ahí. Pregúntele a su coordinador de servicios si alguna ayuda para instalarse se aplica en el caso de su hijo o hija adulto.
+La exención sí incluye un servicio llamado Transition/Set Up Expenses (gastos de transición/configuración, código 337). Cubre depósitos, muebles esenciales, costos del traslado y la conexión de los servicios públicos. Pero el estado lo define para personas «que pasan de una institución a su propio hogar en la comunidad». Una mudanza desde la casa de los padres no se describe ahí. Pregúntele a su coordinador de servicios si alguna ayuda para instalarse se aplica en el caso de su hijo adulto o su hija adulta.
 
 De todos modos, Housing Access Supports puede ayudar a la persona a encontrar otros recursos para los cargos de conexión de los servicios públicos y una limpieza de una sola vez.
 
 ## Cómo coordinar las fechas del plan y de la mudanza
 
-**Si su hijo o hija adulto se está inscribiendo ahora en el programa:** los servicios tradicionales del Centro Regional terminan el día anterior a la fecha de inicio en el programa, y los servicios del plan de gastos comienzan en la fecha de inicio. Planee la fecha de la mudanza teniendo eso en cuenta. [Cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination) explica la fecha de inicio.
+**Si su hijo adulto o su hija adulta se está inscribiendo ahora en el programa:** los servicios tradicionales del Centro Regional terminan el día anterior a la fecha de inicio en el programa, y los servicios del plan de gastos comienzan en la fecha de inicio. Planee la fecha de la mudanza teniendo eso en cuenta. [Cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination) explica la fecha de inicio.
 
 **Si la persona ya está en el programa:** el plan puede cambiar durante el año. El dinero se puede mover entre las líneas de servicio con la aprobación del Centro Regional o del equipo del IPP. El Centro Regional tiene que avisarle al FMS dentro de los tres días hábiles después de que el equipo del IPP finalice un cambio. El FMS les paga directamente a los proveedores. A la familia no se le devuelve nada, así que obtenga la aprobación antes de que empiecen los servicios relacionados con la mudanza.
 
@@ -93,7 +96,7 @@ Cada plan es distinto. Esto es solo una manera de organizar sus notas antes de l
 4. Transporte o tecnología, si otros programas no los cubren: (artículo y cálculo aproximado).
 5. Total: no puede pasar del presupuesto.
 
-Quién da cada servicio lo elige usted. [Una agencia o sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers) compara los dos caminos. Para los Vales de Elección de Vivienda, conocidos como Sección 8, y la búsqueda de vivienda en sí, consulte [encontrar vivienda en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
+Como participante, usted elige quién le brinda cada servicio entre los proveedores que cumplen los requisitos. Si quiere, puede pedirle a su familia que le ayude a decidir. [Una agencia o sus propios trabajadores](/es/blog/self-determination-hire-agency-or-own-workers) compara los dos caminos. Para los Vales de Elección de Vivienda, conocidos como Sección 8, y la búsqueda de vivienda en sí, consulte [encontrar vivienda en Los Ángeles](/es/blog/supported-living-housing-los-angeles).
 
 ## Preguntas frecuentes
 
@@ -101,14 +104,14 @@ Quién da cada servicio lo elige usted. [Una agencia o sus propios trabajadores]
 
 **¿El presupuesto puede pagarle a alguien para que ayude a encontrar un apartamento?** Sí. Housing Access Supports cubre la ayuda con la búsqueda, las solicitudes y los detalles de la mudanza.
 
-**¿El presupuesto puede pagar el depósito de seguridad?** El servicio de instalación del estado está definido para personas que salen de una institución. Pregúntele a su coordinador de servicios sobre la situación de su hijo o hija adulto.
+**¿El presupuesto puede pagar el depósito de seguridad?** El servicio de instalación del estado está definido para personas que salen de una institución. Pregúntele a su coordinador de servicios sobre la situación de su hijo adulto o su hija adulta.
 
 ## Cómo puede ayudar Bism
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer Servicios de Vida con Apoyo (SLS) y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Nuestros servicios incluyen vida con apoyo, servicios de vida independiente, capacitación en habilidades para la vida diaria, manejo del dinero y presupuesto, apoyos de integración comunitaria, ayuda con el transporte, y orientación y asistencia en temas de vivienda, entre otros. Ofrecemos búsqueda de compañeros de vivienda. El apoyo está disponible hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona.
 
-Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

@@ -25,9 +25,10 @@ internalLinks:
   - href: "/es/blog/self-determination-24-hour-support"
     text: "el apoyo las 24 horas en el programa"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Si su hijo o hija adulto está en el Programa de Autodeterminación (SDP), o piensa inscribirse, es posible que busque «Supported Living Services» (Servicios de Vida con Apoyo, SLS) en la lista de lo que el presupuesto puede comprar y no lo encuentre. El servicio existe con otro nombre: **Community Living Supports** (apoyos para la vida en la comunidad).
+¿Busca «Supported Living Services» (Servicios de Vida con Apoyo, SLS) en la lista de servicios del Programa de Autodeterminación (SDP)? Para encontrar el apoyo diario en casa, busque **Community Living Supports** (apoyos para la vida en la comunidad).
 
 Esta guía explica qué cubre Community Living Supports, quién puede dar este servicio y cómo incluirlo en un plan de gastos. Para lo básico del programa, consulte [cómo se compara el Programa de Autodeterminación con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
@@ -57,7 +58,7 @@ Las definiciones de servicios más antiguas del estado (de 2018) dan más detall
 
 Las tareas domésticas más pesadas y las reparaciones menores de la casa se incluyen solo cuando nadie en el hogar puede hacerlas, y primero se revisan las obligaciones que tiene el arrendador (quien le alquila la vivienda) según el contrato de alquiler.
 
-La combinación exacta para su hijo o hija adulto se escribe en su Plan del Programa Individual (IPP). La entrada de la exención no fija un límite de horas; la cantidad depende del presupuesto y del plan de gastos de la persona.
+La combinación exacta para su hijo adulto o su hija adulta se escribe en su Plan del Programa Individual (IPP). La entrada de la exención no fija un límite de horas; la cantidad depende del presupuesto y del plan de gastos de la persona.
 
 ## Lo que no paga
 
@@ -96,7 +97,7 @@ La directiva del estado dice que un plan de gastos tiene que indicar cada servic
 
 El Centro Regional certifica el plan. Revisa que cada partida responda a una meta del IPP, que no esté disponible por medio de otro programa público (como Medi-Cal o los Servicios de Apoyo en el Hogar, IHSS) y que sea un servicio que el gobierno federal ayudará a pagar. Los servicios tradicionales del Centro Regional terminan el día anterior a la fecha de inicio en el programa, y los servicios del plan de gastos comienzan en la fecha de inicio.
 
-Si su hijo o hija adulto ya tiene horas de vida con apoyo, esas autorizaciones cuentan para el presupuesto inicial. El presupuesto inicial se calcula con los últimos 12 meses de servicios autorizados. [Cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination) explica ese cambio paso a paso.
+Si su hijo adulto o su hija adulta ya tiene horas de vida con apoyo, esas autorizaciones cuentan para el presupuesto inicial. El presupuesto inicial se calcula con los últimos 12 meses de servicios autorizados. [Cómo pasar de la vida con apoyo al programa](/es/blog/switch-from-supported-living-to-self-determination) explica ese cambio paso a paso.
 
 Community Living Supports puede ir junto a otros servicios en el mismo plan, como Housing Access Supports (apoyos de acceso a la vivienda) para una mudanza, Community Integration Supports (apoyos de integración comunitaria), un sistema personal de respuesta a emergencias o un cuidador que vive en el hogar. Consulte [un plan de gastos para mudarse al propio hogar de la persona](/es/blog/self-determination-spending-plan-own-home) y [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
 
@@ -121,8 +122,8 @@ Community Living Supports puede ir junto a otros servicios en el mismo plan, com
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. Nuestros servicios incluyen vida con apoyo, servicios de vida independiente, asistencia personal, servicios de relevo, apoyos de integración comunitaria, ayuda con el transporte, apoyo para el empleo y la educación, actividades sociales y recreativas, capacitación en habilidades para la vida diaria, manejo del dinero y presupuesto, y orientación y asistencia en temas de vivienda. Cuáles de estos servicios encajan en su plan de gastos lo deciden usted, su equipo del IPP y su Centro Regional.
 
-Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestro personal habla inglés, español y vietnamita. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

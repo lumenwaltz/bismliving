@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/supported-living-housing-los-angeles"
     text: "tìm nhà ở cho dịch vụ sống có hỗ trợ ở Los Angeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Nếu quý vị sống ở Torrance, Long Beach, các thành phố ven biển hoặc khu vực cảng, bài hướng dẫn này nói về những chi tiết địa phương mà chúng tôi đã kiểm tra vào tháng 12 năm 2026. Để biết sống có hỗ trợ diễn ra thế nào trên toàn quận, xin đọc bài tổng quan của chúng tôi về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county).
+Nhà quý vị ở Torrance, Long Beach, các thành phố ven biển hoặc khu vực cảng có thuộc Trung tâm khu vực Harbor không? Nên tra theo địa chỉ đầy đủ, nhất là khi hai trung tâm cùng phụ trách một mã ZIP. Chúng tôi đã kiểm tra thông tin địa phương vào tháng 12 năm 2026. Xin xem thêm bài về [7 Trung tâm khu vực của Quận LA](/vi/blog/supported-living-services-los-angeles-county).
 
 *Bism là một cơ quan độc lập. Bài hướng dẫn này không do Trung tâm Khu vực Harbor (Harbor Regional Center) viết hay bảo trợ.*
 
@@ -96,10 +97,10 @@ Chính sách về đưa đón của Harbor (năm 2012) mong người lớn dùng
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Chúng tôi phục vụ đều đặn nhất tại Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance và Tujunga. Văn phòng của chúng tôi ở 201 N Brand Blvd, Suite 200, tại Glendale, và nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến, và giúp tìm người ở chung phù hợp. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

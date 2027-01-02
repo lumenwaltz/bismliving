@@ -21,9 +21,10 @@ internalLinks:
   - href: "/es/blog/self-determination-community-living-supports"
     text: "la vida con apoyo en el Programa de Autodeterminación"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Usted encontró una agencia de vida con apoyo que le gusta. Luego se entera de que está «vendorizada» con un Centro Regional distinto del que atiende a su ser querido. ¿Todavía puede usarla?
+«Encontramos una agencia con la que nos gustaría trabajar, pero está vendorizada por otro Centro Regional. ¿Podemos elegirla de todos modos?»
 
 Muchas veces sí, pero su propio Centro Regional tiene que aceptar usar y pagar esa agencia. Una ley del estado que entró en vigor en julio de 2026 también agrega una regla nueva para las agencias, y se espera más orientación para el 1 de marzo de 2028. Esta guía explica cómo funciona hoy, qué cambió y los pasos que hay que seguir.
 
@@ -81,10 +82,10 @@ El programa tiene sus propios pasos. El Centro Regional certifica un plan de gas
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Bism ahora también acompaña a personas del Programa de Autodeterminación en todo el Condado de Los Ángeles. Si su familia está considerando el programa, Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale, y nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

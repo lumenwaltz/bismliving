@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/#services"
     text: "dịch vụ SLS và ILS của Bism"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Khi dịch vụ sống có hỗ trợ bắt đầu, người mà gia đình quý vị có lẽ sẽ gặp nhiều nhất là nhân viên hỗ trợ (DSP, Direct Support Professional): người nhân viên đến nhà và giúp những việc ghi trong kế hoạch. Các quy định về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) của California gọi những người này là «nhân viên phục vụ trực tiếp». Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
+Nhân viên hỗ trợ (Direct Support Professional, DSP) đến nhà phụ quý vị làm những việc đã ghi trong kế hoạch. Các quy định của California về Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) gọi họ là «nhân viên phục vụ trực tiếp».
+
+Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống».
 
 Bài hướng dẫn này giải thích công việc gồm những gì, không gồm những gì, quy định đào tạo nào áp dụng ở đâu, và gia đình có thể làm việc với nhân viên ra sao. Về những điều căn bản, xin bắt đầu với bài hướng dẫn của chúng tôi về [Dịch Vụ Sống Có Hỗ Trợ ở California](/vi/blog/what-are-supported-living-services-california).
 
@@ -67,7 +70,7 @@ Các quy định về dịch vụ SLS liệt kê việc «tìm và sắp lịch 
 | Đào tạo SLS hằng năm | Cũng chính những nhân viên SLS đó | Ít nhất mỗi năm một lần, về cách làm dịch vụ SLS và cách cơ quan đáp ứng các mục tiêu IPP. |
 | DSP University | Tự nguyện | Miễn phí và trực tuyến. DDS ra mắt chương trình này vào ngày 6 tháng 5 năm 2026. Chương trình dự kiến có ba cấp, mỗi cấp khoảng 48 giờ; một phần của cấp đầu tiên đã có sẵn lúc ra mắt. Dành cho nhân viên hỗ trợ ở các môi trường cộng đồng đang làm việc cho một nhà cung cấp dịch vụ của Trung tâm khu vực. |
 
-Theo chính định nghĩa trong các quy định, nhà ở trong sống có hỗ trợ không phải là một cơ sở chăm sóc được cấp phép. Quy định 70 giờ được viết cho các cơ sở được cấp phép; với dịch vụ SLS, các quy định đòi hỏi buổi định hướng và đào tạo hằng năm của cơ quan. Trung tâm khu vực có thể miễn những yêu cầu đó cho một cơ quan chỉ phục vụ không quá một ngôi nhà, nếu chất lượng không bị ảnh hưởng.
+Theo chính định nghĩa trong các quy định, nhà ở trong sống có hỗ trợ không phải là một cơ sở chăm sóc được cấp phép. Quy định 70 giờ áp dụng cho các cơ sở có giấy phép. Nhân viên SLS phải dự buổi định hướng trong vòng hai tuần đầu làm việc và được đào tạo ít nhất mỗi năm một lần. Trung tâm khu vực có thể miễn những yêu cầu đó cho một cơ quan chỉ phục vụ không quá một ngôi nhà, nếu chất lượng không bị ảnh hưởng.
 
 Nhân viên SLS cũng phải biết sơ cứu và hồi sức tim phổi (CPR) «phù hợp với nhu cầu» của người mà họ hỗ trợ, và phải có bất kỳ giấy phép nào mà công việc đòi hỏi theo luật.
 
@@ -97,10 +100,10 @@ Nếu quý vị nghi ngờ một người cao niên hoặc một người lớn 
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
 Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận. Tìm hiểu thêm về [dịch vụ SLS và ILS của Bism](/vi/#services).
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

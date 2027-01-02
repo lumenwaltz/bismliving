@@ -21,9 +21,10 @@ internalLinks:
   - href: "/vi/blog/free-advocacy-help-los-angeles-county"
     text: "trợ giúp bênh vực miễn phí tại Quận Los Angeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Kế hoạch hỗ trợ phù hợp hồi năm ngoái có thể không còn hợp với hôm nay. Một công việc mới, một thay đổi về sức khỏe, gia đình giúp được ít hơn hay vài tháng khó khăn đều có thể thay đổi mức độ giúp đỡ mà một người cần tại nhà. Đôi khi sự thay đổi theo chiều ngược lại: có thêm kỹ năng mới nghĩa là cần ít hỗ trợ hơn.
+Có việc làm mới, quý vị có thể cần người phụ chuẩn bị đi làm sớm hơn trước. Khi đã tự đi xe buýt được, quý vị có thể không cần nhân viên đi tập cùng nữa. Cả hai đều là dịp để xem lại kế hoạch hỗ trợ.
 
 Dịch Vụ Sống Có Hỗ Trợ (Supported Living Services, SLS) được thiết kế cho chuyện này: quy định của California nói rằng sự hỗ trợ nên thay đổi khi nhu cầu của người đó thay đổi, mà người đó không phải dọn đi. Trong tài liệu của tiểu bang và của các Trung tâm khu vực, SLS còn được gọi là «dịch vụ sống được hỗ trợ» hoặc «dịch vụ hỗ trợ cuộc sống». Sau đây là cách kế hoạch được xem xét lại và thay đổi.
 
@@ -89,8 +90,8 @@ Bài hướng dẫn của chúng tôi về [phải làm gì nếu dịch vụ SL
 
 ## Bism có thể giúp gì
 
-Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, với sự hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này.
+Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (Independent Living Services, ILS). Bism phục vụ người lớn khắp Quận Los Angeles, với sự hỗ trợ lên đến 24 giờ mỗi ngày khi kế hoạch của người đó cần đến. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*

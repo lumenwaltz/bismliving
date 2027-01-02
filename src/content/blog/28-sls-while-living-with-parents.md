@@ -19,9 +19,10 @@ internalLinks:
   - href: "/#services"
     text: "Bism's SLS and ILS services"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Families often ask whether Supported Living Services (SLS) can start while everyone is still under one roof. The short answer is generally no. But the years at home can still be full of support, and they can be used to get ready for a move.
+Can Supported Living Services (SLS) start while an adult still lives with their parents? Generally, no. You can ask about other support at home now and start planning for a move before you have a new address.
 
 ## The rule: SLS is for the person's own home
 
@@ -75,10 +76,10 @@ Plan the money side early. The person pays rent, food and utilities, usually wit
 
 ## How Bism can help
 
-Bism Supported Living is a Regional Center vendored provider of SLS and ILS. Bism supports adults across Los Angeles County. We are vendored with Frank D. Lanterman Regional Center. If a different Regional Center serves you, it has to agree to use our services; we will check that with your service coordinator.
+At Bism Supported Living, we provide SLS and ILS to adults across Los Angeles County. We're vendored with Frank D. Lanterman Regional Center. If another Regional Center serves you, it has to agree to use our services. We'll check with your service coordinator.
 
 We offer roommate matching, and support up to 24 hours a day when the person's plan calls for it. Our staff speak English, Spanish and Vietnamese, and our office is at 201 N Brand Blvd, Suite 200, in Glendale. Learn more about [Bism's SLS and ILS services](/#services).
 
-To get started, use the Request services form on bismliving.com and we will reply within one business day.
+Fill out the Request services form on bismliving.com. We'll reply within one business day.
 
 *This article is general information, not legal advice. Rules and timelines can vary by Regional Center; check with your service coordinator.*

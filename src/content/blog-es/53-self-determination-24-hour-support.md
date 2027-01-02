@@ -25,11 +25,12 @@ internalLinks:
   - href: "/es/blog/self-determination-spending-plan-own-home"
     text: "un plan de gastos para mudarse"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Si su hijo o hija adulto necesita a alguien cerca de día y de noche, es posible que usted tenga dos preguntas sobre el Programa de Autodeterminación (SDP). ¿Puede pagar apoyo las 24 horas? Y si puede, ¿terminará usted manejando por su cuenta un equipo de personal que cubra las 24 horas?
+¿Puede el Programa de Autodeterminación (SDP) cubrir el apoyo las 24 horas? Si alguien del turno de noche se enferma, ¿quién busca a la persona que lo reemplace?
 
-Las respuestas cortas: el programa puede pagar un plan de día y de noche, pero no crea un presupuesto más grande, y cuánto del manejo le toca a la familia depende de a quién contrate. Esta guía explica las dos cosas. Para saber cómo funciona el apoyo las 24 horas en la vida con apoyo tradicional, consulte [la vida con apoyo las 24 horas](/es/blog/24-hour-supported-living). Para lo básico del programa, consulte [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
+El programa puede pagar apoyo de día y de noche, pero inscribirse no aumenta su presupuesto. Si contrata directamente al personal, usted organiza los reemplazos. Si trabaja con una agencia, pregunte cómo cubre las ausencias. Para saber cómo funciona el apoyo las 24 horas en la vida con apoyo tradicional, consulte [la vida con apoyo las 24 horas](/es/blog/24-hour-supported-living). Para lo básico del programa, consulte [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
 ## ¿Se permite el apoyo las 24 horas en el programa?
 
@@ -109,8 +110,8 @@ Lo más importante son las fechas. Los servicios tradicionales del Centro Region
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación. El apoyo de Bism está disponible hasta 24 horas al día cuando el plan de la persona lo requiere, en el propio hogar de la persona. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Nuestro personal habla inglés, español y vietnamita.
 
-Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

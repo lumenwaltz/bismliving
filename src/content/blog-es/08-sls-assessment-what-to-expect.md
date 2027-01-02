@@ -21,11 +21,12 @@ internalLinks:
   - href: "/es/#services"
     text: "nuestros servicios de vida con apoyo"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Su familia le pidió al Centro Regional Servicios de Vida con Apoyo (SLS), y ahora le dicen que el siguiente paso es una «evaluación de SLS». ¿Qué significa eso? ¿Es una prueba que su ser querido tiene que aprobar?
+¿Hay que pasar un examen para recibir Servicios de Vida con Apoyo (SLS)? No. Durante la evaluación, la agencia se toma el tiempo de conocerle y le pregunta qué ayuda necesitaría en su propio hogar.
 
-La respuesta corta es no. Una evaluación de SLS es un proceso para conocer a la persona y averiguar qué apoyo necesita para vivir en su propio hogar (una vivienda que la persona compra o alquila y controla como suya). Esta guía le explica quién hace la evaluación, qué pasa durante ella, cómo se calculan las horas de apoyo y cómo su familia puede ayudar a que salga bien.
+Conviene contar cómo es un día cualquiera, incluso las cosas que hoy otra persona hace por usted.
 
 ## Dónde encaja la evaluación de SLS en el proceso
 
@@ -114,7 +115,7 @@ Si el Centro Regional no está de acuerdo con una parte del plan o quiere menos 
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Apoyamos — no dirigimos. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca [nuestros servicios de vida con apoyo](/es/#services).
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Nuestros Profesionales de Apoyo Directo completan una formación inicial en planificación centrada en la persona, apoyo conductual positivo y atención basada en el trauma, y siguen capacitándose después. Coordinamos abiertamente con las familias y los seres queridos, nunca a sus espaldas. Apoyamos — no dirigimos. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Conozca [nuestros servicios de vida con apoyo](/es/#services).
 
 Si quiere comenzar una evaluación de SLS, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil. También puede preguntarle a su coordinador de servicios del Centro Regional sobre agregar SLS a su IPP.
 

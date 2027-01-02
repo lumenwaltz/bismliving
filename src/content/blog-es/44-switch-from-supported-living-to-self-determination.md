@@ -27,9 +27,10 @@ internalLinks:
   - href: "/es/blog/free-advocacy-help-los-angeles-county"
     text: "ayuda gratuita de defensa en el Condado de Los Ángeles"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Si su hijo o hija adulto ya recibe Servicios de Vida con Apoyo (SLS), el Programa de Autodeterminación (SDP) puede parecer un gran salto. En la práctica, es un cambio planificado con una fecha clave. La orientación del estado fija la regla: los servicios tradicionales del Centro Regional terminan el día anterior a la fecha de inicio en el programa, y los servicios del plan de gastos comienzan en la fecha de inicio.
+Al pasar de los Servicios de Vida con Apoyo (SLS) al Programa de Autodeterminación (SDP), marque dos fechas en el calendario. Según la orientación del estado, los servicios tradicionales del Centro Regional terminan el día anterior al inicio del programa. Los servicios de su plan de gastos comienzan el día en que entra al programa.
 
 Así que la meta es fácil de decir: tener todo listo para que el último día de SLS y el primer día del nuevo plan queden uno inmediatamente después del otro. Esta guía explica cómo lograrlo. Para saber qué es el programa y en qué se diferencia de los SLS, consulte [cómo se compara el programa con la vida con apoyo](/es/blog/self-determination-program-vs-supported-living).
 
@@ -86,7 +87,7 @@ Los trabajadores que la persona emplea directamente para darle cuidado personal 
 - Si la persona no vive con su familia, la exención del estado sigue pidiendo un seguimiento cara a cara cada trimestre.
 - La renta, la comida y los servicios públicos siguen siendo gastos propios de la persona. Community Living Supports no paga el alojamiento ni la comida.
 
-Si su hijo o hija adulto también planea mudarse, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home). Para necesidades de apoyo altas, consulte [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
+Si su hijo adulto o su hija adulta también planea mudarse, consulte [un plan de gastos para una mudanza](/es/blog/self-determination-spending-plan-own-home). Para necesidades de apoyo altas, consulte [el apoyo las 24 horas en el programa](/es/blog/self-determination-24-hour-support).
 
 ## ¿Cuánto tarda el cambio?
 
@@ -115,8 +116,8 @@ Si necesita una reunión del IPP para planificar el regreso, pídala por escrito
 
 Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS y Servicios de Vida Independiente (ILS). Bism acompaña a adultos en todo el Condado de Los Ángeles, y también acompañamos a personas del Programa de Autodeterminación, así que podemos hablar con usted sobre los dos caminos.
 
-Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Los servicios pagados por medio del programa comienzan en la fecha de inicio de la persona. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Nuestro personal habla inglés, español y vietnamita.
+Bism puede empezar a planificar con usted antes de que se aprueben su presupuesto y su plan de gastos. Los servicios pagados por medio del programa comienzan en la fecha de inicio de la persona. Para los servicios tradicionales: estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice. Nuestro personal habla inglés, español y vietnamita.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

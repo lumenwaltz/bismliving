@@ -21,9 +21,12 @@ internalLinks:
   - href: "/es/blog/supported-living-housing-los-angeles"
     text: "cómo encontrar vivienda para la vida con apoyo en Los Ángeles"
 datePublished: 2026-12-17
+dateModified: 2027-01-01
 ---
 
-Si su familia vive en el Valle de San Fernando, el Valle de Santa Clarita o el Valle del Antílope (Antelope Valley), lo más probable es que su Centro Regional sea North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC). Esta guía reúne detalles locales que verificamos en diciembre de 2026. Para ver el panorama general, lea nuestro resumen sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
+Si su familia vive en el Valle de San Fernando, el Valle de Santa Clarita o el Valle del Antílope (Antelope Valley), lo más probable es que su Centro Regional sea North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles, NLACRC).
+
+En diciembre de 2026 verificamos los datos de contacto, la orientación sobre los SLS y los documentos que se piden. Si vive cerca del límite entre dos zonas, consulte nuestra guía sobre [los 7 Centros Regionales del Condado de LA](/es/blog/supported-living-services-los-angeles-county).
 
 *Bism es una agencia independiente. Esta guía no fue escrita ni respaldada por North Los Angeles County Regional Center (Centro Regional del Norte del Condado de Los Ángeles).*
 
@@ -94,10 +97,10 @@ Entre las opciones locales están los autobuses y trenes de Metro (Metro dice qu
 
 ## Cómo puede ayudar Bism
 
-Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si usted recibe servicios de otro Centro Regional, ese Centro Regional tiene que aceptar usar nuestros servicios; nosotros lo confirmaremos con su coordinador de servicios.
+Bism Supported Living es un proveedor vendorizado por un Centro Regional para ofrecer SLS e ILS. Bism acompaña a adultos en todo el Condado de Los Ángeles. Estamos vendorizados con Frank D. Lanterman Regional Center (Centro Regional Frank D. Lanterman). Si le corresponde otro Centro Regional, ese centro debe aceptar trabajar con nosotros. Lo confirmaremos con su coordinador de servicios.
 
 Nuestra oficina está en 201 N Brand Blvd, Suite 200, en Glendale. Nuestra cobertura más constante está en Burbank, Culver City, Glendale, Hollywood, Inglewood, La Cañada Flintridge, La Crescenta-Montrose, North Hollywood, Pasadena, Sunland, Torrance y Tujunga. Nuestro personal habla inglés, español y vietnamita. Podemos comenzar la evaluación en cuanto el Centro Regional la autorice.
 
-Para empezar, use el formulario «Solicitar servicios» en bismliving.com y le responderemos en un día hábil.
+Llene el formulario «Solicitar servicios» en bismliving.com. Le responderemos en un día hábil.
 
 *Este artículo es información general, no asesoramiento legal. Las reglas y los plazos pueden variar según el Centro Regional; consulte con su coordinador de servicios.*

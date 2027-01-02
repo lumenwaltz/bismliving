@@ -49,9 +49,14 @@ sources:
     url: "https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf"
     read: "2026-12-24"
 datePublished: 2026-12-31
+dateModified: 2027-01-01
 ---
 
-Elija primero el modelo de FMS. Luego llame por lo menos a dos empresas que atiendan a su Centro Regional y hágales a todas las mismas preguntas. La que más le conviene acepta personas nuevas ahora, puede pagar todo lo que está en el borrador de su plan, paga en fechas que usted puede ver y tiene a una persona que contesta. Más adelante puede cambiar de empresa.
+Elija el modelo de FMS y llame al menos a dos empresas que trabajen con su Centro Regional. Haga las mismas preguntas a cada una.
+
+¿Aceptan clientes nuevos? ¿Pueden pagar todo lo que figura en el borrador de mi plan? ¿Puedo ver su calendario de pagos? ¿Quién me atenderá si hay un problema con un cheque?
+
+Puede cambiar de empresa más adelante.
 
 FMS son las siglas en inglés de Servicios de Gestión Financiera. Es la empresa que paga a los proveedores con el presupuesto en el Programa de Autodeterminación (SDP), y [todas las personas del programa tienen que tener una](https://scdd.ca.gov/wp-content/uploads/sites/33/2026/03/ENG-SDP-Orientation-PART-B-04.2026-1.pdf). En una [encuesta de 2025 de Harbor Regional Center](https://www.harborrc.org/wp-content/uploads/2025/07/English-FY-24-25-Annual-Enroll-Participant-Survey.pdf) (Centro Regional Harbor), solo el 56 por ciento estaba satisfecho con su FMS, el resultado más bajo de la lista. Esa encuesta tuvo apenas 52 respuestas, todas de un solo Centro Regional.
 

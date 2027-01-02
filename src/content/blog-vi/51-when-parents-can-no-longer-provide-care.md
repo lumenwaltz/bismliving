@@ -21,9 +21,12 @@ internalLinks:
   - href: "/vi/blog/adult-child-moving-out-family-home"
     text: "chuẩn bị cho việc dọn ra khỏi nhà gia đình"
 datePublished: 2026-12-24
+dateModified: 2027-01-01
 ---
 
-Cha hoặc mẹ đã qua đời, phải vào bệnh viện, hoặc đơn giản là không còn lo nổi việc chăm sóc hằng ngày nữa. Người lớn mà họ chăm sóc vẫn cần được giúp về bữa ăn, thuốc men hay sinh hoạt trong ngày, và có thể anh chị em, cô dì hoặc một người bạn của gia đình phải tìm hiểu xem tiếp theo sẽ ra sao. Nếu quý vị đang tự hỏi một người lớn khuyết tật sẽ ra sao khi cha mẹ qua đời hoặc không còn giúp được nữa, bài hướng dẫn này dành cho chính lúc đó. Bài viết nói về những cuộc gọi đầu tiên cần làm, những gì Trung tâm khu vực có thể làm nhanh, các lựa chọn chỗ ở lâu dài, và cách gia đình có thể lên kế hoạch trước khi khủng hoảng xảy ra.
+Khi cha hoặc mẹ qua đời, phải nhập viện hay không còn lo được việc chăm sóc hằng ngày, gia đình có vài việc cần thu xếp ngay. Tối nay ai có thể ở bên người cần chăm sóc? Ai biết giờ ăn, giờ uống thuốc của người đó?
+
+Dưới đây là những nơi nên gọi trước, những việc có thể nhờ Trung tâm khu vực giúp và cách thu xếp việc chăm sóc lâu dài.
 
 Bài viết không nói về di chúc, quỹ tín thác hay các quyền lợi sau khi có người qua đời. Về những việc đó, xin hỏi một luật sư hoặc một chuyên viên tư vấn phúc lợi.
 
@@ -98,8 +101,8 @@ Nếu quý vị là cha mẹ đang đọc bài này trước khi có khủng ho�
 
 Bism Supported Living là nhà cung cấp dịch vụ được Trung tâm khu vực chấp thuận, cung cấp Dịch Vụ Sống Có Hỗ Trợ (SLS) và Dịch Vụ Sinh Hoạt Độc Lập (ILS). Dịch Vụ Sống Có Hỗ Trợ (SLS) của Bism mang đến hỗ trợ riêng cho từng người — lên đến 24 giờ mỗi ngày — ngay tại nhà riêng của người được hỗ trợ. Số giờ hỗ trợ tùy theo kế hoạch của người đó. Trong số những người lớn chúng tôi phục vụ có những người đang «chuyển từ nhà gia đình ra ở riêng» và những người đang «đáp ứng nhu cầu phức tạp với chăm sóc 24 giờ». Nhân viên hỗ trợ (DSP) của chúng tôi đều được đào tạo ban đầu về cách soạn kế hoạch riêng cho từng người, cách hỗ trợ hành vi tích cực và cách hiểu hoàn cảnh riêng của mỗi gia đình, rồi tiếp tục được huấn luyện sau đó.
 
-Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị được một Trung tâm khu vực khác phục vụ, trung tâm đó phải đồng ý sử dụng dịch vụ của chúng tôi; chúng tôi sẽ cùng điều phối viên dịch vụ của quý vị kiểm tra việc này. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Nếu người đó chọn Bism, chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận.
+Bism phục vụ người lớn khắp Quận Los Angeles. Chúng tôi được Trung tâm Khu vực Frank D. Lanterman chấp thuận làm nhà cung cấp dịch vụ. Nếu quý vị thuộc một Trung tâm khu vực khác, trung tâm đó cần đồng ý dùng dịch vụ của Bism. Chúng tôi sẽ hỏi lại điều phối viên dịch vụ của quý vị để xác nhận. Nhân viên của chúng tôi nói tiếng Anh, tiếng Tây Ban Nha và tiếng Việt. Nếu người đó chọn Bism, chúng tôi có thể bắt đầu đánh giá ngay khi Trung tâm khu vực chấp thuận.
 
-Để bắt đầu, xin dùng mẫu Yêu cầu dịch vụ trên bismliving.com, và chúng tôi sẽ trả lời trong vòng một ngày làm việc.
+Quý vị có thể điền mẫu Yêu cầu dịch vụ trên bismliving.com. Chúng tôi sẽ trả lời trong vòng một ngày làm việc.
 
 *Bài viết này là thông tin tổng quát, không phải lời khuyên pháp lý. Quy định và thời hạn có thể khác nhau tùy theo từng Trung tâm khu vực; xin hỏi lại điều phối viên dịch vụ của quý vị.*
